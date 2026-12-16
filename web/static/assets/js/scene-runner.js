@@ -65,7 +65,7 @@ export async function runScene(canvas, sceneUrl, page) {
     fail('WebGL unavailable', false);
     return;
   }
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
 
   const palette = readPalette();
   const scene = new THREE.Scene();
@@ -124,9 +124,14 @@ export async function runScene(canvas, sceneUrl, page) {
       if (l.target.isObject3D) l.target.getWorldPosition(scratch);
       else scratch.copy(l.target);
       scratch.project(camera);
-      l.el.hidden = scratch.z > 1;
-      l.el.style.left = ((scratch.x + 1) / 2 * size.width) + 'px';
-      l.el.style.top = ((1 - scratch.y) / 2 * size.height) + 'px';
+      if (l.el.hidden !== (scratch.z > 1)) l.el.hidden = scratch.z > 1;
+      const x = Math.round((scratch.x + 1) * size.width / 2);
+      const y = Math.round((1 - scratch.y) * size.height / 2);
+      if (x !== l.x || y !== l.y) {
+        l.x = x;
+        l.y = y;
+        l.el.style.translate = x + 'px ' + y + 'px';
+      }
     }
   };
 
@@ -413,6 +418,11 @@ export async function runScene(canvas, sceneUrl, page) {
 
   const frameLoop = (now) => {
     raf = 0;
+    // Avoid redundant renders on high refresh displays.
+    if (last !== null && now - last < 1000 / 60 - 1) {
+      raf = requestAnimationFrame(frameLoop);
+      return;
+    }
     const dt = last === null ? 0 : Math.min((now - last) / 1000, 0.05);
     last = now;
     elapsed += dt;

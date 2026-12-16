@@ -181,7 +181,7 @@ details[open] > summary.gz-accordion__trigger { box-shadow: inset 0 -2px 0 var(-
 .stage__frame { position: relative; aspect-ratio: 4 / 3; background: var(--gz-page); border: var(--gz-border-thick) solid var(--gz-outline); border-radius: var(--gz-radius-lg); box-shadow: 0 var(--gz-depth-lift) 0 var(--gz-surface-wall), 0 var(--gz-depth-lift) 0 var(--gz-border-thick) var(--gz-outline), 0 calc(var(--gz-depth-lift) + 10px) 20px -8px var(--gz-contact); margin-bottom: var(--gz-depth-lift); }
 .stage canvas { width: 100%; height: 100%; display: block; border-radius: calc(var(--gz-radius-lg) - 2px); touch-action: pan-y; }
 .stage__labels { position: absolute; inset: 0; pointer-events: none; } /* not clipped: labels near the top edge hang out of the frame instead of being cut */
-.stage__label { position: absolute; transform: translate(-50%, -120%); font-size: .8rem; line-height: 1.5; color: var(--gz-text); background: var(--gz-surface); border: 2px solid var(--gz-outline); border-radius: var(--gz-radius-sm); padding: 0 .4rem; white-space: nowrap; }
+.stage__label { position: absolute; left:0; top:0; transform: translate(-50%, -120%); font-size: .8rem; line-height: 1.5; color: var(--gz-text); background: var(--gz-surface); border: 2px solid var(--gz-outline); border-radius: var(--gz-radius-sm); padding: 0 .4rem; white-space: nowrap; }
 .stage.is-fallback .stage__frame { display: none; }
 .stage__fallback { background: var(--gz-surface); border: var(--gz-border-thick) solid var(--gz-outline); border-radius: var(--gz-radius-lg); padding: .75rem 1rem; margin: 0; }
 .stage figcaption { font-size: .95rem; color: var(--gz-text-muted); }

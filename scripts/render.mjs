@@ -87,7 +87,7 @@ function txt(text, lang) {
 }
 
 const lessonUrl = (slug, lang) => (lang === 'vi' ? `/bai/${slug}/` : `/en/lesson/${slug}/`);
-export const homeUrl = (lang) => (lang === 'vi' ? '/vi/' : '/');
+export const homeUrl = (lang) => (lang === 'vi' ? '/vi' : '/');
 const otherLang = (lang) => (lang === 'vi' ? 'en' : 'vi');
 const sortedLessons = (k) => [...k.lessons].sort((a, b) => a.order - b.order);
 const COURSE = Object.fromEntries(COURSES.map((c) => [c.key, c]));
@@ -426,7 +426,7 @@ function renderPages(k0, staticDir = STATIC) {
   const pages = [];
   const subjects = SUBJECTS;
   for (const lang of LANGS) {
-    pages.push([homeUrl(lang).slice(1) + 'index.html', renderHome(k, lang, staticDir)]);
+    pages.push([lang === 'vi' ? 'vi.html' : 'index.html', renderHome(k, lang, staticDir)]);
     for (const s of subjects) pages.push([`${courseUrl(s, lang).slice(1)}index.html`, renderCourse(k, s, lang, staticDir)]);
     for (const l of sortedLessons(k)) {
       pages.push([lang === 'vi' ? `bai/${l.slug}/index.html` : `en/lesson/${l.slug}/index.html`, renderLesson(k, l, lang, staticDir)]);
@@ -469,7 +469,7 @@ export function versionAssets(out) {
       .replace(/\bsrcset="([^"]*)"/g, (m, v) => `srcset="${v.split(',').map((x) => { const [u, ...r] = x.trim().split(/\s+/); return [ver(u), ...r].join(' '); }).join(', ')}"`)
       .replace(/<script type="importmap">([\s\S]*?)<\/script>/g, (m, json) => {
         n++;
-        return `<script type="importmap">${JSON.stringify({ imports: { ...JSON.parse(json).imports, ...jsMap } })}</script>`;
+        return `<script type="importmap">${JSON.stringify({ imports: { ...Object.fromEntries(Object.entries(JSON.parse(json).imports).map(([key, url]) => [key, ver(url)])), ...jsMap } })}</script>`;
       });
     if (n !== 1) throw new Error(`${path.relative(out, f)} has ${n} import maps, expected 1`);
     fs.writeFileSync(f, html);
@@ -486,12 +486,73 @@ export function writeModelsIndex(out, staticDir = STATIC) {
   fs.writeFileSync(path.join(out, 'assets/models/index.json'), JSON.stringify({ models }));
 }
 
+// Build discovery metadata from the same bilingual records as the visible pages.
+function discovery(k, staticDir) {
+  const records = [];
+  for (const lang of ['en', 'vi']) {
+    const U = UI[lang];
+    const ref = (l) => ({ '@type': 'LearningResource', name: txt(l.title, lang), url: SITE + lessonUrl(l.slug, lang) });
+    const courses = SUBJECTS.filter(s => courseList(k, s).length);
+    const course = s => ({ '@type': 'Course', name: U.courseName[s], url: SITE + courseUrl(s, lang) });
+    const add = (item, description, slug, extra = {}) => {
+      const image = slug && fs.existsSync(imageFile(slug, staticDir)) ? SITE + '/assets/img/lessons/' + slug + '.webp' : undefined;
+      records.push({ '@context': 'https://schema.org', ...item, description, inLanguage: lang,
+        isAccessibleForFree: true, image, ...extra });
+    };
+    add({ '@type': 'CollectionPage', name: U.homeTitle, url: SITE + homeUrl(lang) },
+      U.homeIntro, k.lessons[0]?.slug, { hasPart: courses.map(course) });
+    for (const s of courses) {
+      const lessons = courseList(k, s);
+      add(course(s), U.courseDesc[s], lessons[0].slug, {
+        provider: { '@type': 'Organization', name: 'Solo Engineer', url: 'https://solo.engineer/' },
+        hasPart: lessons.map(ref),
+      });
+      for (const l of lessons) add(ref(l), txt(l.description, lang), l.slug, {
+        isPartOf: course(s), learningResourceType: 'Interactive lesson', timeRequired: 'PT' + minutes(l, lang) + 'M',
+      });
+    }
+  }
+  return records;
+}
+
+function socialMeta(record) {
+  if (!record) return '<meta name="robots" content="noindex,follow">';
+  const { name, description, url, image, inLanguage } = record;
+  const graph = JSON.stringify(record).replaceAll('<', '\\u003c');
+  return [
+    '<meta property="og:type" content="' + (record['@type'] === 'LearningResource' ? 'article' : 'website') + '">',
+    '<meta property="og:site_name" content="Solo Engineer">',
+    '<meta property="og:locale" content="' + (inLanguage === 'vi' ? 'vi_VN' : 'en_US') + '">',
+    '<meta property="og:title" content="' + esc(name) + '">',
+    '<meta property="og:description" content="' + esc(description) + '">',
+    '<meta property="og:url" content="' + esc(url) + '">',
+    image && '<meta property="og:image" content="' + esc(image) + '">',
+    '<meta name="twitter:card" content="summary">',
+    '<script type="application/ld+json">' + graph + '</script>',
+  ].filter(Boolean).join('\n  ');
+}
+
 function writePages(k, out, staticDir = STATIC) {
+  const records = discovery(numberByCourse(k), staticDir);
+  const byUrl = new Map(records.map(r => [r.url, r]));
+  const urls = records.map(r => `  <url><loc>${esc(r.url)}</loc></url>`).join('\n');
+  fs.writeFileSync(path.join(out, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${urls}
+</urlset>\n`);
+  fs.writeFileSync(path.join(out, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
+  const index = ['# Solo Engineer — Basic Science', '', '> Free interactive science lessons in English and Vietnamese.'];
+  for (const r of records) {
+    if (r['@type'] === 'CollectionPage') index.push('', '## ' + (r.inLanguage === 'vi' ? 'Tiếng Việt' : 'English'), '');
+    index.push(`- [${r.name}](${r.url}): ${r.description}`);
+  }
+  fs.writeFileSync(path.join(out, 'llms.txt'), index.join('\n') + '\n');
   const pages = renderPages(k, staticDir);
   for (const [rel, html] of pages) {
     const file = path.join(out, rel);
     fs.mkdirSync(path.dirname(file), { recursive: true });
-    fs.writeFileSync(file, html);
+    const canonical = html.match(/<link rel="canonical" href="([^"]+)"/)[1];
+    fs.writeFileSync(file, html.replace('</head>', () => '  ' + socialMeta(byUrl.get(canonical)) + '\n</head>'));
   }
   return pages.length;
 }
@@ -552,7 +613,7 @@ function selftest() {
     versionAssets(tmp);
     const need = (cond, msg) => { if (!cond) throw new Error('assertion failed: ' + msg); };
     const read = (rel) => fs.readFileSync(path.join(tmp, rel), 'utf8');
-    const files = ['index.html', 'vi/index.html', 'bai/bai-a/index.html', 'en/lesson/bai-a/index.html',
+    const files = ['index.html', 'vi.html', 'bai/bai-a/index.html', 'en/lesson/bai-a/index.html',
       'bai/bai-b/index.html', 'en/lesson/bai-b/index.html', 'vat-ly/index.html', 'hoa-hoc/index.html', 'en/physics/index.html', 'en/chemistry/index.html', 'dia-ly/index.html', 'en/quantum/index.html'];
     for (const f of files) need(fs.existsSync(path.join(tmp, f)), `file exists ${f}`);
     need(n === 16, `page count 16, got ${n}`);
@@ -597,7 +658,12 @@ function selftest() {
     const pageB = read('bai/bai-b/index.html');
     need(!pageB.includes('rel="prev"') && pageB.includes('rel="next" href="/hoa-hoc/"') && pageB.includes('Hoàn thành khoá học'), 'no prev across courses, finish link to the course page');
     need(read('index.html').includes('<html lang="en">'), 'default homepage is English');
-    const home = read('vi/index.html');
+    const home = read('vi.html');
+    const sitemap = read('sitemap.xml');
+    need(sitemap.includes('<loc>' + SITE + '/vi</loc>') && !sitemap.includes('/en/quantum/'), 'sitemap excludes empty courses');
+    need(read('robots.txt').includes(SITE + '/sitemap.xml') && read('llms.txt').includes(SITE + '/en/lesson/bai-a/'), 'discovery links');
+    const resource = JSON.parse(en.match(/<script type="application\/ld\+json">(.+?)<\/script>/)[1]);
+    need(resource.inLanguage === 'en' && resource.isPartOf.url === SITE + '/en/physics/', 'lesson schema references its course');
     need(home.includes('href="/vat-ly/"') && home.includes('href="/hoa-hoc/"') && home.includes('href="/dia-ly/"') && home.includes('class="finder" hidden') && home.includes('href="/bai/' + k.lessons[0].slug + '/#stage"'), 'academy home lists courses and links search results to simulations');
     need(home.includes('Sắp ra mắt') && read('dia-ly/index.html').includes('Sắp có 3 bài.') && read('en/quantum/index.html').includes('Coming soon') && !/sách giáo khoa|textbook|lớp \d/i.test(home), 'empty courses: soon label and count from planTotals');
     need(home.includes('data-slugs="bai-a"') && home.includes('id="khoa-hoc"') && home.includes('aria-valuemax="1"'), 'course cards with slugs and progress');
@@ -610,7 +676,7 @@ function selftest() {
       need(html.includes('/assets/css/style.css?v=') && html.includes('/assets/js/site.js?v='), 'versioned style and site urls');
       need(/"\/assets\/js\/sound\.js":"\/assets\/js\/sound\.js\?v=[0-9a-f]{8}"/.test(html), 'import map holds sound.js');
     }
-    need(vi.includes('"three":"https://cdn.jsdelivr.net') && /fonts\/GoozzSansText-Regular\.woff2\?v=[0-9a-f]{8}/.test(read('vendor/goozz/fonts.css')), 'three kept in the map, font urls versioned');
+    need(vi.includes('"three":"/vendor/three-0.170.0/') && /fonts\/GoozzSansText-Regular\.woff2\?v=[0-9a-f]{8}/.test(read('vendor/goozz/fonts.css')), 'three kept in the map, font urls versioned');
     const B = k.lessons[1];
     expectThrow(() => renderLesson(k, { ...B, core: [T('Hỏng {q:khong-co}.', 'Bad {q:khong-co}.')] }, 'vi'), 'unknown {q:} throws');
     expectThrow(() => renderLesson(k, { ...B, sections: [{ heading: T('h', 'h'), paras: [T('[x](lesson:khong-co)', 'x')], bullets: [], table: null }] }, 'vi'), 'unknown lesson slug throws');

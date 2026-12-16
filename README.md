@@ -42,3 +42,11 @@ Set `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` in the environment. Never
 ## Credit
 
 Co-authored with Claude (Anthropic).
+
+## Languages and discovery
+
+English opens at `/` and Vietnamese at `/vi`. Cloudflare Pages serves the latter from `vi.html`. Keep the existing course and lesson paths when adding new translations. Each build creates sitemap.xml, robots.txt, llms.txt and page metadata from the same lesson records. Courses without published lessons are marked noindex.
+
+## Rendering dependencies
+
+The browser loads Three.js 0.170.0 locally from web/static/vendor/three-0.170.0. The directory contains the upstream minified module, licenses and the five required addons minified with esbuild (ES modules, no bundling). When upgrading, update the versioned directory, lesson import map, preload and render self-test together.

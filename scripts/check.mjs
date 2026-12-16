@@ -50,6 +50,7 @@ function resolveFile(root, urlPath) {
   } catch {
     return null;
   }
+  if (urlPath === '/vi') f += '.html';
   if (fs.existsSync(f) && fs.statSync(f).isDirectory()) f = path.join(f, 'index.html');
   return fs.existsSync(f) && fs.statSync(f).isFile() ? f : null;
 }
@@ -151,7 +152,6 @@ async function visit(context, prof, pg, base, root, full, summaries, requireMode
   page.on('request', (r) => {
     const u = new URL(r.url());
     if (!u.protocol.startsWith('http') || u.hostname === '127.0.0.1') return;
-    if (pg.kind === 'lesson' && u.hostname === 'cdn.jsdelivr.net') return;
     reasons.push(`external request ${r.url()}`);
   });
   try {
