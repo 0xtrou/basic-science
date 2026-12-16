@@ -47,13 +47,6 @@ export function mount(ctx) {
   magnet.add(north, south, northAnchor, southAnchor);
   ctx.addLabel('N', northAnchor);
   ctx.addLabel('S', southAnchor);
-  ctx.loadModel('magnet').then((group) => {
-    if (!group || ctx.isDisposed()) return;
-    group.scale.setScalar(0.7);
-    north.visible = false;
-    south.visible = false;
-    magnet.add(group);
-  });
 
   // Field lines: dipole curves r = 1.8 sin^2(theta), rotated about the x axis in six planes.
   const lineMat = new THREE.LineBasicMaterial({ color: P.muted, transparent: true, opacity: 0.6 });

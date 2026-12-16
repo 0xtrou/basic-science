@@ -22,10 +22,10 @@ const PROFILES = [
   { name: 'dark', opts: { viewport: { width: 1280, height: 800 }, colorScheme: 'dark' }, dark: true, limit: 4 },
 ];
 const SCENE_MODELS = {
-  'chat-ban-dan-va-chip': ['chip'], 'dong-dien-va-dien-tro': ['battery', 'bulb'], 'dien-tu': ['magnet'],
+  'chat-ban-dan-va-chip': ['chip'], 'dong-dien-va-dien-tro': ['battery', 'bulb'],
   'axit-bazo-muoi': ['beaker'], 'day-hoat-dong-hoa-hoc': ['beaker'], 'kim-loai-dan-dien-va-chat-tro': ['gold-bar'],
 };
-const MODELS = ['chip', 'battery', 'bulb', 'magnet', 'beaker', 'gold-bar'];
+const MODELS = ['chip', 'battery', 'bulb', 'beaker', 'gold-bar'];
 const FIXTURE = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', 'tests', 'fixtures', 'triangle.glb');
 
 function parseArgs(argv) {

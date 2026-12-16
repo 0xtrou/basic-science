@@ -94,6 +94,7 @@ export function mount(ctx) {
   ctx.loadModel('battery').then((group) => {
     if (!group || ctx.isDisposed()) return;
     group.scale.setScalar(1.2);
+    group.rotation.y = Math.PI / 2; // battery.glb is long along z; the circuit runs along x
     batteryY = -0.6;
     dropMesh(batteryBox, true);
     world.add(group);
