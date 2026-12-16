@@ -64,3 +64,9 @@ Owner: "check env vars, và tripo 3d, dùng mô phỏng và llm chính xác hơn
 - `npm run release` passes: CHECK PASSED (30 pages). Live pages load in Chromium with 0 console errors.
 - Deploy: `npx wrangler pages deploy dist --project-name knowledge-solo-engineer --branch main`.
 - Open: GitHub repo 0xtrou/knowledge-solo-engineer not created (session cannot create repos); code is only in this container. Textbook sources mapped from memory, no bài numbers; English needs a native review; done-means #6 pending.
+
+## Outcome, release 2 (2026-12-16)
+- Live at https://knowledge.solo.engineer. `npm run release`: 56 unit tests pass, CHECK PASSED (30 pages), with light, mobile-reduced and dark (Lantern) profiles plus contrast checks. `--require-models` also passes. Live Chromium shows 0 console errors.
+- Goozz UI plastic look, a course UX (landing, curriculum, sidebar or dialog, progress in localStorage, mark done, prev/next), and a new gpt-image-2 logo with favicons.
+- The 14 scenes are computed from Lean facts through pure sim modules, each with tests. The 15 review errors and the factual warnings are fixed.
+- Models in use: chip, battery, bulb, beaker and gold-bar. The magnet.glb horseshoe was dropped because the textbook uses a bar magnet.
