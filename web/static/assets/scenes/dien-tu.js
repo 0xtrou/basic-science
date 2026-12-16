@@ -1,45 +1,59 @@
 import * as THREE from 'three';
+import { emfCoil, fluxCoil, peakEmf } from '../sim/induction.js';
 
-// Illustration only: the magnet swings x = 3 sin(omega t) through a coil. The induced strength is |v| * exp(-x^2 / 2),
-// so it is large only while the magnet moves near the coil, and zero when the magnet is still.
+// Layout constants only: the magnet swings x = AMP sin(omega t) past the coil. The physics is in sim/induction.js.
 const AMP = 3;
 const OMEGA_PER_SPEED = 1.5;
-const UP = new THREE.Vector3(0, 1, 0);
-const tmpDir = new THREE.Vector3();
-
-// Stretches the shared unit cylinder (height 1 along Y) so it runs from a to b with the given radius.
-function place(mesh, a, b, r) {
-  tmpDir.subVectors(b, a);
-  const len = tmpDir.length();
-  mesh.position.addVectors(a, b).multiplyScalar(0.5);
-  mesh.quaternion.setFromUnitVectors(UP, tmpDir.normalize());
-  mesh.scale.set(r, len, r);
-}
+const SPEED_MAX = 3;
+const RING_A = 0.9; // drawn ring radius
+const SPACING = 0.25;
+const N_PLOT = 120;
+const PLOT = { x0: 2.4, x1: 5.2, y: -2.8, h: 1.3 };
+const TWO_PI = 2 * Math.PI;
 
 export function mount(ctx) {
   const { palette: P } = ctx;
+  const N = ctx.fact('dtu-so-vong').value;
+  const ringX = Array.from({ length: N }, (_, k) => (k - (N - 1) / 2) * SPACING);
+  const coil = { ringX, a: RING_A };
+  // Reference strengths: the peak at speed 1 (readout scale) and at the fastest speed (plot scale). Peak is linear in speed.
+  const peak1 = peakEmf({ ...coil, amp: AMP, omega: OMEGA_PER_SPEED });
+  const peakMax = peakEmf({ ...coil, amp: AMP, omega: OMEGA_PER_SPEED * SPEED_MAX });
+  const flux0 = fluxCoil({ ...coil, x: 0 });
   const state = { move: 'swing', speed: 1.5 };
   let mounted = false;
+  let plotDirty = true;
+  let dirKey = null;
+  let explainKey = null;
   // Control handlers run once at creation, before mount ends: requestRender is only safe after that.
   const touch = () => {
+    plotDirty = true;
     if (mounted) ctx.requestRender();
   };
-  const fmt = (v, d) => v.toFixed(d).replace('.', ctx.lang === 'vi' ? ',' : '.');
-
 
   // Magnet: 2.4 long along x, left half north (red), right half south (blue).
+  // Labels hang on anchors so they stay put when the delivered model replaces the two boxes.
   const magnet = new THREE.Group();
   ctx.scene.add(magnet);
   const halfGeo = new THREE.BoxGeometry(1.2, 0.6, 0.6);
-  const northMat = new THREE.MeshStandardMaterial({ color: P.bad, roughness: 0.4 });
-  const southMat = new THREE.MeshStandardMaterial({ color: P.electron, roughness: 0.4 });
-  const north = new THREE.Mesh(halfGeo, northMat);
-  const south = new THREE.Mesh(halfGeo, southMat);
+  const north = new THREE.Mesh(halfGeo, ctx.plastic('bad'));
+  const south = new THREE.Mesh(halfGeo, ctx.plastic('electron'));
   north.position.x = -0.6;
   south.position.x = 0.6;
-  magnet.add(north, south);
-  ctx.addLabel('N', north);
-  ctx.addLabel('S', south);
+  const northAnchor = new THREE.Object3D();
+  const southAnchor = new THREE.Object3D();
+  northAnchor.position.x = -0.6;
+  southAnchor.position.x = 0.6;
+  magnet.add(north, south, northAnchor, southAnchor);
+  ctx.addLabel('N', northAnchor);
+  ctx.addLabel('S', southAnchor);
+  ctx.loadModel('magnet').then((group) => {
+    if (!group || ctx.isDisposed()) return;
+    group.scale.setScalar(0.7);
+    north.visible = false;
+    south.visible = false;
+    magnet.add(group);
+  });
 
   // Field lines: dipole curves r = 1.8 sin^2(theta), rotated about the x axis in six planes.
   const lineMat = new THREE.LineBasicMaterial({ color: P.muted, transparent: true, opacity: 0.6 });
@@ -55,29 +69,50 @@ export function mount(ctx) {
     magnet.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), lineMat));
   }
 
-  // Coil: seven rings in the plane perpendicular to x, wired to a lamp below.
-  const ringGeo = new THREE.TorusGeometry(0.9, 0.05, 10, 48);
-  const copperMat = new THREE.MeshStandardMaterial({ color: P.copper, roughness: 0.4, metalness: 0.3 });
-  for (let k = 0; k < 7; k++) {
-    const ring = new THREE.Mesh(ringGeo, copperMat);
+  // Coil: one ring per turn in the plane perpendicular to x, wired to a lamp below.
+  const ringGeo = new THREE.TorusGeometry(RING_A, 0.05, 10, 48);
+  for (const x of ringX) {
+    const ring = new THREE.Mesh(ringGeo, ctx.plastic('copper'));
     ring.rotation.y = Math.PI / 2;
-    ring.position.x = (k - 3) * 0.25;
+    ring.position.x = x;
     ctx.scene.add(ring);
   }
   const unitCyl = new THREE.CylinderGeometry(1, 1, 1, 12);
-  const wireMat = new THREE.MeshStandardMaterial({ color: P.muted, roughness: 0.5 });
-  const leads = [0, 1].map(() => new THREE.Mesh(unitCyl, wireMat));
+  const leads = [0, 1].map(() => new THREE.Mesh(unitCyl, ctx.plastic('muted')));
   const lampLead = new THREE.Vector3(0, -2.2, 0);
   place(leads[0], new THREE.Vector3(-0.75, -0.9, 0), lampLead, 0.03);
   place(leads[1], new THREE.Vector3(0.75, -0.9, 0), lampLead, 0.03);
   ctx.scene.add(...leads);
-
-  const lampMat = new THREE.MeshStandardMaterial({ color: P.panel, emissive: P.warn, roughness: 0.3 });
+  const lampMat = ctx.plastic('panel', { unique: true });
   const lamp = new THREE.Mesh(new THREE.SphereGeometry(0.4, 24, 16), lampMat);
   lamp.position.copy(lampLead);
   ctx.scene.add(lamp);
+  ctx.outline(lamp, { thickness: 0.02 });
   const warnColor = new THREE.Color(P.warn);
   const panelColor = new THREE.Color(P.panel);
+
+  // EMF over one period (phase 0 to 2 pi), drawn lower right. Redrawn only when the speed or mode changes.
+  const plotGeo = new THREE.BufferGeometry();
+  plotGeo.setAttribute('position', new THREE.Float32BufferAttribute(N_PLOT * 3, 3));
+  const plot = new THREE.Line(plotGeo, new THREE.LineBasicMaterial({ color: P.ink }));
+  const baseline = new THREE.Line(
+    new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(PLOT.x0, PLOT.y, 0), new THREE.Vector3(PLOT.x1, PLOT.y, 0)]),
+    new THREE.LineBasicMaterial({ color: P.muted }),
+  );
+  const marker = new THREE.Mesh(new THREE.SphereGeometry(0.08, 14, 10), ctx.plastic('warn'));
+  ctx.scene.add(plot, baseline, marker);
+  ctx.addLabel(ctx.t('lbl-plot'), new THREE.Vector3(PLOT.x0, PLOT.y + PLOT.h / 2 + 0.25, 0));
+  const plotX = (u) => PLOT.x0 + ((PLOT.x1 - PLOT.x0) * u) / TWO_PI;
+  const plotY = (emf) => PLOT.y + (PLOT.h / 2) * (emf / peakMax);
+  const emfAt = (phase, omega) => emfCoil({ ...coil, x: AMP * Math.sin(phase), vx: AMP * omega * Math.cos(phase) });
+  function drawPlot(omega) {
+    const pos = plotGeo.attributes.position;
+    for (let i = 0; i < N_PLOT; i++) {
+      const u = (TWO_PI * i) / (N_PLOT - 1);
+      pos.setXYZ(i, plotX(u), plotY(emfAt(u, omega)), 0);
+    }
+    pos.needsUpdate = true;
+  }
 
   ctx.camera.position.set(0, 1.2, 10);
   ctx.orbit();
@@ -92,36 +127,62 @@ export function mount(ctx) {
     onChange(v) { state.move = v; touch(); },
   });
   ctx.ui.slider({
-    label: ctx.t('speed-label'), min: 0, max: 3, step: 0.5, value: state.speed, unit: ' ×',
+    label: ctx.t('speed-label'), min: 0, max: SPEED_MAX, step: 0.5, value: state.speed, unit: ' ×',
     onInput(v) { state.speed = v; touch(); },
   });
   const ro = {
     induced: ctx.ui.readout(ctx.t('ro-induced'), { live: false }),
+    flux: ctx.ui.readout(ctx.t('ro-flux')),
+    dir: ctx.ui.readout(ctx.t('ro-dir')),
     explain: ctx.ui.readout(ctx.t('ro-explain')),
   };
   mounted = true;
 
-  let lastKey = null;
   return {
     update(dt, t) {
       const omega = OMEGA_PER_SPEED * state.speed;
       const moving = state.move === 'swing';
-      const x = moving ? AMP * Math.sin(omega * t) : 0;
-      const vx = moving ? AMP * omega * Math.cos(omega * t) : 0;
+      if (plotDirty) {
+        plotDirty = false;
+        drawPlot(moving ? omega : 0);
+      }
+      const phase = omega * t;
+      const x = moving ? AMP * Math.sin(phase) : 0;
+      const vx = moving ? AMP * omega * Math.cos(phase) : 0;
       magnet.position.x = x;
 
-      const emf = Math.abs(vx) * Math.exp(-(x * x) / 2);
-      const b = Math.min(1, Math.max(0, emf / 3));
-      lampMat.color.copy(panelColor).lerp(warnColor, b);
-      lampMat.emissive.copy(warnColor).multiplyScalar(b);
-      ro.induced.set(ctx.t('fmt-emf', { v: fmt(emf, 1) }));
+      const emf = emfCoil({ ...coil, x, vx });
+      const glow = Math.min(1, Math.abs(emf) / (peak1 * 2));
+      lampMat.color.copy(panelColor).lerp(warnColor, glow);
+      lampMat.emissive.copy(warnColor).multiplyScalar(glow);
+      ro.induced.set(ctx.t('fmt-emf', { v: ctx.num(emf / peak1, 2) }));
+      ro.flux.set(ctx.num(fluxCoil({ ...coil, x }) / flux0, 2));
 
-      // The note is a live region: only write it when its meaning changes.
-      const key = emf > 0.15 ? 'explain-on' : 'explain-off';
-      if (key !== lastKey) {
-        lastKey = key;
-        ro.explain.set(ctx.t(key));
+      marker.visible = moving;
+      marker.position.set(plotX(((phase % TWO_PI) + TWO_PI) % TWO_PI), plotY(emf), 0);
+
+      // Live regions: only write when the meaning changes.
+      const dir = Math.abs(emf) > 0.02 * peak1 ? (emf > 0 ? 'dir-pos' : 'dir-neg') : 'dir-none';
+      if (dir !== dirKey) {
+        dirKey = dir;
+        ro.dir.set(ctx.t(dir));
+      }
+      const explain = dir === 'dir-none' ? 'explain-off' : 'explain-on';
+      if (explain !== explainKey) {
+        explainKey = explain;
+        ro.explain.set(ctx.t(explain));
       }
     },
   };
+}
+
+// Stretches the shared unit cylinder (height 1 along Y) so it runs from a to b with the given radius.
+const UP = new THREE.Vector3(0, 1, 0);
+const tmpDir = new THREE.Vector3();
+function place(mesh, a, b, r) {
+  tmpDir.subVectors(b, a);
+  const len = tmpDir.length();
+  mesh.position.addVectors(a, b).multiplyScalar(0.5);
+  mesh.quaternion.setFromUnitVectors(UP, tmpDir.normalize());
+  mesh.scale.set(r, len, r);
 }
