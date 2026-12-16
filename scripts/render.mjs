@@ -456,6 +456,11 @@ export function versionAssets(out) {
     fs.writeFileSync(f, text);
     hashes.set(urlOf(f), sha8(text));
   }
+  // Invalidate early edge entries that served the SPA fallback during rollout.
+  const threeDir = '/vendor/three-0.170.0/';
+  for (const [url, hash] of hashes) {
+    if (url.startsWith(threeDir)) hashes.set(url, sha8('esm:' + hash));
+  }
   const ver = (u) => {
     if (!/^\/(assets\/|vendor\/|favicon|apple-touch-icon)/.test(u)) return u;
     const h = hashes.get(u.split('?')[0]);
@@ -469,9 +474,25 @@ export function versionAssets(out) {
       .replace(/\bsrcset="([^"]*)"/g, (m, v) => `srcset="${v.split(',').map((x) => { const [u, ...r] = x.trim().split(/\s+/); return [ver(u), ...r].join(' '); }).join(', ')}"`)
       .replace(/<script type="importmap">([\s\S]*?)<\/script>/g, (m, json) => {
         n++;
-        return `<script type="importmap">${JSON.stringify({ imports: { ...Object.fromEntries(Object.entries(JSON.parse(json).imports).map(([key, url]) => [key, ver(url)])), ...jsMap } })}</script>`;
+        const imports = JSON.parse(json).imports;
+        if (imports.three) {
+          imports.three = ver(imports.three);
+          // Prefix mappings alone bypass the versioned URL of each addon.
+          for (const [url, versioned] of Object.entries(jsMap)) {
+            if (url.startsWith(threeDir) && url.slice(threeDir.length).includes('/')) {
+              imports['three/addons/' + url.slice(threeDir.length)] = versioned;
+            }
+          }
+          Object.assign(imports, jsMap);
+        } else {
+          for (const name of ['site', 'course', 'sound']) {
+            const url = '/assets/js/' + name + '.js';
+            imports[url] = ver(url);
+          }
+        }
+        return `<script type="importmap">${JSON.stringify({ imports })}</script>`;
       });
-    if (n !== 1) throw new Error(`${path.relative(out, f)} has ${n} import maps, expected 1`);
+    if (f !== path.join(out, '404.html') && n !== 1) throw new Error(`${path.relative(out, f)} has ${n} import maps, expected 1`);
     fs.writeFileSync(f, html);
   }
 }
