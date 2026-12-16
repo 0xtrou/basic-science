@@ -41,7 +41,19 @@ def facts : List Fact := [
     statement := ⟨"1 kWh bằng 3,6 triệu jun.",
                   "1 kWh equals 3.6 million joules."⟩,
     quantity := some ⟨36, 5, "J"⟩,
-    sources := [{ subject := .ly, lop := 9 }] }
+    sources := [{ subject := .ly, lop := 9 }] },
+  { id := "nl-con-lac-dai", concept := "nang-luong",
+    statement := ⟨"Con lắc trong hình có dây dài 3 m.",
+                  "The pendulum in the picture has a 3 m string."⟩,
+    quantity := some ⟨3, 0, "m"⟩ },
+  { id := "nl-con-lac-khoi-luong", concept := "nang-luong",
+    statement := ⟨"Quả nặng của con lắc trong hình có khối lượng 1 kg.",
+                  "The weight of the pendulum in the picture has a mass of 1 kg."⟩,
+    quantity := some ⟨1, 0, "kg"⟩ },
+  { id := "nl-con-lac-can", concept := "nang-luong",
+    statement := ⟨"Khi bật ma sát, lực cản làm vận tốc giảm với hệ số 0,25 mỗi giây (lực cản tỉ lệ với vận tốc).",
+                  "With friction on, drag slows the swing at a rate of 0.25 per second (drag proportional to speed)."⟩,
+    quantity := some ⟨25, -2, "s⁻¹"⟩ }
 ]
 
 /-- Lesson `nang-luong` (Bài 6, môn Vật lý, giai đoạn 1). -/
@@ -132,9 +144,10 @@ def lesson : Option Lesson := some {
            "A swinging pendulum; three bars on the right show how potential energy, kinetic energy and heat change over time."⟩
     altLong := ⟨"Quả nặng màu vàng treo trên sợi dây, đung đưa qua lại. Ba cột: cột xanh dương là thế năng, cột xanh lá là động năng, cột đỏ là nhiệt. Thanh trượt đổi góc lệch ban đầu; nút chọn có hoặc không có ma sát và sức cản.",
                "A yellow weight hangs on a string and swings back and forth. Three bars: the blue bar is potential energy, the green bar is kinetic energy, the red bar is heat. The slider changes the starting angle; buttons choose friction and drag on or off."⟩
-    caption := ⟨"Quả nặng đung đưa theo chu kỳ. Ba cột cho thấy năng lượng đổi dạng; khi có ma sát, cột nhiệt tăng dần. Đây là hình minh họa, không phải mô phỏng chính xác.",
-               "The weight swings in a cycle. The three bars show energy changing form; with friction on, the heat bar grows. This picture is an illustration, not an exact simulation."⟩
+    caption := ⟨"Quả nặng {q:nl-con-lac-khoi-luong} treo dây dài {q:nl-con-lac-dai}, chuyển động tính từ phương trình của con lắc. Ba cột là thế năng, động năng và nhiệt; cộng lại luôn bằng năng lượng lúc đầu. Ma sát ở đây là lực cản đơn giản, tỉ lệ với vận tốc.",
+               "A {q:nl-con-lac-khoi-luong} weight on a {q:nl-con-lac-dai} string, moving according to the pendulum's equation of motion. The three bars are potential energy, kinetic energy and heat; together they always add up to the starting energy. Friction here is a simple drag proportional to speed."⟩
     data := []
+    facts := ["luc-g", "nl-con-lac-dai", "nl-con-lac-khoi-luong", "nl-con-lac-can"]
     labels := [
       { key := "amp-label", text := ⟨"Góc lệch ban đầu", "Starting angle"⟩ },
       { key := "fric-label", text := ⟨"Ma sát và sức cản", "Friction and drag"⟩ },
@@ -143,7 +156,10 @@ def lesson : Option Lesson := some {
       { key := "ro-wt", text := ⟨"Thế năng", "Potential energy"⟩ },
       { key := "ro-wd", text := ⟨"Động năng", "Kinetic energy"⟩ },
       { key := "ro-heat", text := ⟨"Nhiệt (năng lượng \"thất thoát\")", "Heat (energy \"lost\" as warmth)"⟩ },
+      { key := "ro-sum", text := ⟨"Tổng (không đổi)", "Total (constant)"⟩ },
+      { key := "ro-period", text := ⟨"Chu kỳ đo được", "Measured period"⟩ },
       { key := "fmt-j", text := ⟨"{v} J", "{v} J"⟩ },
+      { key := "fmt-s", text := ⟨"{v} s", "{v} s"⟩ },
       { key := "lbl-wt", text := ⟨"thế năng", "potential"⟩ },
       { key := "lbl-wd", text := ⟨"động năng", "kinetic"⟩ },
       { key := "lbl-heat", text := ⟨"nhiệt", "heat"⟩ }

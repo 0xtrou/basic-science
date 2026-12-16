@@ -45,7 +45,15 @@ def facts : List Fact := [
   { id := "luc-ma-sat", concept := "luc",
     statement := ⟨"Lực ma sát cản chuyển động giữa hai bề mặt tiếp xúc; ma sát trượt có độ lớn F = μ·N (N là áp lực); trên mặt phẳng ngang không có lực thẳng đứng khác thì N = m·g và F = μ·m·g (μ là hệ số ma sát).",
                   "Friction resists motion between touching surfaces; sliding friction is F = μ·N (N is the normal force); on a horizontal surface with no other vertical force, N = m·g and F = μ·m·g (μ is the friction coefficient)."⟩,
-    sources := [{ subject := .ly, lop := 10 }] }
+    sources := [{ subject := .ly, lop := 10 }] },
+  { id := "cd-hsms", concept := "luc",
+    statement := ⟨"Hệ số ma sát giữa xe và đường ray trong hình là 0,2.",
+                  "The friction coefficient between the cart and the track in the picture is 0.2."⟩,
+    quantity := some ⟨2, -1, ""⟩ },
+  { id := "cd-duong-ray", concept := "chuyen-dong",
+    statement := ⟨"Đường ray trong hình dài 10 m.",
+                  "The track in the picture is 10 m long."⟩,
+    quantity := some ⟨10, 0, "m"⟩ }
 ]
 
 /-- Lesson `chuyen-dong-va-luc` (Bài 5, môn Vật lý, giai đoạn 1). -/
@@ -134,9 +142,10 @@ def lesson : Option Lesson := some {
            "A cart on a track; arrows for pull, friction and speed change with the force and the mass."⟩
     altLong := ⟨"Một xe màu xanh ngọc trên đường ray dài có vạch chia. Mũi tên xanh lá là lực kéo, mũi tên đỏ là ma sát, mũi tên vàng là vận tốc. Thanh trượt đổi lực kéo F và khối lượng m; nút chọn có hoặc không có ma sát.",
                "A teal cart on a long track with tick marks. The green arrow is the pulling force, the red arrow is friction and the yellow arrow is speed. Sliders change the force F and the mass m; buttons choose friction on or off."⟩
-    caption := ⟨"Kéo thanh trượt để đổi lực kéo và khối lượng, rồi bật hoặc tắt ma sát. Đây là hình minh họa, không phải mô phỏng chính xác.",
-               "Move the sliders to change the pull and the mass, then switch friction on or off. This picture is an illustration, not an exact simulation."⟩
+    caption := ⟨"Kéo thanh trượt để đổi lực kéo và khối lượng, rồi bật hoặc tắt ma sát. Số liệu tính theo F = m·a với đơn vị thật (N, kg, m/s², m). Xe chỉ to dần theo khối lượng cho dễ nhìn.",
+               "Move the sliders to change the pull and the mass, then switch friction on or off. The numbers follow F = m·a in real units (N, kg, m/s², m). The cart only grows with its mass, to make it easier to see."⟩
     data := []
+    facts := ["luc-g", "cd-hsms", "cd-duong-ray"]
     labels := [
       { key := "force-label", text := ⟨"Lực kéo F", "Pulling force F"⟩ },
       { key := "mass-label", text := ⟨"Khối lượng m", "Mass m"⟩ },
@@ -147,6 +156,8 @@ def lesson : Option Lesson := some {
       { key := "ro-acc", text := ⟨"Gia tốc a", "Acceleration a"⟩ },
       { key := "ro-v", text := ⟨"Vận tốc v (đang chạy)", "Speed v (live)"⟩ },
       { key := "ro-x", text := ⟨"Vị trí", "Position"⟩ },
+      { key := "ro-t", text := ⟨"Thời gian", "Time"⟩ },
+      { key := "fmt-s", text := ⟨"{v} s", "{v} s"⟩ },
       { key := "fmt-n", text := ⟨"{v} N", "{v} N"⟩ },
       { key := "fmt-ms2", text := ⟨"{v} m/s²", "{v} m/s²"⟩ },
       { key := "fmt-ms", text := ⟨"{v} m/s", "{v} m/s"⟩ },

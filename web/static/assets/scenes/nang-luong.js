@@ -1,10 +1,9 @@
 import * as THREE from 'three';
+import { simulate, sample, period } from '../sim/pendulum.js';
 
-// Illustration only: a pendulum with three energy bars (potential, kinetic, heat). Small-angle motion, friction as decay.
-const G = 9.8;
-const L = 3; // string length
-const M = 1; // bob mass, kg
-const CYCLE = 12; // seconds before the swing restarts
+// Presentation only: the swing is precomputed by the pure module from the facts; the scene draws it and the three energy bars.
+const CYCLE = 12; // seconds before the swing restarts (a presentation window, not a fact)
+const BOB_R = 0.3;
 const PIVOT = new THREE.Vector3(0, 2.6, 0);
 const BAR_X = [2.8, 4.5, 6.2];
 const BAR_W = 0.7;
@@ -16,6 +15,10 @@ const HALF_NEED = 5.6; // half-width in world units that must stay inside the fr
 
 export function mount(ctx) {
   const { palette: P } = ctx;
+  const G = ctx.fact('luc-g').value;
+  const L = ctx.fact('nl-con-lac-dai').value; // 1 world unit = 1 m
+  const M = ctx.fact('nl-con-lac-khoi-luong').value;
+  const DRAG = ctx.fact('nl-con-lac-can').value;
   const state = { amp: 60, mode: 'none' };
   let dirty = true;
   let mounted = false;
@@ -25,13 +28,14 @@ export function mount(ctx) {
     if (mounted) ctx.requestRender();
   };
 
-
-  // Pendulum: rod, bob and the faint arc the bob sweeps through.
-  const rod = new THREE.Mesh(new THREE.BoxGeometry(0.04, L, 0.04), new THREE.MeshBasicMaterial({ color: P.muted }));
-  const bob = new THREE.Mesh(new THREE.SphereGeometry(0.3, 24, 16), new THREE.MeshStandardMaterial({ color: P.warn, roughness: 0.3 }));
-  const pivot = new THREE.Mesh(new THREE.SphereGeometry(0.08, 12, 8), new THREE.MeshBasicMaterial({ color: P.text }));
+  // Pendulum: rod, bob (with ink outline and a contact shadow under its lowest point) and the faint arc it sweeps.
+  const rod = new THREE.Mesh(new THREE.BoxGeometry(0.04, L, 0.04), ctx.plastic('muted'));
+  const bob = new THREE.Mesh(new THREE.SphereGeometry(BOB_R, 24, 16), ctx.plastic('warn'));
+  const pivot = new THREE.Mesh(new THREE.SphereGeometry(0.08, 12, 8), ctx.plastic('text'));
   pivot.position.copy(PIVOT);
+  ctx.outline(bob);
   ctx.scene.add(rod, bob, pivot);
+  const shadow = ctx.contactShadow(bob, { radius: 0.5, opacity: 0.35, y: PIVOT.y - L - BOB_R });
   const arc = new THREE.Line(
     new THREE.BufferGeometry(),
     new THREE.LineBasicMaterial({ color: P.muted, transparent: true, opacity: 0.5 }),
@@ -39,15 +43,17 @@ export function mount(ctx) {
   ctx.scene.add(arc);
 
   // Energy bars: solid boxes scaled from the bottom edge at BAR_BASE, inside a faint outline of the full height.
+  // Scaled non-uniformly, so they get edge lines rather than the hull outline.
   const barGeo = new THREE.BoxGeometry(BAR_W, 1, BAR_W);
-  const barColours = [P.electron, P.good, P.bad];
+  const barRoles = ['electron', 'good', 'bad'];
   const outlineGeo = new THREE.EdgesGeometry(new THREE.BoxGeometry(BAR_W, BAR_MAX, BAR_W));
   const outlineMat = new THREE.LineBasicMaterial({ color: P.muted, transparent: true, opacity: 0.45 });
   const bars = BAR_X.map((x, i) => {
-    const outline = new THREE.LineSegments(outlineGeo, outlineMat);
-    outline.position.set(x, BAR_BASE + BAR_MAX / 2, 0);
-    ctx.scene.add(outline);
-    const bar = new THREE.Mesh(barGeo, new THREE.MeshStandardMaterial({ color: barColours[i], roughness: 0.5 }));
+    const frame = new THREE.LineSegments(outlineGeo, outlineMat);
+    frame.position.set(x, BAR_BASE + BAR_MAX / 2, 0);
+    ctx.scene.add(frame);
+    const bar = new THREE.Mesh(barGeo, ctx.plastic(barRoles[i]));
+    ctx.edges(bar);
     bar.position.x = x;
     ctx.scene.add(bar);
     return bar;
@@ -77,11 +83,6 @@ export function mount(ctx) {
   });
   ctx.orbit({ minPolarAngle: 0.6, maxPolarAngle: 1.5, target: new THREE.Vector3(CAM_X, CAM_Y, 0) });
 
-  const num = (v, d) => {
-    const s = v.toFixed(d);
-    return ctx.lang === 'vi' ? s.replace('.', ',') : s;
-  };
-
   ctx.ui.slider({
     label: ctx.t('amp-label'), min: 15, max: 80, step: 5, value: state.amp, unit: '°',
     onInput(v) { state.amp = v; touch(); },
@@ -99,56 +100,52 @@ export function mount(ctx) {
     wt: ctx.ui.readout(ctx.t('ro-wt'), { live: false }),
     wd: ctx.ui.readout(ctx.t('ro-wd'), { live: false }),
     heat: ctx.ui.readout(ctx.t('ro-heat'), { live: false }),
+    sum: ctx.ui.readout(ctx.t('ro-sum'), { live: false }),
+    period: ctx.ui.readout(ctx.t('ro-period'), { live: false }),
   };
   mounted = true;
 
-  // Starting angle (radians) and the energy at the start, set per control change.
-  let amp = 0;
-  let gamma = 0;
-  let E0 = 1;
+  // The whole 12 s swing is precomputed per control change; each frame reads one sample of it.
+  let sim = null;
   function rebuild() {
-    amp = (state.amp * Math.PI) / 180;
-    gamma = state.mode === 'some' ? 0.25 : 0;
-    E0 = M * G * L * (1 - Math.cos(amp));
+    const theta0 = (state.amp * Math.PI) / 180;
+    sim = simulate({ g: G, L, m: M, theta0, gamma: state.mode === 'some' ? DRAG : 0, duration: CYCLE });
+    const per = period(sim);
+    ro.period.set(per === null ? '–' : ctx.t('fmt-s', { v: ctx.num(per, 2) }));
     const pts = [];
     for (let i = 0; i <= 40; i++) {
-      const th = -amp + (2 * amp * i) / 40;
+      const th = -theta0 + (2 * theta0 * i) / 40;
       pts.push(new THREE.Vector3(PIVOT.x + L * Math.sin(th), PIVOT.y - L * Math.cos(th), 0));
     }
     arc.geometry.dispose();
     arc.geometry = new THREE.BufferGeometry().setFromPoints(pts);
   }
 
-  const omega = Math.sqrt(G / L);
   return {
     update(dt, t) {
       if (dirty) {
         dirty = false;
         rebuild();
       }
-      const tau = t % CYCLE;
-      const A = amp * Math.exp(-gamma * tau);
-      const theta = A * Math.cos(omega * tau);
+      const s = sample(sim, t % CYCLE);
+      const th = s.theta;
 
-      rod.position.set(PIVOT.x + (L / 2) * Math.sin(theta), PIVOT.y - (L / 2) * Math.cos(theta), 0);
-      rod.rotation.set(0, 0, theta);
-      bob.position.set(PIVOT.x + L * Math.sin(theta), PIVOT.y - L * Math.cos(theta), 0);
+      rod.position.set(PIVOT.x + (L / 2) * Math.sin(th), PIVOT.y - (L / 2) * Math.cos(th), 0);
+      rod.rotation.set(0, 0, th);
+      bob.position.set(PIVOT.x + L * Math.sin(th), PIVOT.y - L * Math.cos(th), 0);
+      shadow.position.x = bob.position.x;
 
-      const h = L * (1 - Math.cos(theta));
-      const E = M * G * L * (1 - Math.cos(A));
-      const Wt = M * G * h;
-      const Wd = Math.max(E - Wt, 0);
-      const heat = Math.max(E0 - E, 0);
-      const values = [Wt, Wd, heat];
+      const values = [s.Ep, s.Ek, s.Q];
       bars.forEach((bar, i) => {
-        const hgt = Math.max(0.02, (BAR_MAX * values[i]) / E0);
+        const hgt = Math.max(0.02, (BAR_MAX * values[i]) / s.E0);
         bar.scale.y = hgt;
         bar.position.y = BAR_BASE + hgt / 2;
       });
 
-      ro.wt.set(ctx.t('fmt-j', { v: num(Wt, 1) }));
-      ro.wd.set(ctx.t('fmt-j', { v: num(Wd, 1) }));
-      ro.heat.set(ctx.t('fmt-j', { v: num(heat, 1) }));
+      ro.wt.set(ctx.t('fmt-j', { v: ctx.num(s.Ep, 1) }));
+      ro.wd.set(ctx.t('fmt-j', { v: ctx.num(s.Ek, 1) }));
+      ro.heat.set(ctx.t('fmt-j', { v: ctx.num(s.Q, 1) }));
+      ro.sum.set(ctx.t('fmt-j', { v: ctx.num(s.Ep + s.Ek + s.Q, 1) }));
     },
   };
 }
