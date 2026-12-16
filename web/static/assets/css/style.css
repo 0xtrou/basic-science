@@ -13,6 +13,7 @@ body {
 }
 h1, h2, h3 { font-family: var(--gz-font-family-display); font-weight: 700; line-height: 1.25; }
 a { color: var(--gz-text); text-decoration: underline; text-decoration-color: var(--gz-primary); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+a.gz-button { color: var(--fg); text-decoration: none; } /* the unlayered `a` rule above would beat Goozz's layered button colour */
 a.gz-button, a.gz-card, .gz-breadcrumb__link { text-decoration: none; }
 :focus-visible { outline: 3px solid var(--gz-ring); outline-offset: 3px; }
 

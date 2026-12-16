@@ -378,7 +378,10 @@ async function modelTests(browser, base, root, only) {
     for (const c of cases) {
       const reasons = [];
       const page = await context.newPage();
-      page.on('console', (m) => { if (m.type() === 'error') reasons.push(`console error: ${m.text()}`); });
+      page.on('console', (m) => {
+        // the browser itself logs the deliberately aborted .glb request
+        if (m.type() === 'error' && !(c.abort && m.text().includes('net::ERR_FAILED'))) reasons.push(`console error: ${m.text()}`);
+      });
       page.on('pageerror', (e) => reasons.push(`page error: ${e.message}`));
       page.on('requestfailed', (r) => {
         if (!(c.abort && r.url().endsWith('.glb'))) reasons.push(`request failed ${r.url()}: ${r.failure()?.errorText}`);
