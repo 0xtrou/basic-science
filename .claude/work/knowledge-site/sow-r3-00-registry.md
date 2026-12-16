@@ -509,3 +509,12 @@ Sinh: phan-tu-cua-su-song [nguyen-to-co-the, phan-tu-sinh-hoc]; van-chuyen-qua-m
 Địa: he-mat-troi [he-mat-troi]; ban-do-va-toa-do [toa-do-dia-li, ti-le-ban-do]; trai-dat-tu-quay [trai-dat-tu-quay, mui-gio]; trai-dat-quay-mat-troi-mua [trai-dat-quanh-mat-troi, bon-mua]; kien-tao-mang [cau-tao-trai-dat, kien-tao-mang]; dong-dat-va-nui-lua [song-dia-chan, nui-lua]; khi-quyen [khi-quyen, nhiet-do-theo-do-cao]; khi-hau-va-dai-khi-hau [buc-xa-mat-troi, khi-hau]; vong-tuan-hoan-nuoc [vong-tuan-hoan-nuoc, dai-duong]; thuy-trieu-va-dong-bien [thuy-trieu, dong-bien]; dat-va-sinh-quyen [tho-nhuong, quan-xa-sinh-vat]; dan-so-va-do-thi [dan-so, do-thi-hoa]; bien-doi-khi-hau [hieu-ung-nha-kinh, tai-nguyen]; thien-nhien-viet-nam [vi-tri-viet-nam, khi-hau-gio-mua-vn].
 Lượng tử: giao-thoa-anh-sang [giao-thoa-anh-sang]; quang-dien-va-photon [hieu-ung-quang-dien, photon]; nguyen-tu-bo-quang-pho [mau-bo, quang-pho-vach]; luong-tinh-song-hat [song-hat-de-broglie]; nguyen-ly-bat-dinh [nguyen-ly-bat-dinh]; hat-trong-hop [muc-nang-luong-luong-tu]; obitan-va-bang-tuan-hoan [obitan, cau-hinh-electron]; hieu-ung-duong-ham [xuyen-ham]; dai-nang-luong-va-led [dai-nang-luong, led]; laze [laze]; may-tinh-luong-tu [qubit, ro-luong-tu].
 Counts check: Lý 17+1(do-luong)... run `node -e` to confirm total concepts 29 + 71 + 43 = 143 (Lý 18 new, Hóa 21, Sinh 32 per section C, Địa 27, Lượng tử 16).
+
+## J. Override from Opus (binding, supersedes H and plan-r3 step 5 where they differ)
+The site ships after **every** wave. Therefore `lake exe export --release` MUST PASS with stubs present:
+- Stubs are excluded from the export JSON entirely. That means no page, no course listing and no curriculum row, and every link to a stub lesson is a build error, as already planned.
+- Release-only rules (for example "every concept taught once", "every planned lesson written") apply only to written lessons and their concepts. A concept whose lesson is still a stub is not an error.
+- Keep one explicit gate, `lake exe export --release --complete` (or an equivalent flag), that enforces the full 71-lesson rules. It is expected to fail until wave 5, and plan-r3 step 5 uses it.
+- After this SOW, these must all be green with 14 lessons:
+  - `lake build && lake exe export --release && node scripts/render.mjs && npm test && node scripts/check.mjs`
+  - check.mjs must still report 36 pages.
