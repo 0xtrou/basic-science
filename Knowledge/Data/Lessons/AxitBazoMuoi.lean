@@ -40,7 +40,27 @@ def facts : List Fact := [
   { id := "ab-nuoc", concept := "thang-ph",
     statement := ⟨"Trong nước tinh khiết có H⁺ và OH⁻ với lượng bằng nhau, nên nước trung tính.",
                   "Pure water contains equal amounts of H⁺ and OH⁻, which is why it is neutral."⟩,
-    sources := [{ subject := .hoa, lop := 11 }] }
+    sources := [{ subject := .hoa, lop := 11 }] },
+  { id := "ab-nong-do-hcl", concept := "thang-ph",
+    statement := ⟨"Dung dịch axit HCl trong hình có nồng độ 0,1 mol/L.",
+                  "The HCl acid solution in the picture has a concentration of 0.1 mol/L."⟩,
+    quantity := some ⟨1, -1, "mol/L"⟩,
+    sources := [] },
+  { id := "ab-nong-do-naoh", concept := "thang-ph",
+    statement := ⟨"Dung dịch bazơ NaOH trong hình có nồng độ 0,1 mol/L.",
+                  "The NaOH base solution in the picture has a concentration of 0.1 mol/L."⟩,
+    quantity := some ⟨1, -1, "mol/L"⟩,
+    sources := [] },
+  { id := "ab-the-tich-nuoc", concept := "thang-ph",
+    statement := ⟨"Cốc trong hình ban đầu chứa 100 mL nước tinh khiết.",
+                  "The beaker in the picture starts with 100 mL of pure water."⟩,
+    quantity := some ⟨100, 0, "mL"⟩,
+    sources := [] },
+  { id := "ab-tich-so-ion-nuoc", concept := "thang-ph",
+    statement := ⟨"Ở 25 °C, trong nước tích [H⁺]·[OH⁻] luôn bằng 10⁻¹⁴ (mol/L)².",
+                  "At 25 °C, the product [H⁺]·[OH⁻] in water is always 10⁻¹⁴ (mol/L)²."⟩,
+    quantity := some ⟨1, -14, "mol²/L²"⟩,
+    sources := [] }
 ]
 
 /-- Lesson `axit-bazo-muoi` (Bài 8, môn Hóa học, giai đoạn 2). -/
@@ -128,15 +148,20 @@ def lesson : Option Lesson := some {
   scene := {
     alt := ⟨"Thêm giọt axit (H⁺) và bazơ (OH⁻) vào cốc nước: chúng kết hợp thành nước, còn giấy quỳ đổi màu theo pH.",
            "Acid (H⁺) and base (OH⁻) drops go into a beaker: they join into water, and the litmus strip changes colour with pH."⟩
-    altLong := ⟨"Một cốc nước hình trụ. Hai thanh trượt thêm giọt axit HCl và giọt bazơ NaOH. Hạt đỏ là H⁺, hạt xanh là OH⁻; khi gặp nhau chúng thành hạt nước xám. Hạt cam và tím là Na⁺ và Cl⁻. Giấy quỳ bên cạnh đổi màu theo pH minh họa.",
-               "A cylindrical beaker of water. Two sliders add HCl acid drops and NaOH base drops. Red dots are H⁺, blue dots are OH⁻; when they meet they become grey water molecules. Orange and purple dots are Na⁺ and Cl⁻. A litmus strip beside the beaker changes colour with the illustrative pH."⟩
-    caption := ⟨"Minh họa, không phải phép đo thật: pH trong hình tăng giảm đều theo số giọt. Trong thật, pH phụ thuộc theo logarit vào nồng độ H⁺, không phải vào số giọt. Kéo thanh trượt để thêm giọt axit hoặc bazơ và xem chúng trung hòa nhau.",
-               "An illustration, not a real measurement: the pH shown rises and falls evenly with the drops, while in reality pH depends logarithmically on H⁺ concentration, not directly on the number of drops. Move the sliders to add acid or base drops and watch them neutralise."⟩
+    altLong := ⟨"Một cốc nước hình trụ. Hai thanh trượt thêm dung dịch axit HCl và bazơ NaOH theo mL. Hạt đỏ là H⁺, hạt xanh là OH⁻; khi gặp nhau chúng thành hạt nước xám. Hạt cam và tím là Na⁺ và Cl⁻. Giấy quỳ bên cạnh đổi màu theo pH.",
+               "A cylindrical beaker of water. Two sliders add HCl acid and NaOH base solutions, in mL. Red dots are H⁺, blue dots are OH⁻; when they meet they become grey water molecules. Orange and purple dots are Na⁺ and Cl⁻. A litmus strip beside the beaker changes colour with the pH."⟩
+    caption := ⟨"Cốc có {q:ab-the-tich-nuoc} nước. Kéo hai thanh trượt để thêm dung dịch axit HCl và bazơ NaOH ({q:ab-nong-do-hcl} mỗi loại). pH tính theo pH = −log[H⁺] từ lượng chất thật còn dư. Số hạt trong hình là số mol thu nhỏ lại: 30 hạt cho mỗi mili mol.",
+               "A beaker holds {q:ab-the-tich-nuoc} of water. Drag the two sliders to add HCl acid and NaOH base solutions ({q:ab-nong-do-hcl} each). pH is computed as pH = −log[H⁺] from the real amount of substance left over. The particles in the picture are moles scaled down: 30 particles per millimole."⟩
     data := []
+    facts := ["ab-nong-do-hcl", "ab-nong-do-naoh", "ab-the-tich-nuoc", "ab-tich-so-ion-nuoc"]
     labels := [
-      { key := "acid-label", text := ⟨"Giọt axit HCl cho vào", "Drops of HCl (acid) added"⟩ },
-      { key := "base-label", text := ⟨"Giọt bazơ NaOH cho vào", "Drops of NaOH (base) added"⟩ },
-      { key := "ro-ph", text := ⟨"pH (minh họa)", "pH (illustrative)"⟩ },
+      { key := "acid-label", text := ⟨"Thể tích dung dịch HCl ({c}) thêm vào", "Volume of HCl solution ({c}) added"⟩ },
+      { key := "base-label", text := ⟨"Thể tích dung dịch NaOH ({c}) thêm vào", "Volume of NaOH solution ({c}) added"⟩ },
+      { key := "ro-ph", text := ⟨"pH", "pH"⟩ },
+      { key := "ro-h", text := ⟨"Nồng độ H⁺", "H⁺ concentration"⟩ },
+      { key := "ro-total", text := ⟨"Thể tích dung dịch", "Solution volume"⟩ },
+      { key := "fmt-molL", text := ⟨"{v} mol/L", "{v} mol/L"⟩ },
+      { key := "fmt-ml", text := ⟨"{v} mL", "{v} mL"⟩ },
       { key := "ro-litmus", text := ⟨"Giấy quỳ tím", "Litmus paper"⟩ },
       { key := "ro-note", text := ⟨"Nhận xét", "Note"⟩ },
       { key := "litmus-red", text := ⟨"đỏ", "red"⟩ },
