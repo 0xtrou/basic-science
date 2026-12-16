@@ -1,3 +1,4 @@
+import './course.js';
 import { sound } from './sound.js';
 
 const toggle = document.getElementById('sound-toggle');

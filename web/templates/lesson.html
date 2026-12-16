@@ -8,6 +8,8 @@
   <link rel="canonical" href="{{CANONICAL}}">
   {{ALT_LINKS}}
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#F3E7C9" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#1B1828" media="(prefers-color-scheme: dark)">
@@ -25,10 +27,22 @@
 <body>
   <a class="skip-link" href="#main">{{ui.skip}}</a>
   <header class="site-header">
-    <a class="site-header__brand" href="{{HOME_HREF}}">{{ui.siteName}}</a>
-    <div class="site-header__tools">{{SOUND_TOGGLE}}{{LANG_SWITCH}}</div>
+    <a class="site-header__brand" href="{{HOME_HREF}}"><img src="/assets/img/logo.svg" alt="" width="32" height="32"> {{ui.siteName}}</a>
+    <div class="site-header__tools"><a class="gz-button gz-button--ghost gz-button--sm" href="{{HOME_HREF}}#noi-dung">{{ui.curriculum}}</a>{{SOUND_TOGGLE}}{{LANG_SWITCH}}</div>
   </header>
   <main id="main">
+    <div class="course-layout">
+    <aside class="course-sidebar" aria-label="{{ui.courseNav}}">
+      <a class="course-sidebar__title" href="{{HOME_HREF}}">{{ui.siteName}}</a>
+      {{PROGRESS_BAR}}{{PROGRESS_TEXT}}
+      {{CURRICULUM}}
+    </aside>
+    <div class="course-main">
+    <div class="course-bar">
+      <span class="course-bar__order">{{ORDER_TOTAL}}</span>
+      {{PROGRESS_BAR_SM}}
+      <button type="button" id="curriculum-open" class="gz-button gz-button--outline gz-button--sm">{{ui.curriculum}}</button>
+    </div>
     <article class="lesson">
       <header class="lesson__head">
         {{ART}}
@@ -50,8 +64,20 @@
       <section id="giai-thich" aria-labelledby="h-giai-thich"><h2 id="h-giai-thich">{{ui.explain}}</h2>{{SECTIONS}}</section>
       <section id="de-nham" class="callout gz-card" aria-labelledby="h-de-nham"><h2 id="h-de-nham">{{ui.confusions}}</h2><ul>{{CONFUSIONS}}</ul></section>
       <section id="tu-kiem-tra" aria-labelledby="h-tu-kiem-tra"><h2 id="h-tu-kiem-tra">{{ui.check}}</h2><ol class="qa">{{SELFCHECK}}</ol></section>
-      <nav class="lesson-nav" aria-label="{{ui.navLabel}}">{{NAV}}</nav>
+      <div class="lesson-end">
+        <button type="button" id="mark-done" class="gz-toggle" aria-pressed="false" data-state="off" data-on="{{ui.markedDone}}" data-off="{{ui.markDone}}">{{ui.markDone}}</button>
+        <nav class="lesson-nav" aria-label="{{ui.navLabel}}">{{NAV}}</nav>
+      </div>
     </article>
+    </div>
+    </div>
+    <dialog id="curriculum-dialog" class="gz-dialog" aria-labelledby="curriculum-dialog-title">
+      <button type="button" class="gz-button gz-button--icon gz-button--ghost gz-dialog__close" aria-label="{{ui.close}}"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      <div class="curriculum-dialog__body">
+        <h2 class="gz-dialog__title" id="curriculum-dialog-title">{{ui.curriculum}}</h2>
+        {{CURRICULUM}}
+      </div>
+    </dialog>
   </main>
   <footer class="site-footer"><p>{{ui.footer}}</p><p class="site-footer__credit">{{ui.coauthor}}</p></footer>
   <script type="application/json" id="lesson-data">{{DATA_JSON}}</script>
