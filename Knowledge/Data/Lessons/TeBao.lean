@@ -109,8 +109,8 @@ def lesson : Option Lesson := some {
       table := none }
   ]
   confusions := [
-    ⟨"Ti thể không tự \"tạo\" năng lượng từ hư không. Nó chuyển năng lượng có sẵn trong thức ăn thành dạng ATP mà tế bào dùng được. Xem thêm Bài 6 về năng lượng.",
-     "Mitochondria do not make energy out of nothing. They convert the energy stored in food into ATP, the form the cell can use. See Lesson 6 on energy."⟩,
+    ⟨"Ti thể không tự \"tạo\" năng lượng từ hư không. Nó chuyển năng lượng có sẵn trong thức ăn thành dạng ATP mà tế bào dùng được. Xem thêm [Bài 6](lesson:nang-luong) về năng lượng.",
+     "Mitochondria do not make energy out of nothing. They convert the energy stored in food into ATP, the form the cell can use. See [Lesson 6](lesson:nang-luong) on energy."⟩,
     ⟨"Vi khuẩn vẫn có ADN. Chúng không có màng nhân, nhưng ADN vẫn nằm trong vùng nhân.",
      "Bacteria still have DNA. They have no nuclear membrane, but their DNA still lies in a nuclear region."⟩,
     ⟨"Lục lạp không có ở tế bào động vật. Đừng nhầm với ti thể: cả hai đều là bào quan, nhưng lục lạp là nơi quang hợp.",

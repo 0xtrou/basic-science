@@ -71,8 +71,8 @@ def lesson : Option Lesson := some {
       table := none },
     { heading := ⟨"Xếp hạng dẫn điện", "Ranking how well metals conduct"⟩
       paras := [
-        ⟨"Mức độ cản dòng điện của vật liệu được đo bằng **điện trở suất** ρ, đơn vị Ω·m. ρ càng nhỏ thì dẫn điện càng tốt. Điện trở suất đã học ở Bài 7.",
-         "How strongly a material resists current is measured by its **resistivity** ρ, in Ω·m. The smaller ρ is, the better it conducts. Resistivity was covered in Lesson 7."⟩
+        ⟨"Mức độ cản dòng điện của vật liệu được đo bằng **điện trở suất** ρ, đơn vị Ω·m. ρ càng nhỏ thì dẫn điện càng tốt. Điện trở và điện trở suất được nói kỹ hơn ở [Bài 7](lesson:dong-dien-va-dien-tro).",
+         "How strongly a material resists current is measured by its **resistivity** ρ, in Ω·m. The smaller ρ is, the better it conducts. Resistance and resistivity are explained in more depth in [Lesson 7](lesson:dong-dien-va-dien-tro)."⟩
       ]
       bullets := []
       table := some {
@@ -97,8 +97,8 @@ def lesson : Option Lesson := some {
       table := none },
     { heading := ⟨"Vì sao vàng được ưa chuộng trong đồ điện tử?", "Why is gold valued in electronics?"⟩
       paras := [
-        ⟨"Vàng dẫn điện tốt và không gỉ, không xỉn, nên tiếp xúc điện luôn sạch. Vì vậy vàng được mạ lên chân cắm và tiếp điểm, và dùng làm dây nối trong chip. Xem thêm Bài 14 về chất bán dẫn và chip.",
-         "Gold conducts well and does not rust or tarnish, so its electrical contacts stay clean. That is why it is plated on connector pins and contacts, and used as bonding wire inside chips. See Lesson 14 on semiconductors and chips."⟩
+        ⟨"Vàng dẫn điện tốt và không gỉ, không xỉn, nên tiếp xúc điện luôn sạch. Vì vậy vàng được mạ lên chân cắm và tiếp điểm, và dùng làm dây nối trong chip. Xem thêm [Bài 14](lesson:chat-ban-dan-va-chip) về chất bán dẫn và chip.",
+         "Gold conducts well and does not rust or tarnish, so its electrical contacts stay clean. That is why it is plated on connector pins and contacts, and used as bonding wire inside chips. See [Lesson 14](lesson:chat-ban-dan-va-chip) on semiconductors and chips."⟩
       ]
       bullets := []
       table := none }

@@ -87,8 +87,8 @@ def lesson : Option Lesson := some {
       table := none },
     { heading := ⟨"Muối là gì?", "What is a salt?"⟩
       paras := [
-        ⟨"Muối gồm ion kim loại (hoặc ion amoni NH₄⁺) kết hợp với **gốc axit**, tức phần còn lại của axit sau khi bỏ đi hiđro. Ví dụ: NaCl (muối ăn) và CuSO₄ (đồng sunfat). Liên kết trong muối ăn được nói rõ ở Bài 3 (liên kết hóa học).",
-         "A salt is a metal ion (or the ammonium ion NH₄⁺) joined to an **acid radical**, the part of an acid left after its hydrogen is removed. Examples: NaCl (table salt) and CuSO₄ (copper sulfate). How the bond in table salt works is explained in Lesson 3 (chemical bonds)."⟩,
+        ⟨"Muối gồm ion kim loại (hoặc ion amoni NH₄⁺) kết hợp với **gốc axit**, tức phần còn lại của axit sau khi bỏ đi hiđro. Ví dụ: NaCl (muối ăn) và CuSO₄ (đồng sunfat). Liên kết trong muối ăn được nói rõ ở [Bài 3](lesson:lien-ket-hoa-hoc) (liên kết hóa học).",
+         "A salt is a metal ion (or the ammonium ion NH₄⁺) joined to an **acid radical**, the part of an acid left after its hydrogen is removed. Examples: NaCl (table salt) and CuSO₄ (copper sulfate). How the bond in table salt works is explained in [Lesson 3](lesson:lien-ket-hoa-hoc) (chemical bonds)."⟩,
         ⟨"Dung dịch muối ăn gần trung tính nên không làm đổi màu quỳ tím.",
          "A table-salt solution is nearly neutral, so it does not change the colour of litmus paper."⟩
       ]
