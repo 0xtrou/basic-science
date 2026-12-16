@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 
-// Electron capacity of shells 1 to 3 (first 18 elements); radii, speeds (rad/s) and tilts (rad about X) per shell.
+// Electron capacity of shells 1 to 3 (first 18 elements). Same rule as the elements dataset (2, 8, 8);
+// tests/sim/atom.test.mjs checks the dataset against it. Radii, speeds (rad/s) and tilts (rad about X) per shell.
 const CAP = [2, 8, 8];
 const RADIUS = [1.4, 2.3, 3.2];
 const SPEED = [1.2, 0.8, 0.5];
@@ -21,10 +22,10 @@ export function mount(ctx) {
 
   // One geometry and one material per kind, shared by every mesh of that kind.
   const particleGeo = new THREE.SphereGeometry(0.12, 16, 12);
-  const protonMat = new THREE.MeshStandardMaterial({ color: P.proton, roughness: 0.4 });
-  const neutronMat = new THREE.MeshStandardMaterial({ color: P.neutron, roughness: 0.4 });
+  const protonMat = ctx.plastic('proton');
+  const neutronMat = ctx.plastic('neutron');
   const electronGeo = new THREE.SphereGeometry(0.1, 16, 12);
-  const electronMat = new THREE.MeshStandardMaterial({ color: P.electron, roughness: 0.3 });
+  const electronMat = ctx.plastic('electron');
   const ringGeo = RADIUS.map((r) => new THREE.TorusGeometry(r, 0.012, 8, 128));
   const ringMat = new THREE.MeshBasicMaterial({ color: P.muted, transparent: true, opacity: 0.5 });
 
@@ -146,8 +147,9 @@ export function mount(ctx) {
       if (outer && eLabel) electronAnchor.position.copy(outer.electrons[0].getWorldPosition(worldPos));
     },
     dispose() {
+      // The plastic materials are cached by the runner, which disposes them; only the private ring material is left here.
       for (const g of [particleGeo, electronGeo, ...ringGeo]) g.dispose();
-      for (const m of [protonMat, neutronMat, electronMat, ringMat]) m.dispose();
+      ringMat.dispose();
     },
   };
 }

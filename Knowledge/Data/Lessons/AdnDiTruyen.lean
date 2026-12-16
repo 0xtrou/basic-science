@@ -40,6 +40,26 @@ def facts : List Fact := [
   { id := "mdl-aa-aa", concept := "di-truyen-mendel",
     statement := ⟨"Phép lai Aa × Aa cho đời con 1 AA : 2 Aa : 1 aa, tức 3 trội : 1 lặn.",
                   "The cross Aa × Aa gives 1 AA : 2 Aa : 1 aa, which is 3 dominant : 1 recessive."⟩,
+    sources := [{ subject := .sinh, lop := 9 }] },
+  { id := "adn-cap-moi-vong", concept := "adn",
+    statement := ⟨"Mỗi vòng xoắn của ADN có 10 cặp nuclêôtit.",
+                  "Each turn of the DNA helix has 10 base pairs."⟩,
+    quantity := some ⟨10, 0, ""⟩,
+    sources := [{ subject := .sinh, lop := 9 }] },
+  { id := "adn-buoc-xoan", concept := "adn",
+    statement := ⟨"Mỗi vòng xoắn dài 3,4 nm.",
+                  "Each turn of the helix is 3.4 nm long."⟩,
+    quantity := some ⟨34, -1, "nm"⟩,
+    sources := [{ subject := .sinh, lop := 9 }] },
+  { id := "adn-duong-kinh", concept := "adn",
+    statement := ⟨"Đường kính của chuỗi xoắn kép là 2 nm.",
+                  "The double helix is 2 nm wide."⟩,
+    quantity := some ⟨2, 0, "nm"⟩,
+    sources := [{ subject := .sinh, lop := 9 }] },
+  { id := "adn-khoang-cach-cap", concept := "adn",
+    statement := ⟨"Hai cặp nuclêôtit kề nhau cách nhau 0,34 nm.",
+                  "Neighbouring base pairs are 0.34 nm apart."⟩,
+    quantity := some ⟨34, -2, "nm"⟩,
     sources := [{ subject := .sinh, lop := 9 }] }
 ]
 
@@ -135,9 +155,10 @@ def lesson : Option Lesson := some {
            "A DNA double helix; the strands unzip and each gets a new partner by the A–T and G–C pairing."⟩
     altLong := ⟨"Chuỗi xoắn kép quay chậm, các cặp bazơ nối hai mạch. Thanh trượt tách hai mạch từ trên xuống. Các bazơ mờ là mạch mới được ghép theo nguyên tắc bổ sung. Nút chọn hiện cả khung xương hoặc chỉ các bazơ.",
                "A double helix turns slowly, with base pairs joining its two strands. The slider unzips the strands from the top down. Faint bases are the new partner strands made by complementary pairing. The buttons show either the whole backbone or only the bases."⟩
-    caption := ⟨"Hình minh họa, không đúng tỉ lệ thật. Kéo thanh trượt để tách hai mạch và xem mạch mới được ghép thế nào.",
-               "An illustration, not to scale. Move the slider to unzip the strands and see how the new partners are added."⟩
+    caption := ⟨"Hình vẽ theo đúng tỉ lệ của ADN dạng B: 10 cặp bazơ mỗi vòng xoắn, bước xoắn 3,4 nm, đường kính 2 nm (hai rãnh được vẽ bằng nhau cho đơn giản; trình tự bazơ chỉ là ví dụ). Kéo thanh trượt để tách hai mạch và xem mạch mới được ghép thế nào.",
+               "The helix is drawn to the proportions of B-DNA: 10 base pairs per turn, a 3.4 nm pitch and a 2 nm width (the two grooves are drawn equal to keep it simple; the base sequence is only an example). Move the slider to unzip the strands and see how the new partners are added."⟩
     data := []
+    facts := ["adn-cap-moi-vong", "adn-buoc-xoan", "adn-duong-kinh", "adn-khoang-cach-cap"]
     labels := [
       { key := "unzip-label", text := ⟨"Tách hai mạch (nhân đôi ADN)", "Unzip the strands (DNA copying)"⟩ },
       { key := "view-label", text := ⟨"Hiển thị", "Show"⟩ },
@@ -149,7 +170,12 @@ def lesson : Option Lesson := some {
       { key := "rule-text", text := ⟨"A ghép T, G ghép X (C)", "A pairs with T, G pairs with C"⟩ },
       { key := "base-c", text := ⟨"X", "C"⟩ },
       { key := "lbl-strand", text := ⟨"mạch ADN", "DNA strand"⟩ },
-      { key := "lbl-pair", text := ⟨"cặp bazơ A–T", "A–T base pair"⟩ }
+      { key := "lbl-pair", text := ⟨"cặp bazơ A–T", "A–T base pair"⟩ },
+      { key := "ro-hbonds", text := ⟨"Liên kết hiđro còn nối", "Hydrogen bonds still joining"⟩ },
+      { key := "fmt-hb", text := ⟨"{n}", "{n}"⟩ },
+      { key := "ro-turn", text := ⟨"Một vòng xoắn", "One turn"⟩ },
+      { key := "fmt-turn", text := ⟨"{n} cặp bazơ, dài {l} nm", "{n} base pairs, {l} nm long"⟩ },
+      { key := "lbl-hbond", text := ⟨"liên kết hiđro: A–T có 2, G–X có 3", "hydrogen bonds: A–T has 2, G–C has 3"⟩ }
     ]
   }
 }
