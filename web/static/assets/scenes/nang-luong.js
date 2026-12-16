@@ -6,9 +6,13 @@ const L = 3; // string length
 const M = 1; // bob mass, kg
 const CYCLE = 12; // seconds before the swing restarts
 const PIVOT = new THREE.Vector3(0, 2.6, 0);
-const BAR_X = [3.8, 5.0, 6.2];
+const BAR_X = [2.8, 4.5, 6.2];
+const BAR_W = 0.7;
 const BAR_BASE = -0.8;
 const BAR_MAX = 3.2;
+const CAM_X = 1.7; // the content (swing and bars) is centred around this x
+const CAM_Y = 0.9;
+const HALF_NEED = 5.6; // half-width in world units that must stay inside the frame
 
 export function mount(ctx) {
   const { palette: P } = ctx;
@@ -38,18 +42,24 @@ export function mount(ctx) {
   );
   ctx.scene.add(arc);
 
-  // Energy bars: boxes scaled from the bottom edge at BAR_BASE.
-  const barGeo = new THREE.BoxGeometry(0.5, 1, 0.5);
+  // Energy bars: solid boxes scaled from the bottom edge at BAR_BASE, inside a faint outline of the full height.
+  const barGeo = new THREE.BoxGeometry(BAR_W, 1, BAR_W);
   const barColours = [P.electron, P.good, P.bad];
+  const outlineGeo = new THREE.EdgesGeometry(new THREE.BoxGeometry(BAR_W, BAR_MAX, BAR_W));
+  const outlineMat = new THREE.LineBasicMaterial({ color: P.muted, transparent: true, opacity: 0.45 });
   const bars = BAR_X.map((x, i) => {
+    const outline = new THREE.LineSegments(outlineGeo, outlineMat);
+    outline.position.set(x, BAR_BASE + BAR_MAX / 2, 0);
+    ctx.scene.add(outline);
     const bar = new THREE.Mesh(barGeo, new THREE.MeshStandardMaterial({ color: barColours[i], roughness: 0.5 }));
     bar.position.x = x;
     ctx.scene.add(bar);
     return bar;
   });
-  const anchors = BAR_X.map((x) => {
+  // Labels sit under each bar; the middle label drops one row so neighbouring labels never touch.
+  const anchors = BAR_X.map((x, i) => {
     const a = new THREE.Object3D();
-    a.position.set(x, BAR_BASE - 0.35, 0);
+    a.position.set(x, BAR_BASE - 0.35 - (i === 1 ? 0.5 : 0), 0);
     ctx.scene.add(a);
     return a;
   });
@@ -57,9 +67,19 @@ export function mount(ctx) {
   ctx.addLabel(ctx.t('lbl-wd'), anchors[1]);
   ctx.addLabel(ctx.t('lbl-heat'), anchors[2]);
 
-  ctx.camera.position.set(1.2, 1.2, 11);
-  ctx.camera.lookAt(1.6, 0.9, 0);
-  ctx.orbit({ minPolarAngle: 0.6, maxPolarAngle: 1.5 });
+  // Keeps the swing and the bars inside the frame at any stage size (desktop and 390px mobile).
+  function fit(w, h) {
+    const aspect = w / h;
+    const d = Math.max(9, HALF_NEED / (Math.tan(THREE.MathUtils.degToRad(ctx.camera.fov / 2)) * aspect));
+    ctx.camera.position.set(CAM_X, 1.2, d);
+    ctx.camera.lookAt(CAM_X, CAM_Y, 0);
+  }
+  fit(ctx.size.width, ctx.size.height);
+  ctx.onResize((w, h) => {
+    fit(w, h);
+    if (mounted) ctx.requestRender();
+  });
+  ctx.orbit({ minPolarAngle: 0.6, maxPolarAngle: 1.5, target: new THREE.Vector3(CAM_X, CAM_Y, 0) });
 
   const num = (v, d) => {
     const s = v.toFixed(d);
