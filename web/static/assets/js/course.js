@@ -102,3 +102,15 @@ if (tocLinks.length && 'IntersectionObserver' in window) {
   for (const id of new Set(tocLinks.map((a) => a.getAttribute('href').slice(1)))) { const el = document.getElementById(id); if (el) spy.observe(el); }
 }
 render();
+
+// Resolve saved slugs against this language's lesson links.
+if (state.last && !state.done.includes(state.last)) {
+  const last = $$('.finder a').find(link => link.pathname.split('/').at(-2) === state.last);
+  if (last) {
+    const resume = document.createElement('a');
+    resume.className = 'gz-button gz-button--outline';
+    resume.href = last.pathname;
+    resume.textContent = (document.documentElement.lang === 'vi' ? 'Học tiếp · ' : 'Resume · ') + last.textContent;
+    $('#hero-cta').after(resume);
+  }
+}

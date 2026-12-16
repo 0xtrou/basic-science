@@ -42,7 +42,7 @@ const UI = {
     footer: 'Kiến thức khoa học cơ bản cho mọi người, số liệu được kiểm tra bằng Lean 4. Hình 3D dùng số liệu trong từng bài; hình dạng, kích thước và màu sắc chỉ mang tính minh họa.',
     coauthor: 'Đồng tác giả: Claude (Anthropic)', source: 'Mã nguồn mở (MIT) trên GitHub', langSwitchText: 'English',
     homeTitle: 'Kiến thức khoa học cơ bản',
-    homeIntro: 'Các bài ngắn về khoa học tự nhiên, chia thành từng khoá học riêng. Chọn một khoá và học theo thứ tự các bài sẽ dễ hiểu nhất.',
+    homeIntro: 'Thay đổi thông số, quan sát kết quả và tự kiểm tra sau mỗi bài học.',
     subject: byLang((c) => c.name.vi),
     stageTitle: { 1: 'Giai đoạn 1 · Nền tảng', 2: 'Giai đoạn 2 · Mở rộng', 3: 'Giai đoạn 3 · Chuyên đề' },
     curriculum: 'Nội dung khoá học', start: 'Bắt đầu học', continue: 'Học tiếp: Bài {n} · {t}', review: 'Ôn lại từ đầu',
@@ -63,7 +63,7 @@ const UI = {
     footer: 'Basic science for everyone, with every number checked in Lean 4. The 3D views use the numbers in each lesson; shapes, sizes and colours are illustrative.',
     coauthor: 'Co-authored with Claude (Anthropic)', source: 'Open source (MIT) on GitHub', langSwitchText: 'Tiếng Việt',
     homeTitle: 'Basic science knowledge',
-    homeIntro: 'Short lessons in the natural sciences, grouped into separate courses. Pick one and follow its lessons in order.',
+    homeIntro: 'Adjust the controls, observe what changes and check your understanding after each lesson.',
     subject: byLang((c) => c.name.en),
     stageTitle: { 1: 'Stage 1 · Foundations', 2: 'Stage 2 · Expanding', 3: 'Stage 3 · Special topics' },
     curriculum: 'Course content', start: 'Start the course', continue: 'Continue: Lesson {n} · {t}', review: 'Review from the start',
@@ -87,7 +87,7 @@ function txt(text, lang) {
 }
 
 const lessonUrl = (slug, lang) => (lang === 'vi' ? `/bai/${slug}/` : `/en/lesson/${slug}/`);
-const homeUrl = (lang) => (lang === 'vi' ? '/' : '/en/');
+export const homeUrl = (lang) => (lang === 'vi' ? '/vi/' : '/');
 const otherLang = (lang) => (lang === 'vi' ? 'en' : 'vi');
 const sortedLessons = (k) => [...k.lessons].sort((a, b) => a.order - b.order);
 const COURSE = Object.fromEntries(COURSES.map((c) => [c.key, c]));
@@ -121,7 +121,7 @@ function inline(s, lang, k) {
 }
 
 function altLinks(viPath, enPath) {
-  return [['vi', viPath], ['en', enPath], ['x-default', viPath]]
+  return [['vi', viPath], ['en', enPath], ['x-default', enPath]]
     .map(([l, p]) => `<link rel="alternate" hreflang="${l}" href="${SITE}${p}">`).join('\n  ');
 }
 
@@ -331,7 +331,7 @@ const badge = (U, s) => `<span class="gz-badge gz-badge--${BADGE_CLASS[s]}">${es
 function landing(k, lang, slots) {
   const U = UI[lang];
   return fill(readTemplate('home.html'), {
-    LANG: lang, HOME_HREF: homeUrl(lang), SOUND_TOGGLE: soundToggle(lang), NAV_COURSE: '', HERO_PROGRESS: '', ...slots,
+    LANG: lang, HOME_HREF: homeUrl(lang), SOUND_TOGGLE: soundToggle(lang), NAV_COURSE: '', HERO_PROGRESS: '', PREVIEW: '', ...slots,
   }, lang);
 }
 
@@ -360,10 +360,19 @@ function renderHome(k, lang, staticDir = STATIC) {
       `<a class="course-card__cta gz-button gz-button--primary" href="${courseUrl(s, lang)}" data-continue="${esc(U.continueTag)}">${esc(U.openCourse)}</a></article></li>`;
   }).join('');
   return landing(k, lang, {
-    TITLE: esc(U.homeTitle), DESCRIPTION: esc(U.homeIntro), H1: esc(U.homeTitle), INTRO: esc(U.homeIntro),
-    CANONICAL: SITE + homeUrl(lang), ALT_LINKS: altLinks('/', '/en/'),
+    TITLE: esc(U.homeTitle), DESCRIPTION: esc(U.homeIntro), H1: lang === 'vi' ? 'Học khoa học qua mô phỏng' : 'Learn science by experimenting', INTRO: esc(U.homeIntro),
+    CANONICAL: SITE + homeUrl(lang), ALT_LINKS: altLinks(homeUrl('vi'), homeUrl('en')),
     LANG_SWITCH: langSwitch(lang, homeUrl(otherLang(lang))),
-    EYEBROW: subjects.map((s) => badge(U, s)).join(''),
+    EYEBROW: 'Solo Engineer / Science',
+    PREVIEW: `<section class="scope" hidden>
+      <header><span aria-hidden="true">● ● ●</span> ${lang === 'vi' ? 'Phòng thực hành' : 'Playground'} / 01</header>
+      <svg viewBox="0 0 400 180" role="img" aria-label="${lang === 'vi' ? 'Sóng hình sin trong một giây' : 'One second of a sine wave'}">
+        <path d="M0 90H400" stroke="#94a3cb"/><polyline fill="none" stroke="#ffdf52" stroke-width="4"/>
+      </svg>
+      <div><label for="frequency">${lang === 'vi' ? 'Tần số' : 'Frequency'}</label><output for="frequency"></output>
+      <input id="frequency" class="kn-range" type="range" min="1" max="8" value="3">
+      <small>${lang === 'vi' ? 'Kéo để đổi số chu kỳ trong một giây.' : 'Drag to change the number of cycles in one second.'}</small></div>
+    </section>`,
     STATS: statsHtml(U, k.lessons.length, new Set(k.lessons.map((l) => l.stage)).size, k.lessons.reduce((n, l) => n + minutes(l, lang), 0)),
     HERO_CTA: `<div class="finder" hidden>
       <input type="search" aria-label="${lang === 'vi' ? 'Tìm bài học' : 'Find a lesson'}" placeholder="${lang === 'vi' ? 'Tìm bài học, ví dụ ánh sáng…' : 'Find a lesson, e.g. light…'}">
@@ -400,6 +409,7 @@ function renderCourse(k, subject, lang, staticDir = STATIC) {
     LANG_SWITCH: langSwitch(lang, courseUrl(subject, otherLang(lang))),
     NAV_COURSE: navCourse(subject, lang),
     EYEBROW: badge(U, subject),
+    PREVIEW: artImg(list[0].slug, staticDir, 'course-cover'),
     STATS: statsHtml(U, total, stages, mins),
     HERO_CTA: `<a id="course-cta" class="gz-button gz-button--primary gz-button--lg" href="${lessonUrl(list[0].slug, lang)}" data-continue="${esc(U.continue)}" data-review="${esc(U.review)}">${esc(U.start)}</a>`,
     HERO_PROGRESS: `<div id="course-progress" class="course-progress" hidden>${progressBar(U, total)}${progressText(U, total)}</div>`,
@@ -416,7 +426,7 @@ function renderPages(k0, staticDir = STATIC) {
   const pages = [];
   const subjects = SUBJECTS;
   for (const lang of LANGS) {
-    pages.push([lang === 'vi' ? 'index.html' : 'en/index.html', renderHome(k, lang, staticDir)]);
+    pages.push([homeUrl(lang).slice(1) + 'index.html', renderHome(k, lang, staticDir)]);
     for (const s of subjects) pages.push([`${courseUrl(s, lang).slice(1)}index.html`, renderCourse(k, s, lang, staticDir)]);
     for (const l of sortedLessons(k)) {
       pages.push([lang === 'vi' ? `bai/${l.slug}/index.html` : `en/lesson/${l.slug}/index.html`, renderLesson(k, l, lang, staticDir)]);
@@ -542,7 +552,7 @@ function selftest() {
     versionAssets(tmp);
     const need = (cond, msg) => { if (!cond) throw new Error('assertion failed: ' + msg); };
     const read = (rel) => fs.readFileSync(path.join(tmp, rel), 'utf8');
-    const files = ['index.html', 'en/index.html', 'bai/bai-a/index.html', 'en/lesson/bai-a/index.html',
+    const files = ['index.html', 'vi/index.html', 'bai/bai-a/index.html', 'en/lesson/bai-a/index.html',
       'bai/bai-b/index.html', 'en/lesson/bai-b/index.html', 'vat-ly/index.html', 'hoa-hoc/index.html', 'en/physics/index.html', 'en/chemistry/index.html', 'dia-ly/index.html', 'en/quantum/index.html'];
     for (const f of files) need(fs.existsSync(path.join(tmp, f)), `file exists ${f}`);
     need(n === 16, `page count 16, got ${n}`);
@@ -553,7 +563,7 @@ function selftest() {
       need(html.includes(`<link rel="canonical" href="${SITE}${lessonUrl('bai-a', lang)}">`), `canonical ${lang}`);
       need(html.includes(`hreflang="vi" href="${SITE}/bai/bai-a/"`), `hreflang vi ${lang}`);
       need(html.includes(`hreflang="en" href="${SITE}/en/lesson/bai-a/"`), `hreflang en ${lang}`);
-      need(html.includes(`hreflang="x-default" href="${SITE}/bai/bai-a/"`), `hreflang x-default ${lang}`);
+      need(html.includes(`hreflang="x-default" href="${SITE}/en/lesson/bai-a/"`), `hreflang x-default ${lang}`);
       need(!/\{\{/.test(html), `no unreplaced placeholder ${lang}`);
       need(html.includes(esc(UI[lang].coauthor)), `co-author line in footer ${lang}`);
       need(html.includes(`>${esc(UI[lang].footer)}</p>`), `footer text ${lang}`);
@@ -586,7 +596,8 @@ function selftest() {
     need(bLesson.includes('gz-badge--reward'), 'hoa badge colour');
     const pageB = read('bai/bai-b/index.html');
     need(!pageB.includes('rel="prev"') && pageB.includes('rel="next" href="/hoa-hoc/"') && pageB.includes('Hoàn thành khoá học'), 'no prev across courses, finish link to the course page');
-    const home = read('index.html');
+    need(read('index.html').includes('<html lang="en">'), 'default homepage is English');
+    const home = read('vi/index.html');
     need(home.includes('href="/vat-ly/"') && home.includes('href="/hoa-hoc/"') && home.includes('href="/dia-ly/"') && home.includes('class="finder" hidden') && home.includes('href="/bai/' + k.lessons[0].slug + '/#stage"'), 'academy home lists courses and links search results to simulations');
     need(home.includes('Sắp ra mắt') && read('dia-ly/index.html').includes('Sắp có 3 bài.') && read('en/quantum/index.html').includes('Coming soon') && !/sách giáo khoa|textbook|lớp \d/i.test(home), 'empty courses: soon label and count from planTotals');
     need(home.includes('data-slugs="bai-a"') && home.includes('id="khoa-hoc"') && home.includes('aria-valuemax="1"'), 'course cards with slugs and progress');

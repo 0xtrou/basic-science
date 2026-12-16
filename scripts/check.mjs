@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
-import { COURSES } from './render.mjs';
+import { COURSES, homeUrl } from './render.mjs';
 
 const { chromium } = createRequire(import.meta.url)('playwright');
 const DEFAULT_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', 'dist');
@@ -290,6 +290,12 @@ async function visit(context, prof, pg, base, root, full, summaries, requireMode
       if (!info.alts[h]) reasons.push(`missing hreflang ${h}`);
       else if (!resolveFile(root, new URL(info.alts[h], base).pathname)) reasons.push(`hreflang ${h} target missing: ${info.alts[h]}`);
     }
+    if (info.alts['x-default'] !== info.alts.en) reasons.push('x-default must match the English URL');
+    if (pg.kind === 'home') {
+      const slider = page.locator('#frequency');
+      await slider.press('End');
+      if (await page.locator('.scope output').textContent() !== '8 Hz') reasons.push('frequency control did not update');
+    }
     if (!info.canonical) reasons.push('missing canonical link');
     if (!info.langSwitch) reasons.push('missing a.lang-switch');
     else {
@@ -456,7 +462,7 @@ async function readHomes(browser, base) {
     };
     const out = {};
     for (const lang of ['vi', 'en']) {
-      const courses = [...new Set((await links(lang === 'vi' ? '/' : '/en/')).filter((h) => COURSE_HREF[lang].test(h)))];
+      const courses = [...new Set((await links(homeUrl(lang))).filter((h) => COURSE_HREF[lang].test(h)))];
       out[lang] = { courses, lessons: [] };
       for (const c of courses) out[lang].lessons.push(...await links(c));
     }
@@ -532,7 +538,7 @@ async function main() {
     }
 
     const slugs = opts.only ?? viSlugs;
-    const pages = [{ lang: 'vi', url: '/', kind: 'home' }, { lang: 'en', url: '/en/', kind: 'home' }];
+    const pages = ['en', 'vi'].map(lang => ({ lang, url: homeUrl(lang), kind: 'home' }));
     const coursePages = ['vi', 'en'].flatMap((lang) => homes[lang].courses.map((url) => ({ lang, url, kind: 'course', subject: COURSE_SUBJECT[url.split('/').filter(Boolean).pop()] })));
     if (!opts.homeOnly) {
       for (const s of slugs) {

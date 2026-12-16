@@ -85,3 +85,18 @@ if (playground) {
     toggle.focus();
   };
 }
+
+const scope = document.querySelector('.scope');
+if (scope) {
+  const slider = scope.querySelector('input');
+  const draw = () => {
+    const hz = slider.valueAsNumber;
+    slider.style.setProperty("--fill", (hz - slider.min) / (slider.max - slider.min) * 100 + "%");
+    scope.querySelector('output').value = hz + ' Hz';
+    scope.querySelector('polyline').setAttribute('points', Array.from({ length: 401 },
+      (_, x) => [x, (90 - 65 * Math.sin(2 * Math.PI * hz * x / 400)).toFixed(2)].join(',')).join(' '));
+  };
+  slider.addEventListener('input', draw);
+  draw();
+  scope.hidden = false;
+}
