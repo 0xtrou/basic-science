@@ -62,17 +62,24 @@ def facts : List Fact := [
 def lesson : Option Lesson := some {
   slug := "chat-ban-dan-va-chip"
   description := ⟨"Vận chuyển hạt tải trong bán dẫn. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Carrier transport in semiconductors. Examine the model, its assumptions and its limits."⟩
-  lead := ⟨"Vận chuyển hạt tải trong bán dẫn. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Carrier transport in semiconductors. Examine the model, its assumptions and its limits."⟩
+  lead := ⟨"Nếu mật độ electron gấp đôi nhưng độ linh động giảm một phần tư thì độ dẫn riêng do electron thay đổi thế nào?", "If electron density doubles but mobility falls by one quarter, how does electron conductivity change?"⟩
   concepts := ["chat-ban-dan", "chip"]
   core := [
-    ⟨"Ở điện trường yếu, electron và lỗ trống đóng góp song song vào độ dẫn σ=q(nμₙ+pμₚ). Dòng khuếch tán có thể xuất hiện khi mật độ thay đổi theo vị trí.", "In weak fields electrons and holes contribute in parallel to conductivity σ=q(nμₙ+pμₚ). Spatial density gradients can also drive diffusion."⟩,
-    ⟨"Nếu n=10²¹ m⁻³, μₙ=0,1 m²/(V·s) và bỏ qua lỗ trống, σ≈16 S/m với q≈1,6×10⁻¹⁹ C.", "For n=10²¹ m⁻³ and μₙ=0.1 m²/(V·s), neglecting holes gives σ≈16 S/m using q≈1.6×10⁻¹⁹ C."⟩,
-    ⟨"Tán xạ do tạp chất có thể làm giảm độ linh động. Cần biết cả mật độ hạt tải tự do và độ linh động.", "Impurity scattering may lower mobility. Both free carrier density and mobility matter."⟩]
-  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Độ dẫn do electron khi n = 10²¹ m⁻³ và μ = 0,1 m²/(V·s)?", "Electron conductivity for n = 10²¹ m⁻³ and μ = 0.1 m²/(V·s)?"⟩, ⟨"σ = neμ ≈ 16 S/m", "σ = neμ ≈ 16 S/m"⟩] }]
-  confusions := [⟨"Tán xạ do tạp chất có thể làm giảm độ linh động. Cần biết cả mật độ hạt tải tự do và độ linh động.", "Impurity scattering may lower mobility. Both free carrier density and mobility matter."⟩]
+    ⟨"Trong điện trường yếu, vận tốc trôi của electron và lỗ trống ngược chiều. Điện tích trái dấu làm hai đóng góp dòng điện cùng chiều.", "In weak fields electrons and holes drift in opposite directions. Their opposite charges make the conventional current contributions add."⟩,
+    ⟨"$\\mathbf v_n=-\\mu_n\\mathbf E,\\quad\\mathbf v_p=\\mu_p\\mathbf E$", "$\\mathbf v_n=-\\mu_n\\mathbf E,\\quad\\mathbf v_p=\\mu_p\\mathbf E$"⟩,
+    ⟨"$\\sigma=q(n\\mu_n+p\\mu_p)$", "$\\sigma=q(n\\mu_n+p\\mu_p)$"⟩]
+  sections := [
+    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
+      ⟨"$n,p$ là mật độ electron và lỗ trống. $\\mu_n,\\mu_p$ là độ linh động của từng loại hạt tải.", "$n,p$ denotes electron and hole densities. $\\mu_n,\\mu_p$ denotes respective carrier mobilities."⟩,
+      ⟨"$\\mathbf J=q(p\\mathbf v_p-n\\mathbf v_n)$", "$\\mathbf J=q(p\\mathbf v_p-n\\mathbf v_n)$"⟩,
+      ⟨"Dùng độ lớn điện tích nguyên tố. Mật độ hạt tải tự do có thể khác mật độ pha tạp. Tán xạ do tạp chất làm thay đổi độ linh động.", "Use the positive elementary charge. Free carrier density can differ from dopant density. Impurity scattering affects mobility."⟩] },
+    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
+      ⟨"$n=10^{21}\\,\\mathrm{m^{-3}},\\ \\mu_n=0.1\\,\\mathrm{m^2/(V\\,s)}$", "$n=10^{21}\\,\\mathrm{m^{-3}},\\ \\mu_n=0.1\\,\\mathrm{m^2/(V\\,s)}$"⟩,
+      ⟨"$\\sigma_n=qn\\mu_n\\approx16\\,\\mathrm{S/m}$", "$\\sigma_n=qn\\mu_n\\approx16\\,\\mathrm{S/m}$"⟩] }]
+  confusions := [⟨"Gradient mật độ còn có thể tạo dòng khuếch tán khi không có điện trường.", "Density gradients can drive diffusion current even without a field."⟩]
   selfCheck := [
-    { q := ⟨"Vì sao tăng pha tạp gấp đôi chưa chắc tăng độ dẫn gấp đôi?", "Why might doubling doping fail to double conductivity?"⟩, a := ⟨"Tán xạ do tạp chất có thể làm giảm độ linh động. Cần biết cả mật độ hạt tải tự do và độ linh động.", "Impurity scattering may lower mobility. Both free carrier density and mobility matter."⟩ },
-    { q := ⟨"Độ dẫn do electron khi n = 10²¹ m⁻³ và μ = 0,1 m²/(V·s)?", "Electron conductivity for n = 10²¹ m⁻³ and μ = 0.1 m²/(V·s)?"⟩, a := ⟨"σ = neμ ≈ 16 S/m", "σ = neμ ≈ 16 S/m"⟩ }]
+    { q := ⟨"Nếu mật độ electron gấp đôi nhưng độ linh động giảm một phần tư thì độ dẫn riêng do electron thay đổi thế nào?", "If electron density doubles but mobility falls by one quarter, how does electron conductivity change?"⟩, a := ⟨"$\\sigma'_n/\\sigma_n=2(1-0.25)=1.5$", "$\\sigma'_n/\\sigma_n=2(1-0.25)=1.5$"⟩ },
+    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$\\sigma=qn(\\mu_n+\\mu_p)>0$", "$\\sigma=qn(\\mu_n+\\mu_p)>0$"⟩ }]
   scene := {
     alt := ⟨"Mô hình silic với lưới nguyên tử và electron, hoặc con chip có dây vàng nối ra chân.",
            "Model of silicon: a lattice of atoms and electrons, or a chip with gold wires to its pins."⟩

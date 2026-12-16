@@ -3,27 +3,34 @@ namespace Knowledge.Data.VongTuanHoanNuoc
 open Knowledge
 
 def facts : List Fact := [
-  { id := "vong-tuan-hoan-nuoc-model-0", concept := "vong-tuan-hoan-nuoc", statement := ⟨"Bảo toàn khối lượng cho ΔS=P−ET−Q. Trong một tháng, giả sử bốc thoát hơi ET=60 mm và dòng chảy ra Q=35 mm quy về độ sâu trên lưu vực.", "Conservation of mass gives ΔS=P−ET−Q. Over a month take evapotranspiration ET=60 mm and runoff Q=35 mm as equivalent depths over the catchment."⟩ },
-  { id := "vong-tuan-hoan-nuoc-model-1", concept := "dai-duong", statement := ⟨"ΔS âm nghĩa là giảm trữ lượng. Mô hình bỏ qua trao đổi nước ngầm qua ranh giới.", "Negative ΔS means depletion of stored water. The model neglects groundwater exchange across the boundary."⟩ }]
+  { id := "vong-tuan-hoan-nuoc-model-0", concept := "vong-tuan-hoan-nuoc", statement := ⟨"Quy mọi dòng nước về độ sâu tương đương trên cùng diện tích lưu vực trong cùng tháng. Trữ lượng tăng khi dòng vào vượt tổng dòng ra.", "Express all fluxes as equivalent depths over the same basin and month. Storage grows when inflow exceeds total outflow."⟩ },
+  { id := "vong-tuan-hoan-nuoc-model-1", concept := "dai-duong", statement := ⟨"Trừ bốc thoát hơi và dòng chảy ra khỏi lượng mưa. Mô hình bỏ qua trao đổi nước ngầm qua ranh giới. Biến thiên âm nghĩa là nước dự trữ đang bị rút đi.", "Subtract evapotranspiration and outflow from precipitation. The model neglects groundwater exchange across the boundary. Negative change draws down stored water."⟩ }]
 
 def lesson : Option Lesson := some {
   slug := "vong-tuan-hoan-nuoc"
   description := ⟨"Xét cân bằng nước lưu vực. Đại lượng ΔS (mm) biến đổi ra sao theo P (mm)?", "Explore catchment water balance. How does ΔS (mm) vary with P (mm)?"⟩
-  lead := ⟨"Xét cân bằng nước lưu vực. Đại lượng ΔS (mm) biến đổi ra sao theo P (mm)?", "Explore catchment water balance. How does ΔS (mm) vary with P (mm)?"⟩
+  lead := ⟨"Trên lưu vực hai kilômét vuông, mức tăng hai mươi lăm milimét tương ứng bao nhiêu nước?", "What volume does a 25 mm gain represent over two square kilometres?"⟩
   concepts := ["vong-tuan-hoan-nuoc", "dai-duong"]
   core := [
-    ⟨"Bảo toàn khối lượng cho ΔS=P−ET−Q. Trong một tháng, giả sử bốc thoát hơi ET=60 mm và dòng chảy ra Q=35 mm quy về độ sâu trên lưu vực.", "Conservation of mass gives ΔS=P−ET−Q. Over a month take evapotranspiration ET=60 mm and runoff Q=35 mm as equivalent depths over the catchment."⟩,
-    ⟨"P=120 mm → ΔS=25 mm", "P=120 mm → ΔS=25 mm"⟩,
-    ⟨"ΔS âm nghĩa là giảm trữ lượng. Mô hình bỏ qua trao đổi nước ngầm qua ranh giới.", "Negative ΔS means depletion of stored water. The model neglects groundwater exchange across the boundary."⟩]
-  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Tốc độ biến thiên trung bình ΔΔS (mm)/ΔP (mm) trên toàn miền bằng (105 − (-95)) / (200 − (0)) ≈ 1.", "The average rate of change ΔΔS (mm)/ΔP (mm) over the full interval is (105 − (-95)) / (200 − (0)) ≈ 1."⟩, ⟨"Nội suy tuyến tính từ hai đầu miền tại P (mm) = 120 cho 25. Sai lệch của mô hình so với đường cát tuyến là 25 − (25) ≈ 0.", "Linear interpolation between the endpoints at P (mm) = 120 predicts 25. The residual from the secant line is 25 − (25) ≈ 0."⟩] }]
-  confusions := [⟨"Hai đầu miền chỉ xác định đường cát tuyến. Kiểm tra thêm các điểm bên trong trước khi kết luận quan hệ tuyến tính.", "The endpoints determine only a secant line. Test interior points before inferring linearity."⟩]
+    ⟨"Quy mọi dòng nước về độ sâu tương đương trên cùng diện tích lưu vực trong cùng tháng. Trữ lượng tăng khi dòng vào vượt tổng dòng ra.", "Express all fluxes as equivalent depths over the same basin and month. Storage grows when inflow exceeds total outflow."⟩,
+    ⟨"$\\Delta S=P-ET-Q$", "$\\Delta S=P-ET-Q$"⟩,
+    ⟨"$ET=60\\,\\mathrm{mm},\\quad Q=35\\,\\mathrm{mm}$", "$ET=60\\,\\mathrm{mm},\\quad Q=35\\,\\mathrm{mm}$"⟩]
+  sections := [
+    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
+      ⟨"$ET$ là tổng bốc hơi và thoát hơi. $Q$ là lớp dòng chảy ra.", "$ET$ denotes evapotranspiration depth. $Q$ denotes equivalent outflow depth."⟩,
+      ⟨"$S_{\\rm end}=S_{\\rm start}+P-ET-Q$", "$S_{\\rm end}=S_{\\rm start}+P-ET-Q$"⟩,
+      ⟨"Trừ bốc thoát hơi và dòng chảy ra khỏi lượng mưa. Mô hình bỏ qua trao đổi nước ngầm qua ranh giới. Biến thiên âm nghĩa là nước dự trữ đang bị rút đi.", "Subtract evapotranspiration and outflow from precipitation. The model neglects groundwater exchange across the boundary. Negative change draws down stored water."⟩] },
+    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
+      ⟨"$P=120\\,\\mathrm{mm}$", "$P=120\\,\\mathrm{mm}$"⟩,
+      ⟨"$\\Delta S=(120-60-35)\\,\\mathrm{mm}=25\\,\\mathrm{mm}$", "$\\Delta S=(120-60-35)\\,\\mathrm{mm}=25\\,\\mathrm{mm}$"⟩] }]
+  confusions := [⟨"Lượng mưa và lưu lượng ở cửa ra phải quy về cùng diện tích và khoảng thời gian.", "Convert outlet discharge and rainfall to the same area and time interval."⟩]
   selfCheck := [
-    { q := ⟨"Tính ΔS (mm) khi P (mm) = 120.", "Find ΔS (mm) for P (mm) = 120."⟩, a := ⟨"P=120 mm → ΔS=25 mm", "P=120 mm → ΔS=25 mm"⟩ },
-    { q := ⟨"Khi P (mm) tăng từ 0 đến 200, độ biến thiên của ΔS (mm) bằng bao nhiêu?", "As P (mm) changes from 0 to 200, what is the net change in ΔS (mm)?"⟩, a := ⟨"Lấy giá trị cuối trừ giá trị đầu: 105 − (-95) ≈ 200", "Subtract the initial value from the final value: 105 − (-95) ≈ 200"⟩ }]
+    { q := ⟨"Trên lưu vực hai kilômét vuông, mức tăng hai mươi lăm milimét tương ứng bao nhiêu nước?", "What volume does a 25 mm gain represent over two square kilometres?"⟩, a := ⟨"$\\Delta V=0.025(2\\times10^6)\\,\\mathrm{m^3}=50000\\,\\mathrm{m^3}$", "$\\Delta V=0.025(2\\times10^6)\\,\\mathrm{m^3}=50000\\,\\mathrm{m^3}$"⟩ },
+    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$P=ET+Q=(60+35)\\,\\mathrm{mm}$", "$P=ET+Q=(60+35)\\,\\mathrm{mm}$"⟩ }]
   scene := {
     alt := ⟨"Đồ thị ΔS (mm) theo P (mm) trên miền từ 0 tới 200.", "Graph of ΔS (mm) against P (mm) over the interval from 0 to 200."⟩
-    altLong := ⟨"Bảo toàn khối lượng cho ΔS=P−ET−Q. Trong một tháng, giả sử bốc thoát hơi ET=60 mm và dòng chảy ra Q=35 mm quy về độ sâu trên lưu vực.", "Conservation of mass gives ΔS=P−ET−Q. Over a month take evapotranspiration ET=60 mm and runoff Q=35 mm as equivalent depths over the catchment."⟩
-    caption := ⟨"Thay đổi P (mm) và so sánh với điểm chuẩn P=120 mm → ΔS=25 mm.", "Vary P (mm) and compare with the reference point P=120 mm → ΔS=25 mm."⟩
+    altLong := ⟨"Quy mọi dòng nước về độ sâu tương đương trên cùng diện tích lưu vực trong cùng tháng. Trữ lượng tăng khi dòng vào vượt tổng dòng ra.", "Express all fluxes as equivalent depths over the same basin and month. Storage grows when inflow exceeds total outflow."⟩
+    caption := ⟨"Thay đổi tham số và kiểm tra giá trị dự đoán khi $P=120\\,\\mathrm{mm}$.", "Vary the input and check your prediction at $P=120\\,\\mathrm{mm}$."⟩
     labels := [⟨"first", ⟨"P (mm)", "P (mm)"⟩⟩, ⟨"result", ⟨"ΔS (mm)", "ΔS (mm)"⟩⟩]
   }
 }

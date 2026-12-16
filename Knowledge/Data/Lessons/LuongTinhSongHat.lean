@@ -3,26 +3,33 @@ namespace Knowledge.Data.LuongTinhSongHat
 open Knowledge
 
 def facts : List Fact := [
-  { id := "luong-tinh-song-hat-model-0", concept := "song-hat-de-broglie", statement := ⟨"Electron xuất phát gần như đứng yên đi qua hiệu điện thế U có p²/(2m)=eU. Thế vào λ=h/p cho λ≈1,226/√U nm.", "An electron starting nearly at rest crosses a potential difference U, giving p²/(2m)=eU. Substitution into λ=h/p yields λ≈1.226/√U nm."⟩ }]
+  { id := "luong-tinh-song-hat-model-0", concept := "song-hat-de-broglie", statement := ⟨"Một electron ban đầu gần đứng yên được gia tốc qua hiệu điện thế dương theo độ lớn. Chuyển công của điện trường thành động năng.", "An initially slow electron accelerates through a potential rise. Convert the work of the field to kinetic energy."⟩ }]
 
 def lesson : Option Lesson := some {
   slug := "luong-tinh-song-hat"
   description := ⟨"Xét sóng vật chất de broglie. Đại lượng λ (nm) biến đổi ra sao theo U (V)?", "Explore de broglie matter waves. How does λ (nm) vary with U (V)?"⟩
-  lead := ⟨"Xét sóng vật chất de broglie. Đại lượng λ (nm) biến đổi ra sao theo U (V)?", "Explore de broglie matter waves. How does λ (nm) vary with U (V)?"⟩
+  lead := ⟨"Muốn giảm bước sóng còn một phần ba phải tăng điện áp bao nhiêu lần?", "By what factor must voltage increase to cut wavelength to one third?"⟩
   concepts := ["song-hat-de-broglie"]
   core := [
-    ⟨"Electron xuất phát gần như đứng yên đi qua hiệu điện thế U có p²/(2m)=eU. Thế vào λ=h/p cho λ≈1,226/√U nm.", "An electron starting nearly at rest crosses a potential difference U, giving p²/(2m)=eU. Substitution into λ=h/p yields λ≈1.226/√U nm."⟩,
-    ⟨"U=100 V → λ≈0.1226 nm", "U=100 V → λ≈0.1226 nm"⟩,
-    ⟨"Gần đúng này cần eU nhỏ hơn nhiều năng lượng nghỉ mc². Tăng điện áp gấp bốn làm bước sóng giảm một nửa.", "This approximation requires eU much smaller than rest energy mc². Quadrupling voltage halves the wavelength."⟩]
-  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Tốc độ biến thiên trung bình Δλ (nm)/ΔU (V) trên toàn miền bằng (0.0866913 − (1.226)) / (200 − (1)) ≈ -0.00572517.", "The average rate of change Δλ (nm)/ΔU (V) over the full interval is (0.0866913 − (1.226)) / (200 − (1)) ≈ -0.00572517."⟩, ⟨"Nội suy tuyến tính từ hai đầu miền tại U (V) = 100 cho 0.659208. Sai lệch của mô hình so với đường cát tuyến là 0.1226 − (0.659208) ≈ -0.53661.", "Linear interpolation between the endpoints at U (V) = 100 predicts 0.659208. The residual from the secant line is 0.1226 − (0.659208) ≈ -0.53661."⟩] }]
-  confusions := [⟨"Hai đầu miền chỉ xác định đường cát tuyến. Kiểm tra thêm các điểm bên trong trước khi kết luận quan hệ tuyến tính.", "The endpoints determine only a secant line. Test interior points before inferring linearity."⟩]
+    ⟨"Một electron ban đầu gần đứng yên được gia tốc qua hiệu điện thế dương theo độ lớn. Chuyển công của điện trường thành động năng.", "An initially slow electron accelerates through a potential rise. Convert the work of the field to kinetic energy."⟩,
+    ⟨"$\\frac{p^2}{2m_e}=eU,\\quad\\lambda=\\frac hp$", "$\\frac{p^2}{2m_e}=eU,\\quad\\lambda=\\frac hp$"⟩,
+    ⟨"$\\lambda=\\frac h{\\sqrt{2m_e eU}}$", "$\\lambda=\\frac h{\\sqrt{2m_e eU}}$"⟩]
+  sections := [
+    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
+      ⟨"$e$ là độ lớn điện tích electron. $p$ là độ lớn động lượng.", "$e$ denotes elementary charge. $p$ denotes momentum magnitude."⟩,
+      ⟨"$p=\\sqrt{2m_e eU},\\quad eU\\ll m_e c^2$", "$p=\\sqrt{2m_e eU},\\quad eU\\ll m_e c^2$"⟩,
+      ⟨"Đồ thị dùng hệ số gần đúng khi điện áp tính bằng volt và bước sóng tính bằng nanomét. Động năng phải nhỏ so với năng lượng nghỉ.", "The plot uses a rounded coefficient for volts and nanometres. Kinetic energy must be small compared with rest energy."⟩] },
+    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
+      ⟨"$U=100\\,\\mathrm V$", "$U=100\\,\\mathrm V$"⟩,
+      ⟨"$\\lambda\\approx\\frac{1.226}{\\sqrt{100}}\\,\\mathrm{nm}=0.1226\\,\\mathrm{nm}$", "$\\lambda\\approx\\frac{1.226}{\\sqrt{100}}\\,\\mathrm{nm}=0.1226\\,\\mathrm{nm}$"⟩] }]
+  confusions := [⟨"Ở điện áp rất cao cần dùng quan hệ năng lượng và động lượng tương đối tính.", "At high voltage use the relativistic energy–momentum relation."⟩]
   selfCheck := [
-    { q := ⟨"Tính λ (nm) khi U (V) = 100.", "Find λ (nm) for U (V) = 100."⟩, a := ⟨"U=100 V → λ≈0.1226 nm", "U=100 V → λ≈0.1226 nm"⟩ },
-    { q := ⟨"Khi U (V) tăng từ 1 đến 200, độ biến thiên của λ (nm) bằng bao nhiêu?", "As U (V) changes from 1 to 200, what is the net change in λ (nm)?"⟩, a := ⟨"Lấy giá trị cuối trừ giá trị đầu: 0.086691 − (1.226) ≈ -1.1393", "Subtract the initial value from the final value: 0.086691 − (1.226) ≈ -1.1393"⟩ }]
+    { q := ⟨"Muốn giảm bước sóng còn một phần ba phải tăng điện áp bao nhiêu lần?", "By what factor must voltage increase to cut wavelength to one third?"⟩, a := ⟨"$U'/U=(\\lambda/\\lambda')^2=9$", "$U'/U=(\\lambda/\\lambda')^2=9$"⟩ },
+    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$\\lambda(4U)/\\lambda(U)=1/\\sqrt4$", "$\\lambda(4U)/\\lambda(U)=1/\\sqrt4$"⟩ }]
   scene := {
     alt := ⟨"Đồ thị λ (nm) theo U (V) trên miền từ 1 tới 200.", "Graph of λ (nm) against U (V) over the interval from 1 to 200."⟩
-    altLong := ⟨"Electron xuất phát gần như đứng yên đi qua hiệu điện thế U có p²/(2m)=eU. Thế vào λ=h/p cho λ≈1,226/√U nm.", "An electron starting nearly at rest crosses a potential difference U, giving p²/(2m)=eU. Substitution into λ=h/p yields λ≈1.226/√U nm."⟩
-    caption := ⟨"Thay đổi U (V) và so sánh với điểm chuẩn U=100 V → λ≈0.1226 nm.", "Vary U (V) and compare with the reference point U=100 V → λ≈0.1226 nm."⟩
+    altLong := ⟨"Một electron ban đầu gần đứng yên được gia tốc qua hiệu điện thế dương theo độ lớn. Chuyển công của điện trường thành động năng.", "An initially slow electron accelerates through a potential rise. Convert the work of the field to kinetic energy."⟩
+    caption := ⟨"Thay đổi tham số và kiểm tra giá trị dự đoán khi $U=100\\,\\mathrm V$.", "Vary the input and check your prediction at $U=100\\,\\mathrm V$."⟩
     labels := [⟨"first", ⟨"U (V)", "U (V)"⟩⟩, ⟨"result", ⟨"λ (nm)", "λ (nm)"⟩⟩]
   }
 }

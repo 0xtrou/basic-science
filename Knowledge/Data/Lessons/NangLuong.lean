@@ -60,17 +60,24 @@ def facts : List Fact := [
 def lesson : Option Lesson := some {
   slug := "nang-luong"
   description := ⟨"Dao động và tuyến tính hóa. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Oscillations and linearization. Examine the model, its assumptions and its limits."⟩
-  lead := ⟨"Dao động và tuyến tính hóa. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Oscillations and linearization. Examine the model, its assumptions and its limits."⟩
+  lead := ⟨"Ước lượng hiệu chỉnh tương đối bậc thấp nhất ở biên độ 0,2 radian.", "Estimate the leading relative correction at 0.2 radians."⟩
   concepts := ["nang-luong", "bao-toan-nang-luong"]
   core := [
-    ⟨"Mômen trọng lực quanh điểm treo cho θ″+(g/L)sin θ=0. Khi góc nhỏ tính bằng radian, sin θ≈θ và ω²=g/L.", "Gravitational torque gives θ″+(g/L)sin θ=0. At small angles in radians, sin θ≈θ and ω²=g/L."⟩,
-    ⟨"Từ T=2π√(L/g), với L=1 m và g=9,81 m/s² ta được 2,006 s. Sai số tương đối bậc đầu của chu kỳ do biên độ là θ₀²/16.", "From T=2π√(L/g), L=1 m and g=9.81 m/s² give 2.006 s. The leading relative period correction is θ₀²/16."⟩,
-    ⟨"Chu kỳ tăng gấp đôi ở cùng g và biên độ nhỏ. Ma sát làm cơ năng giảm.", "It doubles at fixed g and small amplitude. Friction dissipates mechanical energy."⟩]
-  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Chu kỳ con lắc đơn dài 0,25 m ở góc nhỏ?", "Small-angle period of a 0.25 m pendulum?"⟩, ⟨"T = 2π√(0.25/9.81) ≈ 1.00 s", "T = 2π√(0.25/9.81) ≈ 1.00 s"⟩] }]
-  confusions := [⟨"Chu kỳ tăng gấp đôi ở cùng g và biên độ nhỏ. Ma sát làm cơ năng giảm.", "It doubles at fixed g and small amplitude. Friction dissipates mechanical energy."⟩]
+    ⟨"Lấy mômen trọng lực quanh điểm treo của con lắc đơn không ma sát. Lực căng đi qua điểm treo nên không đóng góp mômen.", "Take the gravitational torque about the pivot of an undamped simple pendulum. Tension passes through the pivot and contributes no torque."⟩,
+    ⟨"$mL^2\\ddot\\theta=-mgL\\sin\\theta$", "$mL^2\\ddot\\theta=-mgL\\sin\\theta$"⟩,
+    ⟨"$\\sin\\theta\\approx\\theta\\Rightarrow T_0=2\\pi\\sqrt{L/g}$", "$\\sin\\theta\\approx\\theta\\Rightarrow T_0=2\\pi\\sqrt{L/g}$"⟩]
+  sections := [
+    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
+      ⟨"$L$ là chiều dài dây. $\\theta_0$ là biên độ góc theo radian.", "$L$ denotes pendulum length. $\\theta_0$ denotes amplitude in radians."⟩,
+      ⟨"$\\ddot\\theta+(g/L)\\theta\\approx0,\\quad\\omega_0=\\sqrt{g/L}$", "$\\ddot\\theta+(g/L)\\theta\\approx0,\\quad\\omega_0=\\sqrt{g/L}$"⟩,
+      ⟨"Tuyến tính hóa quanh cân bằng bền đòi hỏi góc nhỏ tính bằng radian. Khi biên độ tăng, chu kỳ thực dài hơn dự đoán tuyến tính.", "Linearization about stable equilibrium requires a small angle in radians. Larger amplitudes lengthen the period beyond the linear prediction."⟩] },
+    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
+      ⟨"$L=0.25\\,\\mathrm m,\\ g=9.81\\,\\mathrm{m/s^2}$", "$L=0.25\\,\\mathrm m,\\ g=9.81\\,\\mathrm{m/s^2}$"⟩,
+      ⟨"$T_0=2\\pi\\sqrt{0.25/9.81}\\,\\mathrm s\\approx1.00\\,\\mathrm s$", "$T_0=2\\pi\\sqrt{0.25/9.81}\\,\\mathrm s\\approx1.00\\,\\mathrm s$"⟩] }]
+  confusions := [⟨"Tăng gấp đôi độ dài chỉ làm chu kỳ góc nhỏ tăng theo căn bậc hai của hai.", "Doubling the length increases the small-angle period by a factor of the square root of two."⟩]
   selfCheck := [
-    { q := ⟨"Tăng chiều dài bốn lần có làm chu kỳ tăng bốn lần?", "Does quadrupling length quadruple the period?"⟩, a := ⟨"Chu kỳ tăng gấp đôi ở cùng g và biên độ nhỏ. Ma sát làm cơ năng giảm.", "It doubles at fixed g and small amplitude. Friction dissipates mechanical energy."⟩ },
-    { q := ⟨"Chu kỳ con lắc đơn dài 0,25 m ở góc nhỏ?", "Small-angle period of a 0.25 m pendulum?"⟩, a := ⟨"T = 2π√(0.25/9.81) ≈ 1.00 s", "T = 2π√(0.25/9.81) ≈ 1.00 s"⟩ }]
+    { q := ⟨"Ước lượng hiệu chỉnh tương đối bậc thấp nhất ở biên độ 0,2 radian.", "Estimate the leading relative correction at 0.2 radians."⟩, a := ⟨"$\\frac{T-T_0}{T_0}\\approx\\frac{\\theta_0^2}{16}=0.0025$", "$\\frac{T-T_0}{T_0}\\approx\\frac{\\theta_0^2}{16}=0.0025$"⟩ },
+    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$\\sqrt{4L/g}=2\\sqrt{L/g}$", "$\\sqrt{4L/g}=2\\sqrt{L/g}$"⟩ }]
   scene := {
     alt := ⟨"Con lắc đung đưa; ba cột bên phải cho thấy thế năng, động năng và nhiệt đổi theo thời gian.",
            "A swinging pendulum; three bars on the right show how potential energy, kinetic energy and heat change over time."⟩

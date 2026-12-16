@@ -67,24 +67,30 @@ def facts : List Fact := [
 def lesson : Option Lesson := some {
   slug := "axit-bazo-muoi"
   description := ⟨"Cân bằng axit yếu và hoạt độ. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Weak acid equilibria and activity. Examine the model, its assumptions and its limits."⟩
-  lead := ⟨"Cân bằng axit yếu và hoạt độ. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Weak acid equilibria and activity. Examine the model, its assumptions and its limits."⟩
+  lead := ⟨"Kiểm tra tỉ lệ phân ly với nồng độ ban đầu một phần mười mol trên lít và hằng số axit mười mũ âm năm.", "Check the dissociated fraction for an initial tenth of a mole per litre and acid constant ten to the negative fifth."⟩
   concepts := ["axit-bazo", "muoi", "thang-ph"]
   core := [
-    ⟨"Với axit đơn chức HA trong dung dịch loãng, bỏ qua tự phân ly của nước và lấy hoạt độ gần bằng nồng độ chuẩn hóa. Cân bằng cho Kₐ≈x²/(C−x) với x là nồng độ H⁺ theo mol/L.", "For dilute monoprotic HA neglect water autoionization and approximate activities by normalized concentrations. Equilibrium gives Kₐ≈x²/(C−x) for proton concentration x in mol/L."⟩,
-    ⟨"C=0,10 M và Kₐ=10⁻⁵ cho x≈√(KₐC)=10⁻³ M, pH≈3. Tỉ lệ x/C≈1% xác nhận gần đúng.", "C=0.10 M and Kₐ=10⁻⁵ give x≈√(KₐC)=10⁻³ M and pH≈3. The fraction x/C≈1% supports the approximation."⟩,
-    ⟨"Giữ C−x và giải phương trình bậc hai. Ở độ pha loãng rất cao còn phải xét cân bằng nước.", "Retain C−x and solve the quadratic. At extreme dilution include water equilibrium too."⟩]
-  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Ước lượng pH với Ka = 10⁻⁶, C = 0,01 M, bỏ qua hệ số hoạt độ.", "Estimate pH for Ka = 10⁻⁶ and C = 0.01 M with ideal activities."⟩, ⟨"x ≈ √(10⁻⁶ × 0.01) = 10⁻⁴ M → pH ≈ 4", "x ≈ √(10⁻⁶ × 0.01) = 10⁻⁴ M → pH ≈ 4"⟩] }]
-  confusions := [⟨"Giữ C−x và giải phương trình bậc hai. Ở độ pha loãng rất cao còn phải xét cân bằng nước.", "Retain C−x and solve the quadratic. At extreme dilution include water equilibrium too."⟩]
+    ⟨"Xét axit yếu đơn chức trong nước, bỏ qua tự phân ly của nước và lấy hệ số hoạt độ bằng một. Dùng nồng độ chuẩn một mol trên lít để hoạt độ không thứ nguyên.", "Consider a weak monoprotic acid in water. Neglect water autoionization and take activity coefficients as unity. Normalize concentrations by one mole per litre to obtain dimensionless activities."⟩,
+    ⟨"$K_a=\\frac{a_{\\mathrm H^+}a_{\\mathrm A^-}}{a_{\\mathrm{HA}}}\\approx\\frac{x^2}{c^\\circ(C-x)}$", "$K_a=\\frac{a_{\\mathrm H^+}a_{\\mathrm A^-}}{a_{\\mathrm{HA}}}\\approx\\frac{x^2}{c^\\circ(C-x)}$"⟩,
+    ⟨"$\\mathrm{pH}=-\\log_{10}a_{\\mathrm H^+},\\quad x\\approx\\sqrt{K_a c^\\circ C}$", "$\\mathrm{pH}=-\\log_{10}a_{\\mathrm H^+},\\quad x\\approx\\sqrt{K_a c^\\circ C}$"⟩]
+  sections := [
+    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
+      ⟨"$C$ là nồng độ axit ban đầu. $x$ là nồng độ proton cân bằng.", "$C$ denotes initial acid concentration. $x$ denotes equilibrium proton concentration."⟩,
+      ⟨"$x^2+K_a c^\\circ x-K_a c^\\circ C=0$", "$x^2+K_a c^\\circ x-K_a c^\\circ C=0$"⟩,
+      ⟨"Nồng độ proton phải nhỏ so với nồng độ axit ban đầu để dùng căn gần đúng. Nếu không, giữ mẫu số đầy đủ. Ở độ pha loãng rất cao phải xét cân bằng nước.", "Proton concentration must be small relative to initial acid concentration for the square-root approximation. Otherwise retain the full denominator. At extreme dilution include water equilibrium."⟩] },
+    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
+      ⟨"$K_a=10^{-6},\\ C=0.01\\,\\mathrm{mol/L}$", "$K_a=10^{-6},\\ C=0.01\\,\\mathrm{mol/L}$"⟩,
+      ⟨"$a_{\\mathrm H^+}\\approx\\sqrt{10^{-6}(0.01)}=10^{-4}$", "$a_{\\mathrm H^+}\\approx\\sqrt{10^{-6}(0.01)}=10^{-4}$"⟩] }]
+  confusions := [⟨"Mô phỏng trung hòa axit mạnh không dùng gần đúng phân ly yếu của ví dụ.", "The strong-acid neutralization simulation does not use this weak-acid approximation."⟩]
   selfCheck := [
-    { q := ⟨"Khi x không nhỏ so với C cần làm gì?", "What changes if x is not small relative to C?"⟩, a := ⟨"Giữ C−x và giải phương trình bậc hai. Ở độ pha loãng rất cao còn phải xét cân bằng nước.", "Retain C−x and solve the quadratic. At extreme dilution include water equilibrium too."⟩ },
-    { q := ⟨"Ước lượng pH với Ka = 10⁻⁶, C = 0,01 M, bỏ qua hệ số hoạt độ.", "Estimate pH for Ka = 10⁻⁶ and C = 0.01 M with ideal activities."⟩, a := ⟨"x ≈ √(10⁻⁶ × 0.01) = 10⁻⁴ M → pH ≈ 4", "x ≈ √(10⁻⁶ × 0.01) = 10⁻⁴ M → pH ≈ 4"⟩ }]
+    { q := ⟨"Kiểm tra tỉ lệ phân ly với nồng độ ban đầu một phần mười mol trên lít và hằng số axit mười mũ âm năm.", "Check the dissociated fraction for an initial tenth of a mole per litre and acid constant ten to the negative fifth."⟩, a := ⟨"$x/C\\approx\\sqrt{10^{-5}/0.1}=0.01$", "$x/C\\approx\\sqrt{10^{-5}/0.1}=0.01$"⟩ },
+    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$-\\log_{10}(10^{-4})=4$", "$-\\log_{10}(10^{-4})=4$"⟩ }]
   scene := {
     alt := ⟨"Thêm giọt axit (H⁺) và bazơ (OH⁻) vào cốc nước: chúng kết hợp thành nước, còn giấy quỳ đổi màu theo pH.",
            "Acid (H⁺) and base (OH⁻) drops go into a beaker: they join into water, and the litmus strip changes colour with pH."⟩
     altLong := ⟨"Một cốc nước hình trụ. Hai thanh trượt thêm dung dịch axit HCl và bazơ NaOH theo mL. Hạt đỏ là H⁺, hạt xanh là OH⁻; khi gặp nhau chúng thành hạt nước xám. Hạt cam và tím là Na⁺ và Cl⁻. Giấy quỳ bên cạnh đổi màu theo pH.",
                "A cylindrical beaker of water. Two sliders add HCl acid and NaOH base solutions, in mL. Red dots are H⁺, blue dots are OH⁻; when they meet they become grey water molecules. Orange and purple dots are Na⁺ and Cl⁻. A litmus strip beside the beaker changes colour with the pH."⟩
-    caption := ⟨"Cốc có {q:ab-the-tich-nuoc} nước. Kéo hai thanh trượt để thêm dung dịch axit HCl và bazơ NaOH ({q:ab-nong-do-hcl} mỗi loại). pH tính theo pH = −log[H⁺] từ lượng chất thật còn dư. Số hạt trong hình là số mol thu nhỏ lại: 30 hạt cho mỗi mili mol.",
-               "A beaker holds {q:ab-the-tich-nuoc} of water. Drag the two sliders to add HCl acid and NaOH base solutions ({q:ab-nong-do-hcl} each). pH is computed as pH = −log[H⁺] from the real amount of substance left over. The particles in the picture are moles scaled down: 30 particles per millimole."⟩
+    caption := ⟨"So sánh sự trung hòa axit mạnh và bazơ mạnh trong cốc với cân bằng axit yếu trong bài.", "Compare the strong acid–base neutralization in the beaker with weak-acid equilibrium in the text."⟩
     data := []
     facts := ["ab-nong-do-hcl", "ab-nong-do-naoh", "ab-the-tich-nuoc", "ab-tich-so-ion-nuoc"]
     labels := [

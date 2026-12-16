@@ -3,27 +3,34 @@ namespace Knowledge.Data.BienDoiKhiHau
 open Knowledge
 
 def facts : List Fact := [
-  { id := "bien-doi-khi-hau-model-0", concept := "hieu-ung-nha-kinh", statement := ⟨"Diện tích hứng sáng bằng một phần tư diện tích phát xạ của quả cầu. Cân bằng bức xạ cho σT⁴=1361(1−α)/4 với α là suất phản chiếu và σ là hằng số Stefan–Boltzmann.", "A sphere intercepts sunlight over one quarter of its emitting area. Radiative balance gives σT⁴=1361(1−α)/4 with albedo α and Stefan–Boltzmann constant σ."⟩ },
-  { id := "bien-doi-khi-hau-model-1", concept := "tai-nguyen", statement := ⟨"Đây là nhiệt độ phát xạ hiệu dụng. Khí quyển hấp thụ và phát lại hồng ngoại làm nhiệt độ bề mặt khác giá trị này.", "This is effective emission temperature. Atmospheric infrared absorption and re-emission shift surface temperature away from it."⟩ }]
+  { id := "bien-doi-khi-hau-model-0", concept := "hieu-ung-nha-kinh", statement := ⟨"Một hành tinh hấp thụ ánh sáng qua tiết diện đĩa và phát bức xạ nhiệt trên toàn mặt cầu. Ở trạng thái dừng hai công suất bằng nhau.", "A planet intercepts sunlight across a disk and emits thermal radiation over a sphere. At steady state the absorbed and emitted powers balance."⟩ },
+  { id := "bien-doi-khi-hau-model-1", concept := "tai-nguyen", statement := ⟨"Dùng hệ SI và hệ số phản xạ toàn phần của hành tinh. Nhiệt độ phát xạ hiệu dụng khác nhiệt độ bề mặt khi khí quyển hấp thụ và phát lại hồng ngoại.", "Use SI units and planetary Bond albedo. Effective emission temperature differs from surface temperature when the atmosphere absorbs and re-emits infrared radiation."⟩ }]
 
 def lesson : Option Lesson := some {
   slug := "bien-doi-khi-hau"
   description := ⟨"Xét cân bằng năng lượng hành tinh. Đại lượng T (K) biến đổi ra sao theo α?", "Explore planetary energy balance. How does T (K) vary with α?"⟩
-  lead := ⟨"Xét cân bằng năng lượng hành tinh. Đại lượng T (K) biến đổi ra sao theo α?", "Explore planetary energy balance. How does T (K) vary with α?"⟩
+  lead := ⟨"Nếu tăng gấp đôi thông lượng tới và giữ nguyên suất phản chiếu thì nhiệt độ tuyệt đối tăng theo tỉ số nào?", "How does absolute temperature scale if incoming flux doubles at fixed albedo?"⟩
   concepts := ["hieu-ung-nha-kinh", "tai-nguyen"]
   core := [
-    ⟨"Diện tích hứng sáng bằng một phần tư diện tích phát xạ của quả cầu. Cân bằng bức xạ cho σT⁴=1361(1−α)/4 với α là suất phản chiếu và σ là hằng số Stefan–Boltzmann.", "A sphere intercepts sunlight over one quarter of its emitting area. Radiative balance gives σT⁴=1361(1−α)/4 with albedo α and Stefan–Boltzmann constant σ."⟩,
-    ⟨"α=0.30 → T≈255 K", "α=0.30 → T≈255 K"⟩,
-    ⟨"Đây là nhiệt độ phát xạ hiệu dụng. Khí quyển hấp thụ và phát lại hồng ngoại làm nhiệt độ bề mặt khác giá trị này.", "This is effective emission temperature. Atmospheric infrared absorption and re-emission shift surface temperature away from it."⟩]
-  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Tốc độ biến thiên trung bình ΔT (K)/Δα trên toàn miền bằng (156.512 − (278.321)) / (0.9 − (0)) ≈ -135.344.", "The average rate of change ΔT (K)/Δα over the full interval is (156.512 − (278.321)) / (0.9 − (0)) ≈ -135.344."⟩, ⟨"Nội suy tuyến tính từ hai đầu miền tại α = 0.3 cho 237.718. Sai lệch của mô hình so với đường cát tuyến là 254.578 − (237.718) ≈ 16.86.", "Linear interpolation between the endpoints at α = 0.3 predicts 237.718. The residual from the secant line is 254.578 − (237.718) ≈ 16.86."⟩] }]
-  confusions := [⟨"Hai đầu miền chỉ xác định đường cát tuyến. Kiểm tra thêm các điểm bên trong trước khi kết luận quan hệ tuyến tính.", "The endpoints determine only a secant line. Test interior points before inferring linearity."⟩]
+    ⟨"Một hành tinh hấp thụ ánh sáng qua tiết diện đĩa và phát bức xạ nhiệt trên toàn mặt cầu. Ở trạng thái dừng hai công suất bằng nhau.", "A planet intercepts sunlight across a disk and emits thermal radiation over a sphere. At steady state the absorbed and emitted powers balance."⟩,
+    ⟨"$\\pi R^2S_0(1-\\alpha)=4\\pi R^2\\sigma T^4$", "$\\pi R^2S_0(1-\\alpha)=4\\pi R^2\\sigma T^4$"⟩,
+    ⟨"$T=\\left[\\frac{1361(1-\\alpha)}{4\\sigma}\\right]^{1/4}$", "$T=\\left[\\frac{1361(1-\\alpha)}{4\\sigma}\\right]^{1/4}$"⟩]
+  sections := [
+    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
+      ⟨"$\\alpha$ là phần năng lượng tới bị phản xạ. $\\sigma$ là hằng số Stefan–Boltzmann.", "$\\alpha$ denotes reflected fraction of incident energy. $\\sigma$ denotes Stefan–Boltzmann constant."⟩,
+      ⟨"$S_0=1361\\,\\mathrm{W/m^2},\\quad T^4=\\frac{S_0(1-\\alpha)}{4\\sigma}$", "$S_0=1361\\,\\mathrm{W/m^2},\\quad T^4=\\frac{S_0(1-\\alpha)}{4\\sigma}$"⟩,
+      ⟨"Dùng hệ SI và hệ số phản xạ toàn phần của hành tinh. Nhiệt độ phát xạ hiệu dụng khác nhiệt độ bề mặt khi khí quyển hấp thụ và phát lại hồng ngoại.", "Use SI units and planetary Bond albedo. Effective emission temperature differs from surface temperature when the atmosphere absorbs and re-emits infrared radiation."⟩] },
+    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
+      ⟨"$\\alpha=0.30,\\ \\sigma\\approx5.67\\times10^{-8}\\,\\mathrm{W\\,m^{-2}K^{-4}}$", "$\\alpha=0.30,\\ \\sigma\\approx5.67\\times10^{-8}\\,\\mathrm{W\\,m^{-2}K^{-4}}$"⟩,
+      ⟨"$T\\approx\\left(\\frac{1361(0.7)}{4(5.67\\times10^{-8})}\\right)^{1/4}\\,\\mathrm K\\approx255\\,\\mathrm K$", "$T\\approx\\left(\\frac{1361(0.7)}{4(5.67\\times10^{-8})}\\right)^{1/4}\\,\\mathrm K\\approx255\\,\\mathrm K$"⟩] }]
+  confusions := [⟨"Hệ số bốn đến từ tỉ số diện tích cầu và đĩa. Không chia thêm lần nữa cho phần ban đêm.", "The sphere-to-disk ratio already accounts for the unlit side."⟩]
   selfCheck := [
-    { q := ⟨"Tính T (K) khi α = 0.3.", "Find T (K) for α = 0.3."⟩, a := ⟨"α=0.30 → T≈255 K", "α=0.30 → T≈255 K"⟩ },
-    { q := ⟨"Khi α tăng từ 0 đến 0.9, độ biến thiên của T (K) bằng bao nhiêu?", "As α changes from 0 to 0.9, what is the net change in T (K)?"⟩, a := ⟨"Lấy giá trị cuối trừ giá trị đầu: 156.51 − (278.32) ≈ -121.81", "Subtract the initial value from the final value: 156.51 − (278.32) ≈ -121.81"⟩ }]
+    { q := ⟨"Nếu tăng gấp đôi thông lượng tới và giữ nguyên suất phản chiếu thì nhiệt độ tuyệt đối tăng theo tỉ số nào?", "How does absolute temperature scale if incoming flux doubles at fixed albedo?"⟩, a := ⟨"$T'/T=2^{1/4}\\approx1.189$", "$T'/T=2^{1/4}\\approx1.189$"⟩ },
+    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$\\frac{\\partial T}{\\partial\\alpha}=-\\frac T{4(1-\\alpha)}$", "$\\frac{\\partial T}{\\partial\\alpha}=-\\frac T{4(1-\\alpha)}$"⟩ }]
   scene := {
     alt := ⟨"Đồ thị T (K) theo α trên miền từ 0 tới 0.9.", "Graph of T (K) against α over the interval from 0 to 0.9."⟩
-    altLong := ⟨"Diện tích hứng sáng bằng một phần tư diện tích phát xạ của quả cầu. Cân bằng bức xạ cho σT⁴=1361(1−α)/4 với α là suất phản chiếu và σ là hằng số Stefan–Boltzmann.", "A sphere intercepts sunlight over one quarter of its emitting area. Radiative balance gives σT⁴=1361(1−α)/4 with albedo α and Stefan–Boltzmann constant σ."⟩
-    caption := ⟨"Thay đổi α và so sánh với điểm chuẩn α=0.30 → T≈255 K.", "Vary α and compare with the reference point α=0.30 → T≈255 K."⟩
+    altLong := ⟨"Một hành tinh hấp thụ ánh sáng qua tiết diện đĩa và phát bức xạ nhiệt trên toàn mặt cầu. Ở trạng thái dừng hai công suất bằng nhau.", "A planet intercepts sunlight across a disk and emits thermal radiation over a sphere. At steady state the absorbed and emitted powers balance."⟩
+    caption := ⟨"Thay đổi tham số và kiểm tra giá trị dự đoán khi $\\alpha=0.30,\\ \\sigma\\approx5.67\\times10^{-8}\\,\\mathrm{W\\,m^{-2}K^{-4}}$.", "Vary the input and check your prediction at $\\alpha=0.30,\\ \\sigma\\approx5.67\\times10^{-8}\\,\\mathrm{W\\,m^{-2}K^{-4}}$."⟩
     labels := [⟨"first", ⟨"α", "α"⟩⟩, ⟨"result", ⟨"T (K)", "T (K)"⟩⟩]
   }
 }

@@ -3,26 +3,33 @@ namespace Knowledge.Data.HatTrongHop
 open Knowledge
 
 def facts : List Fact := [
-  { id := "hat-trong-hop-model-0", concept := "muc-nang-luong-luong-tu", statement := ⟨"Điều kiện ψ(0)=ψ(L)=0 chọn sóng dừng có k=nπ/L. Thay vào E=ħ²k²/(2m) cho Eₙ=n²π²ħ²/(2mL²).", "Boundary conditions ψ(0)=ψ(L)=0 select standing waves with k=nπ/L. Substitution in E=ħ²k²/(2m) yields Eₙ=n²π²ħ²/(2mL²)."⟩ }]
+  { id := "hat-trong-hop-model-0", concept := "muc-nang-luong-luong-tu", statement := ⟨"Trong giếng một chiều có đáy bằng không, hai đầu sóng dừng phải là nút. Điều kiện biên lượng tử hóa số sóng.", "Inside a one-dimensional well of zero interior potential, both ends must be nodes. The boundary conditions quantize the wave number."⟩ }]
 
 def lesson : Option Lesson := some {
   slug := "hat-trong-hop"
   description := ⟨"Xét phổ năng lượng giếng thế vô hạn. Đại lượng Eₙ/E₁ biến đổi ra sao theo n?", "Explore infinite well energy spectrum. How does Eₙ/E₁ vary with n?"⟩
-  lead := ⟨"Xét phổ năng lượng giếng thế vô hạn. Đại lượng Eₙ/E₁ biến đổi ra sao theo n?", "Explore infinite well energy spectrum. How does Eₙ/E₁ vary with n?"⟩
+  lead := ⟨"Khoảng cách năng lượng hai mức liên tiếp thay đổi thế nào?", "How does the spacing of consecutive levels vary?"⟩
   concepts := ["muc-nang-luong-luong-tu"]
   core := [
-    ⟨"Điều kiện ψ(0)=ψ(L)=0 chọn sóng dừng có k=nπ/L. Thay vào E=ħ²k²/(2m) cho Eₙ=n²π²ħ²/(2mL²).", "Boundary conditions ψ(0)=ψ(L)=0 select standing waves with k=nπ/L. Substitution in E=ħ²k²/(2m) yields Eₙ=n²π²ħ²/(2mL²)."⟩,
-    ⟨"n=3 → E₃/E₁=9", "n=3 → E₃/E₁=9"⟩,
-    ⟨"n=0 cho hàm sóng bằng không khắp nơi nên không thể chuẩn hóa. Giếng hữu hạn cho phép xuyên ra ngoài.", "At n=0 the wave function vanishes everywhere and cannot be normalized. Finite wells allow penetration beyond the walls."⟩]
-  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Tốc độ biến thiên trung bình ΔEₙ/E₁/Δn trên toàn miền bằng (100 − (1)) / (10 − (1)) ≈ 11.", "The average rate of change ΔEₙ/E₁/Δn over the full interval is (100 − (1)) / (10 − (1)) ≈ 11."⟩, ⟨"Nội suy tuyến tính từ hai đầu miền tại n = 3 cho 23. Sai lệch của mô hình so với đường cát tuyến là 9 − (23) ≈ -14.", "Linear interpolation between the endpoints at n = 3 predicts 23. The residual from the secant line is 9 − (23) ≈ -14."⟩] }]
-  confusions := [⟨"Hai đầu miền chỉ xác định đường cát tuyến. Kiểm tra thêm các điểm bên trong trước khi kết luận quan hệ tuyến tính.", "The endpoints determine only a secant line. Test interior points before inferring linearity."⟩]
+    ⟨"Trong giếng một chiều có đáy bằng không, hai đầu sóng dừng phải là nút. Điều kiện biên lượng tử hóa số sóng.", "Inside a one-dimensional well of zero interior potential, both ends must be nodes. The boundary conditions quantize the wave number."⟩,
+    ⟨"$\\psi_n(x)=\\sqrt{\\frac2L}\\sin\\frac{n\\pi x}L$", "$\\psi_n(x)=\\sqrt{\\frac2L}\\sin\\frac{n\\pi x}L$"⟩,
+    ⟨"$E_n=\\frac{\\hbar^2\\pi^2n^2}{2mL^2},\\quad n=1,2,\\ldots$", "$E_n=\\frac{\\hbar^2\\pi^2n^2}{2mL^2},\\quad n=1,2,\\ldots$"⟩]
+  sections := [
+    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
+      ⟨"$L$ là bề rộng giếng. $k_n$ là số sóng cho phép.", "$L$ denotes well width. $k_n$ denotes allowed wave number."⟩,
+      ⟨"$\\psi(0)=\\psi(L)=0\\Rightarrow k_nL=n\\pi$", "$\\psi(0)=\\psi(L)=0\\Rightarrow k_nL=n\\pi$"⟩,
+      ⟨"Hệ số trước hàm sin chuẩn hóa xác suất trên giếng. Chọn số lượng tử bằng không cho hàm sóng triệt tiêu khắp nơi. Giếng hữu hạn cho phép xuyên ra ngoài.", "The prefactor normalizes probability over the well. Zero quantum number gives a vanishing wavefunction. Finite wells allow penetration outside."⟩] },
+    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
+      ⟨"$n=3$", "$n=3$"⟩,
+      ⟨"$E_3/E_1=3^2=9$", "$E_3/E_1=3^2=9$"⟩] }]
+  confusions := [⟨"Trạng thái cơ bản có động năng khác không do bị giam trong một khoảng hữu hạn.", "Confinement in a finite interval forces nonzero ground-state kinetic energy."⟩]
   selfCheck := [
-    { q := ⟨"Tính Eₙ/E₁ khi n = 3.", "Find Eₙ/E₁ for n = 3."⟩, a := ⟨"n=3 → E₃/E₁=9", "n=3 → E₃/E₁=9"⟩ },
-    { q := ⟨"Khi n tăng từ 1 đến 10, độ biến thiên của Eₙ/E₁ bằng bao nhiêu?", "As n changes from 1 to 10, what is the net change in Eₙ/E₁?"⟩, a := ⟨"Lấy giá trị cuối trừ giá trị đầu: 100 − (1) ≈ 99", "Subtract the initial value from the final value: 100 − (1) ≈ 99"⟩ }]
+    { q := ⟨"Khoảng cách năng lượng hai mức liên tiếp thay đổi thế nào?", "How does the spacing of consecutive levels vary?"⟩, a := ⟨"$E_{n+1}-E_n=(2n+1)E_1$", "$E_{n+1}-E_n=(2n+1)E_1$"⟩ },
+    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$(2L)^{-2}=L^{-2}/4$", "$(2L)^{-2}=L^{-2}/4$"⟩ }]
   scene := {
     alt := ⟨"Đồ thị Eₙ/E₁ theo n trên miền từ 1 tới 10.", "Graph of Eₙ/E₁ against n over the interval from 1 to 10."⟩
-    altLong := ⟨"Điều kiện ψ(0)=ψ(L)=0 chọn sóng dừng có k=nπ/L. Thay vào E=ħ²k²/(2m) cho Eₙ=n²π²ħ²/(2mL²).", "Boundary conditions ψ(0)=ψ(L)=0 select standing waves with k=nπ/L. Substitution in E=ħ²k²/(2m) yields Eₙ=n²π²ħ²/(2mL²)."⟩
-    caption := ⟨"Thay đổi n và so sánh với điểm chuẩn n=3 → E₃/E₁=9.", "Vary n and compare with the reference point n=3 → E₃/E₁=9."⟩
+    altLong := ⟨"Trong giếng một chiều có đáy bằng không, hai đầu sóng dừng phải là nút. Điều kiện biên lượng tử hóa số sóng.", "Inside a one-dimensional well of zero interior potential, both ends must be nodes. The boundary conditions quantize the wave number."⟩
+    caption := ⟨"Thay đổi tham số và kiểm tra giá trị dự đoán khi $n=3$.", "Vary the input and check your prediction at $n=3$."⟩
     labels := [⟨"first", ⟨"n", "n"⟩⟩, ⟨"result", ⟨"Eₙ/E₁", "Eₙ/E₁"⟩⟩]
   }
 }

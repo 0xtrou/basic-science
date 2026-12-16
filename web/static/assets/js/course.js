@@ -153,8 +153,7 @@ if (library.length) {
 }
 for (const prediction of $$('.prediction')) {
   const chapter = prediction.closest('.stage-quiz');
-  if (chapter) chapter.hidden = false;
-  prediction.hidden = false;
+  prediction.querySelector('.hero-actions').hidden = false;
   for (const button of prediction.querySelectorAll('button')) button.onclick = () => {
     const right = button.value === prediction.dataset.answer;
     results[prediction.dataset.quiz] = right;

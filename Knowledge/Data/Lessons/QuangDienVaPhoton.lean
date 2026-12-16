@@ -3,27 +3,34 @@ namespace Knowledge.Data.QuangDienVaPhoton
 open Knowledge
 
 def facts : List Fact := [
-  { id := "quang-dien-va-photon-model-0", concept := "hieu-ung-quang-dien", statement := ⟨"Từ E=hf và f=c/λ trong chân không, năng lượng photon theo eV xấp xỉ 1240/λ khi λ tính bằng nm. Động năng cực đại của electron bật ra là E−Φ với Φ là công thoát.", "From E=hf and f=c/λ in vacuum, photon energy in eV is approximately 1240/λ for λ in nm. The maximum emitted electron kinetic energy is E−Φ for work function Φ."⟩ },
-  { id := "quang-dien-va-photon-model-1", concept := "photon", statement := ⟨"Với Φ=4 eV và λ=400 nm, không có phát xạ một photon. Không diễn giải hiệu âm là động năng âm.", "With Φ=4 eV and λ=400 nm there is no single-photon emission. A negative difference is not negative kinetic energy."⟩ }]
+  { id := "quang-dien-va-photon-model-0", concept := "hieu-ung-quang-dien", statement := ⟨"Mỗi photon trong chân không có năng lượng tỉ lệ với tần số. Trong hiệu ứng quang điện một photon, electron cần thắng công thoát của vật liệu.", "Vacuum photon energy is proportional to frequency. In single-photon photoemission the electron must overcome the work function."⟩ },
+  { id := "quang-dien-va-photon-model-1", concept := "photon", statement := ⟨"Đồ thị biểu diễn năng lượng photon. Dưới ngưỡng không có electron phát ra theo cơ chế này. Tăng thông lượng photon không thay đổi năng lượng từng photon.", "The plot gives photon energy. Below threshold this process ejects no electrons. Increasing photon flux does not change individual photon energies."⟩ }]
 
 def lesson : Option Lesson := some {
   slug := "quang-dien-va-photon"
   description := ⟨"Xét quang điện và năng lượng photon. Đại lượng E (eV) biến đổi ra sao theo λ (nm)?", "Explore photoemission and photon energy. How does E (eV) vary with λ (nm)?"⟩
-  lead := ⟨"Xét quang điện và năng lượng photon. Đại lượng E (eV) biến đổi ra sao theo λ (nm)?", "Explore photoemission and photon energy. How does E (eV) vary with λ (nm)?"⟩
+  lead := ⟨"Tìm bước sóng ngưỡng khi công thoát bằng bốn electronvolt.", "Find the threshold wavelength for a four-electronvolt work function."⟩
   concepts := ["hieu-ung-quang-dien", "photon"]
   core := [
-    ⟨"Từ E=hf và f=c/λ trong chân không, năng lượng photon theo eV xấp xỉ 1240/λ khi λ tính bằng nm. Động năng cực đại của electron bật ra là E−Φ với Φ là công thoát.", "From E=hf and f=c/λ in vacuum, photon energy in eV is approximately 1240/λ for λ in nm. The maximum emitted electron kinetic energy is E−Φ for work function Φ."⟩,
-    ⟨"λ=400 nm → E≈3.10 eV", "λ=400 nm → E≈3.10 eV"⟩,
-    ⟨"Với Φ=4 eV và λ=400 nm, không có phát xạ một photon. Không diễn giải hiệu âm là động năng âm.", "With Φ=4 eV and λ=400 nm there is no single-photon emission. A negative difference is not negative kinetic energy."⟩]
-  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Tốc độ biến thiên trung bình ΔE (eV)/Δλ (nm) trên toàn miền bằng (1.55 − (6.2)) / (800 − (200)) ≈ -0.00775.", "The average rate of change ΔE (eV)/Δλ (nm) over the full interval is (1.55 − (6.2)) / (800 − (200)) ≈ -0.00775."⟩, ⟨"Nội suy tuyến tính từ hai đầu miền tại λ (nm) = 400 cho 4.65. Sai lệch của mô hình so với đường cát tuyến là 3.1 − (4.65) ≈ -1.55.", "Linear interpolation between the endpoints at λ (nm) = 400 predicts 4.65. The residual from the secant line is 3.1 − (4.65) ≈ -1.55."⟩] }]
-  confusions := [⟨"Hai đầu miền chỉ xác định đường cát tuyến. Kiểm tra thêm các điểm bên trong trước khi kết luận quan hệ tuyến tính.", "The endpoints determine only a secant line. Test interior points before inferring linearity."⟩]
+    ⟨"Mỗi photon trong chân không có năng lượng tỉ lệ với tần số. Trong hiệu ứng quang điện một photon, electron cần thắng công thoát của vật liệu.", "Vacuum photon energy is proportional to frequency. In single-photon photoemission the electron must overcome the work function."⟩,
+    ⟨"$E=h\\nu=\\frac{hc}{\\lambda},\\quad hc\\approx1240\\,\\mathrm{eV\\,nm}$", "$E=h\\nu=\\frac{hc}{\\lambda},\\quad hc\\approx1240\\,\\mathrm{eV\\,nm}$"⟩,
+    ⟨"$K_{\\max}=E-\\Phi\\quad(E\\ge\\Phi)$", "$K_{\\max}=E-\\Phi\\quad(E\\ge\\Phi)$"⟩]
+  sections := [
+    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
+      ⟨"$h$ là hằng số Planck. $\\Phi$ là công thoát.", "$h$ denotes Planck constant. $\\Phi$ denotes work function."⟩,
+      ⟨"$\\nu_0=\\Phi/h,\\quad\\lambda_0=c/\\nu_0$", "$\\nu_0=\\Phi/h,\\quad\\lambda_0=c/\\nu_0$"⟩,
+      ⟨"Đồ thị biểu diễn năng lượng photon. Dưới ngưỡng không có electron phát ra theo cơ chế này. Tăng thông lượng photon không thay đổi năng lượng từng photon.", "The plot gives photon energy. Below threshold this process ejects no electrons. Increasing photon flux does not change individual photon energies."⟩] },
+    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
+      ⟨"$\\lambda=400\\,\\mathrm{nm}$", "$\\lambda=400\\,\\mathrm{nm}$"⟩,
+      ⟨"$E\\approx\\frac{1240}{400}\\,\\mathrm{eV}=3.10\\,\\mathrm{eV}$", "$E\\approx\\frac{1240}{400}\\,\\mathrm{eV}=3.10\\,\\mathrm{eV}$"⟩] }]
+  confusions := [⟨"Công thoát phụ thuộc vật liệu và trạng thái bề mặt.", "Work function depends on the material and surface condition."⟩]
   selfCheck := [
-    { q := ⟨"Tính E (eV) khi λ (nm) = 400.", "Find E (eV) for λ (nm) = 400."⟩, a := ⟨"λ=400 nm → E≈3.10 eV", "λ=400 nm → E≈3.10 eV"⟩ },
-    { q := ⟨"Khi λ (nm) tăng từ 200 đến 800, độ biến thiên của E (eV) bằng bao nhiêu?", "As λ (nm) changes from 200 to 800, what is the net change in E (eV)?"⟩, a := ⟨"Lấy giá trị cuối trừ giá trị đầu: 1.55 − (6.2) ≈ -4.65", "Subtract the initial value from the final value: 1.55 − (6.2) ≈ -4.65"⟩ }]
+    { q := ⟨"Tìm bước sóng ngưỡng khi công thoát bằng bốn electronvolt.", "Find the threshold wavelength for a four-electronvolt work function."⟩, a := ⟨"$\\lambda_0=hc/\\Phi\\approx310\\,\\mathrm{nm}$", "$\\lambda_0=hc/\\Phi\\approx310\\,\\mathrm{nm}$"⟩ },
+    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$3.10\\,\\mathrm{eV}<4\\,\\mathrm{eV}$", "$3.10\\,\\mathrm{eV}<4\\,\\mathrm{eV}$"⟩ }]
   scene := {
     alt := ⟨"Đồ thị E (eV) theo λ (nm) trên miền từ 200 tới 800.", "Graph of E (eV) against λ (nm) over the interval from 200 to 800."⟩
-    altLong := ⟨"Từ E=hf và f=c/λ trong chân không, năng lượng photon theo eV xấp xỉ 1240/λ khi λ tính bằng nm. Động năng cực đại của electron bật ra là E−Φ với Φ là công thoát.", "From E=hf and f=c/λ in vacuum, photon energy in eV is approximately 1240/λ for λ in nm. The maximum emitted electron kinetic energy is E−Φ for work function Φ."⟩
-    caption := ⟨"Thay đổi λ (nm) và so sánh với điểm chuẩn λ=400 nm → E≈3.10 eV.", "Vary λ (nm) and compare with the reference point λ=400 nm → E≈3.10 eV."⟩
+    altLong := ⟨"Mỗi photon trong chân không có năng lượng tỉ lệ với tần số. Trong hiệu ứng quang điện một photon, electron cần thắng công thoát của vật liệu.", "Vacuum photon energy is proportional to frequency. In single-photon photoemission the electron must overcome the work function."⟩
+    caption := ⟨"Thay đổi tham số và kiểm tra giá trị dự đoán khi $\\lambda=400\\,\\mathrm{nm}$.", "Vary the input and check your prediction at $\\lambda=400\\,\\mathrm{nm}$."⟩
     labels := [⟨"first", ⟨"λ (nm)", "λ (nm)"⟩⟩, ⟨"result", ⟨"E (eV)", "E (eV)"⟩⟩]
   }
 }

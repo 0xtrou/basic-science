@@ -46,17 +46,24 @@ def facts : List Fact := [
 def lesson : Option Lesson := some {
   slug := "te-bao"
   description := ⟨"Khuếch tán và giới hạn kích thước tế bào. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Diffusion and cell size constraints. Examine the model, its assumptions and its limits."⟩
-  lead := ⟨"Khuếch tán và giới hạn kích thước tế bào. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Diffusion and cell size constraints. Examine the model, its assumptions and its limits."⟩
+  lead := ⟨"Nếu ba trục độc lập có cùng hệ số khuếch tán, tổng bình phương độ dời trung bình là gì?", "For three independent axes of equal diffusivity, find mean squared radial displacement."⟩
   concepts := ["te-bao", "bao-quan"]
   core := [
-    ⟨"Trong khuếch tán tự do một chiều, độ dịch chuyển bình phương trung bình là 2Dt. Thời gian đặc trưng để độ dịch chuyển căn quân phương đạt L là L²/(2D).", "In free one-dimensional diffusion the mean squared displacement is 2Dt. The characteristic time for root mean square displacement L is L²/(2D)."⟩,
-    ⟨"Với D=100 μm²/s, L=10 μm cho 0,5 s. Nếu L=100 μm thời gian tăng lên 50 s.", "With D=100 μm²/s, L=10 μm gives 0.5 s. At L=100 μm the time rises to 50 s."⟩,
-    ⟨"Không. Đây là thang thời gian thống kê. Trong ba chiều tự do, độ dịch chuyển bình phương trung bình là 6Dt.", "No. This is a statistical timescale. In three free dimensions the mean squared displacement is 6Dt."⟩]
-  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Thời gian để độ dời căn quân phương một chiều đạt 10 μm với D = 50 μm²/s?", "Time for 10 μm root mean square displacement in one dimension at D = 50 μm²/s?"⟩, ⟨"t = 10²/(2 × 50) = 1 s", "t = 10²/(2 × 50) = 1 s"⟩] }]
-  confusions := [⟨"Không. Đây là thang thời gian thống kê. Trong ba chiều tự do, độ dịch chuyển bình phương trung bình là 6Dt.", "No. This is a statistical timescale. In three free dimensions the mean squared displacement is 6Dt."⟩]
+    ⟨"Xét chuyển động khuếch tán tự do một chiều không có dòng trôi. Bảo toàn số hạt kết hợp với định luật Fick cho phương trình khuếch tán khi hệ số khuếch tán không đổi.", "Consider free one-dimensional diffusion without drift. Particle conservation and Fick’s law yield the diffusion equation for constant diffusivity."⟩,
+    ⟨"$J=-D\\partial_x c,\\quad\\partial_t c=D\\partial_x^2c$", "$J=-D\\partial_x c,\\quad\\partial_t c=D\\partial_x^2c$"⟩,
+    ⟨"$\\langle(\\Delta x)^2\\rangle=2Dt,\\quad t=\\frac{L^2}{2D}$", "$\\langle(\\Delta x)^2\\rangle=2Dt,\\quad t=\\frac{L^2}{2D}$"⟩]
+  sections := [
+    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
+      ⟨"$D$ là hệ số khuếch tán. $c$ là nồng độ hạt.", "$D$ denotes diffusion coefficient. $c$ denotes particle concentration."⟩,
+      ⟨"$\\partial_t c=-\\partial_x J$", "$\\partial_t c=-\\partial_x J$"⟩,
+      ⟨"Độ dời căn quân phương đặc trưng cho phân bố, không phải thời điểm mọi phân tử tới đích. Trong tế bào, màng và bào quan thay đổi điều kiện biên.", "Root mean square displacement characterizes a distribution rather than an arrival deadline. Membranes and organelles alter boundary conditions in cells."⟩] },
+    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
+      ⟨"$L=10\\,\\mathrm{\\mu m},\\ D=50\\,\\mathrm{\\mu m^2/s}$", "$L=10\\,\\mathrm{\\mu m},\\ D=50\\,\\mathrm{\\mu m^2/s}$"⟩,
+      ⟨"$t=\\frac{10^2}{2(50)}\\,\\mathrm s=1\\,\\mathrm s$", "$t=\\frac{10^2}{2(50)}\\,\\mathrm s=1\\,\\mathrm s$"⟩] }]
+  confusions := [⟨"Không đồng nhất trung bình độ dời với căn của trung bình bình phương độ dời.", "Mean displacement and root mean square displacement are different observables."⟩]
   selfCheck := [
-    { q := ⟨"Đây có phải thời điểm mọi phân tử tới đích?", "Is this when every molecule reaches its destination?"⟩, a := ⟨"Không. Đây là thang thời gian thống kê. Trong ba chiều tự do, độ dịch chuyển bình phương trung bình là 6Dt.", "No. This is a statistical timescale. In three free dimensions the mean squared displacement is 6Dt."⟩ },
-    { q := ⟨"Thời gian để độ dời căn quân phương một chiều đạt 10 μm với D = 50 μm²/s?", "Time for 10 μm root mean square displacement in one dimension at D = 50 μm²/s?"⟩, a := ⟨"t = 10²/(2 × 50) = 1 s", "t = 10²/(2 × 50) = 1 s"⟩ }]
+    { q := ⟨"Nếu ba trục độc lập có cùng hệ số khuếch tán, tổng bình phương độ dời trung bình là gì?", "For three independent axes of equal diffusivity, find mean squared radial displacement."⟩, a := ⟨"$\\langle r^2\\rangle=3(2Dt)=6Dt$", "$\\langle r^2\\rangle=3(2Dt)=6Dt$"⟩ },
+    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$t(2L)/t(L)=2^2$", "$t(2L)/t(L)=2^2$"⟩ }]
   scene := {
     alt := ⟨"Tế bào 3D cắt một góc: màng, nhân, ti thể, ribôxôm. Có thể chọn tế bào động vật hoặc thực vật.",
            "A cut-away 3D cell with membrane, nucleus, mitochondria and ribosomes. You can choose an animal or a plant cell."⟩

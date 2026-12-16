@@ -3,26 +3,33 @@ namespace Knowledge.Data.NguyenLyBatDinh
 open Knowledge
 
 def facts : List Fact := [
-  { id := "nguyen-ly-bat-dinh-model-0", concept := "nguyen-ly-bat-dinh", statement := ⟨"Từ giao hoán tử [x,p]=iħ suy ra ΔxΔp≥ħ/2. Với Δx tính bằng nm, cận dưới của độ lệch chuẩn động lượng theo đơn vị ħ/nm là 1/(2Δx).", "The commutator [x,p]=iħ implies ΔxΔp≥ħ/2. With Δx in nm the lower bound on momentum standard deviation in units of ħ/nm is 1/(2Δx)."⟩ }]
+  { id := "nguyen-ly-bat-dinh-model-0", concept := "nguyen-ly-bat-dinh", statement := ⟨"Dùng độ lệch chuẩn của vị trí và động lượng trong cùng trạng thái lượng tử. Bất đẳng thức Cauchy–Schwarz chặn tích hai độ lệch qua giao hoán tử.", "Use position and momentum standard deviations in the same quantum state. Cauchy–Schwarz bounds their product through the commutator."⟩ }]
 
 def lesson : Option Lesson := some {
   slug := "nguyen-ly-bat-dinh"
   description := ⟨"Xét bất định và gói sóng. Đại lượng Δp min (ħ/nm) biến đổi ra sao theo Δx (nm)?", "Explore uncertainty and wave packets. How does Δp min (ħ/nm) vary with Δx (nm)?"⟩
-  lead := ⟨"Xét bất định và gói sóng. Đại lượng Δp min (ħ/nm) biến đổi ra sao theo Δx (nm)?", "Explore uncertainty and wave packets. How does Δp min (ħ/nm) vary with Δx (nm)?"⟩
+  lead := ⟨"Nếu độ lệch chuẩn vị trí là hai nanomét, tìm cận dưới động lượng.", "For two nanometres of position spread find the lower momentum bound."⟩
   concepts := ["nguyen-ly-bat-dinh"]
   core := [
-    ⟨"Từ giao hoán tử [x,p]=iħ suy ra ΔxΔp≥ħ/2. Với Δx tính bằng nm, cận dưới của độ lệch chuẩn động lượng theo đơn vị ħ/nm là 1/(2Δx).", "The commutator [x,p]=iħ implies ΔxΔp≥ħ/2. With Δx in nm the lower bound on momentum standard deviation in units of ħ/nm is 1/(2Δx)."⟩,
-    ⟨"Δx=1 nm → Δp min=0.5 ħ/nm", "Δx=1 nm → Δp min=0.5 ħ/nm"⟩,
-    ⟨"Đồ thị biểu diễn cận dưới, không phải giá trị của mọi trạng thái. Gói Gauss không có tương quan vị trí và động lượng đạt dấu bằng.", "The graph shows a lower bound, not every state’s value. A Gaussian packet with no position–momentum covariance attains equality."⟩]
-  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Tốc độ biến thiên trung bình ΔΔp min (ħ/nm)/ΔΔx (nm) trên toàn miền bằng (0.1 − (5)) / (5 − (0.1)) ≈ -1.", "The average rate of change ΔΔp min (ħ/nm)/ΔΔx (nm) over the full interval is (0.1 − (5)) / (5 − (0.1)) ≈ -1."⟩, ⟨"Nội suy tuyến tính từ hai đầu miền tại Δx (nm) = 1 cho 4.1. Sai lệch của mô hình so với đường cát tuyến là 0.5 − (4.1) ≈ -3.6.", "Linear interpolation between the endpoints at Δx (nm) = 1 predicts 4.1. The residual from the secant line is 0.5 − (4.1) ≈ -3.6."⟩] }]
-  confusions := [⟨"Hai đầu miền chỉ xác định đường cát tuyến. Kiểm tra thêm các điểm bên trong trước khi kết luận quan hệ tuyến tính.", "The endpoints determine only a secant line. Test interior points before inferring linearity."⟩]
+    ⟨"Dùng độ lệch chuẩn của vị trí và động lượng trong cùng trạng thái lượng tử. Bất đẳng thức Cauchy–Schwarz chặn tích hai độ lệch qua giao hoán tử.", "Use position and momentum standard deviations in the same quantum state. Cauchy–Schwarz bounds their product through the commutator."⟩,
+    ⟨"$[\\hat x,\\hat p]=i\\hbar$", "$[\\hat x,\\hat p]=i\\hbar$"⟩,
+    ⟨"$\\Delta x\\,\\Delta p\\ge\\frac12\\lvert\\langle[\\hat x,\\hat p]\\rangle\\rvert=\\frac{\\hbar}2$", "$\\Delta x\\,\\Delta p\\ge\\frac12\\lvert\\langle[\\hat x,\\hat p]\\rangle\\rvert=\\frac{\\hbar}2$"⟩]
+  sections := [
+    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
+      ⟨"$\\hbar$ là hằng số Planck rút gọn. $\\Delta x$ là độ lệch chuẩn của vị trí.", "$\\hbar$ denotes reduced Planck constant. $\\Delta x$ denotes position standard deviation."⟩,
+      ⟨"$(\\Delta x)^2=\\langle x^2\\rangle-\\langle x\\rangle^2$", "$(\\Delta x)^2=\\langle x^2\\rangle-\\langle x\\rangle^2$"⟩,
+      ⟨"Đường cong là cận dưới. Gói Gaussian thuần không có tương quan vị trí và động lượng có thể đạt cận. Đây là độ phân tán trạng thái, không phải độ chia của máy đo.", "The curve is a lower bound. A pure Gaussian packet without position–momentum correlation can attain it. This spread characterizes the state rather than instrument resolution."⟩] },
+    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
+      ⟨"$\\Delta x=1\\,\\mathrm{nm}$", "$\\Delta x=1\\,\\mathrm{nm}$"⟩,
+      ⟨"$\\Delta p_{\\min}=\\frac{\\hbar}{2\\,\\mathrm{nm}}$", "$\\Delta p_{\\min}=\\frac{\\hbar}{2\\,\\mathrm{nm}}$"⟩] }]
+  confusions := [⟨"Hiệp phương sai đối xứng khác không làm cận tích độ lệch chuẩn tăng lên.", "Nonzero symmetrized covariance raises the uncertainty-product bound."⟩]
   selfCheck := [
-    { q := ⟨"Tính Δp min (ħ/nm) khi Δx (nm) = 1.", "Find Δp min (ħ/nm) for Δx (nm) = 1."⟩, a := ⟨"Δx=1 nm → Δp min=0.5 ħ/nm", "Δx=1 nm → Δp min=0.5 ħ/nm"⟩ },
-    { q := ⟨"Khi Δx (nm) tăng từ 0.1 đến 5, độ biến thiên của Δp min (ħ/nm) bằng bao nhiêu?", "As Δx (nm) changes from 0.1 to 5, what is the net change in Δp min (ħ/nm)?"⟩, a := ⟨"Lấy giá trị cuối trừ giá trị đầu: 0.1 − (5) ≈ -4.9", "Subtract the initial value from the final value: 0.1 − (5) ≈ -4.9"⟩ }]
+    { q := ⟨"Nếu độ lệch chuẩn vị trí là hai nanomét, tìm cận dưới động lượng.", "For two nanometres of position spread find the lower momentum bound."⟩, a := ⟨"$\\Delta p_{\\min}=\\frac{\\hbar}{4\\,\\mathrm{nm}}$", "$\\Delta p_{\\min}=\\frac{\\hbar}{4\\,\\mathrm{nm}}$"⟩ },
+    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$\\Delta x\\Delta p\\ge\\sqrt{\\hbar^2/4+\\operatorname{Cov}_{\\rm sym}(x,p)^2}$", "$\\Delta x\\Delta p\\ge\\sqrt{\\hbar^2/4+\\operatorname{Cov}_{\\rm sym}(x,p)^2}$"⟩ }]
   scene := {
     alt := ⟨"Đồ thị Δp min (ħ/nm) theo Δx (nm) trên miền từ 0.1 tới 5.", "Graph of Δp min (ħ/nm) against Δx (nm) over the interval from 0.1 to 5."⟩
-    altLong := ⟨"Từ giao hoán tử [x,p]=iħ suy ra ΔxΔp≥ħ/2. Với Δx tính bằng nm, cận dưới của độ lệch chuẩn động lượng theo đơn vị ħ/nm là 1/(2Δx).", "The commutator [x,p]=iħ implies ΔxΔp≥ħ/2. With Δx in nm the lower bound on momentum standard deviation in units of ħ/nm is 1/(2Δx)."⟩
-    caption := ⟨"Thay đổi Δx (nm) và so sánh với điểm chuẩn Δx=1 nm → Δp min=0.5 ħ/nm.", "Vary Δx (nm) and compare with the reference point Δx=1 nm → Δp min=0.5 ħ/nm."⟩
+    altLong := ⟨"Dùng độ lệch chuẩn của vị trí và động lượng trong cùng trạng thái lượng tử. Bất đẳng thức Cauchy–Schwarz chặn tích hai độ lệch qua giao hoán tử.", "Use position and momentum standard deviations in the same quantum state. Cauchy–Schwarz bounds their product through the commutator."⟩
+    caption := ⟨"Thay đổi tham số và kiểm tra giá trị dự đoán khi $\\Delta x=1\\,\\mathrm{nm}$.", "Vary the input and check your prediction at $\\Delta x=1\\,\\mathrm{nm}$."⟩
     labels := [⟨"first", ⟨"Δx (nm)", "Δx (nm)"⟩⟩, ⟨"result", ⟨"Δp min (ħ/nm)", "Δp min (ħ/nm)"⟩⟩]
   }
 }

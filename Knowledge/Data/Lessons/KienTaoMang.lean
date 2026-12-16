@@ -3,28 +3,35 @@ namespace Knowledge.Data.KienTaoMang
 open Knowledge
 
 def facts : List Fact := [
-  { id := "kien-tao-mang-model-0", concept := "cau-tao-trai-dat", statement := ⟨"Trên một lát cắt vuông góc sống núi, khoảng cách giữa hai mảng tăng theo tích phân tốc độ tách. Với tốc độ tương đối 3 cm/năm, d=3t km khi t tính bằng triệu năm.", "Across a ridge the separation integrates the relative spreading rate. At a constant relative speed of 3 cm per year, d=3t km with t in millions of years."⟩ },
-  { id := "kien-tao-mang-model-1", concept := "kien-tao-mang", statement := ⟨"Tốc độ nửa mở rộng chỉ bằng nửa tốc độ tương đối khi hai phía đối xứng. Chuyển động toàn cầu là phép quay trên mặt cầu.", "Half spreading is half the relative speed only for symmetric spreading. Global plate motion is rotation on a sphere."⟩ }]
+  { id := "kien-tao-mang-model-0", concept := "cau-tao-trai-dat", statement := ⟨"Khoảng cách mở rộng qua sống núi đại dương là tích phân vận tốc tách tương đối theo phương vuông góc với sống núi.", "Opening across an ocean ridge is the time integral of relative spreading velocity normal to the ridge."⟩ },
+  { id := "kien-tao-mang-model-1", concept := "kien-tao-mang", statement := ⟨"Một triệu năm nhân với một xentimét mỗi năm cho mười kilômét. Chỉ chia đôi tốc độ khi hai mảng tách đối xứng so với sống núi.", "One centimetre per year accumulates ten kilometres in a million years. Halve the rate only for symmetric spreading about the ridge."⟩ }]
 
 def lesson : Option Lesson := some {
   slug := "kien-tao-mang"
-  description := ⟨"Xét động học mảng kiến tạo. Đại lượng d (km) biến đổi ra sao theo t (Ma)?", "Explore plate kinematics. How does d (km) vary with t (Ma)?"⟩
-  lead := ⟨"Xét động học mảng kiến tạo. Đại lượng d (km) biến đổi ra sao theo t (Ma)?", "Explore plate kinematics. How does d (km) vary with t (Ma)?"⟩
+  description := ⟨"Xét động học mảng kiến tạo. Đại lượng d (km) biến đổi ra sao theo t (Myr)?", "Explore plate kinematics. How does d (km) vary with t (Myr)?"⟩
+  lead := ⟨"Với sự tách đối xứng, đá mười triệu năm tuổi ở cách trục bao xa?", "Under symmetric spreading, how far from the axis is ten-million-year-old crust?"⟩
   concepts := ["cau-tao-trai-dat", "kien-tao-mang"]
   core := [
-    ⟨"Trên một lát cắt vuông góc sống núi, khoảng cách giữa hai mảng tăng theo tích phân tốc độ tách. Với tốc độ tương đối 3 cm/năm, d=3t km khi t tính bằng triệu năm.", "Across a ridge the separation integrates the relative spreading rate. At a constant relative speed of 3 cm per year, d=3t km with t in millions of years."⟩,
-    ⟨"t=20 Ma → d=60 km", "t=20 Ma → d=60 km"⟩,
-    ⟨"Tốc độ nửa mở rộng chỉ bằng nửa tốc độ tương đối khi hai phía đối xứng. Chuyển động toàn cầu là phép quay trên mặt cầu.", "Half spreading is half the relative speed only for symmetric spreading. Global plate motion is rotation on a sphere."⟩]
-  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Tốc độ biến thiên trung bình Δd (km)/Δt (Ma) trên toàn miền bằng (300 − (0)) / (100 − (0)) ≈ 3.", "The average rate of change Δd (km)/Δt (Ma) over the full interval is (300 − (0)) / (100 − (0)) ≈ 3."⟩, ⟨"Nội suy tuyến tính từ hai đầu miền tại t (Ma) = 20 cho 60. Sai lệch của mô hình so với đường cát tuyến là 60 − (60) ≈ 0.", "Linear interpolation between the endpoints at t (Ma) = 20 predicts 60. The residual from the secant line is 60 − (60) ≈ 0."⟩] }]
-  confusions := [⟨"Hai đầu miền chỉ xác định đường cát tuyến. Kiểm tra thêm các điểm bên trong trước khi kết luận quan hệ tuyến tính.", "The endpoints determine only a secant line. Test interior points before inferring linearity."⟩]
+    ⟨"Khoảng cách mở rộng qua sống núi đại dương là tích phân vận tốc tách tương đối theo phương vuông góc với sống núi.", "Opening across an ocean ridge is the time integral of relative spreading velocity normal to the ridge."⟩,
+    ⟨"$d=\\int_0^t v_{\\rm rel}(s)\\,ds$", "$d=\\int_0^t v_{\\rm rel}(s)\\,ds$"⟩,
+    ⟨"$v_{\\rm rel}=3\\,\\mathrm{cm/yr}=30\\,\\mathrm{km/Myr}$", "$v_{\\rm rel}=3\\,\\mathrm{cm/yr}=30\\,\\mathrm{km/Myr}$"⟩]
+  sections := [
+    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
+      ⟨"$v_{\\rm rel}$ là tốc độ tách toàn phần. $t$ là thời gian từ lúc hình thành vỏ.", "$v_{\\rm rel}$ denotes full spreading rate. $t$ denotes elapsed time since crust formation."⟩,
+      ⟨"$d=v_{\\rm rel}t\\quad(v_{\\rm rel}=\\mathrm{const})$", "$d=v_{\\rm rel}t\\quad(v_{\\rm rel}=\\mathrm{const})$"⟩,
+      ⟨"Một triệu năm nhân với một xentimét mỗi năm cho mười kilômét. Chỉ chia đôi tốc độ khi hai mảng tách đối xứng so với sống núi.", "One centimetre per year accumulates ten kilometres in a million years. Halve the rate only for symmetric spreading about the ridge."⟩] },
+    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
+      ⟨"$t=20\\,\\mathrm{Myr}$", "$t=20\\,\\mathrm{Myr}$"⟩,
+      ⟨"$d=(30\\times20)\\,\\mathrm{km}=600\\,\\mathrm{km}$", "$d=(30\\times20)\\,\\mathrm{km}=600\\,\\mathrm{km}$"⟩] }]
+  confusions := [⟨"Khoảng cách giữa hai mảng khác khoảng cách từ một mảng tới trục sống núi.", "Total opening differs from the distance travelled by one flank relative to the ridge."⟩]
   selfCheck := [
-    { q := ⟨"Tính d (km) khi t (Ma) = 20.", "Find d (km) for t (Ma) = 20."⟩, a := ⟨"t=20 Ma → d=60 km", "t=20 Ma → d=60 km"⟩ },
-    { q := ⟨"Khi t (Ma) tăng từ 0 đến 100, độ biến thiên của d (km) bằng bao nhiêu?", "As t (Ma) changes from 0 to 100, what is the net change in d (km)?"⟩, a := ⟨"Lấy giá trị cuối trừ giá trị đầu: 300 − (0) ≈ 300", "Subtract the initial value from the final value: 300 − (0) ≈ 300"⟩ }]
+    { q := ⟨"Với sự tách đối xứng, đá mười triệu năm tuổi ở cách trục bao xa?", "Under symmetric spreading, how far from the axis is ten-million-year-old crust?"⟩, a := ⟨"$d_{\\rm side}=\\tfrac12(30)(10)\\,\\mathrm{km}=150\\,\\mathrm{km}$", "$d_{\\rm side}=\\tfrac12(30)(10)\\,\\mathrm{km}=150\\,\\mathrm{km}$"⟩ },
+    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$0.03\\times10^6\\,\\mathrm m=30\\,\\mathrm{km}$", "$0.03\\times10^6\\,\\mathrm m=30\\,\\mathrm{km}$"⟩ }]
   scene := {
-    alt := ⟨"Đồ thị d (km) theo t (Ma) trên miền từ 0 tới 100.", "Graph of d (km) against t (Ma) over the interval from 0 to 100."⟩
-    altLong := ⟨"Trên một lát cắt vuông góc sống núi, khoảng cách giữa hai mảng tăng theo tích phân tốc độ tách. Với tốc độ tương đối 3 cm/năm, d=3t km khi t tính bằng triệu năm.", "Across a ridge the separation integrates the relative spreading rate. At a constant relative speed of 3 cm per year, d=3t km with t in millions of years."⟩
-    caption := ⟨"Thay đổi t (Ma) và so sánh với điểm chuẩn t=20 Ma → d=60 km.", "Vary t (Ma) and compare with the reference point t=20 Ma → d=60 km."⟩
-    labels := [⟨"first", ⟨"t (Ma)", "t (Ma)"⟩⟩, ⟨"result", ⟨"d (km)", "d (km)"⟩⟩]
+    alt := ⟨"Đồ thị d (km) theo t (Myr) trên miền từ 0 tới 100.", "Graph of d (km) against t (Myr) over the interval from 0 to 100."⟩
+    altLong := ⟨"Khoảng cách mở rộng qua sống núi đại dương là tích phân vận tốc tách tương đối theo phương vuông góc với sống núi.", "Opening across an ocean ridge is the time integral of relative spreading velocity normal to the ridge."⟩
+    caption := ⟨"Thay đổi tham số và kiểm tra giá trị dự đoán khi $t=20\\,\\mathrm{Myr}$.", "Vary the input and check your prediction at $t=20\\,\\mathrm{Myr}$."⟩
+    labels := [⟨"first", ⟨"t (Myr)", "t (Myr)"⟩⟩, ⟨"result", ⟨"d (km)", "d (km)"⟩⟩]
   }
 }
 end Knowledge.Data.KienTaoMang

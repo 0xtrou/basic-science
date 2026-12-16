@@ -3,27 +3,34 @@ namespace Knowledge.Data.DongDatVaNuiLua
 open Knowledge
 
 def facts : List Fact := [
-  { id := "dong-dat-va-nui-lua-model-0", concept := "song-dia-chan", statement := ⟨"Sóng P và S phát cùng lúc nhưng đi với vận tốc khác nhau. Với vₚ=6 và vₛ=3,5 km/s, trừ hai thời gian truyền cho d=Δt/(1/vₛ−1/vₚ).", "P and S waves depart together at different speeds. With vₚ=6 and vₛ=3.5 km/s, subtracting travel times gives d=Δt/(1/vₛ−1/vₚ)."⟩ },
-  { id := "dong-dat-va-nui-lua-model-1", concept := "nui-lua", statement := ⟨"Một trạm chỉ cho khoảng cách trong mô hình đồng nhất. Cấu trúc nóng chảy dưới núi lửa làm thay đổi vận tốc và đường tia.", "One station yields only distance in a uniform model. Partial melt beneath volcanoes changes wave speeds and ray paths."⟩ }]
+  { id := "dong-dat-va-nui-lua-model-0", concept := "song-dia-chan", statement := ⟨"Hai sóng địa chấn phát cùng lúc. Trong môi trường đồng nhất, trừ thời gian đến của sóng dọc khỏi thời gian đến của sóng ngang để loại thời điểm phát.", "Two seismic waves start together. In a homogeneous medium, subtract the compressional arrival time from the shear arrival time to eliminate origin time."⟩ },
+  { id := "dong-dat-va-nui-lua-model-1", concept := "nui-lua", statement := ⟨"Với vận tốc sóng dọc và ngang lần lượt là sáu và ba phẩy năm kilômét mỗi giây, một trạm chỉ xác định khoảng cách tới chấn tiêu. Phân lớp làm tia sóng đổi hướng.", "At P and S speeds of six and three and a half kilometres per second, one station constrains only distance to the focus. Layering bends ray paths."⟩ }]
 
 def lesson : Option Lesson := some {
   slug := "dong-dat-va-nui-lua"
   description := ⟨"Xét địa chấn học và cấu trúc sâu. Đại lượng d (km) biến đổi ra sao theo Δt (s)?", "Explore seismology and deep structure. How does d (km) vary with Δt (s)?"⟩
-  lead := ⟨"Xét địa chấn học và cấu trúc sâu. Đại lượng d (km) biến đổi ra sao theo Δt (s)?", "Explore seismology and deep structure. How does d (km) vary with Δt (s)?"⟩
+  lead := ⟨"Nếu độ trễ có độ không đảm bảo chuẩn nửa giây và vận tốc đã biết thì độ không đảm bảo khoảng cách là bao nhiêu?", "For known speeds and half a second of standard delay uncertainty, find distance uncertainty."⟩
   concepts := ["song-dia-chan", "nui-lua"]
   core := [
-    ⟨"Sóng P và S phát cùng lúc nhưng đi với vận tốc khác nhau. Với vₚ=6 và vₛ=3,5 km/s, trừ hai thời gian truyền cho d=Δt/(1/vₛ−1/vₚ).", "P and S waves depart together at different speeds. With vₚ=6 and vₛ=3.5 km/s, subtracting travel times gives d=Δt/(1/vₛ−1/vₚ)."⟩,
-    ⟨"Δt=10 s → d=84 km", "Δt=10 s → d=84 km"⟩,
-    ⟨"Một trạm chỉ cho khoảng cách trong mô hình đồng nhất. Cấu trúc nóng chảy dưới núi lửa làm thay đổi vận tốc và đường tia.", "One station yields only distance in a uniform model. Partial melt beneath volcanoes changes wave speeds and ray paths."⟩]
-  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Tốc độ biến thiên trung bình Δd (km)/ΔΔt (s) trên toàn miền bằng (504 − (8.4)) / (60 − (1)) ≈ 8.4.", "The average rate of change Δd (km)/ΔΔt (s) over the full interval is (504 − (8.4)) / (60 − (1)) ≈ 8.4."⟩, ⟨"Nội suy tuyến tính từ hai đầu miền tại Δt (s) = 10 cho 84. Sai lệch của mô hình so với đường cát tuyến là 84 − (84) ≈ -1.4211e-14.", "Linear interpolation between the endpoints at Δt (s) = 10 predicts 84. The residual from the secant line is 84 − (84) ≈ -1.4211e-14."⟩] }]
-  confusions := [⟨"Hai đầu miền chỉ xác định đường cát tuyến. Kiểm tra thêm các điểm bên trong trước khi kết luận quan hệ tuyến tính.", "The endpoints determine only a secant line. Test interior points before inferring linearity."⟩]
+    ⟨"Hai sóng địa chấn phát cùng lúc. Trong môi trường đồng nhất, trừ thời gian đến của sóng dọc khỏi thời gian đến của sóng ngang để loại thời điểm phát.", "Two seismic waves start together. In a homogeneous medium, subtract the compressional arrival time from the shear arrival time to eliminate origin time."⟩,
+    ⟨"$\\Delta t=d\\left(\\frac1{v_S}-\\frac1{v_P}\\right)$", "$\\Delta t=d\\left(\\frac1{v_S}-\\frac1{v_P}\\right)$"⟩,
+    ⟨"$d=\\frac{v_Pv_S}{v_P-v_S}\\Delta t$", "$d=\\frac{v_Pv_S}{v_P-v_S}\\Delta t$"⟩]
+  sections := [
+    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
+      ⟨"$v_P$ là tốc độ sóng dọc. $v_S$ là tốc độ sóng ngang.", "$v_P$ denotes compressional speed. $v_S$ denotes shear speed."⟩,
+      ⟨"$t_P=t_0+d/v_P,\\quad t_S=t_0+d/v_S$", "$t_P=t_0+d/v_P,\\quad t_S=t_0+d/v_S$"⟩,
+      ⟨"Với vận tốc sóng dọc và ngang lần lượt là sáu và ba phẩy năm kilômét mỗi giây, một trạm chỉ xác định khoảng cách tới chấn tiêu. Phân lớp làm tia sóng đổi hướng.", "At P and S speeds of six and three and a half kilometres per second, one station constrains only distance to the focus. Layering bends ray paths."⟩] },
+    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
+      ⟨"$\\Delta t=10\\,\\mathrm s$", "$\\Delta t=10\\,\\mathrm s$"⟩,
+      ⟨"$d=\\frac{6(3.5)}{6-3.5}(10)\\,\\mathrm{km}=84\\,\\mathrm{km}$", "$d=\\frac{6(3.5)}{6-3.5}(10)\\,\\mathrm{km}=84\\,\\mathrm{km}$"⟩] }]
+  confusions := [⟨"Khoảng cách đến chấn tiêu là khoảng cách xiên. Chấn tâm là hình chiếu lên mặt đất.", "Hypocentral distance is a slant distance. The epicentre is the surface projection."⟩]
   selfCheck := [
-    { q := ⟨"Tính d (km) khi Δt (s) = 10.", "Find d (km) for Δt (s) = 10."⟩, a := ⟨"Δt=10 s → d=84 km", "Δt=10 s → d=84 km"⟩ },
-    { q := ⟨"Khi Δt (s) tăng từ 1 đến 60, độ biến thiên của d (km) bằng bao nhiêu?", "As Δt (s) changes from 1 to 60, what is the net change in d (km)?"⟩, a := ⟨"Lấy giá trị cuối trừ giá trị đầu: 504 − (8.4) ≈ 495.6", "Subtract the initial value from the final value: 504 − (8.4) ≈ 495.6"⟩ }]
+    { q := ⟨"Nếu độ trễ có độ không đảm bảo chuẩn nửa giây và vận tốc đã biết thì độ không đảm bảo khoảng cách là bao nhiêu?", "For known speeds and half a second of standard delay uncertainty, find distance uncertainty."⟩, a := ⟨"$u_d=(8.4\\,\\mathrm{km/s})(0.5\\,\\mathrm s)=4.2\\,\\mathrm{km}$", "$u_d=(8.4\\,\\mathrm{km/s})(0.5\\,\\mathrm s)=4.2\\,\\mathrm{km}$"⟩ },
+    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$d>0:\\ d/v_P<d/v_S$", "$d>0:\\ d/v_P<d/v_S$"⟩ }]
   scene := {
     alt := ⟨"Đồ thị d (km) theo Δt (s) trên miền từ 1 tới 60.", "Graph of d (km) against Δt (s) over the interval from 1 to 60."⟩
-    altLong := ⟨"Sóng P và S phát cùng lúc nhưng đi với vận tốc khác nhau. Với vₚ=6 và vₛ=3,5 km/s, trừ hai thời gian truyền cho d=Δt/(1/vₛ−1/vₚ).", "P and S waves depart together at different speeds. With vₚ=6 and vₛ=3.5 km/s, subtracting travel times gives d=Δt/(1/vₛ−1/vₚ)."⟩
-    caption := ⟨"Thay đổi Δt (s) và so sánh với điểm chuẩn Δt=10 s → d=84 km.", "Vary Δt (s) and compare with the reference point Δt=10 s → d=84 km."⟩
+    altLong := ⟨"Hai sóng địa chấn phát cùng lúc. Trong môi trường đồng nhất, trừ thời gian đến của sóng dọc khỏi thời gian đến của sóng ngang để loại thời điểm phát.", "Two seismic waves start together. In a homogeneous medium, subtract the compressional arrival time from the shear arrival time to eliminate origin time."⟩
+    caption := ⟨"Thay đổi tham số và kiểm tra giá trị dự đoán khi $\\Delta t=10\\,\\mathrm s$.", "Vary the input and check your prediction at $\\Delta t=10\\,\\mathrm s$."⟩
     labels := [⟨"first", ⟨"Δt (s)", "Δt (s)"⟩⟩, ⟨"result", ⟨"d (km)", "d (km)"⟩⟩]
   }
 }

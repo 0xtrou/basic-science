@@ -3,26 +3,33 @@ namespace Knowledge.Data.DoLuongVaDonVi
 open Knowledge
 
 def facts : List Fact := [
-  { id := "bat-dinh-do-model-0", concept := "do-luong", statement := ⟨"Với z=X−Y, phương sai là Var X+Var Y−2Cov(X,Y). Khi hai phép đo độc lập và uᵧ=3 m, độ không đảm bảo chuẩn u=√(uₓ²+9) theo mét.", "For z=X−Y the variance is Var X+Var Y−2Cov(X,Y). Independent measurements with uᵧ=3 m give standard uncertainty u=√(uₓ²+9) in metres."⟩ }]
+  { id := "bat-dinh-do-model-0", concept := "do-luong", statement := ⟨"Lấy phương sai của hiệu hai phép đo có cùng đơn vị. Khi khai triển bình phương độ lệch, tích chéo tạo ra số hạng hiệp phương sai.", "Take the variance of the difference of two measurements in the same units. Expanding squared deviations produces a covariance cross term."⟩ }]
 
 def lesson : Option Lesson := some {
   slug := "bat-dinh-do"
   description := ⟨"Xét lan truyền độ không đảm bảo đo. Đại lượng u (m) biến đổi ra sao theo uₓ (m)?", "Explore propagation of measurement uncertainty. How does u (m) vary with uₓ (m)?"⟩
-  lead := ⟨"Xét lan truyền độ không đảm bảo đo. Đại lượng u (m) biến đổi ra sao theo uₓ (m)?", "Explore propagation of measurement uncertainty. How does u (m) vary with uₓ (m)?"⟩
+  lead := ⟨"Nếu hệ số tương quan bằng một nửa và hai độ không đảm bảo là bốn và ba mét thì sao?", "What if correlation is one half and the uncertainties are four and three metres?"⟩
   concepts := ["do-luong"]
   core := [
-    ⟨"Với z=X−Y, phương sai là Var X+Var Y−2Cov(X,Y). Khi hai phép đo độc lập và uᵧ=3 m, độ không đảm bảo chuẩn u=√(uₓ²+9) theo mét.", "For z=X−Y the variance is Var X+Var Y−2Cov(X,Y). Independent measurements with uᵧ=3 m give standard uncertainty u=√(uₓ²+9) in metres."⟩,
-    ⟨"uₓ=4 m → u=5 m", "uₓ=4 m → u=5 m"⟩,
-    ⟨"Sai số hiệu chuẩn chung có thể triệt tiêu trong hiệu. Bỏ hiệp phương sai khi hai phép đo tương quan sẽ làm sai kết quả.", "Shared calibration offsets can cancel in a difference. Ignoring covariance for correlated readings changes the result."⟩]
-  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Tốc độ biến thiên trung bình Δu (m)/Δuₓ (m) trên toàn miền bằng (10.4403 − (3)) / (10 − (0)) ≈ 0.744031.", "The average rate of change Δu (m)/Δuₓ (m) over the full interval is (10.4403 − (3)) / (10 − (0)) ≈ 0.744031."⟩, ⟨"Nội suy tuyến tính từ hai đầu miền tại uₓ (m) = 4 cho 5.97612. Sai lệch của mô hình so với đường cát tuyến là 5 − (5.97612) ≈ -0.97612.", "Linear interpolation between the endpoints at uₓ (m) = 4 predicts 5.97612. The residual from the secant line is 5 − (5.97612) ≈ -0.97612."⟩] }]
-  confusions := [⟨"Hai đầu miền chỉ xác định đường cát tuyến. Kiểm tra thêm các điểm bên trong trước khi kết luận quan hệ tuyến tính.", "The endpoints determine only a secant line. Test interior points before inferring linearity."⟩]
+    ⟨"Lấy phương sai của hiệu hai phép đo có cùng đơn vị. Khi khai triển bình phương độ lệch, tích chéo tạo ra số hạng hiệp phương sai.", "Take the variance of the difference of two measurements in the same units. Expanding squared deviations produces a covariance cross term."⟩,
+    ⟨"$Z=X-Y,\\quad u_Z^2=u_X^2+u_Y^2-2\\operatorname{Cov}(X,Y)$", "$Z=X-Y,\\quad u_Z^2=u_X^2+u_Y^2-2\\operatorname{Cov}(X,Y)$"⟩,
+    ⟨"$u_Z=\\sqrt{u_X^2+(3\\,\\mathrm m)^2}$", "$u_Z=\\sqrt{u_X^2+(3\\,\\mathrm m)^2}$"⟩]
+  sections := [
+    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
+      ⟨"$u_X$ là độ lệch chuẩn gắn với phép đo. $r$ là hệ số tương quan.", "$u_X$ denotes standard uncertainty assigned to the measurement. $r$ denotes correlation coefficient."⟩,
+      ⟨"$\\operatorname{Cov}(X,Y)=r\\,u_Xu_Y$", "$\\operatorname{Cov}(X,Y)=r\\,u_Xu_Y$"⟩,
+      ⟨"Đồ thị cố định độ không đảm bảo chuẩn thứ hai và giả sử hiệp phương sai bằng không. Sai lệch cộng chung triệt tiêu trong hiệu.", "The plot fixes the second standard uncertainty and assumes zero covariance. A common additive offset cancels in the difference."⟩] },
+    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
+      ⟨"$u_X=4\\,\\mathrm m$", "$u_X=4\\,\\mathrm m$"⟩,
+      ⟨"$u_Z=\\sqrt{4^2+3^2}\\,\\mathrm m=5\\,\\mathrm m$", "$u_Z=\\sqrt{4^2+3^2}\\,\\mathrm m=5\\,\\mathrm m$"⟩] }]
+  confusions := [⟨"Không tương quan đủ để cộng phương sai. Độc lập là điều kiện mạnh hơn.", "Zero covariance suffices to add variances. Independence is stronger."⟩]
   selfCheck := [
-    { q := ⟨"Tính u (m) khi uₓ (m) = 4.", "Find u (m) for uₓ (m) = 4."⟩, a := ⟨"uₓ=4 m → u=5 m", "uₓ=4 m → u=5 m"⟩ },
-    { q := ⟨"Khi uₓ (m) tăng từ 0 đến 10, độ biến thiên của u (m) bằng bao nhiêu?", "As uₓ (m) changes from 0 to 10, what is the net change in u (m)?"⟩, a := ⟨"Lấy giá trị cuối trừ giá trị đầu: 10.44 − (3) ≈ 7.4403", "Subtract the initial value from the final value: 10.44 − (3) ≈ 7.4403"⟩ }]
+    { q := ⟨"Nếu hệ số tương quan bằng một nửa và hai độ không đảm bảo là bốn và ba mét thì sao?", "What if correlation is one half and the uncertainties are four and three metres?"⟩, a := ⟨"$u_Z=\\sqrt{16+9-2(0.5)(4)(3)}\\,\\mathrm m=\\sqrt{13}\\,\\mathrm m$", "$u_Z=\\sqrt{16+9-2(0.5)(4)(3)}\\,\\mathrm m=\\sqrt{13}\\,\\mathrm m$"⟩ },
+    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$u_Z^2-u_X^2-u_Y^2=-2\\operatorname{Cov}(X,Y)<0$", "$u_Z^2-u_X^2-u_Y^2=-2\\operatorname{Cov}(X,Y)<0$"⟩ }]
   scene := {
     alt := ⟨"Đồ thị u (m) theo uₓ (m) trên miền từ 0 tới 10.", "Graph of u (m) against uₓ (m) over the interval from 0 to 10."⟩
-    altLong := ⟨"Với z=X−Y, phương sai là Var X+Var Y−2Cov(X,Y). Khi hai phép đo độc lập và uᵧ=3 m, độ không đảm bảo chuẩn u=√(uₓ²+9) theo mét.", "For z=X−Y the variance is Var X+Var Y−2Cov(X,Y). Independent measurements with uᵧ=3 m give standard uncertainty u=√(uₓ²+9) in metres."⟩
-    caption := ⟨"Thay đổi uₓ (m) và so sánh với điểm chuẩn uₓ=4 m → u=5 m.", "Vary uₓ (m) and compare with the reference point uₓ=4 m → u=5 m."⟩
+    altLong := ⟨"Lấy phương sai của hiệu hai phép đo có cùng đơn vị. Khi khai triển bình phương độ lệch, tích chéo tạo ra số hạng hiệp phương sai.", "Take the variance of the difference of two measurements in the same units. Expanding squared deviations produces a covariance cross term."⟩
+    caption := ⟨"Thay đổi tham số và kiểm tra giá trị dự đoán khi $u_X=4\\,\\mathrm m$.", "Vary the input and check your prediction at $u_X=4\\,\\mathrm m$."⟩
     labels := [⟨"first", ⟨"uₓ (m)", "uₓ (m)"⟩⟩, ⟨"result", ⟨"u (m)", "u (m)"⟩⟩]
   }
 }

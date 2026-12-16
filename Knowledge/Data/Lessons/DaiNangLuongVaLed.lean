@@ -3,27 +3,34 @@ namespace Knowledge.Data.DaiNangLuongVaLed
 open Knowledge
 
 def facts : List Fact := [
-  { id := "dai-nang-luong-va-led-model-0", concept := "dai-nang-luong", statement := ⟨"Trong bán dẫn vùng cấm trực tiếp, electron và lỗ trống có thể tái hợp phát photon. Nếu E photon xấp xỉ Eg, từ E=hc/λ suy ra λ≈1240/Eg nm.", "In a direct-gap semiconductor electrons and holes can recombine radiatively. If photon energy is close to Eg, E=hc/λ gives λ≈1240/Eg nm."⟩ },
-  { id := "dai-nang-luong-va-led-model-1", concept := "led", statement := ⟨"Nhiệt độ và phân bố hạt tải làm rộng phổ. Vật liệu vùng cấm gián tiếp thường cần phonon để bảo toàn động lượng tinh thể.", "Temperature and carrier distributions broaden the spectrum. Indirect transitions generally need a phonon to conserve crystal momentum."⟩ }]
+  { id := "dai-nang-luong-va-led-model-0", concept := "dai-nang-luong", statement := ⟨"Trong bán dẫn vùng cấm thẳng, electron và lỗ trống gần mép vùng có thể tái hợp phát photon mà gần như không đổi động lượng tinh thể.", "In a direct-gap semiconductor, electrons and holes near band edges can recombine radiatively with little change in crystal momentum."⟩ },
+  { id := "dai-nang-luong-va-led-model-1", concept := "led", statement := ⟨"Bước sóng tính trong chân không. Phân bố năng lượng hạt tải làm rộng phổ. Chuyển mức gián tiếp thường cần phonon trao đổi động lượng tinh thể.", "The wavelength is in vacuum. Carrier energy distributions broaden the spectrum. Indirect transitions usually require phonon exchange for crystal momentum balance."⟩ }]
 
 def lesson : Option Lesson := some {
   slug := "dai-nang-luong-va-led"
   description := ⟨"Xét khe năng lượng và phổ led. Đại lượng λ (nm) biến đổi ra sao theo Eg (eV)?", "Explore band gaps and led spectra. How does λ (nm) vary with Eg (eV)?"⟩
-  lead := ⟨"Xét khe năng lượng và phổ led. Đại lượng λ (nm) biến đổi ra sao theo Eg (eV)?", "Explore band gaps and led spectra. How does λ (nm) vary with Eg (eV)?"⟩
+  lead := ⟨"Ước tính năng lượng vùng cấm cho LED phát ở 450 nm.", "Estimate the gap for an LED emitting at 450 nm."⟩
   concepts := ["dai-nang-luong", "led"]
   core := [
-    ⟨"Trong bán dẫn vùng cấm trực tiếp, electron và lỗ trống có thể tái hợp phát photon. Nếu E photon xấp xỉ Eg, từ E=hc/λ suy ra λ≈1240/Eg nm.", "In a direct-gap semiconductor electrons and holes can recombine radiatively. If photon energy is close to Eg, E=hc/λ gives λ≈1240/Eg nm."⟩,
-    ⟨"Eg=2 eV → λ≈620 nm", "Eg=2 eV → λ≈620 nm"⟩,
-    ⟨"Nhiệt độ và phân bố hạt tải làm rộng phổ. Vật liệu vùng cấm gián tiếp thường cần phonon để bảo toàn động lượng tinh thể.", "Temperature and carrier distributions broaden the spectrum. Indirect transitions generally need a phonon to conserve crystal momentum."⟩]
-  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Tốc độ biến thiên trung bình Δλ (nm)/ΔEg (eV) trên toàn miền bằng (310 − (1240)) / (4 − (1)) ≈ -310.", "The average rate of change Δλ (nm)/ΔEg (eV) over the full interval is (310 − (1240)) / (4 − (1)) ≈ -310."⟩, ⟨"Nội suy tuyến tính từ hai đầu miền tại Eg (eV) = 2 cho 930. Sai lệch của mô hình so với đường cát tuyến là 620 − (930) ≈ -310.", "Linear interpolation between the endpoints at Eg (eV) = 2 predicts 930. The residual from the secant line is 620 − (930) ≈ -310."⟩] }]
-  confusions := [⟨"Hai đầu miền chỉ xác định đường cát tuyến. Kiểm tra thêm các điểm bên trong trước khi kết luận quan hệ tuyến tính.", "The endpoints determine only a secant line. Test interior points before inferring linearity."⟩]
+    ⟨"Trong bán dẫn vùng cấm thẳng, electron và lỗ trống gần mép vùng có thể tái hợp phát photon mà gần như không đổi động lượng tinh thể.", "In a direct-gap semiconductor, electrons and holes near band edges can recombine radiatively with little change in crystal momentum."⟩,
+    ⟨"$E_\\gamma=h\\nu\\approx E_g$", "$E_\\gamma=h\\nu\\approx E_g$"⟩,
+    ⟨"$\\lambda_0\\approx\\frac{1240\\,\\mathrm{eV\\,nm}}{E_g}$", "$\\lambda_0\\approx\\frac{1240\\,\\mathrm{eV\\,nm}}{E_g}$"⟩]
+  sections := [
+    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
+      ⟨"$E_g$ là độ rộng vùng cấm. $\\lambda_0$ là bước sóng trong chân không.", "$E_g$ denotes band gap. $\\lambda_0$ denotes vacuum wavelength."⟩,
+      ⟨"$E_g=E_{\\rm c,min}-E_{\\rm v,max}$", "$E_g=E_{\\rm c,min}-E_{\\rm v,max}$"⟩,
+      ⟨"Bước sóng tính trong chân không. Phân bố năng lượng hạt tải làm rộng phổ. Chuyển mức gián tiếp thường cần phonon trao đổi động lượng tinh thể.", "The wavelength is in vacuum. Carrier energy distributions broaden the spectrum. Indirect transitions usually require phonon exchange for crystal momentum balance."⟩] },
+    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
+      ⟨"$E_g=2\\,\\mathrm{eV}$", "$E_g=2\\,\\mathrm{eV}$"⟩,
+      ⟨"$\\lambda_0\\approx\\frac{1240}2\\,\\mathrm{nm}=620\\,\\mathrm{nm}$", "$\\lambda_0\\approx\\frac{1240}2\\,\\mathrm{nm}=620\\,\\mathrm{nm}$"⟩] }]
+  confusions := [⟨"Cực đại phổ thực có thể lệch khỏi năng lượng vùng cấm.", "The observed spectral peak can depart from the band gap."⟩]
   selfCheck := [
-    { q := ⟨"Tính λ (nm) khi Eg (eV) = 2.", "Find λ (nm) for Eg (eV) = 2."⟩, a := ⟨"Eg=2 eV → λ≈620 nm", "Eg=2 eV → λ≈620 nm"⟩ },
-    { q := ⟨"Khi Eg (eV) tăng từ 1 đến 4, độ biến thiên của λ (nm) bằng bao nhiêu?", "As Eg (eV) changes from 1 to 4, what is the net change in λ (nm)?"⟩, a := ⟨"Lấy giá trị cuối trừ giá trị đầu: 310 − (1240) ≈ -930", "Subtract the initial value from the final value: 310 − (1240) ≈ -930"⟩ }]
+    { q := ⟨"Ước tính năng lượng vùng cấm cho LED phát ở 450 nm.", "Estimate the gap for an LED emitting at 450 nm."⟩, a := ⟨"$E_g\\approx(1240/450)\\,\\mathrm{eV}\\approx2.76\\,\\mathrm{eV}$", "$E_g\\approx(1240/450)\\,\\mathrm{eV}\\approx2.76\\,\\mathrm{eV}$"⟩ },
+    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$\\lambda_0(2E_g)=\\lambda_0(E_g)/2$", "$\\lambda_0(2E_g)=\\lambda_0(E_g)/2$"⟩ }]
   scene := {
     alt := ⟨"Đồ thị λ (nm) theo Eg (eV) trên miền từ 1 tới 4.", "Graph of λ (nm) against Eg (eV) over the interval from 1 to 4."⟩
-    altLong := ⟨"Trong bán dẫn vùng cấm trực tiếp, electron và lỗ trống có thể tái hợp phát photon. Nếu E photon xấp xỉ Eg, từ E=hc/λ suy ra λ≈1240/Eg nm.", "In a direct-gap semiconductor electrons and holes can recombine radiatively. If photon energy is close to Eg, E=hc/λ gives λ≈1240/Eg nm."⟩
-    caption := ⟨"Thay đổi Eg (eV) và so sánh với điểm chuẩn Eg=2 eV → λ≈620 nm.", "Vary Eg (eV) and compare with the reference point Eg=2 eV → λ≈620 nm."⟩
+    altLong := ⟨"Trong bán dẫn vùng cấm thẳng, electron và lỗ trống gần mép vùng có thể tái hợp phát photon mà gần như không đổi động lượng tinh thể.", "In a direct-gap semiconductor, electrons and holes near band edges can recombine radiatively with little change in crystal momentum."⟩
+    caption := ⟨"Thay đổi tham số và kiểm tra giá trị dự đoán khi $E_g=2\\,\\mathrm{eV}$.", "Vary the input and check your prediction at $E_g=2\\,\\mathrm{eV}$."⟩
     labels := [⟨"first", ⟨"Eg (eV)", "Eg (eV)"⟩⟩, ⟨"result", ⟨"λ (nm)", "λ (nm)"⟩⟩]
   }
 }

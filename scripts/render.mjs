@@ -1,7 +1,9 @@
 #!/usr/bin/env node
 // Renders the static site from build/knowledge.json (Lean export) with web/templates and copies web/static into dist/.
 // Usage: node scripts/render.mjs [--in build/knowledge.json] [--out dist] [--selftest]
+import { readings } from './readings.mjs';
 import { practice } from './practice.mjs';
+import katex from 'katex';
 import fs from 'node:fs';
 import path from 'node:path';
 import os from 'node:os';
@@ -43,7 +45,7 @@ const UI = {
     fallback: 'Thiết bị của bạn không hiển thị được mô hình. Mô tả hình:',
     breadcrumb: 'Đường dẫn', sound: 'Âm thanh',
     footer: 'Kiến thức khoa học cơ bản cho mọi người, số liệu được kiểm tra bằng Lean 4. Mô hình dùng số liệu trong từng bài; hình dạng, kích thước và màu sắc chỉ mang tính minh họa.',
-    coauthor: 'Đồng tác giả: Claude (Anthropic)', source: 'Mã nguồn mở (MIT) trên GitHub', langSwitchText: 'English',
+    coauthor: 'Đồng tác giả Claude (Anthropic) và GPT Astra', source: 'Mã nguồn mở (MIT) trên GitHub', langSwitchText: 'English',
     homeTitle: 'Kiến thức khoa học cơ bản',
     homeIntro: 'Thay đổi thông số, quan sát kết quả và tự kiểm tra sau mỗi bài học.',
     subject: byLang((c) => c.name.vi),
@@ -64,7 +66,7 @@ const UI = {
     fallback: 'Your device cannot show the model. Description:',
     breadcrumb: 'Breadcrumb', sound: 'Sound',
     footer: 'Basic science for everyone, with data checks in Lean 4. The models use the numbers in each lesson; shapes, sizes and colours are illustrative.',
-    coauthor: 'Co-authored with Claude (Anthropic)', source: 'Open source (MIT) on GitHub', langSwitchText: 'Tiếng Việt',
+    coauthor: 'Co-authored with Claude (Anthropic) and GPT Astra', source: 'Open source (MIT) on GitHub', langSwitchText: 'Tiếng Việt',
     homeTitle: 'Basic science knowledge',
     homeIntro: 'Adjust the controls, observe what changes and check your understanding after each lesson.',
     subject: byLang((c) => c.name.en),
@@ -112,8 +114,18 @@ function quantityText(k, id, lang) {
   return esc(formatQuantity(fact.quantity, lang));
 }
 
-// Escape first, then {q:id}, then markup. Input is a raw Lean string for one language.
+// Keep TeX out of the prose formatter. KaTeX escapes its own input and emits accessible MathML.
 function inline(s, lang, k) {
+  const parts = s.split('$');
+  if (parts.length % 2 === 0) throw new Error('Unclosed LaTeX in ' + s);
+  return parts.map((part, i) => {
+    if (i % 2 === 0) return prose(part, lang, k);
+    if (!part.trim()) throw new Error('Empty LaTeX in ' + s);
+    return katex.renderToString(part, { displayMode: parts.length === 3 && !parts[0] && !parts[2], strict: 'error' });
+  }).join('');
+}
+
+function prose(s, lang, k) {
   const out = esc(s)
     .replace(/\{q:([a-z0-9-]+)\}/g, (_, id) => quantityText(k, id, lang))
     .replace(/\[([^\]]+)\]\(lesson:([a-z0-9-]+)\)/g, (_, label, slug) => {
@@ -204,8 +216,8 @@ function curriculumHtml(k, lang, current, staticDir, lessons) {
       const mins = items.reduce((n, l) => n + minutes(l, lang), 0);
       return `<section class="stage-block" aria-labelledby="h-stage-${g}"><header class="stage-block__head"><h3 id="h-stage-${g}" class="stage-block__title">${esc(U.stageTitle[g])}</h3>` +
         `<span class="stage-block__meta">${items.length} ${esc(U.lessons)} · ${mins} ${esc(U.min)}</span></header><ol class="curriculum curriculum--grid">${items.map(card).join('')}</ol>
-        <details class="stage-quiz" hidden><summary>${lang==='vi'?'Kiểm tra cuối chương':'Stage quiz'} · <span aria-live="polite">0 / ${items.length}</span></summary>
-        ${items.map(item=>quiz(item.slug,lang)).join('')}</details></section>`;
+        <details class="stage-quiz"><summary>${lang==='vi'?'Kiểm tra cuối chương':'Stage quiz'} · <span aria-live="polite">0 / ${items.length}</span></summary>
+        ${items.map(item=>quiz(item.slug,lang,txt(item.title,lang))).join('')}</details></section>`;
     }
     return `<details class="gz-accordion__item"${g === curStage ? ' open' : ''}><summary class="gz-accordion__trigger"><span class="curriculum__stage">${esc(U.stageTitle[g])}</span>${CHEVRON}</summary>` +
       `<div class="gz-accordion__inner"><ol class="curriculum">${items.map(row).join('')}</ol></div></details>`;
@@ -225,6 +237,8 @@ function sectionsHtml(k, lesson, lang) {
     return h;
   }).join('');
   if (lesson.mnemonic && lang === 'vi') out += mnemonicHtml(lesson.mnemonic);
+  const reading = readings[lesson.slug];
+  if (reading) out += `<p class="reading-source">${lang === 'vi' ? 'Đọc thêm' : 'Further reading'} · <a href="${esc(reading[1])}">${esc(reading[0])}</a></p>`;
   return out;
 }
 
@@ -262,11 +276,11 @@ function fill(tpl, slots, lang) {
 
 const readTemplate = (name) => fs.readFileSync(path.join(ROOT, 'web/templates', name), 'utf8');
 
-function quiz(slug,lang) {
+function quiz(slug,lang,title) {
   const question = practice[slug];
   const vi = lang === 'vi';
-  return question ? `<div class="prediction gz-card" hidden data-quiz="${slug}" data-answer="${question[0]}"><strong>${esc(question[vi?1:2])}</strong>
-      <div class="hero-actions"><button class="gz-button gz-button--outline" value="true">${vi?'Đúng':'True'}</button><button class="gz-button gz-button--outline" value="false">${vi?'Sai':'False'}</button></div><output aria-live="polite"></output></div>` : '';
+  return question ? `<div class="prediction gz-card" data-quiz="${slug}" data-answer="${question[0]}">${title ? `<a href="${lessonUrl(slug,lang)}">${esc(title)}</a>` : ''}<strong>${inline(question[1],lang)}</strong>
+      <div class="hero-actions" hidden><button class="gz-button gz-button--outline" value="true">${vi?'Đúng':'True'}</button><button class="gz-button gz-button--outline" value="false">${vi?'Sai':'False'}</button></div><output aria-live="polite"></output></div>` : '';
 }
 
 function renderLesson(k, lesson, lang, staticDir = STATIC) {
@@ -317,7 +331,7 @@ function renderLesson(k, lesson, lang, staticDir = STATIC) {
     ORDER: String(lesson.order),
     SLUG: esc(lesson.slug),
     ALT_SHORT: esc(t(scene.alt)),
-    ALT_LONG: esc(t(scene.altLong)),
+    ALT_LONG: inline(t(scene.altLong),lang,k),
     CAPTION: inline(t(scene.caption), lang, k),
     LEAD: inline(t(lesson.lead), lang, k),
     CORE: lesson.core.map((x) => `<li>${inline(t(x), lang, k)}</li>`).join(''),
@@ -423,7 +437,7 @@ function renderCourse(k, subject, lang, staticDir = STATIC) {
   const mins = list.reduce((n, l) => n + minutes(l, lang), 0);
   const stages = new Set(list.map((l) => l.stage)).size;
   const learn = list.slice(0, 6)
-    .map((l) => `<li>${CHECK}<span>${inline(txt(l.core[0], lang), lang, k).replace(/<[^>]+>/g, '')}</span></li>`).join('');
+    .map((l) => `<li>${CHECK}<span>${inline(txt(l.core[0], lang), lang, k)}</span></li>`).join('');
   return landing(k, lang, {
     TITLE: esc(U.courseName[subject]), DESCRIPTION: esc(U.courseDesc[subject]), H1: esc(U.courseName[subject]), INTRO: esc(U.courseDesc[subject]),
     CANONICAL: SITE + courseUrl(subject, lang), ALT_LINKS: altLinks(courseUrl(subject, 'vi'), courseUrl(subject, 'en')),
@@ -594,7 +608,10 @@ ${urls}
     const file = path.join(out, rel);
     fs.mkdirSync(path.dirname(file), { recursive: true });
     const canonical = html.match(/<link rel="canonical" href="([^"]+)"/)[1];
-    fs.writeFileSync(file, html.replace('</head>', () => '  ' + socialMeta(byUrl.get(canonical)) + '\n</head>'));
+    const styled = html.includes('class="katex"')
+      ? html.replace('<link rel="stylesheet" href="/assets/css/style.css">', '<link rel="stylesheet" href="/vendor/katex/katex.min.css">\n  $&')
+      : html;
+    fs.writeFileSync(file, styled.replace('</head>', () => '  ' + socialMeta(byUrl.get(canonical)) + '\n</head>'));
   }
   return pages.length;
 }
@@ -647,13 +664,16 @@ function sampleKnowledge() {
 }
 
 function selftest() {
+  const need = (cond, msg) => { if (!cond) throw new Error("assertion failed: " + msg); };
+  need(inline(String.raw`$\frac{1}{2}$`, 'en').includes('<mfrac>'), 'LaTeX fractions emit MathML');
+  expectThrow(() => inline('$x', 'en'), 'unclosed math');
+  expectThrow(() => inline(String.raw`$\invalidCommand$`, 'en'), 'invalid TeX');
   const k = sampleKnowledge();
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'knowledge-render-'));
   try {
     fs.cpSync(STATIC, tmp, { recursive: true });
     const n = writePages(k, tmp);
     versionAssets(tmp);
-    const need = (cond, msg) => { if (!cond) throw new Error('assertion failed: ' + msg); };
     const read = (rel) => fs.readFileSync(path.join(tmp, rel), 'utf8');
     const files = ['index.html', 'vi.html', 'bai/bai-a/index.html', 'en/lesson/bai-a/index.html',
       'bai/bai-b/index.html', 'en/lesson/bai-b/index.html', 'vat-ly/index.html', 'hoa-hoc/index.html', 'en/physics/index.html', 'en/chemistry/index.html', 'dia-ly/index.html', 'en/quantum/index.html'];
@@ -789,6 +809,13 @@ function main() {
   fs.rmSync(args.out, { recursive: true, force: true });
   fs.mkdirSync(args.out, { recursive: true });
   fs.cpSync(path.join(ROOT, 'web/static'), args.out, { recursive: true });
+  const mathDir = path.join(ROOT, 'node_modules/katex');
+  const target = path.join(args.out, 'vendor/katex');
+  fs.mkdirSync(target, {recursive:true});
+  fs.copyFileSync(path.join(mathDir, 'LICENSE'), path.join(target, 'LICENSE'));
+  for (const file of ['katex.min.css', 'fonts']) {
+    fs.cpSync(path.join(mathDir, 'dist', file), path.join(target, file), {recursive:true});
+  }
   fs.copyFileSync(args.in, path.join(args.out, 'knowledge.json'));
   writeModelsIndex(args.out);
   const n = writePages(k, args.out);

@@ -39,24 +39,30 @@ def facts : List Fact := [
 def lesson : Option Lesson := some {
   slug := "day-hoat-dong-hoa-hoc"
   description := ⟨"Điện hóa và phương trình Nernst. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Electrochemistry and the Nernst equation. Examine the model, its assumptions and its limits."⟩
-  lead := ⟨"Điện hóa và phương trình Nernst. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Electrochemistry and the Nernst equation. Examine the model, its assumptions and its limits."⟩
+  lead := ⟨"Tại cân bằng, suy ra hằng số cân bằng từ thế chuẩn.", "At equilibrium derive the equilibrium constant from standard cell potential."⟩
   concepts := ["day-hoat-dong"]
   core := [
-    ⟨"Kết hợp ΔG=ΔG°+RT ln Q với ΔG=−nFE cho E=E°−RT ln Q/(nF). Q là thương số phản ứng theo hoạt độ.", "Combining ΔG=ΔG°+RT ln Q with ΔG=−nFE gives E=E°−RT ln Q/(nF). Q is the reaction quotient in activities."⟩,
-    ⟨"Ở 298 K, với n=2 và Q=100, hiệu chỉnh là −0,0592 V vì log₁₀100=2.", "At 298 K with n=2 and Q=100 the correction is −0.0592 V because log₁₀100=2."⟩,
-    ⟨"Không. ΔG âm cho biết chiều thuận lợi về nhiệt động, còn tốc độ phụ thuộc hàng rào hoạt hóa.", "No. Negative ΔG indicates thermodynamic favorability. Rate depends on activation barriers."⟩]
-  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Ở 298 K với n = 2 và Q = 100, E lệch bao nhiêu so với E°?", "At 298 K with n = 2 and Q = 100, how far is E from E°?"⟩, ⟨"E − E° ≈ −(0.05916 V/2) log₁₀(100) = −0.05916 V", "E − E° ≈ −(0.05916 V/2) log₁₀(100) = −0.05916 V"⟩] }]
-  confusions := [⟨"Không. ΔG âm cho biết chiều thuận lợi về nhiệt động, còn tốc độ phụ thuộc hàng rào hoạt hóa.", "No. Negative ΔG indicates thermodynamic favorability. Rate depends on activation barriers."⟩]
+    ⟨"Liên hệ biến thiên năng lượng tự do Gibbs với công điện thuận nghịch. Thương số phản ứng được lập từ hoạt độ không thứ nguyên theo đúng chiều phản ứng.", "Relate the Gibbs energy change to reversible electrical work. Construct the dimensionless activity quotient for the reaction as written."⟩,
+    ⟨"$\\Delta_rG=\\Delta_rG^\\circ+RT\\ln Q=-nFE$", "$\\Delta_rG=\\Delta_rG^\\circ+RT\\ln Q=-nFE$"⟩,
+    ⟨"$E=E^\\circ-\\frac{RT}{nF}\\ln Q$", "$E=E^\\circ-\\frac{RT}{nF}\\ln Q$"⟩]
+  sections := [
+    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
+      ⟨"$F$ là hằng số Faraday. $n$ là số electron trao đổi theo phương trình.", "$F$ denotes Faraday constant. $n$ denotes electrons transferred per reaction as written."⟩,
+      ⟨"$\\ln Q=(\\ln10)\\log_{10}Q$", "$\\ln Q=(\\ln10)\\log_{10}Q$"⟩,
+      ⟨"Số electron trao đổi phải ứng với phương trình đã cân bằng. Suất điện động dương biểu thị thuận lợi nhiệt động theo chiều đã chọn. Hàng rào hoạt hóa vẫn có thể làm phản ứng chậm.", "Electron count must match the balanced equation. Positive cell potential indicates thermodynamic favorability as written. Activation barriers may still make the reaction slow."⟩] },
+    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
+      ⟨"$T=298\\,\\mathrm K,\\ n=2,\\ Q=100$", "$T=298\\,\\mathrm K,\\ n=2,\\ Q=100$"⟩,
+      ⟨"$E-E^\\circ=-\\frac{RT}{2F}\\ln100\\approx-0.0591\\,\\mathrm V$", "$E-E^\\circ=-\\frac{RT}{2F}\\ln100\\approx-0.0591\\,\\mathrm V$"⟩] }]
+  confusions := [⟨"Dãy hoạt động chỉ là quy tắc định tính. Hoạt độ có thể thay đổi chiều tự diễn biến.", "The activity series is qualitative. Activities can reverse the spontaneous direction."⟩]
   selfCheck := [
-    { q := ⟨"E dương có đảm bảo phản ứng nhanh không?", "Does positive E guarantee a fast reaction?"⟩, a := ⟨"Không. ΔG âm cho biết chiều thuận lợi về nhiệt động, còn tốc độ phụ thuộc hàng rào hoạt hóa.", "No. Negative ΔG indicates thermodynamic favorability. Rate depends on activation barriers."⟩ },
-    { q := ⟨"Ở 298 K với n = 2 và Q = 100, E lệch bao nhiêu so với E°?", "At 298 K with n = 2 and Q = 100, how far is E from E°?"⟩, a := ⟨"E − E° ≈ −(0.05916 V/2) log₁₀(100) = −0.05916 V", "E − E° ≈ −(0.05916 V/2) log₁₀(100) = −0.05916 V"⟩ }]
+    { q := ⟨"Tại cân bằng, suy ra hằng số cân bằng từ thế chuẩn.", "At equilibrium derive the equilibrium constant from standard cell potential."⟩, a := ⟨"$E=0,\\ Q=K\\Rightarrow K=\\exp\\left(\\frac{nFE^\\circ}{RT}\\right)$", "$E=0,\\ Q=K\\Rightarrow K=\\exp\\left(\\frac{nFE^\\circ}{RT}\\right)$"⟩ },
+    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$\\ln1=0$", "$\\ln1=0$"⟩ }]
   scene := {
     alt := ⟨"Các kim loại xếp thành dãy từ mạnh đến yếu; một thanh kim loại nhúng vào dung dịch, có khí bay lên hoặc kim loại mới bám ra.",
            "Metals lined up from strong to weak; a metal strip in a solution either bubbles gas or sheds a new metal."⟩
     altLong := ⟨"Hàng quả cầu trên cùng là dãy hoạt động, từ trái sang phải giảm dần. Chọn một kim loại và một dung dịch. Nếu kim loại đứng trước, có bọt khí H₂ (với axit) hoặc kim loại mới bám lên thanh (với muối). Nếu đứng sau, không có gì xảy ra.",
                "The row of spheres on top is the series, weakening from left to right. Choose a metal and a solution. If the metal is higher, bubbles of H₂ appear (with acid) or a new metal coats the strip (with a salt). If it is lower, nothing happens."⟩
-    caption := ⟨"Chọn kim loại, dung dịch và kéo thời gian. Kim loại đứng trước trong dãy đẩy được chất đứng sau ra khỏi dung dịch. Phản ứng xảy ra hay không do vị trí trong dãy quyết định; màu dung dịch và lớp kim loại bám vào chỉ mang tính minh họa.",
-               "Choose a metal, a solution and drag the time. A metal higher in the series pushes out the one below it from the solution. Whether a reaction happens is decided by the position in the series; the colours of the solutions and the metal coating are illustrative."⟩
+    caption := ⟨"Thử dự đoán phản ứng thế bằng dãy hoạt động rồi xem xét ảnh hưởng của hoạt độ.", "Predict displacement using the activity series, then consider how activities affect the prediction."⟩
     data := ["activitySeries", "solutions", "reactions"]
     labels := [
       { key := "metal-label", text := ⟨"Thanh kim loại", "Metal strip"⟩ },

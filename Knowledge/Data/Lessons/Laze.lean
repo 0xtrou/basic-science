@@ -3,26 +3,33 @@ namespace Knowledge.Data.Laze
 open Knowledge
 
 def facts : List Fact := [
-  { id := "laze-model-0", concept := "laze", statement := ⟨"Trong miền chưa bão hòa, hệ số khuếch đại cường độ g không đổi cho dI/dz=gI. Tích phân dI/I trên đoạn L được Iout/Iin=exp(gL).", "In the unsaturated regime a constant intensity gain coefficient g gives dI/dz=gI. Integrating dI/I over length L yields Iout/Iin=exp(gL)."⟩ }]
+  { id := "laze-model-0", concept := "laze", statement := ⟨"Phát xạ kích thích trong môi trường đảo mật độ có thể khuếch đại ánh sáng. Với hệ số khuếch đại cường độ không đổi, tích phân theo chiều dài truyền.", "Stimulated emission in an inverted medium can amplify light. Integrate along the path for constant intensity gain coefficient."⟩ }]
 
 def lesson : Option Lesson := some {
   slug := "laze"
   description := ⟨"Xét phát xạ kích thích và ngưỡng laser. Đại lượng Iout/Iin biến đổi ra sao theo gL?", "Explore stimulated emission and laser threshold. How does Iout/Iin vary with gL?"⟩
-  lead := ⟨"Xét phát xạ kích thích và ngưỡng laser. Đại lượng Iout/Iin biến đổi ra sao theo gL?", "Explore stimulated emission and laser threshold. How does Iout/Iin vary with gL?"⟩
+  lead := ⟨"Giải phương trình ngưỡng để tìm hệ số khuếch đại cần thiết.", "Solve the threshold condition for the required gain coefficient."⟩
   concepts := ["laze"]
   core := [
-    ⟨"Trong miền chưa bão hòa, hệ số khuếch đại cường độ g không đổi cho dI/dz=gI. Tích phân dI/I trên đoạn L được Iout/Iin=exp(gL).", "In the unsaturated regime a constant intensity gain coefficient g gives dI/dz=gI. Integrating dI/I over length L yields Iout/Iin=exp(gL)."⟩,
-    ⟨"gL=1 → Iout/Iin≈2.718", "gL=1 → Iout/Iin≈2.718"⟩,
-    ⟨"Khuếch đại một lượt chưa đủ để dao động laser. Độ lợi một vòng phải bù tổn hao và phản xạ không hoàn hảo.", "Single-pass amplification alone does not imply lasing. Round-trip gain must compensate losses including imperfect reflection."⟩]
-  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Tốc độ biến thiên trung bình ΔIout/Iin/ΔgL trên toàn miền bằng (20.0855 − (1)) / (3 − (0)) ≈ 6.36185.", "The average rate of change ΔIout/Iin/ΔgL over the full interval is (20.0855 − (1)) / (3 − (0)) ≈ 6.36185."⟩, ⟨"Nội suy tuyến tính từ hai đầu miền tại gL = 1 cho 7.36185. Sai lệch của mô hình so với đường cát tuyến là 2.71828 − (7.36185) ≈ -4.6436.", "Linear interpolation between the endpoints at gL = 1 predicts 7.36185. The residual from the secant line is 2.71828 − (7.36185) ≈ -4.6436."⟩] }]
-  confusions := [⟨"Hai đầu miền chỉ xác định đường cát tuyến. Kiểm tra thêm các điểm bên trong trước khi kết luận quan hệ tuyến tính.", "The endpoints determine only a secant line. Test interior points before inferring linearity."⟩]
+    ⟨"Phát xạ kích thích trong môi trường đảo mật độ có thể khuếch đại ánh sáng. Với hệ số khuếch đại cường độ không đổi, tích phân theo chiều dài truyền.", "Stimulated emission in an inverted medium can amplify light. Integrate along the path for constant intensity gain coefficient."⟩,
+    ⟨"$\\frac{dI}{dz}=gI,\\quad\\frac{I_{\\rm out}}{I_{\\rm in}}=e^{gL}$", "$\\frac{dI}{dz}=gI,\\quad\\frac{I_{\\rm out}}{I_{\\rm in}}=e^{gL}$"⟩,
+    ⟨"$R_1R_2e^{2(g_{\\rm th}-\\alpha)L}=1$", "$R_1R_2e^{2(g_{\\rm th}-\\alpha)L}=1$"⟩]
+  sections := [
+    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
+      ⟨"$g$ là hệ số khuếch đại cường độ. $\\alpha$ là hệ số suy hao cường độ phân bố.", "$g$ denotes intensity gain coefficient. $\\alpha$ denotes distributed intensity loss coefficient."⟩,
+      ⟨"$\\int_{I_{\\rm in}}^{I_{\\rm out}}\\frac{dI}{I}=gL$", "$\\int_{I_{\\rm in}}^{I_{\\rm out}}\\frac{dI}{I}=gL$"⟩,
+      ⟨"Đồ thị là khuếch đại một lượt chưa bão hòa. Tại ngưỡng của một mode cộng hưởng, hai hệ số phản xạ công suất và suy hao phân bố cân bằng khuếch đại khứ hồi.", "The plot is unsaturated single-pass gain. At threshold for a resonant mode, two power reflectivities and distributed loss balance round-trip amplification."⟩] },
+    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
+      ⟨"$gL=1$", "$gL=1$"⟩,
+      ⟨"$I_{\\rm out}/I_{\\rm in}=e^1\\approx2.718$", "$I_{\\rm out}/I_{\\rm in}=e^1\\approx2.718$"⟩] }]
+  confusions := [⟨"Khuếch đại một lượt lớn hơn một chưa bảo đảm đạt ngưỡng dao động.", "Single-pass amplification above unity does not guarantee oscillation."⟩]
   selfCheck := [
-    { q := ⟨"Tính Iout/Iin khi gL = 1.", "Find Iout/Iin for gL = 1."⟩, a := ⟨"gL=1 → Iout/Iin≈2.718", "gL=1 → Iout/Iin≈2.718"⟩ },
-    { q := ⟨"Khi gL tăng từ 0 đến 3, độ biến thiên của Iout/Iin bằng bao nhiêu?", "As gL changes from 0 to 3, what is the net change in Iout/Iin?"⟩, a := ⟨"Lấy giá trị cuối trừ giá trị đầu: 20.086 − (1) ≈ 19.086", "Subtract the initial value from the final value: 20.086 − (1) ≈ 19.086"⟩ }]
+    { q := ⟨"Giải phương trình ngưỡng để tìm hệ số khuếch đại cần thiết.", "Solve the threshold condition for the required gain coefficient."⟩, a := ⟨"$g_{\\rm th}=\\alpha+\\frac1{2L}\\ln\\frac1{R_1R_2}$", "$g_{\\rm th}=\\alpha+\\frac1{2L}\\ln\\frac1{R_1R_2}$"⟩ },
+    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$\\ln(1/(R_1R_2))>0$", "$\\ln(1/(R_1R_2))>0$"⟩ }]
   scene := {
     alt := ⟨"Đồ thị Iout/Iin theo gL trên miền từ 0 tới 3.", "Graph of Iout/Iin against gL over the interval from 0 to 3."⟩
-    altLong := ⟨"Trong miền chưa bão hòa, hệ số khuếch đại cường độ g không đổi cho dI/dz=gI. Tích phân dI/I trên đoạn L được Iout/Iin=exp(gL).", "In the unsaturated regime a constant intensity gain coefficient g gives dI/dz=gI. Integrating dI/I over length L yields Iout/Iin=exp(gL)."⟩
-    caption := ⟨"Thay đổi gL và so sánh với điểm chuẩn gL=1 → Iout/Iin≈2.718.", "Vary gL and compare with the reference point gL=1 → Iout/Iin≈2.718."⟩
+    altLong := ⟨"Phát xạ kích thích trong môi trường đảo mật độ có thể khuếch đại ánh sáng. Với hệ số khuếch đại cường độ không đổi, tích phân theo chiều dài truyền.", "Stimulated emission in an inverted medium can amplify light. Integrate along the path for constant intensity gain coefficient."⟩
+    caption := ⟨"Thay đổi tham số và kiểm tra giá trị dự đoán khi $gL=1$.", "Vary the input and check your prediction at $gL=1$."⟩
     labels := [⟨"first", ⟨"gL", "gL"⟩⟩, ⟨"result", ⟨"Iout/Iin", "Iout/Iin"⟩⟩]
   }
 }

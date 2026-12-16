@@ -536,3 +536,13 @@ html[data-theme=light] {
   .site-header__tools .progress-pill { display:none; }
   .site-header__tools #theme { min-width:34px; width:34px; }
 }
+
+/* Keep long derivations scrollable inside the reading column. */
+.reading, .qa li, .prediction { min-width: 0; }
+.katex-display { max-width: 100%; overflow-x: auto; padding: .35em 0; }
+.katex-display > .katex { width: max-content; min-width: 100%; }
+.reading .katex, .prediction .katex, .stage .katex { font-size: 1.08em; }
+.prediction strong { min-width: 0; display: block; }
+@media (max-width: 40rem) {
+  .reading .katex, .prediction .katex { font-size: .96em; }
+}

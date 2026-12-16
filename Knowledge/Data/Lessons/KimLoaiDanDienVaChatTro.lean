@@ -47,17 +47,24 @@ def facts : List Fact := [
 def lesson : Option Lesson := some {
   slug := "kim-loai-dan-dien-va-chat-tro"
   description := ⟨"Mô hình Drude và thời gian hồi phục. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Drude transport and relaxation. Examine the model, its assumptions and its limits."⟩
-  lead := ⟨"Mô hình Drude và thời gian hồi phục. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Drude transport and relaxation. Examine the model, its assumptions and its limits."⟩
+  lead := ⟨"Giữ nguyên mật độ và khối lượng. Nếu thời gian hồi phục giảm từ 20 xuống 10 femtôgiây thì điện trở suất đổi thế nào?", "At fixed density and mass, how does resistivity change when relaxation time falls from 20 to 10 femtoseconds?"⟩
   concepts := ["lien-ket-kim-loai", "kim-loai-dan-dien", "chat-tro"]
   core := [
-    ⟨"Trong mô hình Drude, cân bằng lực điện và mất động lượng do tán xạ cho vận tốc trôi v=−eEτ/m. Nhân với mật độ điện tích −ne suy ra σ=ne²τ/m.", "In the Drude model electrical forcing balances momentum relaxation to give drift velocity v=−eEτ/m. Multiplication by charge density −ne yields σ=ne²τ/m."⟩,
-    ⟨"Giữ n và m cố định, nếu τ giảm từ 20 fs xuống 10 fs, độ dẫn giảm một nửa, điện trở suất tăng gấp đôi.", "At fixed n and m a drop in τ from 20 fs to 10 fs halves conductivity and doubles resistivity."⟩,
-    ⟨"Không. Vận chuyển điện tích và biến thiên năng lượng tự do của phản ứng là hai đại lượng khác nhau.", "No. Charge transport and reaction free energy describe distinct properties."⟩]
-  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Điện trở suất khi độ dẫn bằng 5 × 10⁷ S/m?", "Resistivity at a conductivity of 5 × 10⁷ S/m?"⟩, ⟨"ρ = 1/σ = 2 × 10⁻⁸ Ω·m", "ρ = 1/σ = 2 × 10⁻⁸ Ω·m"⟩] }]
-  confusions := [⟨"Không. Vận chuyển điện tích và biến thiên năng lượng tự do của phản ứng là hai đại lượng khác nhau.", "No. Charge transport and reaction free energy describe distinct properties."⟩]
+    ⟨"Trong mô hình Drude, lực điện và sự hồi phục động lượng cân bằng ở trạng thái dừng. Nhân vận tốc trôi với mật độ điện tích để tìm mật độ dòng.", "In the Drude model electrical forcing balances momentum relaxation at steady state. Multiply drift velocity by charge density to obtain current density."⟩,
+    ⟨"$0=-e\\mathbf E-\\frac{m\\mathbf v_d}{\\tau}$", "$0=-e\\mathbf E-\\frac{m\\mathbf v_d}{\\tau}$"⟩,
+    ⟨"$\\mathbf J=-ne\\mathbf v_d,\\quad\\sigma=\\frac{ne^2\\tau}m$", "$\\mathbf J=-ne\\mathbf v_d,\\quad\\sigma=\\frac{ne^2\\tau}m$"⟩]
+  sections := [
+    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
+      ⟨"$\\tau$ là thời gian hồi phục động lượng. $n$ là mật độ electron dẫn.", "$\\tau$ denotes momentum relaxation time. $n$ denotes conduction electron density."⟩,
+      ⟨"$\\mathbf v_d=-\\frac{e\\tau}m\\mathbf E$", "$\\mathbf v_d=-\\frac{e\\tau}m\\mathbf E$"⟩,
+      ⟨"Thời gian hồi phục mô tả mất động lượng có hướng. Độ dẫn cao không quyết định tính trơ hóa học hoặc năng lượng tự do phản ứng.", "Relaxation time describes loss of directed momentum. High conductivity does not determine chemical inertness or reaction free energy."⟩] },
+    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
+      ⟨"$\\sigma=5\\times10^7\\,\\mathrm{S/m}$", "$\\sigma=5\\times10^7\\,\\mathrm{S/m}$"⟩,
+      ⟨"$\\rho=1/\\sigma=2\\times10^{-8}\\,\\Omega\\,\\mathrm m$", "$\\rho=1/\\sigma=2\\times10^{-8}\\,\\Omega\\,\\mathrm m$"⟩] }]
+  confusions := [⟨"Vận tốc trôi khác vận tốc chuyển động nhiệt vi mô.", "Drift velocity differs from microscopic thermal velocity."⟩]
   selfCheck := [
-    { q := ⟨"Độ dẫn cao có suy ra tính trơ hóa học không?", "Does high conductivity imply chemical inertness?"⟩, a := ⟨"Không. Vận chuyển điện tích và biến thiên năng lượng tự do của phản ứng là hai đại lượng khác nhau.", "No. Charge transport and reaction free energy describe distinct properties."⟩ },
-    { q := ⟨"Điện trở suất khi độ dẫn bằng 5 × 10⁷ S/m?", "Resistivity at a conductivity of 5 × 10⁷ S/m?"⟩, a := ⟨"ρ = 1/σ = 2 × 10⁻⁸ Ω·m", "ρ = 1/σ = 2 × 10⁻⁸ Ω·m"⟩ }]
+    { q := ⟨"Giữ nguyên mật độ và khối lượng. Nếu thời gian hồi phục giảm từ 20 xuống 10 femtôgiây thì điện trở suất đổi thế nào?", "At fixed density and mass, how does resistivity change when relaxation time falls from 20 to 10 femtoseconds?"⟩, a := ⟨"$\\rho'/\\rho=\\tau/\\tau'=2$", "$\\rho'/\\rho=\\tau/\\tau'=2$"⟩ },
+    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$\\sigma/\\tau=ne^2/m$", "$\\sigma/\\tau=ne^2/m$"⟩ }]
   scene := {
     alt := ⟨"Mạng ion kim loại với các electron xanh trôi qua; chọn khí agon thì không còn electron tự do.",
            "A metal ion lattice with blue electrons drifting through it; choose argon and no free electrons remain."⟩

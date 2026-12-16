@@ -3,27 +3,34 @@ namespace Knowledge.Data.TraiDatQuayMatTroiMua
 open Knowledge
 
 def facts : List Fact := [
-  { id := "trai-dat-quay-mat-troi-mua-model-0", concept := "trai-dat-quanh-mat-troi", statement := ⟨"Ở vĩ độ 40° Bắc, độ cao Mặt Trời lúc giữa trưa là α=90°−abs(40°−δ). Xích vĩ δ biến thiên theo mùa do trục Trái Đất nghiêng khoảng 23,44°.", "At 40° north the solar noon elevation is α=90°−abs(40°−δ). Declination δ changes through the year because Earth has about 23.44° of axial tilt."⟩ },
-  { id := "trai-dat-quay-mat-troi-mua-model-1", concept := "bon-mua", statement := ⟨"Góc chiếu chỉ cho bức xạ tức thời. Tổng năng lượng ngày còn phụ thuộc độ dài ban ngày và mây.", "Sun angle constrains instantaneous irradiance. Daily energy also depends on day length and clouds."⟩ }]
+  { id := "trai-dat-quay-mat-troi-mua-model-0", concept := "trai-dat-quanh-mat-troi", statement := ⟨"Tại trưa Mặt Trời, góc thiên đỉnh bằng độ lớn hiệu giữa vĩ độ và xích vĩ Mặt Trời. Đồ thị lấy vĩ độ bốn mươi độ Bắc.", "At solar noon, zenith angle equals the absolute difference between latitude and solar declination. The plot uses forty degrees north."⟩ },
+  { id := "trai-dat-quay-mat-troi-mua-model-1", concept := "bon-mua", statement := ⟨"Độ nghiêng trục làm xích vĩ biến thiên theo mùa. Tổng bức xạ ngày còn phụ thuộc độ dài ngày và khí quyển.", "Axial tilt makes declination vary seasonally. Daily irradiation also depends on daylight duration and the atmosphere."⟩ }]
 
 def lesson : Option Lesson := some {
   slug := "trai-dat-quay-mat-troi-mua"
   description := ⟨"Xét độ nghiêng trục và mùa. Đại lượng α (°) biến đổi ra sao theo δ (°)?", "Explore obliquity and seasons. How does α (°) vary with δ (°)?"⟩
-  lead := ⟨"Xét độ nghiêng trục và mùa. Đại lượng α (°) biến đổi ra sao theo δ (°)?", "Explore obliquity and seasons. How does α (°) vary with δ (°)?"⟩
+  lead := ⟨"Tính độ cao Mặt Trời vào điểm chí mùa đông ở Bắc bán cầu, bỏ qua khúc xạ.", "Find the northern winter solstice noon elevation, neglecting refraction."⟩
   concepts := ["trai-dat-quanh-mat-troi", "bon-mua"]
   core := [
-    ⟨"Ở vĩ độ 40° Bắc, độ cao Mặt Trời lúc giữa trưa là α=90°−abs(40°−δ). Xích vĩ δ biến thiên theo mùa do trục Trái Đất nghiêng khoảng 23,44°.", "At 40° north the solar noon elevation is α=90°−abs(40°−δ). Declination δ changes through the year because Earth has about 23.44° of axial tilt."⟩,
-    ⟨"δ=10° → α=60°", "δ=10° → α=60°"⟩,
-    ⟨"Góc chiếu chỉ cho bức xạ tức thời. Tổng năng lượng ngày còn phụ thuộc độ dài ban ngày và mây.", "Sun angle constrains instantaneous irradiance. Daily energy also depends on day length and clouds."⟩]
-  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Tốc độ biến thiên trung bình Δα (°)/Δδ (°) trên toàn miền bằng (73 − (27)) / (23 − (-23)) ≈ 1.", "The average rate of change Δα (°)/Δδ (°) over the full interval is (73 − (27)) / (23 − (-23)) ≈ 1."⟩, ⟨"Nội suy tuyến tính từ hai đầu miền tại δ (°) = 10 cho 60. Sai lệch của mô hình so với đường cát tuyến là 60 − (60) ≈ 0.", "Linear interpolation between the endpoints at δ (°) = 10 predicts 60. The residual from the secant line is 60 − (60) ≈ 0."⟩] }]
-  confusions := [⟨"Hai đầu miền chỉ xác định đường cát tuyến. Kiểm tra thêm các điểm bên trong trước khi kết luận quan hệ tuyến tính.", "The endpoints determine only a secant line. Test interior points before inferring linearity."⟩]
+    ⟨"Tại trưa Mặt Trời, góc thiên đỉnh bằng độ lớn hiệu giữa vĩ độ và xích vĩ Mặt Trời. Đồ thị lấy vĩ độ bốn mươi độ Bắc.", "At solar noon, zenith angle equals the absolute difference between latitude and solar declination. The plot uses forty degrees north."⟩,
+    ⟨"$z=\\lvert\\varphi-\\delta\\rvert,\\quad\\varphi=40^\\circ$", "$z=\\lvert\\varphi-\\delta\\rvert,\\quad\\varphi=40^\\circ$"⟩,
+    ⟨"$\\alpha=90^\\circ-z$", "$\\alpha=90^\\circ-z$"⟩]
+  sections := [
+    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
+      ⟨"$\\varphi$ là vĩ độ người quan sát. $\\delta$ là xích vĩ Mặt Trời.", "$\\varphi$ denotes observer latitude. $\\delta$ denotes solar declination."⟩,
+      ⟨"$\\sin\\alpha=\\sin\\varphi\\sin\\delta+\\cos\\varphi\\cos\\delta$", "$\\sin\\alpha=\\sin\\varphi\\sin\\delta+\\cos\\varphi\\cos\\delta$"⟩,
+      ⟨"Độ nghiêng trục làm xích vĩ biến thiên theo mùa. Tổng bức xạ ngày còn phụ thuộc độ dài ngày và khí quyển.", "Axial tilt makes declination vary seasonally. Daily irradiation also depends on daylight duration and the atmosphere."⟩] },
+    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
+      ⟨"$\\delta=10^\\circ$", "$\\delta=10^\\circ$"⟩,
+      ⟨"$\\alpha=90^\\circ-30^\\circ=60^\\circ$", "$\\alpha=90^\\circ-30^\\circ=60^\\circ$"⟩] }]
+  confusions := [⟨"Xích vĩ là tọa độ của Mặt Trời trên thiên cầu. Vĩ độ mô tả vị trí người quan sát.", "Declination locates the Sun on the celestial sphere. Latitude locates the observer."⟩]
   selfCheck := [
-    { q := ⟨"Tính α (°) khi δ (°) = 10.", "Find α (°) for δ (°) = 10."⟩, a := ⟨"δ=10° → α=60°", "δ=10° → α=60°"⟩ },
-    { q := ⟨"Khi δ (°) tăng từ -23 đến 23, độ biến thiên của α (°) bằng bao nhiêu?", "As δ (°) changes from -23 to 23, what is the net change in α (°)?"⟩, a := ⟨"Lấy giá trị cuối trừ giá trị đầu: 73 − (27) ≈ 46", "Subtract the initial value from the final value: 73 − (27) ≈ 46"⟩ }]
+    { q := ⟨"Tính độ cao Mặt Trời vào điểm chí mùa đông ở Bắc bán cầu, bỏ qua khúc xạ.", "Find the northern winter solstice noon elevation, neglecting refraction."⟩, a := ⟨"$\\alpha=90^\\circ-\\lvert40^\\circ+23.44^\\circ\\rvert=26.56^\\circ$", "$\\alpha=90^\\circ-\\lvert40^\\circ+23.44^\\circ\\rvert=26.56^\\circ$"⟩ },
+    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$\\alpha(0^\\circ)=90^\\circ-40^\\circ=50^\\circ$", "$\\alpha(0^\\circ)=90^\\circ-40^\\circ=50^\\circ$"⟩ }]
   scene := {
     alt := ⟨"Đồ thị α (°) theo δ (°) trên miền từ -23 tới 23.", "Graph of α (°) against δ (°) over the interval from -23 to 23."⟩
-    altLong := ⟨"Ở vĩ độ 40° Bắc, độ cao Mặt Trời lúc giữa trưa là α=90°−abs(40°−δ). Xích vĩ δ biến thiên theo mùa do trục Trái Đất nghiêng khoảng 23,44°.", "At 40° north the solar noon elevation is α=90°−abs(40°−δ). Declination δ changes through the year because Earth has about 23.44° of axial tilt."⟩
-    caption := ⟨"Thay đổi δ (°) và so sánh với điểm chuẩn δ=10° → α=60°.", "Vary δ (°) and compare with the reference point δ=10° → α=60°."⟩
+    altLong := ⟨"Tại trưa Mặt Trời, góc thiên đỉnh bằng độ lớn hiệu giữa vĩ độ và xích vĩ Mặt Trời. Đồ thị lấy vĩ độ bốn mươi độ Bắc.", "At solar noon, zenith angle equals the absolute difference between latitude and solar declination. The plot uses forty degrees north."⟩
+    caption := ⟨"Thay đổi tham số và kiểm tra giá trị dự đoán khi $\\delta=10^\\circ$.", "Vary the input and check your prediction at $\\delta=10^\\circ$."⟩
     labels := [⟨"first", ⟨"δ (°)", "δ (°)"⟩⟩, ⟨"result", ⟨"α (°)", "α (°)"⟩⟩]
   }
 }

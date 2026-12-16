@@ -51,17 +51,24 @@ def facts : List Fact := [
 def lesson : Option Lesson := some {
   slug := "bang-tuan-hoan"
   description := ⟨"Điện tích hiệu dụng và tính tuần hoàn. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Effective charge and periodicity. Examine the model, its assumptions and its limits."⟩
-  lead := ⟨"Điện tích hiệu dụng và tính tuần hoàn. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Effective charge and periodicity. Examine the model, its assumptions and its limits."⟩
+  lead := ⟨"Nếu điện tích hiệu dụng tăng gấp đôi ở cùng lớp, thang bán kính thay đổi thế nào?", "If effective charge doubles within a shell, how does the radius scale change?"⟩
   concepts := ["bang-tuan-hoan"]
   core := [
-    ⟨"Trong mô hình trường trung bình, các electron khác che chắn hạt nhân. Viết Z hiệu dụng = Z−S, với S phụ thuộc độ xuyên sâu của obitan.", "In a mean-field picture other electrons screen the nucleus. Write effective charge as Z−S, where screening S depends on orbital penetration."⟩,
-    ⟨"Nếu Z=11 và giả sử S=9, thu được Z hiệu dụng bằng 2. Với cùng n, thang bán kính gần đúng n²/Z hiệu dụng giảm một nửa khi điện tích hiệu dụng tăng gấp đôi.", "For Z=11 and assumed S=9 the effective charge is 2. At fixed n, the approximate radius scale n² divided by effective charge halves when effective charge doubles."⟩,
-    ⟨"Trong nguyên tử nhiều electron, 2s xuyên sâu hơn nên chịu che chắn khác 2p.", "In a many-electron atom 2s penetrates farther and experiences different screening."⟩]
-  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Ước lượng điện tích hiệu dụng khi Z = 11 và độ che chắn bằng 8,8.", "Estimate effective nuclear charge for Z = 11 and shielding of 8.8."⟩, ⟨"Zeff = 11 − 8.8 = 2.2", "Zeff = 11 − 8.8 = 2.2"⟩] }]
-  confusions := [⟨"Trong nguyên tử nhiều electron, 2s xuyên sâu hơn nên chịu che chắn khác 2p.", "In a many-electron atom 2s penetrates farther and experiences different screening."⟩]
+    ⟨"Trong gần đúng trường trung bình, các electron khác che chắn một phần điện tích hạt nhân. Hệ số che chắn phụ thuộc độ xuyên thấu của obitan.", "In a mean-field picture other electrons screen part of the nuclear charge. Screening depends on orbital penetration."⟩,
+    ⟨"$Z_{\\rm eff}=Z-S$", "$Z_{\\rm eff}=Z-S$"⟩,
+    ⟨"$r_{\\rm char}\\sim a_0\\frac{n^2}{Z_{\\rm eff}}$", "$r_{\\rm char}\\sim a_0\\frac{n^2}{Z_{\\rm eff}}$"⟩]
+  sections := [
+    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
+      ⟨"$S$ là hệ số che chắn. $a_0$ là bán kính Bohr.", "$S$ denotes screening constant. $a_0$ denotes Bohr radius."⟩,
+      ⟨"$\\frac{r_2}{r_1}\\sim\\frac{Z_{\\rm eff,1}}{Z_{\\rm eff,2}}\\quad(n=\\mathrm{const})$", "$\\frac{r_2}{r_1}\\sim\\frac{Z_{\\rm eff,1}}{Z_{\\rm eff,2}}\\quad(n=\\mathrm{const})$"⟩,
+      ⟨"Đây là thang bán kính gần đúng kiểu hydro. Ở cùng lớp, obitan s có mật độ gần hạt nhân lớn hơn obitan p, nên thường chịu che chắn yếu hơn.", "This is a hydrogenic radius scale. Within a shell, s orbitals have greater density near the nucleus than p orbitals and tend to be less screened."⟩] },
+    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
+      ⟨"$Z=11,\\ S=8.8$", "$Z=11,\\ S=8.8$"⟩,
+      ⟨"$Z_{\\rm eff}=11-8.8=2.2$", "$Z_{\\rm eff}=11-8.8=2.2$"⟩] }]
+  confusions := [⟨"Hệ số che chắn không phải lúc nào cũng bằng số electron lớp trong.", "Screening need not equal the count of inner electrons."⟩]
   selfCheck := [
-    { q := ⟨"Vì sao 2s và 2p có thể khác năng lượng?", "Why can 2s and 2p differ in energy?"⟩, a := ⟨"Trong nguyên tử nhiều electron, 2s xuyên sâu hơn nên chịu che chắn khác 2p.", "In a many-electron atom 2s penetrates farther and experiences different screening."⟩ },
-    { q := ⟨"Ước lượng điện tích hiệu dụng khi Z = 11 và độ che chắn bằng 8,8.", "Estimate effective nuclear charge for Z = 11 and shielding of 8.8."⟩, a := ⟨"Zeff = 11 − 8.8 = 2.2", "Zeff = 11 − 8.8 = 2.2"⟩ }]
+    { q := ⟨"Nếu điện tích hiệu dụng tăng gấp đôi ở cùng lớp, thang bán kính thay đổi thế nào?", "If effective charge doubles within a shell, how does the radius scale change?"⟩, a := ⟨"$r'_{\\rm char}/r_{\\rm char}\\approx1/2$", "$r'_{\\rm char}/r_{\\rm char}\\approx1/2$"⟩ },
+    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$\\partial_S(Z-S)=-1$", "$\\partial_S(Z-S)=-1$"⟩ }]
   scene := {
     alt := ⟨"Bảng tuần hoàn 18 nguyên tố đầu: bấm nút để làm nổi bật một chu kì hoặc một nhóm.",
            "Periodic table of the first 18 elements: press a button to highlight one period or one group."⟩

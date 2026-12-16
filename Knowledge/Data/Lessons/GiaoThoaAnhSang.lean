@@ -3,26 +3,33 @@ namespace Knowledge.Data.GiaoThoaAnhSang
 open Knowledge
 
 def facts : List Fact := [
-  { id := "giao-thoa-anh-sang-model-0", concept := "giao-thoa-anh-sang", statement := ⟨"Cộng hai biên độ phức bằng nhau A và A exp(iφ), rồi lấy bình phương môđun. Chuẩn hóa theo 4A² cho I/Imax=cos²(φ/2).", "Add equal complex amplitudes A and A exp(iφ), then square the modulus. Normalizing by 4A² gives I/Imax=cos²(φ/2)."⟩ }]
+  { id := "giao-thoa-anh-sang-model-0", concept := "giao-thoa-anh-sang", statement := ⟨"Cộng biên độ phức của hai sóng kết hợp cùng phân cực và cùng biên độ trước khi lấy bình phương môđun.", "Add complex amplitudes of two coherent waves of identical polarization and amplitude before taking the squared modulus."⟩ }]
 
 def lesson : Option Lesson := some {
   slug := "giao-thoa-anh-sang"
   description := ⟨"Xét giao thoa và pha tương đối. Đại lượng I/Imax biến đổi ra sao theo φ (°)?", "Explore interference and relative phase. How does I/Imax vary with φ (°)?"⟩
-  lead := ⟨"Xét giao thoa và pha tương đối. Đại lượng I/Imax biến đổi ra sao theo φ (°)?", "Explore interference and relative phase. How does I/Imax vary with φ (°)?"⟩
+  lead := ⟨"Với biên độ tỉ lệ hai trên một, cực tiểu bằng bao nhiêu phần cực đại?", "For amplitudes in a two-to-one ratio, what fraction of peak intensity remains at the minimum?"⟩
   concepts := ["giao-thoa-anh-sang"]
   core := [
-    ⟨"Cộng hai biên độ phức bằng nhau A và A exp(iφ), rồi lấy bình phương môđun. Chuẩn hóa theo 4A² cho I/Imax=cos²(φ/2).", "Add equal complex amplitudes A and A exp(iφ), then square the modulus. Normalizing by 4A² gives I/Imax=cos²(φ/2)."⟩,
-    ⟨"φ=90° → I/Imax=0.5", "φ=90° → I/Imax=0.5"⟩,
-    ⟨"Triệt tiêu hoàn toàn đòi hỏi hai sóng kết hợp, cùng phân cực, cùng biên độ và lệch pha π.", "Complete cancellation requires coherent waves of equal amplitude and polarization with a phase difference of π."⟩]
-  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Tốc độ biến thiên trung bình ΔI/Imax/Δφ (°) trên toàn miền bằng (1 − (1)) / (360 − (0)) ≈ 0.", "The average rate of change ΔI/Imax/Δφ (°) over the full interval is (1 − (1)) / (360 − (0)) ≈ 0."⟩, ⟨"Nội suy tuyến tính từ hai đầu miền tại φ (°) = 90 cho 1. Sai lệch của mô hình so với đường cát tuyến là 0.5 − (1) ≈ -0.5.", "Linear interpolation between the endpoints at φ (°) = 90 predicts 1. The residual from the secant line is 0.5 − (1) ≈ -0.5."⟩] }]
-  confusions := [⟨"Hai đầu miền chỉ xác định đường cát tuyến. Kiểm tra thêm các điểm bên trong trước khi kết luận quan hệ tuyến tính.", "The endpoints determine only a secant line. Test interior points before inferring linearity."⟩]
+    ⟨"Cộng biên độ phức của hai sóng kết hợp cùng phân cực và cùng biên độ trước khi lấy bình phương môđun.", "Add complex amplitudes of two coherent waves of identical polarization and amplitude before taking the squared modulus."⟩,
+    ⟨"$\\mathcal A=A(1+e^{i\\phi})$", "$\\mathcal A=A(1+e^{i\\phi})$"⟩,
+    ⟨"$\\frac I{I_{\\max}}=\\frac{2+2\\cos\\phi}{4}=\\cos^2\\frac\\phi2$", "$\\frac I{I_{\\max}}=\\frac{2+2\\cos\\phi}{4}=\\cos^2\\frac\\phi2$"⟩]
+  sections := [
+    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
+      ⟨"$\\phi$ là độ lệch pha. $I_{\\max}$ là cường độ ở giao thoa cực đại.", "$\\phi$ denotes relative phase. $I_{\\max}$ denotes constructive interference intensity."⟩,
+      ⟨"$\\lvert1+e^{i\\phi}\\rvert^2=(1+e^{i\\phi})(1+e^{-i\\phi})$", "$\\lvert1+e^{i\\phi}\\rvert^2=(1+e^{i\\phi})(1+e^{-i\\phi})$"⟩,
+      ⟨"Số hạng chéo tạo vân giao thoa. Pha ngẫu nhiên đều làm trung bình số hạng này bằng không, còn tổng cường độ riêng vẫn tồn tại.", "The cross term produces fringes. Uniform random phase averages that term to zero while the individual intensities remain."⟩] },
+    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
+      ⟨"$\\phi=90^\\circ$", "$\\phi=90^\\circ$"⟩,
+      ⟨"$I/I_{\\max}=\\cos^2(45^\\circ)=1/2$", "$I/I_{\\max}=\\cos^2(45^\\circ)=1/2$"⟩] }]
+  confusions := [⟨"Đảo pha chỉ triệt tiêu hoàn toàn khi hai biên độ bằng nhau và cùng phân cực.", "Opposite phases cancel fully only for equal amplitudes and matching polarization."⟩]
   selfCheck := [
-    { q := ⟨"Tính I/Imax khi φ (°) = 90.", "Find I/Imax for φ (°) = 90."⟩, a := ⟨"φ=90° → I/Imax=0.5", "φ=90° → I/Imax=0.5"⟩ },
-    { q := ⟨"Khi φ (°) tăng từ 0 đến 360, độ biến thiên của I/Imax bằng bao nhiêu?", "As φ (°) changes from 0 to 360, what is the net change in I/Imax?"⟩, a := ⟨"Lấy giá trị cuối trừ giá trị đầu: 1 − (1) ≈ 0", "Subtract the initial value from the final value: 1 − (1) ≈ 0"⟩ }]
+    { q := ⟨"Với biên độ tỉ lệ hai trên một, cực tiểu bằng bao nhiêu phần cực đại?", "For amplitudes in a two-to-one ratio, what fraction of peak intensity remains at the minimum?"⟩, a := ⟨"$\\frac{I_{\\min}}{I_{\\max}}=\\left(\\frac{2-1}{2+1}\\right)^2=\\frac19$", "$\\frac{I_{\\min}}{I_{\\max}}=\\left(\\frac{2-1}{2+1}\\right)^2=\\frac19$"⟩ },
+    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$1+e^{i\\pi}=0$", "$1+e^{i\\pi}=0$"⟩ }]
   scene := {
     alt := ⟨"Đồ thị I/Imax theo φ (°) trên miền từ 0 tới 360.", "Graph of I/Imax against φ (°) over the interval from 0 to 360."⟩
-    altLong := ⟨"Cộng hai biên độ phức bằng nhau A và A exp(iφ), rồi lấy bình phương môđun. Chuẩn hóa theo 4A² cho I/Imax=cos²(φ/2).", "Add equal complex amplitudes A and A exp(iφ), then square the modulus. Normalizing by 4A² gives I/Imax=cos²(φ/2)."⟩
-    caption := ⟨"Thay đổi φ (°) và so sánh với điểm chuẩn φ=90° → I/Imax=0.5.", "Vary φ (°) and compare with the reference point φ=90° → I/Imax=0.5."⟩
+    altLong := ⟨"Cộng biên độ phức của hai sóng kết hợp cùng phân cực và cùng biên độ trước khi lấy bình phương môđun.", "Add complex amplitudes of two coherent waves of identical polarization and amplitude before taking the squared modulus."⟩
+    caption := ⟨"Thay đổi tham số và kiểm tra giá trị dự đoán khi $\\phi=90^\\circ$.", "Vary the input and check your prediction at $\\phi=90^\\circ$."⟩
     labels := [⟨"first", ⟨"φ (°)", "φ (°)"⟩⟩, ⟨"result", ⟨"I/Imax", "I/Imax"⟩⟩]
   }
 }

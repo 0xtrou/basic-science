@@ -3,27 +3,34 @@ namespace Knowledge.Data.NguyenTuBoQuangPho
 open Knowledge
 
 def facts : List Fact := [
-  { id := "nguyen-tu-bo-quang-pho-model-0", concept := "mau-bo", statement := ⟨"Trong gần đúng hydro phi tương đối tính, Eₙ≈−13,6/n² eV. Chuyển từ n về 2 phát photon có năng lượng 13,6(1/4−1/n²) eV, nên λ≈1240/ΔE nm.", "For nonrelativistic hydrogen, Eₙ≈−13.6/n² eV. A transition from n to 2 emits a photon of energy 13.6(1/4−1/n²) eV, giving λ≈1240/ΔE nm."⟩ },
-  { id := "nguyen-tu-bo-quang-pho-model-1", concept := "quang-pho-vach", statement := ⟨"Các vạch Balmer hội tụ về giới hạn khi n tăng. Mô hình bỏ qua cấu trúc tinh tế và hiệu chỉnh khối lượng rút gọn.", "Balmer lines converge as n increases. This model neglects fine structure and reduced mass corrections."⟩ }]
+  { id := "nguyen-tu-bo-quang-pho-model-0", concept := "mau-bo", statement := ⟨"Trong gần đúng Coulomb phi tương đối tính, lấy mốc năng lượng tại ion hóa. Dãy Balmer gồm các chuyển mức phát xạ về mức thứ hai.", "In the nonrelativistic Coulomb approximation set zero energy at ionization. Balmer emission lines end on the second level."⟩ },
+  { id := "nguyen-tu-bo-quang-pho-model-1", concept := "quang-pho-vach", statement := ⟨"Lấy năng lượng đầu trừ năng lượng cuối. Các vạch hội tụ khi số lượng tử chính tăng. Mô hình bỏ qua cấu trúc tinh tế và hiệu chỉnh khối lượng rút gọn.", "Subtract final energy from initial energy. Lines converge as the principal quantum number increases. Fine structure and reduced mass corrections are omitted."⟩ }]
 
 def lesson : Option Lesson := some {
   slug := "nguyen-tu-bo-quang-pho"
   description := ⟨"Xét phổ hydro và chuyển mức. Đại lượng λ (nm) biến đổi ra sao theo n?", "Explore hydrogen spectra and transitions. How does λ (nm) vary with n?"⟩
-  lead := ⟨"Xét phổ hydro và chuyển mức. Đại lượng λ (nm) biến đổi ra sao theo n?", "Explore hydrogen spectra and transitions. How does λ (nm) vary with n?"⟩
+  lead := ⟨"Tìm giới hạn bước sóng khi mức đầu tiến tới ngưỡng ion hóa.", "Find the limiting wavelength as the initial level approaches ionization."⟩
   concepts := ["mau-bo", "quang-pho-vach"]
   core := [
-    ⟨"Trong gần đúng hydro phi tương đối tính, Eₙ≈−13,6/n² eV. Chuyển từ n về 2 phát photon có năng lượng 13,6(1/4−1/n²) eV, nên λ≈1240/ΔE nm.", "For nonrelativistic hydrogen, Eₙ≈−13.6/n² eV. A transition from n to 2 emits a photon of energy 13.6(1/4−1/n²) eV, giving λ≈1240/ΔE nm."⟩,
-    ⟨"n=3 → λ≈656.47 nm", "n=3 → λ≈656.47 nm"⟩,
-    ⟨"Các vạch Balmer hội tụ về giới hạn khi n tăng. Mô hình bỏ qua cấu trúc tinh tế và hiệu chỉnh khối lượng rút gọn.", "Balmer lines converge as n increases. This model neglects fine structure and reduced mass corrections."⟩]
-  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Tốc độ biến thiên trung bình Δλ (nm)/Δn trên toàn miền bằng (375.126 − (656.471)) / (12 − (3)) ≈ -31.2605.", "The average rate of change Δλ (nm)/Δn over the full interval is (375.126 − (656.471)) / (12 − (3)) ≈ -31.2605."⟩, ⟨"Nội suy tuyến tính từ hai đầu miền tại n = 3 cho 656.471. Sai lệch của mô hình so với đường cát tuyến là 656.471 − (656.471) ≈ 0.", "Linear interpolation between the endpoints at n = 3 predicts 656.471. The residual from the secant line is 656.471 − (656.471) ≈ 0."⟩] }]
-  confusions := [⟨"Hai đầu miền chỉ xác định đường cát tuyến. Kiểm tra thêm các điểm bên trong trước khi kết luận quan hệ tuyến tính.", "The endpoints determine only a secant line. Test interior points before inferring linearity."⟩]
+    ⟨"Trong gần đúng Coulomb phi tương đối tính, lấy mốc năng lượng tại ion hóa. Dãy Balmer gồm các chuyển mức phát xạ về mức thứ hai.", "In the nonrelativistic Coulomb approximation set zero energy at ionization. Balmer emission lines end on the second level."⟩,
+    ⟨"$E_n=-\\frac{13.6\\,\\mathrm{eV}}{n^2}$", "$E_n=-\\frac{13.6\\,\\mathrm{eV}}{n^2}$"⟩,
+    ⟨"$\\frac{hc}{\\lambda}=13.6\\,\\mathrm{eV}\\left(\\frac14-\\frac1{n^2}\\right),\\quad n\\ge3$", "$\\frac{hc}{\\lambda}=13.6\\,\\mathrm{eV}\\left(\\frac14-\\frac1{n^2}\\right),\\quad n\\ge3$"⟩]
+  sections := [
+    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
+      ⟨"$n$ là số lượng tử chính ban đầu. $E_n$ là năng lượng mức đầu.", "$n$ denotes initial principal quantum number. $E_n$ denotes initial level energy."⟩,
+      ⟨"$E_\\gamma=E_n-E_2>0$", "$E_\\gamma=E_n-E_2>0$"⟩,
+      ⟨"Lấy năng lượng đầu trừ năng lượng cuối. Các vạch hội tụ khi số lượng tử chính tăng. Mô hình bỏ qua cấu trúc tinh tế và hiệu chỉnh khối lượng rút gọn.", "Subtract final energy from initial energy. Lines converge as the principal quantum number increases. Fine structure and reduced mass corrections are omitted."⟩] },
+    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
+      ⟨"$n=3$", "$n=3$"⟩,
+      ⟨"$\\lambda\\approx\\frac{1240}{13.6(1/4-1/9)}\\,\\mathrm{nm}\\approx656.47\\,\\mathrm{nm}$", "$\\lambda\\approx\\frac{1240}{13.6(1/4-1/9)}\\,\\mathrm{nm}\\approx656.47\\,\\mathrm{nm}$"⟩] }]
+  confusions := [⟨"Hệ số năng lượng làm tròn chỉ cho bước sóng xấp xỉ, không dùng để hiệu chuẩn quang phổ.", "Rounded energy constants give approximate lines unsuitable for spectrometer calibration."⟩]
   selfCheck := [
-    { q := ⟨"Tính λ (nm) khi n = 3.", "Find λ (nm) for n = 3."⟩, a := ⟨"n=3 → λ≈656.47 nm", "n=3 → λ≈656.47 nm"⟩ },
-    { q := ⟨"Khi n tăng từ 3 đến 12, độ biến thiên của λ (nm) bằng bao nhiêu?", "As n changes from 3 to 12, what is the net change in λ (nm)?"⟩, a := ⟨"Lấy giá trị cuối trừ giá trị đầu: 375.13 − (656.47) ≈ -281.34", "Subtract the initial value from the final value: 375.13 − (656.47) ≈ -281.34"⟩ }]
+    { q := ⟨"Tìm giới hạn bước sóng khi mức đầu tiến tới ngưỡng ion hóa.", "Find the limiting wavelength as the initial level approaches ionization."⟩, a := ⟨"$\\lambda_\\infty\\approx\\frac{1240}{3.4}\\,\\mathrm{nm}\\approx365\\,\\mathrm{nm}$", "$\\lambda_\\infty\\approx\\frac{1240}{3.4}\\,\\mathrm{nm}\\approx365\\,\\mathrm{nm}$"⟩ },
+    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$\\Delta E_{42}>\\Delta E_{32}\\Rightarrow\\lambda_{42}<\\lambda_{32}$", "$\\Delta E_{42}>\\Delta E_{32}\\Rightarrow\\lambda_{42}<\\lambda_{32}$"⟩ }]
   scene := {
     alt := ⟨"Đồ thị λ (nm) theo n trên miền từ 3 tới 12.", "Graph of λ (nm) against n over the interval from 3 to 12."⟩
-    altLong := ⟨"Trong gần đúng hydro phi tương đối tính, Eₙ≈−13,6/n² eV. Chuyển từ n về 2 phát photon có năng lượng 13,6(1/4−1/n²) eV, nên λ≈1240/ΔE nm.", "For nonrelativistic hydrogen, Eₙ≈−13.6/n² eV. A transition from n to 2 emits a photon of energy 13.6(1/4−1/n²) eV, giving λ≈1240/ΔE nm."⟩
-    caption := ⟨"Thay đổi n và so sánh với điểm chuẩn n=3 → λ≈656.47 nm.", "Vary n and compare with the reference point n=3 → λ≈656.47 nm."⟩
+    altLong := ⟨"Trong gần đúng Coulomb phi tương đối tính, lấy mốc năng lượng tại ion hóa. Dãy Balmer gồm các chuyển mức phát xạ về mức thứ hai.", "In the nonrelativistic Coulomb approximation set zero energy at ionization. Balmer emission lines end on the second level."⟩
+    caption := ⟨"Thay đổi tham số và kiểm tra giá trị dự đoán khi $n=3$.", "Vary the input and check your prediction at $n=3$."⟩
     labels := [⟨"first", ⟨"n", "n"⟩⟩, ⟨"result", ⟨"λ (nm)", "λ (nm)"⟩⟩]
   }
 }

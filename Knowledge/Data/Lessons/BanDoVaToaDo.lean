@@ -3,27 +3,34 @@ namespace Knowledge.Data.BanDoVaToaDo
 open Knowledge
 
 def facts : List Fact := [
-  { id := "ban-do-va-toa-do-model-0", concept := "toa-do-dia-li", statement := ⟨"Trên mặt cầu bán kính R, vĩ tuyến có bán kính R cos φ. Một độ kinh tuyến tính dọc vĩ tuyến ứng với cung s=πR cos φ/180, lấy R=6371 km.", "On a sphere of radius R the parallel at latitude φ has radius R cos φ. One degree of longitude along it spans s=πR cos φ/180 with R=6371 km."⟩ },
-  { id := "ban-do-va-toa-do-model-1", concept := "ti-le-ban-do", statement := ⟨"Cung vĩ tuyến thường không phải đường ngắn nhất trên mặt cầu. Khi đo chính xác cần mô hình ellipsoid.", "A parallel generally does not follow the shortest path. Precision surveying requires an ellipsoid."⟩ }]
+  { id := "ban-do-va-toa-do-model-0", concept := "toa-do-dia-li", statement := ⟨"Cắt Trái Đất hình cầu bằng mặt phẳng vĩ tuyến. Bán kính đường tròn thu được là hình chiếu của bán kính Trái Đất lên mặt phẳng xích đạo.", "Slice a spherical Earth along a parallel. Its radius is the projection of Earth's radius onto the equatorial plane."⟩ },
+  { id := "ban-do-va-toa-do-model-1", concept := "ti-le-ban-do", statement := ⟨"Đổi một độ kinh tuyến sang radian trước khi tính độ dài cung. Cung vĩ tuyến thường không phải đường ngắn nhất trên mặt cầu.", "Convert one degree of longitude to radians before computing arc length. A parallel generally does not follow a shortest path on the sphere."⟩ }]
 
 def lesson : Option Lesson := some {
   slug := "ban-do-va-toa-do"
   description := ⟨"Xét hình học cầu và tọa độ. Đại lượng s (km) biến đổi ra sao theo φ (°)?", "Explore spherical geometry and coordinates. How does s (km) vary with φ (°)?"⟩
-  lead := ⟨"Xét hình học cầu và tọa độ. Đại lượng s (km) biến đổi ra sao theo φ (°)?", "Explore spherical geometry and coordinates. How does s (km) vary with φ (°)?"⟩
+  lead := ⟨"Ở vĩ độ nào phía bắc độ dài này giảm còn một nửa so với xích đạo?", "At which northern latitude is this length half its equatorial value?"⟩
   concepts := ["toa-do-dia-li", "ti-le-ban-do"]
   core := [
-    ⟨"Trên mặt cầu bán kính R, vĩ tuyến có bán kính R cos φ. Một độ kinh tuyến tính dọc vĩ tuyến ứng với cung s=πR cos φ/180, lấy R=6371 km.", "On a sphere of radius R the parallel at latitude φ has radius R cos φ. One degree of longitude along it spans s=πR cos φ/180 with R=6371 km."⟩,
-    ⟨"φ=60° → s≈55.60 km", "φ=60° → s≈55.60 km"⟩,
-    ⟨"Cung vĩ tuyến thường không phải đường ngắn nhất trên mặt cầu. Khi đo chính xác cần mô hình ellipsoid.", "A parallel generally does not follow the shortest path. Precision surveying requires an ellipsoid."⟩]
-  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Tốc độ biến thiên trung bình Δs (km)/Δφ (°) trên toàn miền bằng (6.80873e-15 − (111.195)) / (90 − (0)) ≈ -1.2355.", "The average rate of change Δs (km)/Δφ (°) over the full interval is (6.80873e-15 − (111.195)) / (90 − (0)) ≈ -1.2355."⟩, ⟨"Nội suy tuyến tính từ hai đầu miền tại φ (°) = 60 cho 37.065. Sai lệch của mô hình so với đường cát tuyến là 55.5975 − (37.065) ≈ 18.532.", "Linear interpolation between the endpoints at φ (°) = 60 predicts 37.065. The residual from the secant line is 55.5975 − (37.065) ≈ 18.532."⟩] }]
-  confusions := [⟨"Hai đầu miền chỉ xác định đường cát tuyến. Kiểm tra thêm các điểm bên trong trước khi kết luận quan hệ tuyến tính.", "The endpoints determine only a secant line. Test interior points before inferring linearity."⟩]
+    ⟨"Cắt Trái Đất hình cầu bằng mặt phẳng vĩ tuyến. Bán kính đường tròn thu được là hình chiếu của bán kính Trái Đất lên mặt phẳng xích đạo.", "Slice a spherical Earth along a parallel. Its radius is the projection of Earth's radius onto the equatorial plane."⟩,
+    ⟨"$r=R\\cos\\varphi,\\quad R=6371\\,\\mathrm{km}$", "$r=R\\cos\\varphi,\\quad R=6371\\,\\mathrm{km}$"⟩,
+    ⟨"$s=r\\Delta\\lambda,\\quad\\Delta\\lambda=\\frac{\\pi}{180}\\,\\mathrm{rad}$", "$s=r\\Delta\\lambda,\\quad\\Delta\\lambda=\\frac{\\pi}{180}\\,\\mathrm{rad}$"⟩]
+  sections := [
+    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
+      ⟨"$\\varphi$ là vĩ độ. $\\Delta\\lambda$ là độ chênh kinh độ.", "$\\varphi$ denotes latitude. $\\Delta\\lambda$ denotes longitude difference."⟩,
+      ⟨"$\\frac{s}{2\\pi r}=\\frac{1}{360}\\quad(r>0)$", "$\\frac{s}{2\\pi r}=\\frac{1}{360}\\quad(r>0)$"⟩,
+      ⟨"Đổi một độ kinh tuyến sang radian trước khi tính độ dài cung. Cung vĩ tuyến thường không phải đường ngắn nhất trên mặt cầu.", "Convert one degree of longitude to radians before computing arc length. A parallel generally does not follow a shortest path on the sphere."⟩] },
+    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
+      ⟨"$\\varphi=60^\\circ$", "$\\varphi=60^\\circ$"⟩,
+      ⟨"$s=\\frac{\\pi(6371)}{360}\\,\\mathrm{km}\\approx55.60\\,\\mathrm{km}$", "$s=\\frac{\\pi(6371)}{360}\\,\\mathrm{km}\\approx55.60\\,\\mathrm{km}$"⟩] }]
+  confusions := [⟨"Gần cực, chênh lệch kinh độ lớn vẫn có thể tương ứng với khoảng cách nhỏ.", "Near a pole even a large longitude difference can span a short distance."⟩]
   selfCheck := [
-    { q := ⟨"Tính s (km) khi φ (°) = 60.", "Find s (km) for φ (°) = 60."⟩, a := ⟨"φ=60° → s≈55.60 km", "φ=60° → s≈55.60 km"⟩ },
-    { q := ⟨"Khi φ (°) tăng từ 0 đến 90, độ biến thiên của s (km) bằng bao nhiêu?", "As φ (°) changes from 0 to 90, what is the net change in s (km)?"⟩, a := ⟨"Lấy giá trị cuối trừ giá trị đầu: 6.8087e-15 − (111.19) ≈ -111.19", "Subtract the initial value from the final value: 6.8087e-15 − (111.19) ≈ -111.19"⟩ }]
+    { q := ⟨"Ở vĩ độ nào phía bắc độ dài này giảm còn một nửa so với xích đạo?", "At which northern latitude is this length half its equatorial value?"⟩, a := ⟨"$\\cos\\varphi=\\tfrac12\\Rightarrow\\varphi=60^\\circ$", "$\\cos\\varphi=\\tfrac12\\Rightarrow\\varphi=60^\\circ$"⟩ },
+    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$\\cos(-\\varphi)=\\cos\\varphi$", "$\\cos(-\\varphi)=\\cos\\varphi$"⟩ }]
   scene := {
     alt := ⟨"Đồ thị s (km) theo φ (°) trên miền từ 0 tới 90.", "Graph of s (km) against φ (°) over the interval from 0 to 90."⟩
-    altLong := ⟨"Trên mặt cầu bán kính R, vĩ tuyến có bán kính R cos φ. Một độ kinh tuyến tính dọc vĩ tuyến ứng với cung s=πR cos φ/180, lấy R=6371 km.", "On a sphere of radius R the parallel at latitude φ has radius R cos φ. One degree of longitude along it spans s=πR cos φ/180 with R=6371 km."⟩
-    caption := ⟨"Thay đổi φ (°) và so sánh với điểm chuẩn φ=60° → s≈55.60 km.", "Vary φ (°) and compare with the reference point φ=60° → s≈55.60 km."⟩
+    altLong := ⟨"Cắt Trái Đất hình cầu bằng mặt phẳng vĩ tuyến. Bán kính đường tròn thu được là hình chiếu của bán kính Trái Đất lên mặt phẳng xích đạo.", "Slice a spherical Earth along a parallel. Its radius is the projection of Earth's radius onto the equatorial plane."⟩
+    caption := ⟨"Thay đổi tham số và kiểm tra giá trị dự đoán khi $\\varphi=60^\\circ$.", "Vary the input and check your prediction at $\\varphi=60^\\circ$."⟩
     labels := [⟨"first", ⟨"φ (°)", "φ (°)"⟩⟩, ⟨"result", ⟨"s (km)", "s (km)"⟩⟩]
   }
 }

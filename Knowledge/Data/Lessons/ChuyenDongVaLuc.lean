@@ -60,24 +60,30 @@ def facts : List Fact := [
 def lesson : Option Lesson := some {
   slug := "chuyen-dong-va-luc"
   description := ⟨"Động lượng và xung lực. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Momentum and impulse. Examine the model, its assumptions and its limits."⟩
-  lead := ⟨"Động lượng và xung lực. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Momentum and impulse. Examine the model, its assumptions and its limits."⟩
+  lead := ⟨"Lực tăng đều từ không tới 12 N trong hai giây. Xe 3 kg thay đổi vận tốc bao nhiêu?", "A net force ramps from zero to 12 N over two seconds. Find the velocity change for a 3 kg cart."⟩
   concepts := ["chuyen-dong", "luc"]
   core := [
-    ⟨"Trong hệ quán tính, F ngoài = dp/dt. Tích phân theo thời gian cho J=Δp, kể cả khi lực thay đổi. Với khối lượng không đổi, Δv=J/m.", "In an inertial frame the net external force is dp/dt. Integration gives J=Δp even for variable force. For constant mass, Δv=J/m."⟩,
-    ⟨"Lực tăng tuyến tính từ 0 đến 12 N trong 2 s. Diện tích tam giác dưới đồ thị là 12 N·s, nên xe 3 kg tăng vận tốc 4 m/s.", "A force ramps from zero to 12 N in 2 s. The triangular area is 12 N·s, so a 3 kg cart gains 4 m/s."⟩,
-    ⟨"Tăng gấp đôi theo J/Δt. Không thể suy ra lực cực đại nếu chưa biết dạng xung.", "It doubles by J/Δt. Peak force depends on the pulse shape."⟩]
-  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Xung lực khi vật 2 kg đổi từ +3 sang −1 m/s?", "What impulse takes 2 kg from +3 to −1 m/s?"⟩, ⟨"J = 2(−1−3) = −8 N·s", "J = 2(−1−3) = −8 N·s"⟩] }]
-  confusions := [⟨"Tăng gấp đôi theo J/Δt. Không thể suy ra lực cực đại nếu chưa biết dạng xung.", "It doubles by J/Δt. Peak force depends on the pulse shape."⟩]
+    ⟨"Trong hệ quy chiếu quán tính, tổng ngoại lực quyết định tốc độ biến thiên động lượng của một hệ vật chất xác định.", "In an inertial frame the net external force determines the rate of momentum change of a fixed material system."⟩,
+    ⟨"$\\mathbf F_{\\rm ext}=\\frac{d\\mathbf p}{dt}$", "$\\mathbf F_{\\rm ext}=\\frac{d\\mathbf p}{dt}$"⟩,
+    ⟨"$\\mathbf J=\\int_{t_1}^{t_2}\\mathbf F_{\\rm ext}\\,dt=\\Delta\\mathbf p$", "$\\mathbf J=\\int_{t_1}^{t_2}\\mathbf F_{\\rm ext}\\,dt=\\Delta\\mathbf p$"⟩]
+  sections := [
+    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
+      ⟨"$\\mathbf J$ là xung lực tổng cộng. $\\mathbf p$ là động lượng.", "$\\mathbf J$ denotes net impulse. $\\mathbf p$ denotes momentum."⟩,
+      ⟨"$\\Delta\\mathbf p=m(\\mathbf v_f-\\mathbf v_i)\\quad(m=\\mathrm{const})$", "$\\Delta\\mathbf p=m(\\mathbf v_f-\\mathbf v_i)\\quad(m=\\mathrm{const})$"⟩,
+      ⟨"Diện tích có dấu dưới đồ thị lực theo thời gian cho xung lực theo từng trục. Với khối lượng không đổi, chia xung lực cho khối lượng để tìm biến thiên vận tốc.", "Signed area under each force component gives the corresponding impulse. Divide by constant mass to find the velocity change."⟩] },
+    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
+      ⟨"$m=2\\,\\mathrm{kg},\\ v_i=3\\,\\mathrm{m/s},\\ v_f=-1\\,\\mathrm{m/s}$", "$m=2\\,\\mathrm{kg},\\ v_i=3\\,\\mathrm{m/s},\\ v_f=-1\\,\\mathrm{m/s}$"⟩,
+      ⟨"$J=2(-1-3)\\,\\mathrm{N\\,s}=-8\\,\\mathrm{N\\,s}$", "$J=2(-1-3)\\,\\mathrm{N\\,s}=-8\\,\\mathrm{N\\,s}$"⟩] }]
+  confusions := [⟨"Cùng xung lực có thể do các xung có lực cực đại khác nhau tạo ra.", "Different peak forces can produce the same impulse."⟩]
   selfCheck := [
-    { q := ⟨"Nếu giữ xung lực và giảm nửa thời gian, lực trung bình thay đổi thế nào?", "For fixed impulse, what does halving the duration do to mean force?"⟩, a := ⟨"Tăng gấp đôi theo J/Δt. Không thể suy ra lực cực đại nếu chưa biết dạng xung.", "It doubles by J/Δt. Peak force depends on the pulse shape."⟩ },
-    { q := ⟨"Xung lực khi vật 2 kg đổi từ +3 sang −1 m/s?", "What impulse takes 2 kg from +3 to −1 m/s?"⟩, a := ⟨"J = 2(−1−3) = −8 N·s", "J = 2(−1−3) = −8 N·s"⟩ }]
+    { q := ⟨"Lực tăng đều từ không tới 12 N trong hai giây. Xe 3 kg thay đổi vận tốc bao nhiêu?", "A net force ramps from zero to 12 N over two seconds. Find the velocity change for a 3 kg cart."⟩, a := ⟨"$\\Delta v=\\frac{12\\times2}{2\\times3}\\,\\mathrm{m/s}=4\\,\\mathrm{m/s}$", "$\\Delta v=\\frac{12\\times2}{2\\times3}\\,\\mathrm{m/s}=4\\,\\mathrm{m/s}$"⟩ },
+    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$\\Delta v=J/m=3\\,\\mathrm{m/s}$", "$\\Delta v=J/m=3\\,\\mathrm{m/s}$"⟩ }]
   scene := {
     alt := ⟨"Xe đẩy trên đường ray; mũi tên lực kéo, ma sát và vận tốc đổi theo lực và khối lượng.",
            "A cart on a track; arrows for pull, friction and speed change with the force and the mass."⟩
     altLong := ⟨"Một xe màu xanh ngọc trên đường ray dài có vạch chia. Mũi tên xanh lá là lực kéo, mũi tên đỏ là ma sát, mũi tên vàng là vận tốc. Thanh trượt đổi lực kéo F và khối lượng m; nút chọn có hoặc không có ma sát.",
                "A teal cart on a long track with tick marks. The green arrow is the pulling force, the red arrow is friction and the yellow arrow is speed. Sliders change the force F and the mass m; buttons choose friction on or off."⟩
-    caption := ⟨"Kéo thanh trượt để đổi lực kéo và khối lượng, rồi bật hoặc tắt ma sát. Số liệu tính theo F = m·a với đơn vị thật (N, kg, m/s², m). Xe chỉ to dần theo khối lượng cho dễ nhìn.",
-               "Move the sliders to change the pull and the mass, then switch friction on or off. The numbers follow F = m·a in real units (N, kg, m/s², m). The cart only grows with its mass, to make it easier to see."⟩
+    caption := ⟨"Thay đổi lực kéo và ma sát để phân biệt lực kéo với hợp lực.", "Vary pull and friction to distinguish applied force from net force."⟩
     data := []
     facts := ["luc-g", "cd-hsms", "cd-duong-ray"]
     labels := [
@@ -85,7 +91,7 @@ def lesson : Option Lesson := some {
       { key := "mass-label", text := ⟨"Khối lượng m", "Mass m"⟩ },
       { key := "fric-label", text := ⟨"Ma sát", "Friction"⟩ },
       { key := "fric-none", text := ⟨"Không có", "None"⟩ },
-      { key := "fric-some", text := ⟨"Có (μ = 0,2)", "Yes (μ = 0.2)"⟩ },
+      { key := "fric-some", text := ⟨"Có (μ: 0,2)", "Yes (μ: 0.2)"⟩ },
       { key := "ro-net", text := ⟨"Lực ròng", "Net force"⟩ },
       { key := "ro-acc", text := ⟨"Gia tốc a", "Acceleration a"⟩ },
       { key := "ro-v", text := ⟨"Vận tốc v (đang chạy)", "Speed v (live)"⟩ },

@@ -46,17 +46,24 @@ def facts : List Fact := [
 def lesson : Option Lesson := some {
   slug := "dien-tu"
   description := ⟨"Định luật Faraday và từ thông. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Faraday induction and flux. Examine the model, its assumptions and its limits."⟩
-  lead := ⟨"Định luật Faraday và từ thông. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Faraday induction and flux. Examine the model, its assumptions and its limits."⟩
+  lead := ⟨"Từ thông mỗi vòng tăng ba miliweber trong một phần mười giây qua 200 vòng. Tìm suất điện động trung bình.", "Flux per turn increases by three milliwebers in a tenth of a second across 200 turns. Find mean emf."⟩
   concepts := ["tu-truong", "cam-ung-dien-tu"]
   core := [
-    ⟨"Từ thông qua mỗi vòng là Φ=∫B·dA. Với N vòng giống nhau, suất điện động ε=−N dΦ/dt. Dấu âm biểu diễn định luật Lenz.", "Flux per turn is Φ=∫B·dA. For N identical turns the electromotive force is ε=−N dΦ/dt. The sign encodes Lenz’s law."⟩,
-    ⟨"Với 200 vòng, từ thông mỗi vòng tăng 3 mWb trong 0,1 s cho suất điện động trung bình −6 V theo chiều đã chọn.", "For 200 turns a 3 mWb increase per turn over 0.1 s gives a mean emf of −6 V in the chosen orientation."⟩,
-    ⟨"Không. Quay vòng dây làm góc giữa B và pháp tuyến thay đổi, do đó Φ thay đổi.", "No. A rotating loop changes the angle between B and its normal, changing Φ."⟩]
-  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Suất điện động trung bình của 50 vòng nếu từ thông mỗi vòng tăng 2 mWb trong 0,1 s?", "Mean emf for 50 turns if flux per turn rises by 2 mWb in 0.1 s?"⟩, ⟨"ε = −50 × 0.002/0.1 = −1 V", "ε = −50 × 0.002/0.1 = −1 V"⟩] }]
-  confusions := [⟨"Không. Quay vòng dây làm góc giữa B và pháp tuyến thay đổi, do đó Φ thay đổi.", "No. A rotating loop changes the angle between B and its normal, changing Φ."⟩]
+    ⟨"Chọn chiều pháp tuyến và chiều đi quanh vòng dây theo quy tắc bàn tay phải. Tích phân thành phần pháp tuyến của từ trường qua mặt căng trên vòng.", "Choose surface normal and loop orientation by the right-hand rule. Integrate the field's normal component over a surface spanning the loop."⟩,
+    ⟨"$\\Phi_B=\\int_S\\mathbf B\\cdot d\\mathbf A$", "$\\Phi_B=\\int_S\\mathbf B\\cdot d\\mathbf A$"⟩,
+    ⟨"$\\mathcal E=-N\\frac{d\\Phi_B}{dt}$", "$\\mathcal E=-N\\frac{d\\Phi_B}{dt}$"⟩]
+  sections := [
+    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
+      ⟨"$N$ là số vòng dây. $\\Phi_B$ là từ thông qua mỗi vòng.", "$N$ denotes number of turns. $\\Phi_B$ denotes magnetic flux per turn."⟩,
+      ⟨"$\\Phi_B=BA\\cos\\theta\\quad(\\mathbf B=\\mathrm{const})$", "$\\Phi_B=BA\\cos\\theta\\quad(\\mathbf B=\\mathrm{const})$"⟩,
+      ⟨"Các vòng được giả sử móc vòng cùng từ thông. Dấu âm biểu thị định luật Lenz. Ngay cả trong từ trường không đổi, quay vòng dây có thể làm thay đổi từ thông.", "Each turn is assumed to link the same flux. The minus sign expresses Lenz’s law. Even in a steady field, turning the loop can change flux."⟩] },
+    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
+      ⟨"$N=50,\\ \\Delta\\Phi_B=2\\,\\mathrm{mWb},\\ \\Delta t=0.1\\,\\mathrm s$", "$N=50,\\ \\Delta\\Phi_B=2\\,\\mathrm{mWb},\\ \\Delta t=0.1\\,\\mathrm s$"⟩,
+      ⟨"$\\overline{\\mathcal E}=-50\\frac{0.002}{0.1}\\,\\mathrm V=-1\\,\\mathrm V$", "$\\overline{\\mathcal E}=-50\\frac{0.002}{0.1}\\,\\mathrm V=-1\\,\\mathrm V$"⟩] }]
+  confusions := [⟨"Đảo hướng pháp tuyến cũng đảo quy ước chiều dương của suất điện động.", "Reversing the normal also reverses the positive reference direction for emf."⟩]
   selfCheck := [
-    { q := ⟨"Từ trường không đổi có luôn cho ε bằng không?", "Does a constant field always imply zero emf?"⟩, a := ⟨"Không. Quay vòng dây làm góc giữa B và pháp tuyến thay đổi, do đó Φ thay đổi.", "No. A rotating loop changes the angle between B and its normal, changing Φ."⟩ },
-    { q := ⟨"Suất điện động trung bình của 50 vòng nếu từ thông mỗi vòng tăng 2 mWb trong 0,1 s?", "Mean emf for 50 turns if flux per turn rises by 2 mWb in 0.1 s?"⟩, a := ⟨"ε = −50 × 0.002/0.1 = −1 V", "ε = −50 × 0.002/0.1 = −1 V"⟩ }]
+    { q := ⟨"Từ thông mỗi vòng tăng ba miliweber trong một phần mười giây qua 200 vòng. Tìm suất điện động trung bình.", "Flux per turn increases by three milliwebers in a tenth of a second across 200 turns. Find mean emf."⟩, a := ⟨"$\\overline{\\mathcal E}=-200\\frac{0.003}{0.1}\\,\\mathrm V=-6\\,\\mathrm V$", "$\\overline{\\mathcal E}=-200\\frac{0.003}{0.1}\\,\\mathrm V=-6\\,\\mathrm V$"⟩ },
+    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$\\mathcal E=-N(0)=0$", "$\\mathcal E=-N(0)=0$"⟩ }]
   scene := {
     alt := ⟨"Nam châm đưa qua lại trong cuộn dây nối với bóng đèn; đèn sáng khi nam châm đang chuyển động.",
            "A magnet moves in and out of a coil wired to a lamp; the lamp glows while the magnet is moving."⟩

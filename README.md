@@ -1,15 +1,16 @@
 # Basic Science · Kiến thức khoa học cơ bản
 
-Free bilingual (Vietnamese and English) courses in mathematics, physics, chemistry and biology. Every lesson has an interactive Three.js simulation computed from the lesson's own facts. Site: https://learn.solo.engineer
+Free bilingual (Vietnamese and English) courses in mathematics, physics, chemistry, biology, physical geography and quantum physics. Each lesson includes an interactive graph or illustration. Site: https://learn.solo.engineer
 
 ## How it works
 
-The Lean 4 files in `Knowledge/` are the only source of lesson facts and text. `lake exe export` writes `build/knowledge.json`, and `scripts/render.mjs` turns that into static HTML in `dist/`. There is no framework and no npm dependency.
+The Lean 4 files in `Knowledge/` contain lesson content. Prediction questions and suggested readings are keyed by lesson slug in `scripts/practice.mjs` and `scripts/readings.mjs`. `lake exe export` writes `build/knowledge.json`, and `scripts/render.mjs` turns that into static HTML in `dist/`. Use `$...$` for LaTeX in lesson prose. KaTeX renders HTML and MathML at build time and rejects invalid expressions.
 
 ## Commands
 
 ```
 export PATH="$HOME/.elan/bin:$PATH"
+npm ci             # install the build-time math renderer
 npm run build      # lake build, export the JSON, render dist/
 npm run check      # headless browser checks of dist/ (Playwright)
 npm run release    # build (release export), unit tests, then check
@@ -41,7 +42,7 @@ Set `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` in the environment. Never
 
 ## Credit
 
-Co-authored with Claude (Anthropic).
+Co-authored with Claude (Anthropic) and GPT Astra.
 
 ## Languages and discovery
 

@@ -54,24 +54,30 @@ def facts : List Fact := [
 def lesson : Option Lesson := some {
   slug := "dong-dien-va-dien-tro"
   description := ⟨"Dẫn điện liên tục và công suất Joule. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Continuum conduction and Joule heating. Examine the model, its assumptions and its limits."⟩
-  lead := ⟨"Dẫn điện liên tục và công suất Joule. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Continuum conduction and Joule heating. Examine the model, its assumptions and its limits."⟩
+  lead := ⟨"Dây dài 2 m, tiết diện một milimét vuông, độ dẫn năm mươi triệu siemens trên mét. Tìm điện trở.", "A two-metre wire has area one square millimetre and conductivity fifty million siemens per metre. Find its resistance."⟩
   concepts := ["dong-dien", "dien-tro"]
   core := [
-    ⟨"Với vật liệu ohmic đẳng hướng, mật độ dòng J=σE. Dây đều có E=U/L và I=JA nên R=L/(σA). Công suất trên đơn vị thể tích là J·E.", "In an isotropic ohmic medium current density J=σE. A uniform wire has E=U/L and I=JA, giving R=L/(σA). Volumetric power is J·E."⟩,
-    ⟨"Dây có σ=5×10⁷ S/m, A=1 mm² và L=2 m cho R=0,04 Ω. Ở I=5 A, P=I²R=1 W.", "For σ=5×10⁷ S/m, A=1 mm² and L=2 m, R=0.04 Ω. At I=5 A the power I²R is 1 W."⟩,
-    ⟨"R tăng gấp đôi nên U²/R giảm một nửa nếu nhiệt độ không đổi.", "R doubles, halving U²/R at constant temperature."⟩]
-  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Công suất trên điện trở 8 Ω ở 12 V?", "Power in 8 Ω at 12 V?"⟩, ⟨"P = 12²/8 = 18 W", "P = 12²/8 = 18 W"⟩] }]
-  confusions := [⟨"R tăng gấp đôi nên U²/R giảm một nửa nếu nhiệt độ không đổi.", "R doubles, halving U²/R at constant temperature."⟩]
+    ⟨"Trong vật liệu Ohm đẳng hướng, mật độ dòng điện tỉ lệ với điện trường. Lấy dây đồng chất có tiết diện đều và nhiệt độ không đổi.", "In an isotropic ohmic material current density is proportional to electric field. Consider a uniform wire at constant temperature."⟩,
+    ⟨"$\\mathbf J=\\sigma\\mathbf E,\\quad I=JA,\\quad U=EL$", "$\\mathbf J=\\sigma\\mathbf E,\\quad I=JA,\\quad U=EL$"⟩,
+    ⟨"$R=\\frac{L}{\\sigma A},\\quad P=I^2R=\\frac{U^2}R$", "$R=\\frac{L}{\\sigma A},\\quad P=I^2R=\\frac{U^2}R$"⟩]
+  sections := [
+    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
+      ⟨"$\\sigma$ là độ dẫn điện. $A$ là diện tích tiết diện.", "$\\sigma$ denotes electrical conductivity. $A$ denotes cross-sectional area."⟩,
+      ⟨"$P=\\int_V\\mathbf J\\cdot\\mathbf E\\,dV$", "$P=\\int_V\\mathbf J\\cdot\\mathbf E\\,dV$"⟩,
+      ⟨"Tích vô hướng của mật độ dòng và điện trường cho công suất trên thể tích. Khi giảm tiết diện, công suất tổng thay đổi ngược chiều tùy giữ dòng hay giữ áp.", "The dot product of current density and field gives power per volume. Reducing area has opposite effects on total power at fixed current and at fixed voltage."⟩] },
+    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
+      ⟨"$R=8\\,\\Omega,\\ U=12\\,\\mathrm V$", "$R=8\\,\\Omega,\\ U=12\\,\\mathrm V$"⟩,
+      ⟨"$P=\\frac{12^2}{8}\\,\\mathrm W=18\\,\\mathrm W$", "$P=\\frac{12^2}{8}\\,\\mathrm W=18\\,\\mathrm W$"⟩] }]
+  confusions := [⟨"Công suất trên thể tích khác tổng công suất của dây.", "Volumetric heating differs from total wire power."⟩]
   selfCheck := [
-    { q := ⟨"Giảm nửa diện tích ở điện áp cố định thì sao?", "What if area halves at fixed voltage?"⟩, a := ⟨"R tăng gấp đôi nên U²/R giảm một nửa nếu nhiệt độ không đổi.", "R doubles, halving U²/R at constant temperature."⟩ },
-    { q := ⟨"Công suất trên điện trở 8 Ω ở 12 V?", "Power in 8 Ω at 12 V?"⟩, a := ⟨"P = 12²/8 = 18 W", "P = 12²/8 = 18 W"⟩ }]
+    { q := ⟨"Dây dài 2 m, tiết diện một milimét vuông, độ dẫn năm mươi triệu siemens trên mét. Tìm điện trở.", "A two-metre wire has area one square millimetre and conductivity fifty million siemens per metre. Find its resistance."⟩, a := ⟨"$R=\\frac{2}{(5\\times10^7)(10^{-6})}\\,\\Omega=0.04\\,\\Omega$", "$R=\\frac{2}{(5\\times10^7)(10^{-6})}\\,\\Omega=0.04\\,\\Omega$"⟩ },
+    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$(2I)^2R=4I^2R$", "$(2I)^2R=4I^2R$"⟩ }]
   scene := {
     alt := ⟨"Sợi dây nối với nguồn và đèn; các electron chạy dọc dây. Nút chọn vật liệu và thanh trượt đổi U, chiều dài, tiết diện.",
            "A wire connected to a source and a lamp, with electrons running along it. Buttons pick the material; sliders change U, length and thickness."⟩
     altLong := ⟨"Một sợi dây nằm ngang. Bên trái là pin, bên phải là cực dương đánh dấu màu đỏ. Các chấm xanh là electron chạy từ cực âm về phía cực dương. Mũi tên vàng chỉ chiều dòng điện quy ước, ngược chiều electron. Dây phía dưới dẫn về một bóng đèn. Số liệu R, I, P đổi theo vật liệu, chiều dài, tiết diện và hiệu điện thế.",
                "A horizontal wire. On the left is a battery, on the right a red positive terminal. Blue dots are electrons moving from the negative end toward the positive end. A yellow arrow shows the conventional current, which runs opposite to the electrons. A thin wire below leads to a lamp. R, I and P change with material, length, thickness and voltage."⟩
-    caption := ⟨"Chọn vật liệu, kéo thanh trượt để đổi U, chiều dài và tiết diện dây. R, I và P tính đúng theo R = ρ·l / S với điện trở suất thật; dây vẽ không theo tỉ lệ và electron vẽ chạy nhanh hơn thật nhiều.",
-               "Choose a material and drag the sliders to change U, the wire length and its thickness. R, I and P are computed exactly from R = ρ·l / S with the real resistivity; the wire is not drawn to scale and the electrons are drawn moving much faster than in reality."⟩
+    caption := ⟨"Đổi vật liệu và tiết diện dây. Quan sát công suất khi giữ điện áp cố định.", "Change material and area. Observe power at fixed voltage."⟩
     data := ["resistivity"]
     facts := ["dt-day-dai", "dt-day-tiet-dien"]
     labels := [

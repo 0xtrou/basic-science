@@ -48,17 +48,24 @@ def facts : List Fact := [
 def lesson : Option Lesson := some {
   slug := "nguyen-tu-electron"
   description := ⟨"Ion một electron và điện tích hạt nhân. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "One-electron ions and nuclear charge. Examine the model, its assumptions and its limits."⟩
-  lead := ⟨"Ion một electron và điện tích hạt nhân. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "One-electron ions and nuclear charge. Examine the model, its assumptions and its limits."⟩
+  lead := ⟨"Tìm năng lượng photon khi ion heli một electron chuyển từ mức hai xuống mức một.", "Find the photon energy when singly ionized helium drops from level two to level one."⟩
   concepts := ["nguyen-tu", "electron-lop", "ion"]
   core := [
-    ⟨"Trong thế Coulomb của hạt nhân điện tích Ze, năng lượng liên kết tỉ lệ Z². Với hạt nhân rất nặng so với electron, Eₙ≈−13,6Z²/n² eV.", "For a Coulomb potential with nuclear charge Ze, binding energy scales as Z². For a nucleus much heavier than the electron, Eₙ≈−13.6Z²/n² eV."⟩,
-    ⟨"He⁺ có Z=2 và một electron. Từ n=2 về n=1, năng lượng photon bằng 54,4−13,6=40,8 eV.", "He⁺ has Z=2 and one electron. From n=2 to n=1 the emitted photon carries 54.4−13.6=40.8 eV."⟩,
-    ⟨"Không. Tương tác đẩy giữa hai electron khiến bài toán không còn là hệ một electron.", "No. Electron repulsion makes it a many-body problem."⟩]
-  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Năng lượng mức n = 2 của He⁺?", "Energy of the n = 2 state in He⁺?"⟩, ⟨"E₂ = −13.6 × 2²/2² = −13.6 eV", "E₂ = −13.6 × 2²/2² = −13.6 eV"⟩] }]
-  confusions := [⟨"Không. Tương tác đẩy giữa hai electron khiến bài toán không còn là hệ một electron.", "No. Electron repulsion makes it a many-body problem."⟩]
+    ⟨"Với ion một electron, dùng thế Coulomb của hạt nhân điểm và bỏ qua chuyển động hạt nhân. Mốc năng lượng là electron tự do ở vô cực.", "For a one-electron ion use the potential of a point nucleus and neglect nuclear motion. Energy is zero for a free electron at infinity."⟩,
+    ⟨"$V(r)=-\\frac{Ze^2}{4\\pi\\epsilon_0r}$", "$V(r)=-\\frac{Ze^2}{4\\pi\\epsilon_0r}$"⟩,
+    ⟨"$E_n\\approx-13.6\\frac{Z^2}{n^2}\\,\\mathrm{eV}$", "$E_n\\approx-13.6\\frac{Z^2}{n^2}\\,\\mathrm{eV}$"⟩]
+  sections := [
+    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
+      ⟨"$Z$ là số proton. $n$ là số lượng tử chính.", "$Z$ denotes proton number. $n$ denotes principal quantum number."⟩,
+      ⟨"$E_{\\rm bind}=0-E_n$", "$E_{\\rm bind}=0-E_n$"⟩,
+      ⟨"Điện tích hạt nhân lớn hơn làm bán kính đặc trưng giảm và độ lớn năng lượng liên kết tăng. Nguyên tử trung hòa nhiều electron còn có tương tác đẩy giữa các electron.", "Increasing nuclear charge shrinks the characteristic radius and increases binding energy. Neutral many-electron atoms also have electron repulsion."⟩] },
+    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
+      ⟨"$\\mathrm{He}^+,\\quad Z=2,\\ n=2$", "$\\mathrm{He}^+,\\quad Z=2,\\ n=2$"⟩,
+      ⟨"$E_2=-13.6\\frac{2^2}{2^2}\\,\\mathrm{eV}=-13.6\\,\\mathrm{eV}$", "$E_2=-13.6\\frac{2^2}{2^2}\\,\\mathrm{eV}=-13.6\\,\\mathrm{eV}$"⟩] }]
+  confusions := [⟨"Mô hình lớp electron trung hòa trong hình không phải phổ của ion một electron.", "The neutral shell illustration is distinct from the single-electron ion spectrum."⟩]
   selfCheck := [
-    { q := ⟨"Có thể áp dụng trực tiếp cho heli trung hòa không?", "Can this formula directly describe neutral helium?"⟩, a := ⟨"Không. Tương tác đẩy giữa hai electron khiến bài toán không còn là hệ một electron.", "No. Electron repulsion makes it a many-body problem."⟩ },
-    { q := ⟨"Năng lượng mức n = 2 của He⁺?", "Energy of the n = 2 state in He⁺?"⟩, a := ⟨"E₂ = −13.6 × 2²/2² = −13.6 eV", "E₂ = −13.6 × 2²/2² = −13.6 eV"⟩ }]
+    { q := ⟨"Tìm năng lượng photon khi ion heli một electron chuyển từ mức hai xuống mức một.", "Find the photon energy when singly ionized helium drops from level two to level one."⟩, a := ⟨"$E_\\gamma=13.6(2^2)(1-1/4)\\,\\mathrm{eV}=40.8\\,\\mathrm{eV}$", "$E_\\gamma=13.6(2^2)(1-1/4)\\,\\mathrm{eV}=40.8\\,\\mathrm{eV}$"⟩ },
+    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$E_1(2)/E_1(1)=2^2$", "$E_1(2)/E_1(1)=2^2$"⟩ }]
   scene := {
     alt := ⟨"Mô hình nguyên tử: hạt nhân ở giữa, các electron chạy trên ba lớp vòng quanh.",
            "Atom model: a nucleus in the middle with electrons moving on three shells around it."⟩
@@ -77,7 +84,7 @@ def lesson : Option Lesson := some {
       { key := "ro-particles", text := ⟨"Hạt", "Particles"⟩ },
       { key := "ro-shells", text := ⟨"Lớp electron", "Electron shells"⟩ },
       { key := "ro-charge", text := ⟨"Điện tích", "Charge"⟩ },
-      { key := "fmt-element", text := ⟨"{symbol} ({name}), Z = {z}", "{symbol} ({name}), Z = {z}"⟩ },
+      { key := "fmt-element", text := ⟨"{symbol} ({name}), Z: {z}", "{symbol} ({name}), Z: {z}"⟩ },
       { key := "fmt-particles", text := ⟨"{p} proton, {n} nơtron, {e} electron", "{p} protons, {n} neutrons, {e} electrons"⟩ },
       { key := "fmt-no-electrons", text := ⟨"không có electron", "no electrons"⟩ },
       { key := "fmt-neutral", text := ⟨"trung hòa (0)", "neutral (0)"⟩ },

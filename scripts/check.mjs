@@ -16,7 +16,7 @@ const TYPES = {
   '.glb': 'model/gltf-binary', '.webp': 'image/webp', '.woff2': 'font/woff2', '.png': 'image/png', '.jpg': 'image/jpeg',
 };
 const SECTION_IDS = ['y-chinh', 'giai-thich', 'de-nham', 'tu-kiem-tra'];
-const CREDIT = { vi: 'Đồng tác giả: Claude (Anthropic)', en: 'Co-authored with Claude (Anthropic)' };
+const CREDIT = { vi: 'Đồng tác giả Claude (Anthropic) và GPT Astra', en: 'Co-authored with Claude (Anthropic) and GPT Astra' };
 const PROFILES = [
   { name: 'desktop', opts: { viewport: { width: 1280, height: 800 } }, desktop: true },
   { name: 'mobile-reduced', opts: { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, reducedMotion: 'reduce' }, mobile: true },
@@ -330,6 +330,11 @@ async function visit(context, prof, pg, base, root, full, summaries, requireMode
       const empty = info.cards.filter((s) => !s).length;
       if (empty) reasons.push(`${empty} card(s) without .card__src`);
     } else {
+      const formulas = await page.locator('.reading .katex').count();
+      if (!formulas || formulas !== await page.locator('.reading math annotation[encoding="application/x-tex"]').count()) {
+        reasons.push('missing LaTeX or accessible MathML');
+      }
+      if (await page.locator('.reading-source a').count() !== 1) reasons.push('missing lesson reference');
       if (info.scenes !== 1) reasons.push(`expected exactly one canvas[data-scene], found ${info.scenes}`);
       if (!info.canvasLabel) reasons.push('canvas aria-label is empty');
       const missing = SECTION_IDS.filter((id) => !info.ids.includes(id));
@@ -364,16 +369,17 @@ async function visit(context, prof, pg, base, root, full, summaries, requireMode
         const wantModels = expectedModels(root, pg.slug, requireModels);
         if (models !== wantModels) reasons.push(`canvas data-models is "${models}", expected "${wantModels}"`);
         const example = {
-          'dao-ham': [0.25, 'D = 4.25'],
-          'tich-phan': [2, 'S = 0.625'],
-          'dai-so-tuyen-tinh': [1, 'det A = 0'],
-          'bat-dinh-do': [4, 'u (m) = 5'],
+          'kien-tao-mang': [20, '600'],
+          'dao-ham': [0.25, '4.25'],
+          'tich-phan': [2, '0.625'],
+          'dai-so-tuyen-tinh': [1, '0'],
+          'bat-dinh-do': [4, '5'],
         }[pg.slug];
         if (example) {
           const controls = page.locator('.stage__controls input[type=range]');
           await controls.first().fill(String(example[0]));
           const answer = await page.locator('.readout__value').textContent();
-          if (!answer.replace(',', '.').includes(example[1])) reasons.push('unexpected diagram result: ' + answer);
+          if (answer.replace(',', '.') !== example[1]) reasons.push('unexpected diagram result: ' + answer);
           await page.locator('.lab__reset').click();
         }
         const blank = await nonBlankProblem(page);

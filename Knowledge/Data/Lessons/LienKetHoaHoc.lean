@@ -52,17 +52,24 @@ def facts : List Fact := [
 def lesson : Option Lesson := some {
   slug := "lien-ket-hoa-hoc"
   description := ⟨"Obitan phân tử và bậc liên kết. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Molecular orbitals and bond order. Examine the model, its assumptions and its limits."⟩
-  lead := ⟨"Obitan phân tử và bậc liên kết. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Molecular orbitals and bond order. Examine the model, its assumptions and its limits."⟩
+  lead := ⟨"Ion hóa phân tử hydro từ trạng thái cơ bản làm đổi bậc liên kết ra sao?", "How does ionizing ground-state molecular hydrogen affect bond order?"⟩
   concepts := ["lien-ket-ion", "lien-ket-cong-hoa-tri"]
   core := [
-    ⟨"Hai obitan nguyên tử tổ hợp thành trạng thái liên kết và phản liên kết. Bậc liên kết gần đúng bằng nửa hiệu số electron ở hai nhóm trạng thái.", "Two atomic orbitals combine into bonding and antibonding states. The approximate bond order is half the difference in their electron populations."⟩,
-    ⟨"Trong H₂, hai electron ở σ liên kết cho bậc 1. Ion hóa thành H₂⁺ để lại một electron, bậc liên kết còn 0,5.", "In H₂ two bonding σ electrons give order 1. Ionization to H₂⁺ leaves one electron and bond order 0.5."⟩,
-    ⟨"Bậc liên kết giảm 0,5 nếu các mức khác không đổi. Đây không phải phép tính trực tiếp năng lượng phân ly.", "Bond order falls by 0.5 if other occupations stay fixed. This does not directly predict dissociation energy."⟩]
-  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Bậc liên kết với 8 electron liên kết và 4 electron phản liên kết?", "Bond order for 8 bonding and 4 antibonding electrons?"⟩, ⟨"BO = (8−4)/2 = 2", "BO = (8−4)/2 = 2"⟩] }]
-  confusions := [⟨"Bậc liên kết giảm 0,5 nếu các mức khác không đổi. Đây không phải phép tính trực tiếp năng lượng phân ly.", "Bond order falls by 0.5 if other occupations stay fixed. This does not directly predict dissociation energy."⟩]
+    ⟨"Kết hợp hai obitan nguyên tử tương đương cùng quy ước pha để tạo trạng thái đối xứng và phản đối xứng. Hằng số chuẩn hóa phụ thuộc độ xen phủ.", "Combine equivalent atomic orbitals with matched phase conventions into symmetric and antisymmetric states. Normalization depends on overlap."⟩,
+    ⟨"$\\psi_\\pm=\\frac{\\phi_A\\pm\\phi_B}{\\sqrt{2(1\\pm S)}}$", "$\\psi_\\pm=\\frac{\\phi_A\\pm\\phi_B}{\\sqrt{2(1\\pm S)}}$"⟩,
+    ⟨"$\\mathrm{BO}=\\frac{N_{\\rm b}-N_{\\rm a}}2$", "$\\mathrm{BO}=\\frac{N_{\\rm b}-N_{\\rm a}}2$"⟩]
+  sections := [
+    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
+      ⟨"$S$ là tích phân xen phủ của hai obitan thực đã chuẩn hóa. $N_{\\rm b},N_{\\rm a}$ là số electron liên kết và phản liên kết.", "$S$ denotes overlap of the normalized real orbitals. $N_{\\rm b},N_{\\rm a}$ denotes bonding and antibonding populations."⟩,
+      ⟨"$S=\\int\\phi_A(\\mathbf r)\\phi_B(\\mathbf r)\\,d^3r$", "$S=\\int\\phi_A(\\mathbf r)\\phi_B(\\mathbf r)\\,d^3r$"⟩,
+      ⟨"Với hai obitan nguyên tử 1s, tổ hợp cùng pha tăng mật độ giữa hai hạt nhân. Lấy số electron liên kết trừ số phản liên kết để ước lượng bậc liên kết, không suy ra trực tiếp năng lượng phân ly.", "For two atomic 1s orbitals the in-phase combination builds density between nuclei. Bonding minus antibonding occupancy estimates bond order but does not directly give dissociation energy."⟩] },
+    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
+      ⟨"$N_{\\rm b}=8,\\ N_{\\rm a}=4$", "$N_{\\rm b}=8,\\ N_{\\rm a}=4$"⟩,
+      ⟨"$\\mathrm{BO}=(8-4)/2=2$", "$\\mathrm{BO}=(8-4)/2=2$"⟩] }]
+  confusions := [⟨"Không coi mọi cặp electron trong phân tử là cặp liên kết.", "Not every electron pair in a molecule contributes to bonding."⟩]
   selfCheck := [
-    { q := ⟨"Thêm một electron vào obitan phản liên kết làm gì?", "What does adding one antibonding electron do?"⟩, a := ⟨"Bậc liên kết giảm 0,5 nếu các mức khác không đổi. Đây không phải phép tính trực tiếp năng lượng phân ly.", "Bond order falls by 0.5 if other occupations stay fixed. This does not directly predict dissociation energy."⟩ },
-    { q := ⟨"Bậc liên kết với 8 electron liên kết và 4 electron phản liên kết?", "Bond order for 8 bonding and 4 antibonding electrons?"⟩, a := ⟨"BO = (8−4)/2 = 2", "BO = (8−4)/2 = 2"⟩ }]
+    { q := ⟨"Ion hóa phân tử hydro từ trạng thái cơ bản làm đổi bậc liên kết ra sao?", "How does ionizing ground-state molecular hydrogen affect bond order?"⟩, a := ⟨"$\\mathrm{BO}(\\mathrm H_2)=1,\\quad\\mathrm{BO}(\\mathrm H_2^+)=1/2$", "$\\mathrm{BO}(\\mathrm H_2)=1,\\quad\\mathrm{BO}(\\mathrm H_2^+)=1/2$"⟩ },
+    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$\\Delta\\mathrm{BO}=(0-1)/2$", "$\\Delta\\mathrm{BO}=(0-1)/2$"⟩ }]
   scene := {
     alt := ⟨"Hai mô hình: Na nhường electron cho Cl để tạo ion, hoặc O dùng chung electron với hai H.",
            "Two models: Na hands an electron to Cl to form ions, or O shares electrons with two H atoms."⟩

@@ -3,27 +3,34 @@ namespace Knowledge.Data.HieuUngDuongHam
 open Knowledge
 
 def facts : List Fact := [
-  { id := "hieu-ung-duong-ham-model-0", concept := "xuyen-ham", statement := ⟨"Trong miền V lớn hơn E, nghiệm suy giảm có dạng ψ∝exp(−κx), với κ=√(2m(V−E))/ħ. Bình phương biên độ cho hệ số suy giảm exp(−2κL).", "In a region with V above E, the decaying solution is ψ∝exp(−κx), where κ=√(2m(V−E))/ħ. Squaring the amplitude gives attenuation exp(−2κL)."⟩ }]
+  { id := "hieu-ung-duong-ham-model-0", concept := "xuyen-ham", statement := ⟨"Trong vùng thế không đổi cao hơn năng lượng hạt, phương trình Schrödinger cho hai nghiệm mũ thực. Xét riêng thành phần suy giảm.", "In a constant potential higher than the particle energy, the Schrödinger equation gives two real exponentials. Isolate the decaying component."⟩ }]
 
 def lesson : Option Lesson := some {
   slug := "hieu-ung-duong-ham"
-  description := ⟨"Xét suy giảm trong hàng rào thế. Đại lượng I/I₀ biến đổi ra sao theo κL?", "Explore evanescence in a potential barrier. How does I/I₀ vary with κL?"⟩
-  lead := ⟨"Xét suy giảm trong hàng rào thế. Đại lượng I/I₀ biến đổi ra sao theo κL?", "Explore evanescence in a potential barrier. How does I/I₀ vary with κL?"⟩
+  description := ⟨"Xét suy giảm trong hàng rào thế. Đại lượng ρ₋(L)/ρ₋(0) biến đổi ra sao theo κL?", "Explore evanescence in a potential barrier. How does ρ₋(L)/ρ₋(0) vary with κL?"⟩
+  lead := ⟨"Độ dày nào làm mật độ thành phần này còn một nửa?", "What thickness halves this component's density?"⟩
   concepts := ["xuyen-ham"]
   core := [
-    ⟨"Trong miền V lớn hơn E, nghiệm suy giảm có dạng ψ∝exp(−κx), với κ=√(2m(V−E))/ħ. Bình phương biên độ cho hệ số suy giảm exp(−2κL).", "In a region with V above E, the decaying solution is ψ∝exp(−κx), where κ=√(2m(V−E))/ħ. Squaring the amplitude gives attenuation exp(−2κL)."⟩,
-    ⟨"κL=1 → I/I₀≈0.1353", "κL=1 → I/I₀≈0.1353"⟩,
-    ⟨"Đây là mật độ tương đối của thành phần suy giảm. Hệ số truyền chính xác đòi hỏi ghép nghiệm ở cả hai biên.", "This is relative density for the decaying component. Exact transmission requires matching solutions at both boundaries."⟩]
-  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Tốc độ biến thiên trung bình ΔI/I₀/ΔκL trên toàn miền bằng (0.000335463 − (1)) / (4 − (0)) ≈ -0.249916.", "The average rate of change ΔI/I₀/ΔκL over the full interval is (0.000335463 − (1)) / (4 − (0)) ≈ -0.249916."⟩, ⟨"Nội suy tuyến tính từ hai đầu miền tại κL = 1 cho 0.750084. Sai lệch của mô hình so với đường cát tuyến là 0.135335 − (0.750084) ≈ -0.61475.", "Linear interpolation between the endpoints at κL = 1 predicts 0.750084. The residual from the secant line is 0.135335 − (0.750084) ≈ -0.61475."⟩] }]
-  confusions := [⟨"Hai đầu miền chỉ xác định đường cát tuyến. Kiểm tra thêm các điểm bên trong trước khi kết luận quan hệ tuyến tính.", "The endpoints determine only a secant line. Test interior points before inferring linearity."⟩]
+    ⟨"Trong vùng thế không đổi cao hơn năng lượng hạt, phương trình Schrödinger cho hai nghiệm mũ thực. Xét riêng thành phần suy giảm.", "In a constant potential higher than the particle energy, the Schrödinger equation gives two real exponentials. Isolate the decaying component."⟩,
+    ⟨"$\\kappa=\\frac{\\sqrt{2m(V-E)}}{\\hbar},\\quad\\psi_-=Ae^{-\\kappa x}$", "$\\kappa=\\frac{\\sqrt{2m(V-E)}}{\\hbar},\\quad\\psi_-=Ae^{-\\kappa x}$"⟩,
+    ⟨"$\\frac{\\lvert\\psi_-(L)\\rvert^2}{\\lvert\\psi_-(0)\\rvert^2}=e^{-2\\kappa L}$", "$\\frac{\\lvert\\psi_-(L)\\rvert^2}{\\lvert\\psi_-(0)\\rvert^2}=e^{-2\\kappa L}$"⟩]
+  sections := [
+    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
+      ⟨"$\\kappa$ là hệ số suy giảm biên độ. $L$ là bề rộng rào.", "$\\kappa$ denotes amplitude decay constant. $L$ denotes barrier width."⟩,
+      ⟨"$\\psi''=\\kappa^2\\psi,\\quad\\rho_-=\\lvert\\psi_-\\rvert^2$", "$\\psi''=\\kappa^2\\psi,\\quad\\rho_-=\\lvert\\psi_-\\rvert^2$"⟩,
+      ⟨"Tỉ số mật độ này không phải hệ số truyền chính xác. Với rào hữu hạn cần cả hai nghiệm trong rào và ghép hàm sóng cùng đạo hàm tại hai biên khi khối lượng không đổi.", "This density ratio is not the exact transmission coefficient. A finite barrier requires both solutions inside and matching the wavefunction and derivative at both boundaries for constant mass."⟩] },
+    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
+      ⟨"$\\kappa L=1$", "$\\kappa L=1$"⟩,
+      ⟨"$\\rho_-(L)/\\rho_-(0)=e^{-2}\\approx0.1353$", "$\\rho_-(L)/\\rho_-(0)=e^{-2}\\approx0.1353$"⟩] }]
+  confusions := [⟨"Dòng xác suất của riêng nghiệm mũ suy giảm bằng không. Truyền qua cần nghiệm ghép đầy đủ.", "The decaying exponential alone carries zero probability current. Transmission needs the matched solution."⟩]
   selfCheck := [
-    { q := ⟨"Tính I/I₀ khi κL = 1.", "Find I/I₀ for κL = 1."⟩, a := ⟨"κL=1 → I/I₀≈0.1353", "κL=1 → I/I₀≈0.1353"⟩ },
-    { q := ⟨"Khi κL tăng từ 0 đến 4, độ biến thiên của I/I₀ bằng bao nhiêu?", "As κL changes from 0 to 4, what is the net change in I/I₀?"⟩, a := ⟨"Lấy giá trị cuối trừ giá trị đầu: 0.00033546 − (1) ≈ -0.99966", "Subtract the initial value from the final value: 0.00033546 − (1) ≈ -0.99966"⟩ }]
+    { q := ⟨"Độ dày nào làm mật độ thành phần này còn một nửa?", "What thickness halves this component's density?"⟩, a := ⟨"$L=\\frac{\\ln2}{2\\kappa}$", "$L=\\frac{\\ln2}{2\\kappa}$"⟩ },
+    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$e^{-4\\kappa L}=e^{-2\\kappa L}e^{-2\\kappa L}$", "$e^{-4\\kappa L}=e^{-2\\kappa L}e^{-2\\kappa L}$"⟩ }]
   scene := {
-    alt := ⟨"Đồ thị I/I₀ theo κL trên miền từ 0 tới 4.", "Graph of I/I₀ against κL over the interval from 0 to 4."⟩
-    altLong := ⟨"Trong miền V lớn hơn E, nghiệm suy giảm có dạng ψ∝exp(−κx), với κ=√(2m(V−E))/ħ. Bình phương biên độ cho hệ số suy giảm exp(−2κL).", "In a region with V above E, the decaying solution is ψ∝exp(−κx), where κ=√(2m(V−E))/ħ. Squaring the amplitude gives attenuation exp(−2κL)."⟩
-    caption := ⟨"Thay đổi κL và so sánh với điểm chuẩn κL=1 → I/I₀≈0.1353.", "Vary κL and compare with the reference point κL=1 → I/I₀≈0.1353."⟩
-    labels := [⟨"first", ⟨"κL", "κL"⟩⟩, ⟨"result", ⟨"I/I₀", "I/I₀"⟩⟩]
+    alt := ⟨"Đồ thị ρ₋(L)/ρ₋(0) theo κL trên miền từ 0 tới 4.", "Graph of ρ₋(L)/ρ₋(0) against κL over the interval from 0 to 4."⟩
+    altLong := ⟨"Trong vùng thế không đổi cao hơn năng lượng hạt, phương trình Schrödinger cho hai nghiệm mũ thực. Xét riêng thành phần suy giảm.", "In a constant potential higher than the particle energy, the Schrödinger equation gives two real exponentials. Isolate the decaying component."⟩
+    caption := ⟨"Thay đổi tham số và kiểm tra giá trị dự đoán khi $\\kappa L=1$.", "Vary the input and check your prediction at $\\kappa L=1$."⟩
+    labels := [⟨"first", ⟨"κL", "κL"⟩⟩, ⟨"result", ⟨"ρ₋(L)/ρ₋(0)", "ρ₋(L)/ρ₋(0)"⟩⟩]
   }
 }
 end Knowledge.Data.HieuUngDuongHam

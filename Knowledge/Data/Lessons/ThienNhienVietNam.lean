@@ -3,27 +3,34 @@ namespace Knowledge.Data.ThienNhienVietNam
 open Knowledge
 
 def facts : List Fact := [
-  { id := "gio-mua-model-0", concept := "nhiet-dung-bien", statement := ⟨"Đất và biển nóng lên khác nhau. Nếu lớp nước trộn đều sâu H hấp thụ 100 MJ/m², với nhiệt dung thể tích 4,1 MJ/(m³·K), ta có ΔT=100/(4,1H).", "Land and sea heat at different rates. A mixed water layer of depth H absorbing 100 MJ/m² with volumetric heat capacity 4.1 MJ/(m³·K) warms by ΔT=100/(4.1H)."⟩ },
-  { id := "gio-mua-model-1", concept := "gio-mua", statement := ⟨"Tương phản nhiệt góp phần tạo chênh áp theo mùa. Mô hình không giải chuyển động quay, đối lưu ẩm hay hoàn lưu khí quyển.", "Thermal contrasts contribute to seasonal pressure gradients. This model omits rotation, moist convection and atmospheric circulation."⟩ }]
+  { id := "gio-mua-model-0", concept := "nhiet-dung-bien", statement := ⟨"Cân bằng nhiệt lượng ròng trên một đơn vị diện tích với biến thiên nội năng của lớp nước trộn đều. Độ sâu lớn hơn làm tăng nhiệt dung trên diện tích.", "Balance net heat per area against the internal energy change of a well-mixed water layer. More depth increases heat capacity per area."⟩ },
+  { id := "gio-mua-model-1", concept := "gio-mua", statement := ⟨"Tương phản nhiệt đất và biển góp phần tạo gradient áp suất theo mùa. Phương trình nhiệt này chưa mô tả chuyển động quay, đối lưu ẩm hay hướng gió.", "Land–sea thermal contrast contributes to seasonal pressure gradients. This heat budget omits rotation, moist convection and wind direction."⟩ }]
 
 def lesson : Option Lesson := some {
   slug := "gio-mua"
   description := ⟨"Xét nhiệt dung và gió mùa. Đại lượng ΔT (K) biến đổi ra sao theo H (m)?", "Explore heat capacity and monsoons. How does ΔT (K) vary with H (m)?"⟩
-  lead := ⟨"Xét nhiệt dung và gió mùa. Đại lượng ΔT (K) biến đổi ra sao theo H (m)?", "Explore heat capacity and monsoons. How does ΔT (K) vary with H (m)?"⟩
+  lead := ⟨"Độ sâu nào giới hạn độ tăng nhiệt ở một kelvin với cùng nhiệt lượng?", "Which depth limits warming to one kelvin at the same heat input?"⟩
   concepts := ["nhiet-dung-bien", "gio-mua"]
   core := [
-    ⟨"Đất và biển nóng lên khác nhau. Nếu lớp nước trộn đều sâu H hấp thụ 100 MJ/m², với nhiệt dung thể tích 4,1 MJ/(m³·K), ta có ΔT=100/(4,1H).", "Land and sea heat at different rates. A mixed water layer of depth H absorbing 100 MJ/m² with volumetric heat capacity 4.1 MJ/(m³·K) warms by ΔT=100/(4.1H)."⟩,
-    ⟨"H=10 m → ΔT≈2.44 K", "H=10 m → ΔT≈2.44 K"⟩,
-    ⟨"Tương phản nhiệt góp phần tạo chênh áp theo mùa. Mô hình không giải chuyển động quay, đối lưu ẩm hay hoàn lưu khí quyển.", "Thermal contrasts contribute to seasonal pressure gradients. This model omits rotation, moist convection and atmospheric circulation."⟩]
-  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Tốc độ biến thiên trung bình ΔΔT (K)/ΔH (m) trên toàn miền bằng (0.487805 − (24.3902)) / (50 − (1)) ≈ -0.487805.", "The average rate of change ΔΔT (K)/ΔH (m) over the full interval is (0.487805 − (24.3902)) / (50 − (1)) ≈ -0.487805."⟩, ⟨"Nội suy tuyến tính từ hai đầu miền tại H (m) = 10 cho 20. Sai lệch của mô hình so với đường cát tuyến là 2.43902 − (20) ≈ -17.561.", "Linear interpolation between the endpoints at H (m) = 10 predicts 20. The residual from the secant line is 2.43902 − (20) ≈ -17.561."⟩] }]
-  confusions := [⟨"Hai đầu miền chỉ xác định đường cát tuyến. Kiểm tra thêm các điểm bên trong trước khi kết luận quan hệ tuyến tính.", "The endpoints determine only a secant line. Test interior points before inferring linearity."⟩]
+    ⟨"Cân bằng nhiệt lượng ròng trên một đơn vị diện tích với biến thiên nội năng của lớp nước trộn đều. Độ sâu lớn hơn làm tăng nhiệt dung trên diện tích.", "Balance net heat per area against the internal energy change of a well-mixed water layer. More depth increases heat capacity per area."⟩,
+    ⟨"$Q_A=C_VH\\Delta T,\\quad C_V=4.1\\,\\mathrm{MJ/(m^3\\,K)}$", "$Q_A=C_VH\\Delta T,\\quad C_V=4.1\\,\\mathrm{MJ/(m^3\\,K)}$"⟩,
+    ⟨"$\\Delta T=\\frac{100\\,\\mathrm{MJ/m^2}}{C_VH}$", "$\\Delta T=\\frac{100\\,\\mathrm{MJ/m^2}}{C_VH}$"⟩]
+  sections := [
+    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
+      ⟨"$C_V$ là nhiệt dung thể tích. $H$ là độ sâu lớp trộn.", "$C_V$ denotes volumetric heat capacity. $H$ denotes mixed-layer depth."⟩,
+      ⟨"$C_A=C_VH,\\quad\\Delta T=Q_A/C_A$", "$C_A=C_VH,\\quad\\Delta T=Q_A/C_A$"⟩,
+      ⟨"Tương phản nhiệt đất và biển góp phần tạo gradient áp suất theo mùa. Phương trình nhiệt này chưa mô tả chuyển động quay, đối lưu ẩm hay hướng gió.", "Land–sea thermal contrast contributes to seasonal pressure gradients. This heat budget omits rotation, moist convection and wind direction."⟩] },
+    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
+      ⟨"$H=10\\,\\mathrm m$", "$H=10\\,\\mathrm m$"⟩,
+      ⟨"$\\Delta T=\\frac{100}{4.1(10)}\\,\\mathrm K\\approx2.44\\,\\mathrm K$", "$\\Delta T=\\frac{100}{4.1(10)}\\,\\mathrm K\\approx2.44\\,\\mathrm K$"⟩] }]
+  confusions := [⟨"Sử dụng phần năng lượng thực sự được giữ lại sau khi trừ tổn thất nhiệt.", "Use net stored energy after thermal losses."⟩]
   selfCheck := [
-    { q := ⟨"Tính ΔT (K) khi H (m) = 10.", "Find ΔT (K) for H (m) = 10."⟩, a := ⟨"H=10 m → ΔT≈2.44 K", "H=10 m → ΔT≈2.44 K"⟩ },
-    { q := ⟨"Khi H (m) tăng từ 1 đến 50, độ biến thiên của ΔT (K) bằng bao nhiêu?", "As H (m) changes from 1 to 50, what is the net change in ΔT (K)?"⟩, a := ⟨"Lấy giá trị cuối trừ giá trị đầu: 0.4878 − (24.39) ≈ -23.902", "Subtract the initial value from the final value: 0.4878 − (24.39) ≈ -23.902"⟩ }]
+    { q := ⟨"Độ sâu nào giới hạn độ tăng nhiệt ở một kelvin với cùng nhiệt lượng?", "Which depth limits warming to one kelvin at the same heat input?"⟩, a := ⟨"$H=\\frac{100}{4.1}\\,\\mathrm m\\approx24.39\\,\\mathrm m$", "$H=\\frac{100}{4.1}\\,\\mathrm m\\approx24.39\\,\\mathrm m$"⟩ },
+    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$\\Delta T(2H)=\\Delta T(H)/2$", "$\\Delta T(2H)=\\Delta T(H)/2$"⟩ }]
   scene := {
     alt := ⟨"Đồ thị ΔT (K) theo H (m) trên miền từ 1 tới 50.", "Graph of ΔT (K) against H (m) over the interval from 1 to 50."⟩
-    altLong := ⟨"Đất và biển nóng lên khác nhau. Nếu lớp nước trộn đều sâu H hấp thụ 100 MJ/m², với nhiệt dung thể tích 4,1 MJ/(m³·K), ta có ΔT=100/(4,1H).", "Land and sea heat at different rates. A mixed water layer of depth H absorbing 100 MJ/m² with volumetric heat capacity 4.1 MJ/(m³·K) warms by ΔT=100/(4.1H)."⟩
-    caption := ⟨"Thay đổi H (m) và so sánh với điểm chuẩn H=10 m → ΔT≈2.44 K.", "Vary H (m) and compare with the reference point H=10 m → ΔT≈2.44 K."⟩
+    altLong := ⟨"Cân bằng nhiệt lượng ròng trên một đơn vị diện tích với biến thiên nội năng của lớp nước trộn đều. Độ sâu lớn hơn làm tăng nhiệt dung trên diện tích.", "Balance net heat per area against the internal energy change of a well-mixed water layer. More depth increases heat capacity per area."⟩
+    caption := ⟨"Thay đổi tham số và kiểm tra giá trị dự đoán khi $H=10\\,\\mathrm m$.", "Vary the input and check your prediction at $H=10\\,\\mathrm m$."⟩
     labels := [⟨"first", ⟨"H (m)", "H (m)"⟩⟩, ⟨"result", ⟨"ΔT (K)", "ΔT (K)"⟩⟩]
   }
 }

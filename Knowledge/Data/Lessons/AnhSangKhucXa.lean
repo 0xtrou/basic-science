@@ -61,24 +61,30 @@ def facts : List Fact := [
 def lesson : Option Lesson := some {
   slug := "anh-sang-khuc-xa"
   description := ⟨"Khớp pha tại mặt phân cách. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Phase matching at an interface. Examine the model, its assumptions and its limits."⟩
-  lead := ⟨"Khớp pha tại mặt phân cách. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Phase matching at an interface. Examine the model, its assumptions and its limits."⟩
+  lead := ⟨"Từ nước chiết suất bốn phần ba sang không khí chiết suất một, tìm góc tới hạn.", "From water of index four thirds to air of unit index, find the critical angle."⟩
   concepts := ["khuc-xa", "phan-xa-toan-phan"]
   core := [
-    ⟨"Tính liên tục của pha dọc mặt phân cách phẳng giữ nguyên thành phần tiếp tuyến của vectơ sóng. Với k=nω/c, suy ra n₁ sin θ₁=n₂ sin θ₂.", "Phase continuity along a planar interface conserves tangential wave vector. With k=nω/c this implies n₁ sin θ₁=n₂ sin θ₂."⟩,
-    ⟨"Từ thủy tinh n₁=1,5 sang không khí n₂≈1, góc tới hạn là arcsin(1/1,5)≈41,81° so với pháp tuyến.", "From glass with n₁=1.5 into air with n₂≈1 the critical angle is arcsin(1/1.5)≈41.81° from the normal."⟩,
-    ⟨"Trường suy giảm theo khoảng cách vẫn tồn tại dù không có sóng truyền ra xa trong môi trường thứ hai lý tưởng.", "An evanescent field remains despite the absence of an outgoing propagating wave in the ideal second medium."⟩]
-  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Góc tới hạn từ thủy tinh n = 1,5 sang không khí n = 1?", "Critical angle from glass of index 1.5 to air of index 1?"⟩, ⟨"θc = arcsin(1/1.5) ≈ 41.8°", "θc = arcsin(1/1.5) ≈ 41.8°"⟩] }]
-  confusions := [⟨"Trường suy giảm theo khoảng cách vẫn tồn tại dù không có sóng truyền ra xa trong môi trường thứ hai lý tưởng.", "An evanescent field remains despite the absence of an outgoing propagating wave in the ideal second medium."⟩]
+    ⟨"Trên mặt phân cách phẳng, đồng nhất và đứng yên, pha phải khớp tại mọi điểm và mọi thời điểm. Tần số và thành phần tiếp tuyến của vectơ sóng được bảo toàn.", "Phase must match everywhere and at all times along a uniform stationary planar interface. Frequency and tangential wave vector are conserved."⟩,
+    ⟨"$k_\\parallel=\\frac{n\\omega}c\\sin\\theta$", "$k_\\parallel=\\frac{n\\omega}c\\sin\\theta$"⟩,
+    ⟨"$n_1\\sin\\theta_1=n_2\\sin\\theta_2$", "$n_1\\sin\\theta_1=n_2\\sin\\theta_2$"⟩]
+  sections := [
+    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
+      ⟨"$k_\\parallel$ là thành phần tiếp tuyến của vectơ sóng. $n$ là chiết suất.", "$k_\\parallel$ denotes tangential wave vector component. $n$ denotes refractive index."⟩,
+      ⟨"$\\sin\\theta_c=n_2/n_1\\quad(n_1>n_2)$", "$\\sin\\theta_c=n_2/n_1\\quad(n_1>n_2)$"⟩,
+      ⟨"Đo góc từ pháp tuyến. Khi ánh sáng đi sang môi trường chiết suất thấp hơn và vượt góc tới hạn, trường suy giảm vẫn tồn tại trong môi trường thứ hai.", "Measure angles from the normal. Above the critical angle into a lower-index medium, an evanescent field remains in the second medium."⟩] },
+    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
+      ⟨"$n_1=1.5,\\ n_2=1$", "$n_1=1.5,\\ n_2=1$"⟩,
+      ⟨"$\\theta_c=\\arcsin(1/1.5)\\approx41.81^\\circ$", "$\\theta_c=\\arcsin(1/1.5)\\approx41.81^\\circ$"⟩] }]
+  confusions := [⟨"Phản xạ toàn phần không đồng nghĩa với trường bằng không phía bên kia biên.", "Total internal reflection does not imply zero field beyond the interface."⟩]
   selfCheck := [
-    { q := ⟨"Điều gì tồn tại bên kia mặt phân cách ở 50°?", "What exists across the interface at 50°?"⟩, a := ⟨"Trường suy giảm theo khoảng cách vẫn tồn tại dù không có sóng truyền ra xa trong môi trường thứ hai lý tưởng.", "An evanescent field remains despite the absence of an outgoing propagating wave in the ideal second medium."⟩ },
-    { q := ⟨"Góc tới hạn từ thủy tinh n = 1,5 sang không khí n = 1?", "Critical angle from glass of index 1.5 to air of index 1?"⟩, a := ⟨"θc = arcsin(1/1.5) ≈ 41.8°", "θc = arcsin(1/1.5) ≈ 41.8°"⟩ }]
+    { q := ⟨"Từ nước chiết suất bốn phần ba sang không khí chiết suất một, tìm góc tới hạn.", "From water of index four thirds to air of unit index, find the critical angle."⟩, a := ⟨"$\\theta_c=\\arcsin(3/4)\\approx48.59^\\circ$", "$\\theta_c=\\arcsin(3/4)\\approx48.59^\\circ$"⟩ },
+    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$\\sin\\theta_2=\\frac{n_1}{n_2}\\sin\\theta_1<\\sin\\theta_1$", "$\\sin\\theta_2=\\frac{n_1}{n_2}\\sin\\theta_1<\\sin\\theta_1$"⟩ }]
   scene := {
     alt := ⟨"Tia sáng tới mặt phân cách giữa không khí và một môi trường: tia tới, tia phản xạ và tia khúc xạ gặp nhau tại một điểm.",
            "A light ray hits the boundary between air and a medium: the incident, reflected and refracted rays meet at one point."⟩
     altLong := ⟨"Mặt phân cách nằm ngang. Phía trên là không khí, phía dưới là môi trường bạn chọn (nước, thủy tinh hoặc kim cương). Tia xanh lá là tia tới, tia vàng là tia phản xạ, tia đỏ là tia khúc xạ. Đường chấm là pháp tuyến. Thanh trượt đổi góc tới.",
                "The boundary is horizontal. Air is above and the medium you choose (water, glass or diamond) is below. The green ray is the incident ray, the yellow ray is the reflected ray and the red ray is the refracted ray. The dotted line is the normal. A slider changes the angle of incidence."⟩
-    caption := ⟨"Chọn môi trường và hướng đi của tia sáng, rồi đổi góc tới. Các góc tính đúng theo định luật khúc xạ n₁·sin i = n₂·sin r với chiết suất thật; độ sáng tia phản xạ tính theo công thức Fresnel (thêm vào để hình sát thực tế).",
-               "Choose the medium and the direction of the light, then change the angle of incidence. The angles follow the law of refraction n₁·sin i = n₂·sin r with real refractive indices; the brightness of the reflected ray follows the Fresnel formula (added to keep the picture close to reality)."⟩
+    caption := ⟨"Tăng góc tới từ phía môi trường chiết suất lớn để tìm ngưỡng phản xạ toàn phần.", "Increase incidence from the higher-index side to locate total internal reflection."⟩
     data := ["media"]
     facts := ["kx-van-toc-as"]
     labels := [

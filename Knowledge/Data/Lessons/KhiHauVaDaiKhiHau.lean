@@ -3,27 +3,34 @@ namespace Knowledge.Data.KhiHauVaDaiKhiHau
 open Knowledge
 
 def facts : List Fact := [
-  { id := "khi-hau-va-dai-khi-hau-model-0", concept := "buc-xa-mat-troi", statement := ⟨"Một diện tích ngang nhận chùm tia có tiết diện hiệu dụng tỉ lệ cos θ với θ đo từ thiên đỉnh. Ngoài khí quyển tại khoảng cách trung bình, F≈1361 cos θ.", "A horizontal area intercepts a beam cross section proportional to cos θ for zenith angle θ. Above the atmosphere at mean distance, F≈1361 cos θ."⟩ },
-  { id := "khi-hau-va-dai-khi-hau-model-1", concept := "khi-hau", statement := ⟨"Đới khí hậu còn do vận chuyển nhiệt và ẩm. Không suy trực tiếp nhiệt độ bề mặt từ một giá trị thông lượng.", "Climate zones also reflect heat and moisture transport. A single flux does not determine surface temperature."⟩ }]
+  { id := "khi-hau-va-dai-khi-hau-model-0", concept := "buc-xa-mat-troi", statement := ⟨"Chiếu diện tích nằm ngang lên mặt phẳng vuông góc với tia tới. Tỉ số diện tích chiếu quyết định mật độ công suất nhận được.", "Project a horizontal area onto a plane normal to the rays. The projected area ratio determines the received power per unit area."⟩ },
+  { id := "khi-hau-va-dai-khi-hau-model-1", concept := "khi-hau", statement := ⟨"Góc được đo từ thiên đỉnh. Giá trị trên đỉnh khí quyển ở khoảng cách trung bình chưa kể hấp thụ và tán xạ. Năng lượng ngày cần tích phân theo thời gian.", "Angle is measured from zenith. This top-of-atmosphere value at mean distance excludes absorption and scattering. Daily energy requires time integration."⟩ }]
 
 def lesson : Option Lesson := some {
   slug := "khi-hau-va-dai-khi-hau"
   description := ⟨"Xét hình học bức xạ và khí hậu. Đại lượng F (W/m²) biến đổi ra sao theo θ (°)?", "Explore radiation geometry and climate. How does F (W/m²) vary with θ (°)?"⟩
-  lead := ⟨"Xét hình học bức xạ và khí hậu. Đại lượng F (W/m²) biến đổi ra sao theo θ (°)?", "Explore radiation geometry and climate. How does F (W/m²) vary with θ (°)?"⟩
+  lead := ⟨"Tính năng lượng trên mỗi mét vuông nếu giữ góc sáu mươi độ trong một giờ.", "Find energy per square metre for one hour at a fixed sixty-degree angle."⟩
   concepts := ["buc-xa-mat-troi", "khi-hau"]
   core := [
-    ⟨"Một diện tích ngang nhận chùm tia có tiết diện hiệu dụng tỉ lệ cos θ với θ đo từ thiên đỉnh. Ngoài khí quyển tại khoảng cách trung bình, F≈1361 cos θ.", "A horizontal area intercepts a beam cross section proportional to cos θ for zenith angle θ. Above the atmosphere at mean distance, F≈1361 cos θ."⟩,
-    ⟨"θ=60° → F=680.5 W/m²", "θ=60° → F=680.5 W/m²"⟩,
-    ⟨"Đới khí hậu còn do vận chuyển nhiệt và ẩm. Không suy trực tiếp nhiệt độ bề mặt từ một giá trị thông lượng.", "Climate zones also reflect heat and moisture transport. A single flux does not determine surface temperature."⟩]
-  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Tốc độ biến thiên trung bình ΔF (W/m²)/Δθ (°) trên toàn miền bằng (8.33372e-14 − (1361)) / (90 − (0)) ≈ -15.1222.", "The average rate of change ΔF (W/m²)/Δθ (°) over the full interval is (8.33372e-14 − (1361)) / (90 − (0)) ≈ -15.1222."⟩, ⟨"Nội suy tuyến tính từ hai đầu miền tại θ (°) = 60 cho 453.667. Sai lệch của mô hình so với đường cát tuyến là 680.5 − (453.667) ≈ 226.83.", "Linear interpolation between the endpoints at θ (°) = 60 predicts 453.667. The residual from the secant line is 680.5 − (453.667) ≈ 226.83."⟩] }]
-  confusions := [⟨"Hai đầu miền chỉ xác định đường cát tuyến. Kiểm tra thêm các điểm bên trong trước khi kết luận quan hệ tuyến tính.", "The endpoints determine only a secant line. Test interior points before inferring linearity."⟩]
+    ⟨"Chiếu diện tích nằm ngang lên mặt phẳng vuông góc với tia tới. Tỉ số diện tích chiếu quyết định mật độ công suất nhận được.", "Project a horizontal area onto a plane normal to the rays. The projected area ratio determines the received power per unit area."⟩,
+    ⟨"$A_\\perp=A\\max(0,\\cos\\theta)$", "$A_\\perp=A\\max(0,\\cos\\theta)$"⟩,
+    ⟨"$F=S_0\\frac{A_\\perp}A,\\quad S_0=1361\\,\\mathrm{W/m^2}$", "$F=S_0\\frac{A_\\perp}A,\\quad S_0=1361\\,\\mathrm{W/m^2}$"⟩]
+  sections := [
+    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
+      ⟨"$S_0$ là bức xạ tới trên mặt vuông góc với tia sáng. $\\theta$ là góc thiên đỉnh.", "$S_0$ denotes irradiance normal to the beam. $\\theta$ denotes solar zenith angle."⟩,
+      ⟨"$P_{\\rm in}=S_0A_\\perp=FA$", "$P_{\\rm in}=S_0A_\\perp=FA$"⟩,
+      ⟨"Góc được đo từ thiên đỉnh. Giá trị trên đỉnh khí quyển ở khoảng cách trung bình chưa kể hấp thụ và tán xạ. Năng lượng ngày cần tích phân theo thời gian.", "Angle is measured from zenith. This top-of-atmosphere value at mean distance excludes absorption and scattering. Daily energy requires time integration."⟩] },
+    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
+      ⟨"$\\theta=60^\\circ$", "$\\theta=60^\\circ$"⟩,
+      ⟨"$F=1361(0.5)\\,\\mathrm{W/m^2}=680.5\\,\\mathrm{W/m^2}$", "$F=1361(0.5)\\,\\mathrm{W/m^2}=680.5\\,\\mathrm{W/m^2}$"⟩] }]
+  confusions := [⟨"Khi Mặt Trời dưới chân trời, không kéo dài hàm cosin sang thông lượng âm.", "Below the horizon direct sunlight vanishes instead of becoming negative."⟩]
   selfCheck := [
-    { q := ⟨"Tính F (W/m²) khi θ (°) = 60.", "Find F (W/m²) for θ (°) = 60."⟩, a := ⟨"θ=60° → F=680.5 W/m²", "θ=60° → F=680.5 W/m²"⟩ },
-    { q := ⟨"Khi θ (°) tăng từ 0 đến 90, độ biến thiên của F (W/m²) bằng bao nhiêu?", "As θ (°) changes from 0 to 90, what is the net change in F (W/m²)?"⟩, a := ⟨"Lấy giá trị cuối trừ giá trị đầu: 8.3337e-14 − (1361) ≈ -1361", "Subtract the initial value from the final value: 8.3337e-14 − (1361) ≈ -1361"⟩ }]
+    { q := ⟨"Tính năng lượng trên mỗi mét vuông nếu giữ góc sáu mươi độ trong một giờ.", "Find energy per square metre for one hour at a fixed sixty-degree angle."⟩, a := ⟨"$F\\Delta t=680.5(3600)\\,\\mathrm{J/m^2}\\approx2.45\\,\\mathrm{MJ/m^2}$", "$F\\Delta t=680.5(3600)\\,\\mathrm{J/m^2}\\approx2.45\\,\\mathrm{MJ/m^2}$"⟩ },
+    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$\\cos90^\\circ=0$", "$\\cos90^\\circ=0$"⟩ }]
   scene := {
     alt := ⟨"Đồ thị F (W/m²) theo θ (°) trên miền từ 0 tới 90.", "Graph of F (W/m²) against θ (°) over the interval from 0 to 90."⟩
-    altLong := ⟨"Một diện tích ngang nhận chùm tia có tiết diện hiệu dụng tỉ lệ cos θ với θ đo từ thiên đỉnh. Ngoài khí quyển tại khoảng cách trung bình, F≈1361 cos θ.", "A horizontal area intercepts a beam cross section proportional to cos θ for zenith angle θ. Above the atmosphere at mean distance, F≈1361 cos θ."⟩
-    caption := ⟨"Thay đổi θ (°) và so sánh với điểm chuẩn θ=60° → F=680.5 W/m².", "Vary θ (°) and compare with the reference point θ=60° → F=680.5 W/m²."⟩
+    altLong := ⟨"Chiếu diện tích nằm ngang lên mặt phẳng vuông góc với tia tới. Tỉ số diện tích chiếu quyết định mật độ công suất nhận được.", "Project a horizontal area onto a plane normal to the rays. The projected area ratio determines the received power per unit area."⟩
+    caption := ⟨"Thay đổi tham số và kiểm tra giá trị dự đoán khi $\\theta=60^\\circ$.", "Vary the input and check your prediction at $\\theta=60^\\circ$."⟩
     labels := [⟨"first", ⟨"θ (°)", "θ (°)"⟩⟩, ⟨"result", ⟨"F (W/m²)", "F (W/m²)"⟩⟩]
   }
 }

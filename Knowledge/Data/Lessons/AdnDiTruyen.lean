@@ -67,24 +67,30 @@ def facts : List Fact := [
 def lesson : Option Lesson := some {
   slug := "adn-di-truyen"
   description := ⟨"Di truyền quần thể và cân bằng Hardy–Weinberg. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Population genetics and Hardy–Weinberg equilibrium. Examine the model, its assumptions and its limits."⟩
-  lead := ⟨"Di truyền quần thể và cân bằng Hardy–Weinberg. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Population genetics and Hardy–Weinberg equilibrium. Examine the model, its assumptions and its limits."⟩
+  lead := ⟨"Ở tần số alen nào tỉ lệ dị hợp cực đại và cực đại bằng bao nhiêu?", "Which allele frequency maximizes heterozygosity and what is the maximum?"⟩
   concepts := ["adn", "di-truyen-mendel"]
   core := [
-    ⟨"Với hai alen có tần số p và q=1−p, sự kết hợp giao tử độc lập cho p², 2pq và q². Hệ số 2 đếm hai thứ tự tạo kiểu dị hợp.", "For two alleles of frequencies p and q=1−p, independent gamete pairing gives p², 2pq and q². The factor 2 counts two orders producing a heterozygote."⟩,
-    ⟨"Với p=0,7, tần số dị hợp là 0,42. Trong 1000 hợp tử số dị hợp kỳ vọng là 420, không phải một giá trị chắc chắn.", "With p=0.7 the heterozygote frequency is 0.42. Among 1,000 zygotes the expected count is 420, not a guaranteed outcome."⟩,
-    ⟨"Đạo hàm của 2p(1−p) bằng 2−4p nên cực đại tại p=0,5. Giao phối không ngẫu nhiên có thể làm lệch tỉ lệ.", "The derivative of 2p(1−p) is 2−4p, so the maximum occurs at p=0.5. Nonrandom mating can change the proportions."⟩]
-  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Ở cân bằng, nếu tần số aa là 0,09 thì tần số Aa bằng bao nhiêu?", "At equilibrium, if aa has frequency 0.09, what is the frequency of Aa?"⟩, ⟨"q = √0.09 = 0.3 → 2pq = 2 × 0.7 × 0.3 = 0.42", "q = √0.09 = 0.3 → 2pq = 2 × 0.7 × 0.3 = 0.42"⟩] }]
-  confusions := [⟨"Đạo hàm của 2p(1−p) bằng 2−4p nên cực đại tại p=0,5. Giao phối không ngẫu nhiên có thể làm lệch tỉ lệ.", "The derivative of 2p(1−p) is 2−4p, so the maximum occurs at p=0.5. Nonrandom mating can change the proportions."⟩]
+    ⟨"Với hai alen trên nhiễm sắc thể thường, giả sử hai nguồn giao tử có cùng tần số alen và kết hợp ngẫu nhiên. Nhân xác suất của hai giao tử để tính tần số kiểu gen hợp tử.", "For two autosomal alleles assume equal allele frequencies in both gamete pools and random union. Multiply gamete probabilities to obtain zygote genotype frequencies."⟩,
+    ⟨"$p+q=1,\\quad(p+q)^2=p^2+2pq+q^2$", "$p+q=1,\\quad(p+q)^2=p^2+2pq+q^2$"⟩,
+    ⟨"$H=2p(1-p),\\quad H'=2-4p$", "$H=2p(1-p),\\quad H'=2-4p$"⟩]
+  sections := [
+    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
+      ⟨"$p,q$ là tần số hai alen. $H$ là tần số dị hợp tử kỳ vọng.", "$p,q$ denotes allele frequencies. $H$ denotes expected heterozygosity."⟩,
+      ⟨"$P(Aa)=pq+qp=2pq$", "$P(Aa)=pq+qp=2pq$"⟩,
+      ⟨"Có hai thứ tự tạo kiểu dị hợp. Duy trì tần số alen qua các thế hệ còn đòi hỏi không có chọn lọc, di nhập gen, đột biến hay trôi dạt đáng kể.", "Two gamete orders produce heterozygotes. Stable allele frequencies across generations additionally require negligible selection, gene flow, mutation and drift."⟩] },
+    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
+      ⟨"$q^2=0.09$", "$q^2=0.09$"⟩,
+      ⟨"$q=0.3,\\quad H=2(0.7)(0.3)=0.42$", "$q=0.3,\\quad H=2(0.7)(0.3)=0.42$"⟩] }]
+  confusions := [⟨"Tần số kỳ vọng trong mô hình khác tần số quan sát được trong mẫu hữu hạn.", "Model expectations and finite-sample observations need not coincide."⟩]
   selfCheck := [
-    { q := ⟨"Tần số dị hợp lớn nhất tại đâu?", "Where is heterozygosity maximal?"⟩, a := ⟨"Đạo hàm của 2p(1−p) bằng 2−4p nên cực đại tại p=0,5. Giao phối không ngẫu nhiên có thể làm lệch tỉ lệ.", "The derivative of 2p(1−p) is 2−4p, so the maximum occurs at p=0.5. Nonrandom mating can change the proportions."⟩ },
-    { q := ⟨"Ở cân bằng, nếu tần số aa là 0,09 thì tần số Aa bằng bao nhiêu?", "At equilibrium, if aa has frequency 0.09, what is the frequency of Aa?"⟩, a := ⟨"q = √0.09 = 0.3 → 2pq = 2 × 0.7 × 0.3 = 0.42", "q = √0.09 = 0.3 → 2pq = 2 × 0.7 × 0.3 = 0.42"⟩ }]
+    { q := ⟨"Ở tần số alen nào tỉ lệ dị hợp cực đại và cực đại bằng bao nhiêu?", "Which allele frequency maximizes heterozygosity and what is the maximum?"⟩, a := ⟨"$H'=0\\Rightarrow p=1/2,\\quad H_{\\max}=1/2$", "$H'=0\\Rightarrow p=1/2,\\quad H_{\\max}=1/2$"⟩ },
+    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$2p(1-p)=2(0.7)(0.3)=0.42$", "$2p(1-p)=2(0.7)(0.3)=0.42$"⟩ }]
   scene := {
     alt := ⟨"Chuỗi xoắn kép ADN; hai mạch tách ra và mỗi mạch được ghép mạch mới theo cặp A–T, G–X.",
            "A DNA double helix; the strands unzip and each gets a new partner by the A–T and G–C pairing."⟩
     altLong := ⟨"Chuỗi xoắn kép quay chậm, các cặp bazơ nối hai mạch. Thanh trượt tách hai mạch từ trên xuống. Các bazơ mờ là mạch mới được ghép theo nguyên tắc bổ sung. Nút chọn hiện cả khung xương hoặc chỉ các bazơ.",
                "A double helix turns slowly, with base pairs joining its two strands. The slider unzips the strands from the top down. Faint bases are the new partner strands made by complementary pairing. The buttons show either the whole backbone or only the bases."⟩
-    caption := ⟨"Hình vẽ theo đúng tỉ lệ của ADN dạng B: 10 cặp bazơ mỗi vòng xoắn, bước xoắn 3,4 nm, đường kính 2 nm (hai rãnh được vẽ bằng nhau cho đơn giản; trình tự bazơ chỉ là ví dụ). Kéo thanh trượt để tách hai mạch và xem mạch mới được ghép thế nào.",
-               "The helix is drawn to the proportions of B-DNA: 10 base pairs per turn, a 3.4 nm pitch and a 2 nm width (the two grooves are drawn equal to keep it simple; the base sequence is only an example). Move the slider to unzip the strands and see how the new partners are added."⟩
+    caption := ⟨"Quan sát sao chép ADN. Phân biệt sao chép trong tế bào với phân bố alen trong quần thể.", "Observe DNA replication. Distinguish copying inside a cell from allele frequencies in a population."⟩
     data := []
     facts := ["adn-cap-moi-vong", "adn-buoc-xoan", "adn-duong-kinh", "adn-khoang-cach-cap"]
     labels := [

@@ -59,7 +59,7 @@ export function graph(ctx, [min,max,value,step], evaluate) {
     dot(X(x),Y(y),15);
     g.fillStyle = color('text');
     dot(X(x),Y(y),9);
-    const answer = ctx.t('result')+' = '+fmt(y);
+    const answer = fmt(Math.abs(y) < 1e-12 ? 0 : y);
     g.font = 'bold 40px sans-serif';
     g.fillText(answer,400,552,730);
     output.set(answer);
