@@ -3,7 +3,8 @@
   "type": "module",
   "scripts": {
     "build": "lake build && lake exe export && node scripts/render.mjs",
+    "test": "node --test \"tests/sim/*.test.mjs\"",
     "check": "node scripts/check.mjs",
-    "release": "lake build && lake exe export --release && node scripts/render.mjs && node scripts/check.mjs"
+    "release": "lake build && lake exe export --release && node scripts/render.mjs && npm test && node scripts/check.mjs"
   }
 }

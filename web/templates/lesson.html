@@ -8,6 +8,12 @@
   <link rel="canonical" href="{{CANONICAL}}">
   {{ALT_LINKS}}
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F3E7C9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1B1828" media="(prefers-color-scheme: dark)">
+  <link rel="preload" href="/vendor/goozz/fonts/GoozzSansText-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/vendor/goozz/fonts.css">
+  <link rel="stylesheet" href="/vendor/goozz/goozz.css">
   <link rel="stylesheet" href="/assets/css/style.css">
   <script type="importmap">
   { "imports": {
@@ -20,20 +26,16 @@
   <a class="skip-link" href="#main">{{ui.skip}}</a>
   <header class="site-header">
     <a class="site-header__brand" href="{{HOME_HREF}}">{{ui.siteName}}</a>
-    {{LANG_SWITCH}}
+    <div class="site-header__tools">{{SOUND_TOGGLE}}{{LANG_SWITCH}}</div>
   </header>
   <main id="main">
     <article class="lesson">
       <header class="lesson__head">
-        <p class="crumbs"><a href="{{HOME_HREF}}">{{ui.home}}</a> › {{MON}} › {{ui.stage}} {{GD}}</p>
+        {{ART}}
+        <nav aria-label="{{ui.breadcrumb}}">{{BREADCRUMB}}</nav>
         <h1>{{TITLE}}</h1>
         <p class="lead">{{LEAD}}</p>
-        <p class="tags">
-          <span class="tag tag--{{MON_KEY}}">{{MON}}</span>
-          <span class="tag">{{ui.stage}} {{GD}}</span>
-          <span class="tag">{{ui.lesson}} {{ORDER}}</span>
-          <span class="tag" title="{{ui.sources}}">{{SOURCES}}</span>
-        </p>
+        <p class="tags">{{TAGS}}</p>
       </header>
       <figure class="stage" id="stage">
         <div class="stage__frame">
@@ -46,13 +48,14 @@
       </figure>
       <section id="y-chinh" aria-labelledby="h-y-chinh"><h2 id="h-y-chinh">{{ui.core}}</h2><ul>{{CORE}}</ul></section>
       <section id="giai-thich" aria-labelledby="h-giai-thich"><h2 id="h-giai-thich">{{ui.explain}}</h2>{{SECTIONS}}</section>
-      <section id="de-nham" class="callout" aria-labelledby="h-de-nham"><h2 id="h-de-nham">{{ui.confusions}}</h2><ul>{{CONFUSIONS}}</ul></section>
+      <section id="de-nham" class="callout gz-card" aria-labelledby="h-de-nham"><h2 id="h-de-nham">{{ui.confusions}}</h2><ul>{{CONFUSIONS}}</ul></section>
       <section id="tu-kiem-tra" aria-labelledby="h-tu-kiem-tra"><h2 id="h-tu-kiem-tra">{{ui.check}}</h2><ol class="qa">{{SELFCHECK}}</ol></section>
       <nav class="lesson-nav" aria-label="{{ui.navLabel}}">{{NAV}}</nav>
     </article>
   </main>
   <footer class="site-footer"><p>{{ui.footer}}</p><p class="site-footer__credit">{{ui.coauthor}}</p></footer>
   <script type="application/json" id="lesson-data">{{DATA_JSON}}</script>
+  <script type="module" src="/assets/js/site.js"></script>
   <script type="module" src="/assets/js/lesson.js"></script>
 </body>
 </html>
