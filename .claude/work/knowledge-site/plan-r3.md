@@ -152,3 +152,28 @@ npm run release
 7. **CDN**: `check.mjs` needs network for three.js; offline runs only get the Lean, test and render gates.
 8. **Scale of the work**: 57 scenes is large; if a wave runs late, the plan allows shipping courses incrementally because stubs are hidden, but `--release` export (and so the deploy) requires all lessons.
 9. **Owner decision pending**: drop of the decorative hero collage was already decided; no plan item depends on it.
+
+
+## 9. Math course (Toán học): waves M1 and M2 (added)
+
+Owner rules for math: adults and curious readers of every age; no textbook, grade or lesson number on any page; every lesson has a Three.js scene and one to three Lean-checked claims (registry design in `sow-r3-00f-math-registry.md`). Lesson list and facts: `curriculum-math.md`.
+
+**Order:** S0, S0b, S0c, S0d, S0e, then **S0f** (`sow-r3-00f-math-registry.md`, run last of the registry steps because it makes additive edits to `Basic.lean`, `Check.lean`, `render.mjs`, `check.mjs`, `style.css`), then W1, M1, W2, M2, S30, S37. Math needs only `do-luong-va-don-vi` from W1 (lessons 11 and 14 name it as a prerequisite), so M1 may start right after W1 and M2 right after M1 if the coordinator wants to run math in parallel with W2 (different files, disjoint ownership).
+
+| Wave | SOW | Lessons (slugs) | Notes |
+|---|---|---|---|
+| M1 | 31 | so-nguyen-va-so-nguyen-to, phan-so-va-phan-tram, bieu-thuc-va-phuong-trinh | builds `math-numtheory`, `math-fraction`, `math-equation` |
+| M1 | 32 | ham-so-bac-nhat-va-do-thi, goc-tam-giac-va-dien-tich, dinh-ly-pytago | builds `math-linear`, `math-polygon`, `math-pythagoras` |
+| M1 | 33 | tam-giac-dong-dang, duong-tron-va-so-pi, luong-giac | builds `math-similar`, `math-circle`, `math-trig` |
+| M2 | 34 | phuong-trinh-bac-hai, luy-thua-va-logarit, day-so-va-cap-so | builds `math-quadratic`, `math-exponent`, `math-sequence` |
+| M2 | 35 | to-hop-va-xac-suat, thong-ke-va-phan-phoi | `math-statistics` imports `math-probability` |
+| M2 | 36 | dao-ham, tich-phan | one shared `math-calculus` |
+| M2 | 37 | (no new lessons) | cross-links, theorem coverage, final math gate |
+
+Wave slug lists for `--only`:
+- M1: `so-nguyen-va-so-nguyen-to,phan-so-va-phan-tram,bieu-thuc-va-phuong-trinh,ham-so-bac-nhat-va-do-thi,goc-tam-giac-va-dien-tich,dinh-ly-pytago,tam-giac-dong-dang,duong-tron-va-so-pi,luong-giac`
+- M2: `phuong-trinh-bac-hai,luy-thua-va-logarit,day-so-va-cap-so,to-hop-va-xac-suat,thong-ke-va-phan-phoi,dao-ham,tich-phan`
+
+Rules that differ from sections 3 to 5: sibling SOWs of the same group do not link each other (SOW 37 adds all cross-links); math sims are named `math-*.js`; the per-wave gate additionally greps for textbook words and `Lớp N`. A SOW carries two or three lessons (brief-r3 says one or two per implementer: for math the coordinator may split a SOW by lesson).
+
+**Final acceptance after math** replaces section 7 counts: 87 plan entries (Lý 15, Hóa 15, Sinh 16, Địa 14, Lượng tử 11, Toán 16), 184 concepts, `--complete` covers 87 lessons, six course cards on the home page.

@@ -95,7 +95,7 @@ Each card: summary; prerequisites; core ideas; the facts (ids; values are in the
 #### 1. `so-nguyen-va-so-nguyen-to`: Số nguyên và số nguyên tố / Integers and prime numbers (s1)
 - Prerequisite lessons: none. Provenance: lớp 6 (Số học), plus `ext` Hardy and Wright for the statement that factorisation is unique.
 - Core ideas: negative numbers extend counting; divisors, multiples, GCD and LCM (gcd × lcm = product); every number is a product of primes in exactly one way; 25 primes below 100; 2 is the only even prime.
-- Facts: `msn-nguyen-to-100` 25, `msn-nguyen-to-chan` 2, `msn-phan-tich-360` 360, `msn-ucln-12-18` 6, `msn-bcnn-12-18` 36, `msn-nhiet-do-am` -10 °C, `msn-tich-ucln-bcnn` 216, `msn-vd-a` 12, `msn-vd-b` 18.
+- Facts: `msn-nguyen-to-100` 25, `msn-nguyen-to-chan` 2, `msn-phan-tich-360` 360, `msn-ucln-12-18` 6, `msn-bcnn-12-18` 36, `msn-tich-ucln-bcnn` 216, `msn-nhiet-do-am` -10 °C.
 - Scene: Eratosthenes grid of 100 cubes that the user sieves step by step, with a factor readout, and Euclid's algorithm drawn as squares cutting a rectangle (the last square's side is the GCD).
 - Lean: primes below 100 count to 25 (`decide +kernel`); gcd × lcm = a·b for all a, b (core lemma); the only even prime below 300 is 2.
 - Sim and test: `sim/math-numtheory.js`, `tests/sim/math-numtheory.test.mjs`; SOW 31.
@@ -103,7 +103,7 @@ Each card: summary; prerequisites; core ideas; the facts (ids; values are in the
 #### 2. `phan-so-va-phan-tram`: Phân số, số thập phân và phần trăm / Fractions, decimals and percentages (s1)
 - Prerequisite lessons: lesson 1 (`uoc-boi`). Provenance: lớp 6, 7.
 - Core ideas: a fraction is a part of a whole; add with a common denominator (the LCM); a fraction is a decimal that stops or repeats (1/7 repeats every 6 digits); a percentage is a fraction of 100; percentages do not undo each other (100 down 20 % then up 20 % is 96).
-- Facts: `mps-mau-chung-2-3` 6, `mps-tong-tu` 5, `mps-tong-mau` 6, `mps-chu-ki-1-7` 6, `mps-gia-goc` 100, `mps-giam` 20 %, `mps-tang` 20 %, `mps-gia-cuoi` 96, `mps-thuan-van-toc` ...(see SOW).
+- Facts: `mps-mau-chung-2-3` 6, `mps-tong-tu` 5, `mps-tong-mau` 6, `mps-chu-ki-1-7` 6, `mps-gia-goc` 100, `mps-giam` 20 %, `mps-tang` 20 %, `mps-gia-cuoi` 96.
 - Scene: two fraction bars and their sum bar on a common grid (sim gives numerators, LCM, reduced sum), a long-division tower that shows the repeating block, and a percent staircase 100 to 80 to 96.
 - Lean: 1/2 + 1/3 = 5/6 as cross-multiplication; period of 1/7 is exactly 6 (`decide +kernel`); 100 × 80% × 120% = 96.
 - Sim and test: `sim/math-fraction.js`; SOW 31.
@@ -111,7 +111,7 @@ Each card: summary; prerequisites; core ideas; the facts (ids; values are in the
 #### 3. `bieu-thuc-va-phuong-trinh`: Biểu thức và phương trình bậc nhất / Expressions and linear equations (s1)
 - Prerequisite lessons: lesson 2. Provenance: lớp 7, 8.
 - Core ideas: a letter stands for a number you do not know yet; an equation is a balance; the same operation on both sides keeps the solution; one, none or infinitely many solutions; word problems become equations (two cars meeting).
-- Facts: `mpt-nghiem-vd` 4, `mpt-khoang-cach` 120 km, `mpt-van-toc-1` 40 km/h, `mpt-van-toc-2` 20 km/h, `mpt-thoi-gian-gap` 2 h, and the form of the example `mpt-a` ... (see SOW).
+- Facts: `mpt-ve-trai-vd` 11, `mpt-nghiem-vd` 4, `mpt-khoang-cach` 120 km, `mpt-van-toc-1` 40 km/h, `mpt-van-toc-2` 20 km/h, `mpt-thoi-gian-gap` 2 h, `mpt-vo-so-nghiem` (none).
 - Scene: a balance scale with blocks "x" and unit weights; moves "subtract/divide both sides" keep the beam level; a trial slider for x tilts the beam.
 - Lean: 2x + 3 = 11 if and only if x = 4 (`omega`); equal operations keep equality; 120 = (40 + 20) × 2.
 - Sim and test: `sim/math-equation.js`; SOW 31.
@@ -119,7 +119,7 @@ Each card: summary; prerequisites; core ideas; the facts (ids; values are in the
 #### 4. `ham-so-bac-nhat-va-do-thi`: Hàm số bậc nhất và đồ thị / Linear functions and graphs (s1)
 - Prerequisite lessons: lesson 3; cross-course `chuyen-dong-va-luc` (constant velocity graph). Provenance: lớp 7, 9.
 - Core ideas: coordinates name every point by two numbers; y = ax + b draws a straight line; a is the slope (rise per step), b where it crosses the y axis; two lines meet in one point, never (parallel) or everywhere (same line); distance = velocity × time is a line through the origin.
-- Facts: `mhs-he-so-goc` 2, `mhs-tung-do-goc` 1, `mhs-giao-x` 2, `mhs-giao-y` 3, `mhs-van-toc` 5 m/s, and more (see SOW).
+- Facts: `mhs-toa-do-goc` (none), `mhs-he-so-goc` 2, `mhs-tung-do-goc` 1, `mhs-van-toc` 5 m/s, `mhs-giao-x` 2, `mhs-giao-y` 3, `mhs-song-song` (none).
 - Scene: a coordinate plane with two lines (sliders a₁, b₁, a₂, b₂), slope triangle, exact intersection point; second mode: a car's distance-time line with the slope equal to the speed.
 - Lean: the lines y = x + 1 and y = -x + 5 meet only at (2, 3) (`omega`); parallel lines never meet; slope is the same everywhere.
 - Sim and test: `sim/math-linear.js`; SOW 32.
@@ -127,7 +127,7 @@ Each card: summary; prerequisites; core ideas; the facts (ids; values are in the
 #### 5. `goc-tam-giac-va-dien-tich`: Góc, tam giác và diện tích / Angles, triangles and area (s1)
 - Prerequisite lessons: lesson 1 (numbers only). Provenance: lớp 6, 7, 8.
 - Core ideas: a full turn is 360°, a right angle 90°; triangle angles add to 180° (cut off the corners and line them up); an n-gon splits into n − 2 triangles so its angles add to (n − 2)·180°; triangle area is half base times height, and the shoelace formula gives the area from coordinates.
-- Facts: `mgc-vong` 360 °, `mgc-vuong` 90 °, `mgc-tong-tam-giac` 180 °, `mgc-tong-luc-giac` 720 °, `mgc-day` 6 cm, `mgc-cao` 4 cm, `mgc-dien-tich` 12 cm² (see SOW).
+- Facts: `mgc-vong` 360 °, `mgc-vuong` 90 °, `mgc-tong-tam-giac` 180 °, `mgc-tong-luc-giac` 720 °, `mgc-day` 6 cm, `mgc-cao` 4 cm, `mgc-dien-tich` 12 cm².
 - Scene: a triangle whose vertex C is moved by sliders; its three angle arcs and a "tear off the corners" animation lining them into a straight line; a polygon mode with a fan of n − 2 triangles.
 - Lean: polygon angle sum grows by 180° with each extra side (`omega`); a hexagon sums to 720°; the shoelace formula gives twice the area, 24, for the triangle (0,0), (6,0), (2,4) (`decide`).
 - Sim and test: `sim/math-polygon.js`; SOW 32.
@@ -135,7 +135,7 @@ Each card: summary; prerequisites; core ideas; the facts (ids; values are in the
 #### 6. `dinh-ly-pytago`: Định lý Pytago / The Pythagorean theorem (s1)
 - Prerequisite lessons: lesson 5. Provenance: lớp 7, 8, 9; `ext` Hardy and Wright (primitive triples).
 - Core ideas: in a right triangle the square on the long side equals the sum of the squares on the other two; a rearrangement of four triangles shows why; whole-number triples (3, 4, 5), (5, 12, 13) and how Euclid's recipe makes all of them; √2, the diagonal of a unit square, is not a fraction.
-- Facts: `mpy-345` 25, `mpy-5-12-13` 169, `mpy-can-2` 1.41421, `mpy-bo-ba-nguyen-to-100` 16, `mpy-day-12-nut` 12, and more.
+- Facts: `mpy-345` 25, `mpy-5-12-13` 169, `mpy-day-12-nut` 12, `mpy-bo-ba-100` 16, `mpy-can-2` 1.41421 (SOW 32).
 - Scene: a right triangle with squares on its sides (unit tiles when the sides are whole numbers) and a rearrangement slider that moves four triangles between the two classic pictures.
 - Lean: 3² + 4² = 5²; (a+b)² = 2ab + c² whenever a² + b² = c² (the algebra of the picture proof, `grind`); Euclid's formula gives a triple for all m < 20, n < m; no fraction a/b with b < 100 squares to 2.
 - Sim and test: `sim/math-pythagoras.js`; SOW 32.
@@ -143,7 +143,7 @@ Each card: summary; prerequisites; core ideas; the facts (ids; values are in the
 #### 7. `tam-giac-dong-dang`: Tam giác đồng dạng / Similar triangles (s2)
 - Prerequisite lessons: lessons 5, 6, 2. Provenance: lớp 8.
 - Core ideas: same angles means same shape; sides scale by k, perimeter by k, area by k²; Thales' parallel-line theorem; measuring a tree with a pole and shadows.
-- Facts: `mdd-ti-so` 2, `mdd-dien-tich-goc` 6 cm², `mdd-dien-tich-phong` 24 cm², `mdd-coc-cao` 2 m, `mdd-bong-coc` 3 m, `mdd-bong-cay` 12 m, `mdd-cao-cay` 8 m (see SOW).
+- Facts: `mdd-goc-goc` (none), `mdd-ti-so` 2, `mdd-dien-tich-goc` 6 cm², `mdd-dien-tich-phong` 24 cm², `mdd-coc-cao` 2 m, `mdd-bong-coc` 3 m, `mdd-bong-cay` 12 m, `mdd-cao-cay` 8 m, `mdd-thales` (none). Full table in SOW 33.
 - Scene: two triangles with a scale slider (side, perimeter and area readouts), and a sun, pole and tree scene with a sun-elevation slider and a tree-height slider that shows the shadow ratio is the same.
 - Lean: scaling a Pythagorean triple keeps it Pythagorean; area scales by k² (`grind`); 2 × 12 = 3 × 8.
 - Sim and test: `sim/math-similar.js`; SOW 33.
@@ -151,7 +151,7 @@ Each card: summary; prerequisites; core ideas; the facts (ids; values are in the
 #### 8. `duong-tron-va-so-pi`: Đường tròn và số π / The circle and π (s2)
 - Prerequisite lessons: lessons 5, 6. Provenance: lớp 9; `ext` for the lattice-count idea (Hardy and Wright).
 - Core ideas: C = 2πr, A = πr²; π is the same for every circle; Archimedes squeezes π between polygons; counting grid squares inside a circle gives π too; the angle at the edge that sees a diameter is 90°.
-- Facts: `mdt-pi` 3.14159, `mdt-ban-kinh` 10 cm, `mdt-diem-luoi-r10` 317, `mdt-xap-xi-22-7` 3.142857, `mdt-goc-nua-duong-tron` 90 °.
+- Facts: `mdt-pi` 3.14159, `mdt-ban-kinh` 10 cm, `mdt-diem-luoi-r10` 317, `mdt-xap-xi-22-7` 3.142857, `mdt-96-duoi` 3.14103, `mdt-96-tren` 3.14271, `mdt-goc-nua-dt` 90 °, `mdt-goc-tam` 2. Full table in SOW 33.
 - Scene: a circle with an inscribed regular polygon (sides slider) and the perimeter-to-diameter ratio; a grid mode that colours the squares inside a circle and shows count / r²; an inscribed-angle mode.
 - Lean: exactly 317 grid points satisfy x² + y² ≤ 10²; 223/71 < 22/7 and 3.14159 < 22/7 in integer form; Thales' theorem in coordinates (`grind`).
 - Sim and test: `sim/math-circle.js`; SOW 33.
@@ -159,7 +159,7 @@ Each card: summary; prerequisites; core ideas; the facts (ids; values are in the
 #### 9. `luong-giac`: Lượng giác / Trigonometry (s2)
 - Prerequisite lessons: lessons 6, 7, 8. Provenance: lớp 9, 10.
 - Core ideas: sin, cos, tan are side ratios of a right triangle, independent of size; the unit circle gives them for any angle; sin² + cos² = 1 is Pythagoras; unrolling the circle draws a wave; the height of a tower from a distance and an angle.
-- Facts: `mlg-sin-30` 0.5, `mlg-sin-345` 0.6, `mlg-cos-345` 0.8, `mlg-goc-345` 36.87 °, `mlg-khoang-cach` 50 m, `mlg-goc-nhin` 30 °, `mlg-cao-thap` 28.87 m.
+- Facts: `mlg-sin-30` 0.5, `mlg-sin-345` 0.6, `mlg-cos-345` 0.8, `mlg-goc-345` 36.87 °, `mlg-khoang-cach` 50 m, `mlg-goc-nhin` 30 °, `mlg-cao-thap` 28.87 m, `mlg-sin2-cos2` 1, `mlg-chu-ki` 360 °.
 - Scene: the unit circle with an angle slider, the triangle, readouts of sin, cos, tan, and the sine curve traced beside it; a tower-height mode.
 - Lean: 3² + 4² = 5²; the double-angle identity in integer form `(x² − y²)² + (2xy)² = (x² + y²)²` (`grind`); ratios do not change under scaling.
 - Sim and test: `sim/math-trig.js`; SOW 33.
