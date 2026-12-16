@@ -1,0 +1,7 @@
+/* Goozz Sans (SIL OFL 1.1, fonts/OFL-GoozzSans.txt; made by Goozz from Inter), WOFF2, for Goozz UI.
+   Only the faces this site uses are listed. A browser downloads only the faces a page uses. */
+@font-face { font-family: "Goozz Sans Text"; src: url("./fonts/GoozzSansText-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Goozz Sans Text"; src: url("./fonts/GoozzSansText-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Goozz Sans Text"; src: url("./fonts/GoozzSansText-Medium.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Goozz Sans Text"; src: url("./fonts/GoozzSansText-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Goozz Sans Display"; src: url("./fonts/GoozzSansDisplay-Bold.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
