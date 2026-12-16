@@ -3,7 +3,7 @@ namespace Knowledge
 open Data
 
 def datasetNames : List String :=
-  ["elements", "activitySeries", "resistivity", "media", "solutions", "reactions"]
+  ["elements", "activitySeries", "resistivity", "media", "solutions", "reactions", "codons", "isotopes", "specificHeats", "standardPotentials", "equations", "places", "planets"]
 
 def dupes (xs : List String) : List String := xs.eraseDups.filter fun x => xs.count x > 1
 
@@ -31,6 +31,14 @@ def lopOk (s : Subject) (lop : Nat) : Bool :=
   | .ly => 6 ≤ lop && lop ≤ 12
   | .hoa => 8 ≤ lop && lop ≤ 12
   | .sinh => 6 ≤ lop && lop ≤ 12
+  | .dia => 6 ≤ lop && lop ≤ 12
+  | .luongtu => lop == 0  -- no textbook of its own: only extension sources
+
+/-- A source is a textbook place (`lopOk`) or an extension with a citation (`lop = 0`). -/
+def srcOk (s : Source) : Bool :=
+  match s.ext with
+  | some t => s.lop == 0 && !t.isEmpty
+  | none => lopOk s.subject s.lop
 
 def textErr (tag : String) (t : Text) : List String :=
   if t.ok then [] else [tag ++ "thiếu bản dịch (vi hoặc en rỗng): " ++ (if t.vi.isEmpty then t.en else t.vi)]
@@ -48,7 +56,7 @@ def conceptErrors : List String :=
     textErr s!"concept {c.id}: " c.name ++ textErr s!"concept {c.id}: " c.summary ++
     (if c.sources.isEmpty then [s!"concept {c.id}: thiếu sources"] else []) ++
     c.sources.flatMap fun s =>
-      (if lopOk s.subject s.lop then [] else [s!"concept {c.id}: lớp {s.lop} không hợp lệ"]) ++
+      (if srcOk s then [] else [s!"concept {c.id}: nguồn không hợp lệ"]) ++
       (if s.bai.isSome == s.baiTitle.isSome then [] else [s!"concept {c.id}: bai và baiTitle phải đi cùng nhau"]) ++
       (s.baiTitle.map (textErr s!"concept {c.id}: ")).getD []
 
@@ -57,7 +65,7 @@ def factErrors : List String :=
   allFacts.flatMap fun f =>
     (if allConcepts.any (·.id == f.concept) then [] else [s!"fact {f.id}: concept không tồn tại: {f.concept}"]) ++
     textErr s!"fact {f.id}: " f.statement ++
-    f.sources.flatMap fun s => if lopOk s.subject s.lop then [] else [s!"fact {f.id}: lớp {s.lop} không hợp lệ"]
+    f.sources.flatMap fun s => if srcOk s then [] else [s!"fact {f.id}: nguồn không hợp lệ"]
 
 def planOf (slug : String) : Option PlanEntry := plan.find? (·.slug == slug)
 
@@ -78,9 +86,16 @@ def lessonErrors : List String :=
               | none => []
               | some pl =>
                 match planOf pl.slug with
-                | some pp => if pp.order ≤ p.order then [] else [tag ++ s!"tiên quyết {pre} nằm ở bài sau"]
+                | some pp =>
+                  let ok := if pp.subject == p.subject then pp.order ≤ p.order else pp.stage.toNat ≤ p.stage.toNat
+                  if ok then [] else [tag ++ s!"tiên quyết {pre} nằm ở bài sau"]
                 | none => []
     planErr ++
+    (match lessonConcepts.find? (·.1 == l.slug) with
+     | some (_, cs) =>
+       if cs.all l.concepts.contains && l.concepts.all cs.contains then []
+       else [tag ++ s!"concepts phải đúng như bản đồ bài-concept: {cs}"]
+     | none => []) ++
     (if l.concepts.isEmpty then [tag ++ "phải có ít nhất 1 concept"] else []) ++
     (if 3 ≤ l.core.length && l.core.length ≤ 5 then [] else [tag ++ "core phải có 3 đến 5 ý"]) ++
     (if l.sections.isEmpty then [tag ++ "thiếu sections"] else []) ++
@@ -175,18 +190,108 @@ def nameErrors : List String :=
   solutions.flatMap (fun m => textErr s!"solution {m.key}: " m.label) ++
   plan.flatMap (fun p => textErr s!"plan {p.slug}: " p.title ++ textErr s!"plan {p.slug}: " p.summary)
 
+def codonErrors : List String :=
+  let stops := (codons.filter (·.kind == .stop)).map (·.codon)
+  let starts := (codons.filter (·.kind == .start)).map (·.codon)
+  (if codons.length == 64 then [] else ["codons: phải có 64 bộ ba"]) ++
+  (if (dupes (codons.map (·.codon))).isEmpty then [] else ["codons: bộ ba trùng"]) ++
+  (if codons.all (fun c => c.codon.length == 3 && c.codon.toList.all (fun ch => ch == 'A' || ch == 'C' || ch == 'G' || ch == 'U')) then []
+   else ["codons: mỗi bộ ba gồm 3 bazơ A, C, G, U"]) ++
+  (if stops == ["UAA", "UAG", "UGA"] then [] else ["codons: bộ ba kết thúc phải là UAA, UAG, UGA"]) ++
+  (if starts == ["AUG"] then [] else ["codons: bộ ba mở đầu phải là AUG"]) ++
+  (if ((codons.filter (·.kind != .stop)).map (·.aa)).eraseDups.length == 20 then [] else ["codons: phải có đúng 20 axit amin"]) ++
+  codons.flatMap fun c => textErr s!"codon {c.codon}: " c.name
+
+def isotopeErrors : List String :=
+  (dupes (isotopes.map (·.key))).map ("isotope key trùng: " ++ ·) ++
+  isotopes.flatMap fun i =>
+    let t := s!"isotope {i.key}: "
+    (if i.halfLife.mantissa > 0 then [] else [t ++ "chu kì bán rã phải dương"]) ++
+    (if i.halfLife.unit == "y" || i.halfLife.unit == "d" then [] else [t ++ "đơn vị phải là y hoặc d"]) ++
+    (if i.z < i.massNumber then [] else [t ++ "Z phải nhỏ hơn số khối"]) ++
+    textErr t i.name
+
+def heatErrors : List String :=
+  (if specificHeats.all (fun h => h.c.unit == "J/(kg·K)" && h.c.mantissa > 0) then [] else ["specificHeats: đơn vị J/(kg·K) và giá trị dương"]) ++
+  (if (specificHeats.zip specificHeats.tail).all (fun (a, b) => b.c.lt a.c) then [] else ["specificHeats: phải giảm dần"]) ++
+  (if specificHeats.head?.map (·.key) == some "nuoc" then [] else ["specificHeats: nước phải đứng đầu"]) ++
+  specificHeats.flatMap fun h => textErr s!"specificHeat {h.key}: " h.name
+
+def potentialErrors : List String :=
+  (if potentials.map (·.symbol) == activitySeries.map (·.symbol) then [] else ["potentials: phải cùng thứ tự với dãy hoạt động"]) ++
+  (if ascending (potentials.map (·.e0)) then [] else ["potentials: thế điện cực chuẩn phải tăng dần (dãy điện hóa trùng dãy hoạt động)"]) ++
+  (if potentials.all (·.e0.unit == "V") then [] else ["potentials: đơn vị phải là V"]) ++
+  (if potentials.any (fun p => p.symbol == "H" && p.e0.mantissa == 0) then [] else ["potentials: H phải có e0 = 0"]) ++
+  (if potentials.all (fun p => p.atomicMass > 0 && p.ionCharge > 0) then [] else ["potentials: khối lượng nguyên tử và điện tích ion phải dương"]) ++
+  potentials.flatMap fun p => textErr s!"potential {p.symbol}: " p.name
+
+def equationErrors : List String :=
+  (dupes (equations.map (·.key))).map ("equation key trùng: " ++ ·) ++
+  equations.flatMap fun e =>
+    let t := s!"equation {e.key}: "
+    let side := e.lhs ++ e.rhs
+    (if e.lhs.isEmpty || e.rhs.isEmpty then [t ++ "hai vế không được rỗng"] else []) ++
+    (if side.all (·.1 ≥ 1) then [] else [t ++ "hệ số phải ≥ 1"]) ++
+    (if side.all (fun (_, f) => !f.isEmpty && f.toList.all Char.isAlphanum && f.toList.all (·.toNat < 128)) then []
+     else [t ++ "công thức chỉ gồm chữ cái và chữ số ASCII"]) ++
+    textErr t e.name
+
+/-- lat/lon all use exp10 = -2, so they are compared by mantissa in hundredths of a degree. -/
+def inRange (q : Quantity) (lo hi : Int) : Bool := q.exp10 == -2 && q.unit == "°" && lo * 100 ≤ q.mantissa && q.mantissa ≤ hi * 100
+
+def placeErrors : List String :=
+  (dupes (places.map (·.key))).map ("place key trùng: " ++ ·) ++
+  places.flatMap fun p =>
+    let t := s!"place {p.key}: "
+    (if inRange p.lat (-90) 90 then [] else [t ++ "vĩ độ phải trong [-90, 90] độ (đơn vị °)"]) ++
+    (if inRange p.lon (-180) 180 then [] else [t ++ "kinh độ phải trong [-180, 180] độ (đơn vị °)"]) ++
+    (if -12 ≤ p.utcOffset && p.utcOffset ≤ 14 then [] else [t ++ "múi giờ phải trong [-12, 14]"]) ++
+    textErr t p.name
+
+def planetErrors : List String :=
+  (dupes (planets.map (·.key))).map ("planet key trùng: " ++ ·) ++
+  (if planets.all (fun p => p.a.unit == "AU" && p.period.unit == "y") then [] else ["planets: đơn vị a là AU, chu kì là y"]) ++
+  (if ascending (planets.map (·.a)) then [] else ["planets: bán trục lớn phải tăng dần"]) ++
+  (if planets.any (fun p => p.key == "trai-dat" && p.a.eq ⟨1000, -3, "AU"⟩ && p.period.eq ⟨1000, -3, "y"⟩) then [] else ["planets: Trái Đất phải có a = 1,000 AU và T = 1,000 năm"]) ++
+  planets.flatMap fun p => textErr s!"planet {p.key}: " p.name
+
 def datasetErrors : List String :=
-  nameErrors ++ elementErrors ++ seriesErrors ++ physicsErrors ++ reactionErrors
+  nameErrors ++ elementErrors ++ seriesErrors ++ physicsErrors ++ reactionErrors ++
+  codonErrors ++ isotopeErrors ++ heatErrors ++ potentialErrors ++ equationErrors ++ placeErrors ++ planetErrors
+
+/-- The plan, per course: `order` runs 1, 2, 3, ... and the stage never goes down. The binding
+    lesson-concept map must name real plan lessons and concepts. -/
+def planErrors : List String :=
+  [Subject.ly, .hoa, .sinh, .dia, .luongtu].flatMap (fun s =>
+    let es := ((plan.filter (·.subject == s)).toArray.qsort (fun a b => a.order < b.order)).toList
+    let tag := s!"plan {repr s}: "
+    (if es.map (·.order) == List.range' 1 es.length then [] else [tag ++ "order phải là 1, 2, 3, ... liên tục trong môn"]) ++
+    (if (es.zip es.tail).all (fun (a, b) => a.stage.toNat ≤ b.stage.toNat) then [] else [tag ++ "giai đoạn không được giảm dần theo order"])) ++
+  lessonConcepts.flatMap (fun (slug, cs) =>
+    (if plan.any (·.slug == slug) then [] else [s!"bản đồ bài-concept: bài không có trong plan: {slug}"]) ++
+    cs.flatMap fun c => if allConcepts.any (·.id == c) then [] else [s!"bản đồ bài-concept: concept không tồn tại: {c}"]) ++
+  (dupes (lessonConcepts.flatMap (·.2))).map ("bản đồ bài-concept: concept ở hai bài: " ++ ·)
 
 def errors : List String :=
-  conceptErrors ++ factErrors ++ lessonErrors ++ datasetErrors ++
+  conceptErrors ++ factErrors ++ lessonErrors ++ datasetErrors ++ planErrors ++
   (dupes (plan.map (·.slug))).map ("plan trùng: " ++ ·)
 
-/-- Extra rules for the release: everything is written. -/
+/-- A concept is pending while the lesson that will teach it (see `lessonConcepts`) is still a stub. -/
+def pendingConcepts : List Id :=
+  lessonConcepts.flatMap fun (slug, cs) => if allLessons.any (·.slug == slug) then [] else cs
+
+def conceptTaughtErrors (c : Concept) : List String :=
+  (if allLessons.any (·.concepts.contains c.id) then [] else [s!"concept {c.id} chưa có bài nào dạy"]) ++
+  (if allFacts.any (·.concept == c.id) then [] else [s!"concept {c.id} chưa có fact nào"])
+
+/-- Release rules (the site ships after every wave): they cover written lessons only;
+    a concept whose lesson is still a stub is not an error. -/
 def releaseErrors : List String :=
+  allConcepts.flatMap fun c => if pendingConcepts.contains c.id then [] else conceptTaughtErrors c
+
+/-- `--complete`: all 71 lessons are written and every concept is taught. Fails until the last wave. -/
+def completeErrors : List String :=
   plan.flatMap (fun p => if allLessons.any (·.slug == p.slug) then [] else [s!"thiếu bài: {p.slug}"]) ++
-  allConcepts.flatMap fun c =>
-    (if allLessons.any (·.concepts.contains c.id) then [] else [s!"concept {c.id} chưa có bài nào dạy"]) ++
-    (if allFacts.any (·.concept == c.id) then [] else [s!"concept {c.id} chưa có fact nào"])
+  allConcepts.flatMap fun c => if pendingConcepts.contains c.id then conceptTaughtErrors c else []
 
 end Knowledge

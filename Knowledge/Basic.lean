@@ -8,7 +8,7 @@ namespace Knowledge
 abbrev Id := String
 
 inductive Subject where
-  | ly | hoa | sinh
+  | ly | hoa | sinh | dia | luongtu
   deriving Repr, BEq, DecidableEq, Inhabited, ToJson
 
 inductive Stage where
@@ -62,6 +62,8 @@ structure Source where
   lop : Nat
   bai : Option Nat := none
   baiTitle : Option Text := none
+  /-- citation for knowledge beyond the pre-2016 textbooks; then `lop := 0` -/
+  ext : Option String := none
   deriving Repr, ToJson
 
 structure Concept where
@@ -202,6 +204,68 @@ structure Reaction where
   metal : String
   solution : String
   equation : String
+  deriving Repr, ToJson
+
+inductive CodonKind where
+  | start | stop | coding
+  deriving Repr, BEq, DecidableEq, Inhabited, ToJson
+
+/-- RNA codon `UUU`..`GGG`; `aa` = three-letter symbol (`Met`) or `Stop`. -/
+structure Codon where
+  codon : String
+  aa : String
+  name : Text
+  kind : CodonKind
+  deriving Repr, ToJson
+
+structure Isotope where
+  key : String
+  symbol : String          -- "C-14"
+  name : Text
+  z : Nat
+  massNumber : Nat
+  halfLife : Quantity      -- unit "y" or "d"
+  mode : String            -- "β⁻", "α", "β⁻, γ"
+  deriving Repr, ToJson
+
+structure SpecificHeat where
+  key : String
+  name : Text
+  c : Quantity             -- unit "J/(kg·K)"
+  deriving Repr, ToJson
+
+/-- Standard electrode potential at 25 °C for the couple `couple` (reduction). -/
+structure Potential where
+  symbol : String
+  name : Text
+  couple : String          -- "Zn²⁺/Zn", "2H⁺/H₂"
+  e0 : Quantity            -- unit "V"
+  atomicMass : Nat
+  ionCharge : Nat
+  deriving Repr, ToJson
+
+/-- A chemical equation. Formulas are ASCII (`Al2O3`), no parentheses. `(coefficient, formula)`. -/
+structure Equation where
+  key : String
+  name : Text
+  lhs : List (Nat × String)
+  rhs : List (Nat × String)
+  deriving Repr, ToJson
+
+/-- A named place on Earth. lat/lon in degrees (north and east positive), utcOffset in hours. -/
+structure Place where
+  key : String
+  name : Text
+  lat : Quantity        -- unit "°", e.g. 2103 with exp10 -2 = 21.03
+  lon : Quantity        -- unit "°"
+  utcOffset : Int       -- standard time offset, hours
+  deriving Repr, ToJson
+
+structure Planet where
+  key : String
+  name : Text
+  a : Quantity          -- semi-major axis, unit "AU"
+  period : Quantity     -- orbital period, unit "y"
   deriving Repr, ToJson
 
 end Knowledge

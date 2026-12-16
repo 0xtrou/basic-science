@@ -16,6 +16,63 @@ import Knowledge.Data.Lessons.DienTu
 import Knowledge.Data.Lessons.TeBao
 import Knowledge.Data.Lessons.AdnDiTruyen
 import Knowledge.Data.Lessons.ChatBanDanVaChip
+import Knowledge.Data.Lessons.DoLuongVaDonVi
+import Knowledge.Data.Lessons.ApSuatVaLucDay
+import Knowledge.Data.Lessons.NhietVaNhietDo
+import Knowledge.Data.Lessons.MachDienNoiTiepSongSong
+import Knowledge.Data.Lessons.ThauKinhVaMat
+import Knowledge.Data.Lessons.SongVaAmThanh
+import Knowledge.Data.Lessons.ChatKhiVaNhietDongLuc
+import Knowledge.Data.Lessons.SongDienTuVaQuangPho
+import Knowledge.Data.Lessons.HatNhanVaPhongXa
+import Knowledge.Data.Lessons.PhanUngHoaHoc
+import Knowledge.Data.Lessons.MolVaTinhToanHoaHoc
+import Knowledge.Data.Lessons.OxiKhongKhiSuChay
+import Knowledge.Data.Lessons.NuocVaDungDich
+import Knowledge.Data.Lessons.HidrocacbonVaNhienLieu
+import Knowledge.Data.Lessons.TocDoPhanUngVaCanBang
+import Knowledge.Data.Lessons.OxiHoaKhuVaPinDien
+import Knowledge.Data.Lessons.AncolAxitEste
+import Knowledge.Data.Lessons.PolimeVaVatLieu
+import Knowledge.Data.Lessons.PhanTuCuaSuSong
+import Knowledge.Data.Lessons.VanChuyenQuaMang
+import Knowledge.Data.Lessons.EnzimVaAtp
+import Knowledge.Data.Lessons.QuangHop
+import Knowledge.Data.Lessons.HoHapTeBao
+import Knowledge.Data.Lessons.PhanBao
+import Knowledge.Data.Lessons.GenProteinVaDotBien
+import Knowledge.Data.Lessons.ThucVatNuocVaKhoang
+import Knowledge.Data.Lessons.TieuHoaVaDinhDuong
+import Knowledge.Data.Lessons.TuanHoanVaHoHap
+import Knowledge.Data.Lessons.ThanKinhVaGiacQuan
+import Knowledge.Data.Lessons.ViSinhVatVaMienDich
+import Knowledge.Data.Lessons.TienHoa
+import Knowledge.Data.Lessons.HeSinhThai
+import Knowledge.Data.Lessons.HeMatTroi
+import Knowledge.Data.Lessons.BanDoVaToaDo
+import Knowledge.Data.Lessons.TraiDatTuQuay
+import Knowledge.Data.Lessons.TraiDatQuayMatTroiMua
+import Knowledge.Data.Lessons.KienTaoMang
+import Knowledge.Data.Lessons.DongDatVaNuiLua
+import Knowledge.Data.Lessons.KhiQuyen
+import Knowledge.Data.Lessons.KhiHauVaDaiKhiHau
+import Knowledge.Data.Lessons.VongTuanHoanNuoc
+import Knowledge.Data.Lessons.ThuyTrieuVaDongBien
+import Knowledge.Data.Lessons.DatVaSinhQuyen
+import Knowledge.Data.Lessons.DanSoVaDoThi
+import Knowledge.Data.Lessons.BienDoiKhiHau
+import Knowledge.Data.Lessons.ThienNhienVietNam
+import Knowledge.Data.Lessons.GiaoThoaAnhSang
+import Knowledge.Data.Lessons.QuangDienVaPhoton
+import Knowledge.Data.Lessons.NguyenTuBoQuangPho
+import Knowledge.Data.Lessons.LuongTinhSongHat
+import Knowledge.Data.Lessons.NguyenLyBatDinh
+import Knowledge.Data.Lessons.HatTrongHop
+import Knowledge.Data.Lessons.ObitanVaBangTuanHoan
+import Knowledge.Data.Lessons.HieuUngDuongHam
+import Knowledge.Data.Lessons.DaiNangLuongVaLed
+import Knowledge.Data.Lessons.Laze
+import Knowledge.Data.Lessons.MayTinhLuongTu
 
 namespace Knowledge
 
@@ -38,6 +95,63 @@ def allFacts : List Fact :=
   Data.TeBao.facts ++
   Data.AdnDiTruyen.facts ++
   Data.ChatBanDanVaChip.facts ++
+  Data.DoLuongVaDonVi.facts ++
+  Data.ApSuatVaLucDay.facts ++
+  Data.NhietVaNhietDo.facts ++
+  Data.MachDienNoiTiepSongSong.facts ++
+  Data.ThauKinhVaMat.facts ++
+  Data.SongVaAmThanh.facts ++
+  Data.ChatKhiVaNhietDongLuc.facts ++
+  Data.SongDienTuVaQuangPho.facts ++
+  Data.HatNhanVaPhongXa.facts ++
+  Data.PhanUngHoaHoc.facts ++
+  Data.MolVaTinhToanHoaHoc.facts ++
+  Data.OxiKhongKhiSuChay.facts ++
+  Data.NuocVaDungDich.facts ++
+  Data.HidrocacbonVaNhienLieu.facts ++
+  Data.TocDoPhanUngVaCanBang.facts ++
+  Data.OxiHoaKhuVaPinDien.facts ++
+  Data.AncolAxitEste.facts ++
+  Data.PolimeVaVatLieu.facts ++
+  Data.PhanTuCuaSuSong.facts ++
+  Data.VanChuyenQuaMang.facts ++
+  Data.EnzimVaAtp.facts ++
+  Data.QuangHop.facts ++
+  Data.HoHapTeBao.facts ++
+  Data.PhanBao.facts ++
+  Data.GenProteinVaDotBien.facts ++
+  Data.ThucVatNuocVaKhoang.facts ++
+  Data.TieuHoaVaDinhDuong.facts ++
+  Data.TuanHoanVaHoHap.facts ++
+  Data.ThanKinhVaGiacQuan.facts ++
+  Data.ViSinhVatVaMienDich.facts ++
+  Data.TienHoa.facts ++
+  Data.HeSinhThai.facts ++
+  Data.HeMatTroi.facts ++
+  Data.BanDoVaToaDo.facts ++
+  Data.TraiDatTuQuay.facts ++
+  Data.TraiDatQuayMatTroiMua.facts ++
+  Data.KienTaoMang.facts ++
+  Data.DongDatVaNuiLua.facts ++
+  Data.KhiQuyen.facts ++
+  Data.KhiHauVaDaiKhiHau.facts ++
+  Data.VongTuanHoanNuoc.facts ++
+  Data.ThuyTrieuVaDongBien.facts ++
+  Data.DatVaSinhQuyen.facts ++
+  Data.DanSoVaDoThi.facts ++
+  Data.BienDoiKhiHau.facts ++
+  Data.ThienNhienVietNam.facts ++
+  Data.GiaoThoaAnhSang.facts ++
+  Data.QuangDienVaPhoton.facts ++
+  Data.NguyenTuBoQuangPho.facts ++
+  Data.LuongTinhSongHat.facts ++
+  Data.NguyenLyBatDinh.facts ++
+  Data.HatTrongHop.facts ++
+  Data.ObitanVaBangTuanHoan.facts ++
+  Data.HieuUngDuongHam.facts ++
+  Data.DaiNangLuongVaLed.facts ++
+  Data.Laze.facts ++
+  Data.MayTinhLuongTu.facts ++
   Data.datasetFacts
 
 /-- Only lessons whose SOW has filled in the data. -/
@@ -55,6 +169,63 @@ def allLessons : List Lesson :=
   Data.DienTu.lesson,
   Data.TeBao.lesson,
   Data.AdnDiTruyen.lesson,
-  Data.ChatBanDanVaChip.lesson].filterMap id
+  Data.ChatBanDanVaChip.lesson,
+  Data.DoLuongVaDonVi.lesson,
+  Data.ApSuatVaLucDay.lesson,
+  Data.NhietVaNhietDo.lesson,
+  Data.MachDienNoiTiepSongSong.lesson,
+  Data.ThauKinhVaMat.lesson,
+  Data.SongVaAmThanh.lesson,
+  Data.ChatKhiVaNhietDongLuc.lesson,
+  Data.SongDienTuVaQuangPho.lesson,
+  Data.HatNhanVaPhongXa.lesson,
+  Data.PhanUngHoaHoc.lesson,
+  Data.MolVaTinhToanHoaHoc.lesson,
+  Data.OxiKhongKhiSuChay.lesson,
+  Data.NuocVaDungDich.lesson,
+  Data.HidrocacbonVaNhienLieu.lesson,
+  Data.TocDoPhanUngVaCanBang.lesson,
+  Data.OxiHoaKhuVaPinDien.lesson,
+  Data.AncolAxitEste.lesson,
+  Data.PolimeVaVatLieu.lesson,
+  Data.PhanTuCuaSuSong.lesson,
+  Data.VanChuyenQuaMang.lesson,
+  Data.EnzimVaAtp.lesson,
+  Data.QuangHop.lesson,
+  Data.HoHapTeBao.lesson,
+  Data.PhanBao.lesson,
+  Data.GenProteinVaDotBien.lesson,
+  Data.ThucVatNuocVaKhoang.lesson,
+  Data.TieuHoaVaDinhDuong.lesson,
+  Data.TuanHoanVaHoHap.lesson,
+  Data.ThanKinhVaGiacQuan.lesson,
+  Data.ViSinhVatVaMienDich.lesson,
+  Data.TienHoa.lesson,
+  Data.HeSinhThai.lesson,
+  Data.HeMatTroi.lesson,
+  Data.BanDoVaToaDo.lesson,
+  Data.TraiDatTuQuay.lesson,
+  Data.TraiDatQuayMatTroiMua.lesson,
+  Data.KienTaoMang.lesson,
+  Data.DongDatVaNuiLua.lesson,
+  Data.KhiQuyen.lesson,
+  Data.KhiHauVaDaiKhiHau.lesson,
+  Data.VongTuanHoanNuoc.lesson,
+  Data.ThuyTrieuVaDongBien.lesson,
+  Data.DatVaSinhQuyen.lesson,
+  Data.DanSoVaDoThi.lesson,
+  Data.BienDoiKhiHau.lesson,
+  Data.ThienNhienVietNam.lesson,
+  Data.GiaoThoaAnhSang.lesson,
+  Data.QuangDienVaPhoton.lesson,
+  Data.NguyenTuBoQuangPho.lesson,
+  Data.LuongTinhSongHat.lesson,
+  Data.NguyenLyBatDinh.lesson,
+  Data.HatTrongHop.lesson,
+  Data.ObitanVaBangTuanHoan.lesson,
+  Data.HieuUngDuongHam.lesson,
+  Data.DaiNangLuongVaLed.lesson,
+  Data.Laze.lesson,
+  Data.MayTinhLuongTu.lesson].filterMap id
 
 end Knowledge
