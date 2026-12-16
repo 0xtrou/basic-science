@@ -22,6 +22,8 @@ def main (args : List String) : IO UInt32 := do
      ("equations", toJson Data.equations), ("places", toJson Data.places), ("planets", toJson Data.planets)]
   let j := Json.mkObj
     [("plan", toJson (plan.filter fun p => allLessons.any (·.slug == p.slug))), ("concepts", toJson allConcepts),
+     ("planTotals", Json.mkObj ([Subject.ly, .hoa, .sinh, .dia, .luongtu].map fun s =>
+        ((toJson s).getStr?.toOption.getD "", toJson (plan.filter (·.subject == s)).length))),
      ("facts", toJson allFacts), ("lessons", Json.arr lessons.toArray), ("datasets", datasets)]
   if let some dir := (System.FilePath.mk out).parent then IO.FS.createDirAll dir
   IO.FS.writeFile out (j.pretty ++ "\n")

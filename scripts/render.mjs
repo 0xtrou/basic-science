@@ -11,7 +11,24 @@ import { formatQuantity } from '../web/static/assets/js/format.js';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const STATIC = path.join(ROOT, 'web/static');
 const SITE = 'https://knowledge.solo.engineer';
-const SUBJECTS = ['ly', 'hoa', 'sinh'];
+// The one table of courses (order = display order). A new course is one more row here; nothing else enumerates subjects.
+export const COURSES = [
+  { key: 'ly', name: { vi: 'Vật lý', en: 'Physics' }, route: { vi: 'vat-ly', en: 'physics' }, badge: 'info',
+    desc: { vi: 'Chuyển động, năng lượng, dòng điện, ánh sáng, điện từ và chip bán dẫn, mỗi bài có hình 3D để xoay và thử.',
+      en: 'Motion, energy, electric current, light, electromagnetism and semiconductor chips, each lesson with a 3D view to rotate and try.' } },
+  { key: 'hoa', name: { vi: 'Hóa học', en: 'Chemistry' }, route: { vi: 'hoa-hoc', en: 'chemistry' }, badge: 'reward',
+    desc: { vi: 'Nguyên tử, bảng tuần hoàn, liên kết, kim loại, axit bazơ muối và dãy hoạt động hóa học, có hình 3D để xoay và thử.',
+      en: 'Atoms, the periodic table, bonding, metals, acids, bases and salts and the reactivity series, with 3D views to rotate and try.' } },
+  { key: 'sinh', name: { vi: 'Sinh học', en: 'Biology' }, route: { vi: 'sinh-hoc', en: 'biology' }, badge: 'success',
+    desc: { vi: 'Tế bào, ADN và di truyền qua các hình 3D để xoay và quan sát từng phần.',
+      en: 'Cells, DNA and heredity through 3D views you can rotate and explore part by part.' } },
+  { key: 'dia', name: { vi: 'Địa lý', en: 'Geography' }, route: { vi: 'dia-ly', en: 'geography' }, badge: 'accent',
+    desc: { vi: 'Trái Đất, bản đồ, khí hậu, nước và con người', en: 'Earth, maps, climate, water and people, in short lessons' } },
+  { key: 'luongtu', name: { vi: 'Lượng tử', en: 'Quantum physics' }, route: { vi: 'luong-tu', en: 'quantum' }, badge: 'primary',
+    desc: { vi: 'Từ ánh sáng và nguyên tử đến laze và máy tính lượng tử', en: 'From light and atoms to lasers and quantum computers' } },
+];
+const SUBJECTS = COURSES.map((c) => c.key);
+const byLang = (f) => Object.fromEntries(COURSES.map((c) => [c.key, f(c)]));
 const LANGS = ['vi', 'en'];
 
 // Interface strings only (not knowledge). Keys with dots are nested objects.
@@ -25,19 +42,16 @@ const UI = {
     footer: 'Kiến thức khoa học cơ bản cho mọi người, số liệu được kiểm tra bằng Lean 4. Hình 3D dùng số liệu trong từng bài; hình dạng, kích thước và màu sắc chỉ mang tính minh họa.',
     coauthor: 'Đồng tác giả: Claude (Anthropic)', source: 'Mã nguồn mở (MIT) trên GitHub', langSwitchText: 'English',
     homeTitle: 'Kiến thức khoa học cơ bản',
-    homeIntro: 'Các bài ngắn về Vật lý, Hóa học, Sinh học. Ba khoá học riêng, mỗi bài có hình 3D để xoay và thử. Chọn một khoá và học theo thứ tự bài sẽ dễ hiểu nhất.',
-    subject: { ly: 'Vật lý', hoa: 'Hóa học', sinh: 'Sinh học' },
+    homeIntro: 'Các bài ngắn về khoa học tự nhiên, chia thành từng khoá học riêng. Chọn một khoá và học theo thứ tự các bài sẽ dễ hiểu nhất.',
+    subject: byLang((c) => c.name.vi),
     stageTitle: { 1: 'Giai đoạn 1 · Nền tảng', 2: 'Giai đoạn 2 · Mở rộng', 3: 'Giai đoạn 3 · Chuyên đề' },
     curriculum: 'Nội dung khoá học', start: 'Bắt đầu học', continue: 'Học tiếp: Bài {n} · {t}', review: 'Ôn lại từ đầu',
     done: 'Đã học', prev: 'Bài trước', next: 'Bài tiếp theo', finish: 'Hoàn thành khoá học 🎉', view3d: 'Hình 3D',
     thisLesson: 'Trong bài này', markDone: 'Đánh dấu đã học', markedDone: 'Đã học ✓', progressText: '{n}/{total} bài đã học',
-    courses: 'Khoá học', mainNav: 'Điều hướng chính', continueTag: 'Học tiếp', chooseCourse: 'Chọn khoá học', openCourse: 'Vào khoá học', coursesHeading: 'Ba khoá học',
-    courseName: { ly: 'Khoá học Vật lý', hoa: 'Khoá học Hóa học', sinh: 'Khoá học Sinh học' },
-    courseDesc: {
-      ly: 'Chuyển động, năng lượng, dòng điện, ánh sáng, điện từ và chip bán dẫn, mỗi bài có hình 3D để xoay và thử.',
-      hoa: 'Nguyên tử, bảng tuần hoàn, liên kết, kim loại, axit bazơ muối và dãy hoạt động hóa học, có hình 3D để xoay và thử.',
-      sinh: 'Tế bào, ADN và di truyền qua các hình 3D để xoay và quan sát từng phần.',
-    },
+    courses: 'Khoá học', mainNav: 'Điều hướng chính', continueTag: 'Học tiếp', chooseCourse: 'Chọn khoá học', openCourse: 'Vào khoá học', coursesHeading: 'Các khoá học',
+    courseName: byLang((c) => `Khoá học ${c.name.vi}`),
+    courseDesc: byLang((c) => c.desc.vi),
+    comingSoon: 'Sắp ra mắt', moreComing: 'Sắp có {n} bài', writing: 'Các bài đang được viết. Sắp có {n} bài.',
     progress: 'Tiến độ học', close: 'Đóng', lessons: 'bài', stages: 'giai đoạn', min: 'phút', learn: 'Bạn sẽ học được gì', courseNav: 'Nội dung khoá học',
   },
   en: {
@@ -49,19 +63,16 @@ const UI = {
     footer: 'Basic science for everyone, with every number checked in Lean 4. The 3D views use the numbers in each lesson; shapes, sizes and colours are illustrative.',
     coauthor: 'Co-authored with Claude (Anthropic)', source: 'Open source (MIT) on GitHub', langSwitchText: 'Tiếng Việt',
     homeTitle: 'Basic science knowledge',
-    homeIntro: 'Short lessons in Physics, Chemistry and Biology. Three separate courses with a 3D view in every lesson. Pick one and follow its lessons in order.',
-    subject: { ly: 'Physics', hoa: 'Chemistry', sinh: 'Biology' },
+    homeIntro: 'Short lessons in the natural sciences, grouped into separate courses. Pick one and follow its lessons in order.',
+    subject: byLang((c) => c.name.en),
     stageTitle: { 1: 'Stage 1 · Foundations', 2: 'Stage 2 · Expanding', 3: 'Stage 3 · Special topics' },
     curriculum: 'Course content', start: 'Start the course', continue: 'Continue: Lesson {n} · {t}', review: 'Review from the start',
     done: 'Done', prev: 'Previous', next: 'Next lesson', finish: 'Finish the course 🎉', view3d: '3D view',
     thisLesson: 'In this lesson', markDone: 'Mark as done', markedDone: 'Done ✓', progressText: '{n}/{total} lessons done',
-    courses: 'Courses', mainNav: 'Main navigation', continueTag: 'Continue', chooseCourse: 'Choose a course', openCourse: 'Open course', coursesHeading: 'Three courses',
-    courseName: { ly: 'Physics course', hoa: 'Chemistry course', sinh: 'Biology course' },
-    courseDesc: {
-      ly: 'Motion, energy, electric current, light, electromagnetism and semiconductor chips, each lesson with a 3D view to rotate and try.',
-      hoa: 'Atoms, the periodic table, bonding, metals, acids, bases and salts and the reactivity series, with 3D views to rotate and try.',
-      sinh: 'Cells, DNA and heredity through 3D views you can rotate and explore part by part.',
-    },
+    courses: 'Courses', mainNav: 'Main navigation', continueTag: 'Continue', chooseCourse: 'Choose a course', openCourse: 'Open course', coursesHeading: 'Courses',
+    courseName: byLang((c) => `${c.name.en} course`),
+    courseDesc: byLang((c) => c.desc.en),
+    comingSoon: 'Coming soon', moreComing: '{n} more lessons coming', writing: 'Lessons are being written. {n} coming soon.',
     progress: 'Course progress', close: 'Close', lessons: 'lessons', stages: 'stages', min: 'min', learn: 'What you will learn', courseNav: 'Course content',
   },
 };
@@ -79,8 +90,11 @@ const lessonUrl = (slug, lang) => (lang === 'vi' ? `/bai/${slug}/` : `/en/lesson
 const homeUrl = (lang) => (lang === 'vi' ? '/' : '/en/');
 const otherLang = (lang) => (lang === 'vi' ? 'en' : 'vi');
 const sortedLessons = (k) => [...k.lessons].sort((a, b) => a.order - b.order);
-const COURSE_SLUG = { vi: { ly: 'vat-ly', hoa: 'hoa-hoc', sinh: 'sinh-hoc' }, en: { ly: 'physics', hoa: 'chemistry', sinh: 'biology' } };
-const courseUrl = (subject, lang) => `${lang === 'vi' ? '/' : '/en/'}${COURSE_SLUG[lang][subject]}/`;
+const COURSE = Object.fromEntries(COURSES.map((c) => [c.key, c]));
+const BADGE_CLASS = Object.fromEntries(COURSES.map((c) => [c.key, c.badge]));
+const courseUrl = (subject, lang) => `${lang === 'vi' ? '/' : '/en/'}${COURSE[subject].route[lang]}/`;
+// Plan rows per subject from Lean (`planTotals`); falls back to the written count when the export has none.
+const planTotal = (k, s) => Math.max(k.planTotals?.[s] ?? 0, k.lessons.filter((l) => l.subject === s).length);
 const courseList = (k, subject) => sortedLessons(k).filter((l) => l.subject === subject);
 // Lesson numbers count inside each course (subject), following the Lean order.
 function numberByCourse(k) {
@@ -145,7 +159,6 @@ const imageFile = (slug, staticDir) => path.join(staticDir, 'assets/img/lessons'
 const artImg = (slug, staticDir, cls, lazy = false) => fs.existsSync(imageFile(slug, staticDir))
   ? `<img class="${cls}" src="/assets/img/lessons/${slug}.webp" alt="" width="640" height="640" decoding="async"${lazy ? ' loading="lazy"' : ''}>` : '';
 
-const BADGE_CLASS = { ly: 'info', hoa: 'reward', sinh: 'success' };
 
 // Reading time: words in the lead, key ideas, section paragraphs and mix-ups, plus 2 minutes with the 3D view.
 function minutes(lesson, lang) {
@@ -325,9 +338,15 @@ function landing(k, lang, slots) {
 // Academy home: intro and one card per course.
 function renderHome(k, lang, staticDir = STATIC) {
   const U = UI[lang];
-  const subjects = SUBJECTS.filter((s) => k.lessons.some((l) => l.subject === s));
+  const subjects = SUBJECTS;
   const cards = subjects.map((s) => {
     const list = courseList(k, s);
+    if (!list.length) {
+      return `<li><article class="course-card course-card--${s} gz-card">` +
+        `<header class="course-card__head">${badge(U, s)}<h3 class="course-card__title">${esc(U.courseName[s])}</h3></header>` +
+        `<p class="course-card__desc">${esc(U.courseDesc[s])}</p><p class="course-card__stats">${esc(U.comingSoon)}</p>` +
+        `<a class="course-card__cta gz-button gz-button--outline" href="${courseUrl(s, lang)}">${esc(U.openCourse)}</a></article></li>`;
+    }
     const mins = list.reduce((n, l) => n + minutes(l, lang), 0);
     const stages = new Set(list.map((l) => l.stage)).size;
     const strip = list.slice(0, 3).map((l) => artImg(l.slug, staticDir, 'course-card__img', true)).join('');
@@ -355,6 +374,18 @@ function renderCourse(k, subject, lang, staticDir = STATIC) {
   const U = UI[lang];
   const list = courseList(k, subject);
   const total = list.length;
+  const more = planTotal(k, subject) - total;
+  const fillN = (t) => esc(t.replace('{n}', more));
+  if (!total) {
+    return landing(k, lang, {
+      TITLE: esc(U.courseName[subject]), DESCRIPTION: esc(U.courseDesc[subject]), H1: esc(U.courseName[subject]), INTRO: esc(U.courseDesc[subject]),
+      CANONICAL: SITE + courseUrl(subject, lang), ALT_LINKS: altLinks(courseUrl(subject, 'vi'), courseUrl(subject, 'en')),
+      LANG_SWITCH: langSwitch(lang, courseUrl(subject, otherLang(lang))),
+      NAV_COURSE: navCourse(subject, lang), EYEBROW: badge(U, subject), STATS: `<li>${esc(U.comingSoon)}</li>`, HERO_CTA: '',
+      BODY: `<section id="noi-dung" class="course-curriculum" aria-labelledby="h-noi-dung"><h2 class="mon__title" id="h-noi-dung">${esc(U.curriculum)}</h2>` +
+        `<p class="course-empty">${more > 0 ? fillN(U.writing) : esc(U.comingSoon)}</p></section>`,
+    });
+  }
   const mins = list.reduce((n, l) => n + minutes(l, lang), 0);
   const stages = new Set(list.map((l) => l.stage)).size;
   const learn = list.slice(0, 6)
@@ -370,7 +401,8 @@ function renderCourse(k, subject, lang, staticDir = STATIC) {
     HERO_PROGRESS: `<div id="course-progress" class="course-progress" hidden>${progressBar(U, total)}${progressText(U, total)}</div>`,
     BODY: `<section class="course-learn" aria-labelledby="h-learn"><h2 id="h-learn">${esc(U.learn)}</h2><ul class="course-learn__list">${learn}</ul></section>` +
       `<section id="noi-dung" class="course-curriculum" aria-labelledby="h-noi-dung"><h2 class="mon__title" id="h-noi-dung">${esc(U.curriculum)}</h2>` +
-      `<p class="course-curriculum__sum">${total} ${esc(U.lessons)} · ${stages} ${esc(U.stages)} · ≈ ${mins} ${esc(U.min)}</p>${curriculumHtml(k, lang, undefined, staticDir, list)}</section>`,
+      `<p class="course-curriculum__sum">${total} ${esc(U.lessons)} · ${stages} ${esc(U.stages)} · ≈ ${mins} ${esc(U.min)}</p>${curriculumHtml(k, lang, undefined, staticDir, list)}` +
+      `${more > 0 ? `<p class="course-empty">${fillN(U.moreComing)}</p>` : ''}</section>`,
   });
 }
 
@@ -378,7 +410,7 @@ function renderCourse(k, subject, lang, staticDir = STATIC) {
 function renderPages(k0, staticDir = STATIC) {
   const k = numberByCourse(k0);
   const pages = [];
-  const subjects = SUBJECTS.filter((s) => k.lessons.some((l) => l.subject === s));
+  const subjects = SUBJECTS;
   for (const lang of LANGS) {
     pages.push([lang === 'vi' ? 'index.html' : 'en/index.html', renderHome(k, lang, staticDir)]);
     for (const s of subjects) pages.push([`${courseUrl(s, lang).slice(1)}index.html`, renderCourse(k, s, lang, staticDir)]);
@@ -481,6 +513,7 @@ function sampleKnowledge() {
   };
   return {
     plan: [],
+    planTotals: { ly: 1, hoa: 1, dia: 3 },
     concepts: [
       { id: 'dien-tro-suat', name: T('Điện trở suất', 'Resistivity'), subject: 'ly', stage: 1, summary: T('a', 'a'), prereqs: [], sources: [src('ly', 9), src('hoa', 10)] },
       { id: 'dan-dien', name: T('Dẫn điện', 'Conduction'), subject: 'ly', stage: 1, summary: T('b', 'b'), prereqs: [], sources: [src('ly', 7), src('ly', 9)] },
@@ -506,9 +539,9 @@ function selftest() {
     const need = (cond, msg) => { if (!cond) throw new Error('assertion failed: ' + msg); };
     const read = (rel) => fs.readFileSync(path.join(tmp, rel), 'utf8');
     const files = ['index.html', 'en/index.html', 'bai/bai-a/index.html', 'en/lesson/bai-a/index.html',
-      'bai/bai-b/index.html', 'en/lesson/bai-b/index.html', 'vat-ly/index.html', 'hoa-hoc/index.html', 'en/physics/index.html', 'en/chemistry/index.html'];
+      'bai/bai-b/index.html', 'en/lesson/bai-b/index.html', 'vat-ly/index.html', 'hoa-hoc/index.html', 'en/physics/index.html', 'en/chemistry/index.html', 'dia-ly/index.html', 'en/quantum/index.html'];
     for (const f of files) need(fs.existsSync(path.join(tmp, f)), `file exists ${f}`);
-    need(n === 10, `page count 10, got ${n}`);
+    need(n === 16, `page count 16, got ${n}`);
     const vi = read('bai/bai-a/index.html');
     const en = read('en/lesson/bai-a/index.html');
     need(vi.includes('<html lang="vi">') && en.includes('<html lang="en">'), 'html lang');
@@ -550,7 +583,8 @@ function selftest() {
     const pageB = read('bai/bai-b/index.html');
     need(!pageB.includes('rel="prev"') && pageB.includes('rel="next" href="/hoa-hoc/"') && pageB.includes('Hoàn thành khoá học'), 'no prev across courses, finish link to the course page');
     const home = read('index.html');
-    need(home.includes('href="/vat-ly/"') && home.includes('href="/hoa-hoc/"') && !home.includes('/sinh-hoc/') && !home.includes('href="/bai/'), 'academy home lists the courses present, not lessons');
+    need(home.includes('href="/vat-ly/"') && home.includes('href="/hoa-hoc/"') && home.includes('href="/dia-ly/"') && !home.includes('href="/bai/'), 'academy home lists every course, not lessons');
+    need(home.includes('Sắp ra mắt') && read('dia-ly/index.html').includes('Sắp có 3 bài.') && read('en/quantum/index.html').includes('Coming soon') && !/sách giáo khoa|textbook|lớp \d/i.test(home), 'empty courses: soon label and count from planTotals');
     need(home.includes('data-slugs="bai-a"') && home.includes('id="khoa-hoc"') && home.includes('aria-valuemax="1"'), 'course cards with slugs and progress');
     const course = read('vat-ly/index.html');
     need(course.includes('href="/bai/bai-a/"') && !course.includes('bai-b') && course.includes('id="course-cta"') && course.includes('id="noi-dung"'), 'course page lists only its lessons');
