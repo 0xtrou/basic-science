@@ -1,4 +1,4 @@
-# Common brief for lesson SOWs R3-01..R3-16
+# Common brief for lesson SOWs R3-01..R3-29
 
 You are an implementer (Haiku class). You build **one or two lessons**: Lean data, one scene per lesson, one pure sim module per lesson, one node test per sim. Read in this order: this file, `plan-r3.md` (sections 2 and 3), your `sow-r3-NN-*.md`, then `plan-r2.md` sections 3, 4, 9 (scene API and look checklist), `plan.md` section 3.1 (Lean writing rules), and the reference lessons `Knowledge/Data/Lessons/NangLuong.lean` + `web/static/assets/scenes/nang-luong.js` + `web/static/assets/sim/pendulum.js` + `tests/sim/pendulum.test.mjs`.
 
