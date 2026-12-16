@@ -345,6 +345,7 @@ function renderHome(k, lang, staticDir = STATIC) {
       return `<li><article class="course-card course-card--${s} gz-card">` +
         `<header class="course-card__head">${badge(U, s)}<h3 class="course-card__title">${esc(U.courseName[s])}</h3></header>` +
         `<p class="course-card__desc">${esc(U.courseDesc[s])}</p><p class="course-card__stats">${esc(U.comingSoon)}</p>` +
+        `<div class="course-card__art course-card__art--soon" aria-hidden="true">${'<span class="course-card__tile"></span>'.repeat(3)}</div>` +
         `<a class="course-card__cta gz-button gz-button--outline" href="${courseUrl(s, lang)}">${esc(U.openCourse)}</a></article></li>`;
     }
     const mins = list.reduce((n, l) => n + minutes(l, lang), 0);
