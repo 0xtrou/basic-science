@@ -6,6 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
+import { COURSES } from './render.mjs';
 
 const { chromium } = createRequire(import.meta.url)('playwright');
 const DEFAULT_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', 'dist');
@@ -440,8 +441,9 @@ async function modelTests(browser, base, root, only) {
   return problems;
 }
 
-const COURSE_HREF = { vi: /^\/(vat-ly|hoa-hoc|sinh-hoc)\/$/, en: /^\/en\/(physics|chemistry|biology)\/$/ };
-const COURSE_SUBJECT = { 'vat-ly': 'ly', 'hoa-hoc': 'hoa', 'sinh-hoc': 'sinh', physics: 'ly', chemistry: 'hoa', biology: 'sinh' };
+// Derived from the one COURSES table in render.mjs.
+const COURSE_HREF = Object.fromEntries(['vi', 'en'].map((l) => [l, new RegExp(`^${l === 'vi' ? '/' : '/en/'}(${COURSES.map((c) => c.route[l]).join('|')})/$`)]));
+const COURSE_SUBJECT = Object.fromEntries(COURSES.flatMap((c) => [[c.route.vi, c.key], [c.route.en, c.key]]));
 
 // The academy home links the courses; the course pages link the lessons.
 async function readHomes(browser, base) {
@@ -539,7 +541,7 @@ async function main() {
       }
     }
     pages.push(...coursePages);
-    if (full && coursePages.length !== 6) problems.push(`expected 6 course pages, found ${coursePages.length}`);
+    if (full && coursePages.length !== 2 * COURSES.length) problems.push(`expected ${2 * COURSES.length} course pages, found ${coursePages.length}`);
     if (full) problems.push(...await layoutChecks(browser, base, viSlugs.includes('dong-dien-va-dien-tro') ? 'dong-dien-va-dien-tro' : viSlugs[0]));
     if (opts.requireModels) {
       const missing = MODELS.filter((m) => !fs.existsSync(path.join(root, 'assets/models', `${m}.glb`)));
