@@ -70,3 +70,9 @@ Owner: "check env vars, và tripo 3d, dùng mô phỏng và llm chính xác hơn
 - Goozz UI plastic look, a course UX (landing, curriculum, sidebar or dialog, progress in localStorage, mark done, prev/next), and a new gpt-image-2 logo with favicons.
 - The 14 scenes are computed from Lean facts through pure sim modules, each with tests. The 15 review errors and the factual warnings are fixed.
 - Models in use: chip, battery, bulb, beaker and gold-bar. The magnet.glb horseshoe was dropped because the textbook uses a bar magnet.
+
+## Release 3 decisions (owner, 2026-12-16)
+- Redo the whole UI/UX with a wide viewport and fix the UI bugs. The cause was stale CSS/JS in browser caches (the zone forces max-age=14400), so assets are now cache-busted with ?v=hash and an import map.
+- Images must keep their 1:1 ratio everywhere.
+- Split the site into three courses: Vật lý, Hóa học, Sinh học. Academy home → course pages (/vat-ly/, /hoa-hoc/, /sinh-hoc/ and the en equivalents) → lessons, with lesson URLs unchanged. Prev/next and progress stay within each course.
+- Regenerate the logo.
