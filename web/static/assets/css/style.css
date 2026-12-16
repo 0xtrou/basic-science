@@ -1,6 +1,6 @@
 /* Layout and what Goozz does not provide. Colours come only from --gz-* tokens (Goozz Village/Lantern).
    Components are styled by their own class, never by parent, so markup can move without breaking them. */
-:root { --wrap: 1440px; --pad: clamp(16px, 3vw, 40px); --header-h: 64px; }
+:root { --wrap: 1680px; --pad: clamp(16px, 3vw, 40px); --header-h: 64px; }
 *, *::before, *::after { box-sizing: border-box; }
 [hidden] { display: none !important; }
 html { scroll-padding-top: calc(var(--header-h) + 16px); }
@@ -129,7 +129,7 @@ ul, ol { padding-left: 1.4rem; }
   .course-sidebar { display: grid; gap: var(--gz-space-3); position: sticky; top: calc(var(--header-h) + 16px); max-height: calc(100vh - var(--header-h) - 32px); overflow: auto; padding: 4px 4px 8px; font-size: .95rem; }
   .course-bar { display: none; }
 }
-@media (min-width: 80rem) {
+@media (min-width: 90rem) {
   .course-layout { grid-template-columns: 280px minmax(0, 1fr) 220px; gap: 2.5rem; }
   .lesson-toc { display: block; position: sticky; top: calc(var(--header-h) + 16px); font-size: .95rem; }
   .course-sidebar .curriculum__toc { display: none; }
