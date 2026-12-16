@@ -60,7 +60,11 @@
           <div class="stage__labels" aria-hidden="true"></div>
         </div>
         <p class="stage__fallback" hidden>{{ui.fallback}} {{ALT_LONG}}</p>
-        <div class="stage__controls"></div>
+        <section class="lab" aria-labelledby="lab-title" hidden>
+          <header class="lab__head"><h2 class="lab__title" id="lab-title">{{ui.labTitle}}</h2><button type="button" class="lab__reset gz-button gz-button--outline gz-button--sm">{{ui.labReset}}</button></header>
+          <p class="lab__hint">{{ui.labHint}}</p>
+          <div class="stage__controls"></div>
+        </section>
         <figcaption id="cap">{{CAPTION}}</figcaption>
       </figure>
       <section id="y-chinh" aria-labelledby="h-y-chinh"><h2 id="h-y-chinh">{{ui.core}}</h2><ul>{{CORE}}</ul></section>

@@ -45,12 +45,15 @@ export async function runScene(canvas, sceneUrl, page) {
   const frame = canvas.closest('.stage__frame');
   const controlsHost = stage.querySelector('.stage__controls');
   const labelsHost = stage.querySelector('.stage__labels');
+  const labBox = stage.querySelector('.lab');
+  const resets = []; // restore each control to its starting value
   let renderer = null;
   const fail = (msg, isError) => {
     (isError ? console.error : console.warn)('[scene] ' + msg);
     renderer?.dispose();
     controlsHost.replaceChildren();
     labelsHost.replaceChildren();
+    if (labBox) labBox.hidden = true;
     stage.classList.add('is-fallback');
     stage.querySelector('.stage__fallback').hidden = false;
     canvas.dataset.sceneState = 'fallback';
@@ -108,6 +111,7 @@ export async function runScene(canvas, sceneUrl, page) {
     if (!ready) {
       ready = true;
       canvas.dataset.sceneState = 'ready';
+      labBox?.querySelector('.lab__reset')?.addEventListener('click', () => resets.forEach((r) => r()));
     }
   };
   const staticFrame = () => {
@@ -274,13 +278,16 @@ export async function runScene(canvas, sceneUrl, page) {
       slider({ label, min, max, step = 1, value, unit = '', digits, onInput }) {
         const id = 'ctl-' + ++uid;
         const shown = digits ?? decimalsOf(step);
-        const suffix = unit ? (unit.startsWith(' ') ? unit : ' ' + unit) : '';
+        const suffix = unit ? (unit.startsWith(' ') || unit === '°' ? unit : ' ' + unit) : '';
         const wrap = document.createElement('div');
         wrap.className = 'ctl ctl--slider';
         const lab = document.createElement('label');
         lab.htmlFor = id;
         const out = document.createElement('output');
-        lab.append(label + ': ', out);
+        out.className = 'ctl__value';
+        const name = document.createElement('span');
+        name.textContent = label;
+        lab.append(name, out);
         const input = document.createElement('input');
         input.id = id;
         input.type = 'range';
@@ -302,6 +309,8 @@ export async function runScene(canvas, sceneUrl, page) {
         });
         wrap.append(lab, input);
         controlsHost.append(wrap);
+        if (labBox) labBox.hidden = false;
+        resets.push(() => { input.value = value; input.dispatchEvent(new Event('input')); });
         show(Number(input.value));
         onInput?.(Number(input.value));
         return { input, set(v) { input.value = v; show(Number(input.value)); } };
@@ -332,6 +341,8 @@ export async function runScene(canvas, sceneUrl, page) {
           onChange(options[i].value);
         }));
         controlsHost.append(fs);
+        if (labBox) labBox.hidden = false;
+        resets.push(() => btns[options.findIndex((o) => String(o.value) === String(value))]?.click());
         mark(value);
         onChange(value);
         return { set: mark };
@@ -342,11 +353,12 @@ export async function runScene(canvas, sceneUrl, page) {
         p.setAttribute('aria-live', live ? 'polite' : 'off');
         const name = document.createElement('span');
         name.className = 'readout__label';
-        name.textContent = label + ': ';
+        name.textContent = label;
         const val = document.createElement('span');
         val.className = 'readout__value';
         p.append(name, val);
         controlsHost.append(p);
+        if (labBox) labBox.hidden = false;
         let cur = null;
         return {
           set(text) {
