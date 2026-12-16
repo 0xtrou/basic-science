@@ -4,10 +4,11 @@ import * as THREE from 'three';
 const ease = (p) => p * p * (3 - 2 * p);
 const clamp01 = (x) => Math.min(1, Math.max(0, x));
 const lerp = (a, b, s) => a + (b - a) * s;
-const HALF_ANGLE = (52.25 * Math.PI) / 180; // half of the 104.5 degree H-O-H angle
 
 export function mount(ctx) {
   const { palette: P } = ctx;
+  // Half of the H-O-H angle, from the lesson fact (104.5 degrees).
+  const HALF_ANGLE = (ctx.fact('lk-nuoc-goc').value / 2) * Math.PI / 180;
   const state = { mode: 'ion', value: 0 };
   let mounted = false;
   let built = null;
@@ -50,20 +51,21 @@ export function mount(ctx) {
 
   function ionic() {
     const group = new THREE.Group();
-    const naMat = new THREE.MeshStandardMaterial({ color: P.cation, roughness: 0.4 });
-    const clMat = new THREE.MeshStandardMaterial({ color: P.anion, roughness: 0.4 });
-    const na = new THREE.Mesh(sphereGeo, naMat);
-    const cl = new THREE.Mesh(sphereGeo, clMat);
-    const ringMat = new THREE.MeshBasicMaterial({ color: P.muted, transparent: true, opacity: 0.5 });
+    const na = new THREE.Mesh(sphereGeo, ctx.plastic('cation'));
+    const cl = new THREE.Mesh(sphereGeo, ctx.plastic('anion'));
+    ctx.outline(na);
+    ctx.outline(cl);
+    // ringMat fades in pose(), so it is unique.
+    const ringMat = ctx.plastic('muted', { opacity: 0.5, unique: true });
     const naRing = new THREE.Mesh(ringGeo(1.4), ringMat);
     const clRing = new THREE.Mesh(ringGeo(1.6), ringMat);
-    const eMat = new THREE.MeshStandardMaterial({ color: P.electron, roughness: 0.3 });
+    const eMat = ctx.plastic('electron');
     // Electron 0 belongs to Na; electrons 1 to 7 are Cl's. Cl slots are 8 positions at 45 degree steps.
     const electrons = Array.from({ length: 8 }, () => new THREE.Mesh(electronGeo, eMat));
     const clSlots = [0, 1, 3, 4, 5, 6, 7];
     const line = new THREE.Mesh(
       new THREE.CylinderGeometry(0.012, 0.012, 1, 8),
-      new THREE.MeshBasicMaterial({ color: P.text }),
+      ctx.plastic('text'),
     );
     line.rotation.z = Math.PI / 2;
     line.visible = false;
@@ -120,19 +122,20 @@ export function mount(ctx) {
 
   function covalent() {
     const group = new THREE.Group();
-    const oMat = new THREE.MeshStandardMaterial({ color: P.bad, roughness: 0.4 });
-    const hMat = new THREE.MeshStandardMaterial({ color: P.silver, roughness: 0.4 });
-    const O = new THREE.Mesh(sphereGeo, oMat);
+    const O = new THREE.Mesh(sphereGeo, ctx.plastic('bad'));
     O.scale.setScalar(0.85);
+    ctx.outline(O);
+    const hMat = ctx.plastic('silver');
     const dirs = [-1, 1].map((s) => new THREE.Vector3(s * Math.sin(HALF_ANGLE), -Math.cos(HALF_ANGLE), 0));
     const H = dirs.map(() => {
       const m = new THREE.Mesh(sphereGeo, hMat);
       m.scale.setScalar(0.5);
       return m;
     });
-    const ringMat = new THREE.MeshBasicMaterial({ color: P.muted, transparent: true, opacity: 0.5 });
-    const preMat = new THREE.MeshBasicMaterial({ color: P.electron, transparent: true, opacity: 1 });
-    const sharedMat = new THREE.MeshBasicMaterial({ color: P.electron, transparent: true, opacity: 0 });
+    // These three fade in pose(), so each is unique.
+    const ringMat = ctx.plastic('muted', { opacity: 0.5, unique: true });
+    const preMat = ctx.plastic('electron', { opacity: 1, unique: true });
+    const sharedMat = ctx.plastic('electron', { opacity: 0, unique: true });
     const oRing = new THREE.Mesh(ringGeo(1.3), ringMat);
     const hRings = H.map(() => new THREE.Mesh(ringGeo(0.8), ringMat));
     const oElectrons = Array.from({ length: 6 }, () => new THREE.Mesh(smallGeo, preMat));
