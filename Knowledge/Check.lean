@@ -31,7 +31,7 @@ def lopOk (s : Subject) (lop : Nat) : Bool :=
   | .ly => 6 ≤ lop && lop ≤ 12
   | .hoa => 8 ≤ lop && lop ≤ 12
   | .sinh => 6 ≤ lop && lop ≤ 12
-  | .dia => 6 ≤ lop && lop ≤ 12
+  | .toan | .dia => 6 ≤ lop && lop ≤ 12
   | .luongtu => lop == 0  -- no textbook of its own: only extension sources
 
 /-- A source is a textbook place (`lopOk`) or an extension with a citation (`lop = 0`). -/
@@ -262,7 +262,7 @@ def datasetErrors : List String :=
 /-- The plan, per course: `order` runs 1, 2, 3, ... and the stage never goes down. The binding
     lesson-concept map must name real plan lessons and concepts. -/
 def planErrors : List String :=
-  [Subject.ly, .hoa, .sinh, .dia, .luongtu].flatMap (fun s =>
+  [Subject.ly, .hoa, .sinh, .dia, .luongtu, .toan].flatMap (fun s =>
     let es := ((plan.filter (·.subject == s)).toArray.qsort (fun a b => a.order < b.order)).toList
     let tag := s!"plan {repr s}: "
     (if es.map (·.order) == List.range' 1 es.length then [] else [tag ++ "order phải là 1, 2, 3, ... liên tục trong môn"]) ++
@@ -289,7 +289,7 @@ def conceptTaughtErrors (c : Concept) : List String :=
 def releaseErrors : List String :=
   allConcepts.flatMap fun c => if pendingConcepts.contains c.id then [] else conceptTaughtErrors c
 
-/-- `--complete`: all 71 lessons are written and every concept is taught. Fails until the last wave. -/
+/-- `--complete`: all planned lessons are written and every concept is taught. Fails until the last wave. -/
 def completeErrors : List String :=
   plan.flatMap (fun p => if allLessons.any (·.slug == p.slug) then [] else [s!"thiếu bài: {p.slug}"]) ++
   allConcepts.flatMap fun c => if pendingConcepts.contains c.id then conceptTaughtErrors c else []

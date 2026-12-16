@@ -1,3 +1,6 @@
+import Knowledge.Data.Lessons.PhanSo
+import Knowledge.Data.Lessons.PhanTram
+import Knowledge.Data.Lessons.HinhChuNhat
 import Knowledge.Basic
 import Knowledge.Data.Datasets
 import Knowledge.Data.Concepts
@@ -81,6 +84,9 @@ def plan : List PlanEntry := Data.plan
 
 /-- Lesson facts plus facts generated from datasets. -/
 def allFacts : List Fact :=
+  Data.PhanSo.facts ++
+  Data.PhanTram.facts ++
+  Data.HinhChuNhat.facts ++
   Data.NguyenTuElectron.facts ++
   Data.BangTuanHoan.facts ++
   Data.LienKetHoaHoc.facts ++
@@ -156,7 +162,10 @@ def allFacts : List Fact :=
 
 /-- Only lessons whose SOW has filled in the data. -/
 def allLessons : List Lesson :=
-  [Data.NguyenTuElectron.lesson,
+  [Data.PhanSo.lesson,
+  Data.PhanTram.lesson,
+  Data.HinhChuNhat.lesson,
+  Data.NguyenTuElectron.lesson,
   Data.BangTuanHoan.lesson,
   Data.LienKetHoaHoc.lesson,
   Data.KimLoaiDanDienVaChatTro.lesson,

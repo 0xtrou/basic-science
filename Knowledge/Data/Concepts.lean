@@ -28,6 +28,9 @@ private def citeNobel2022 : String := "The Nobel Prize in Physics 2022, awarded 
 /-- The concept graph (owned by the Lean-core SOW; lesson SOWs only reference these ids).
     `sources`: pre-2016 Vietnamese textbooks (chương trình 2006), subject and lớp only. -/
 def concepts : List Concept := [
+  { id := "phan-so", name := ⟨"Phân số và phần bằng nhau", "Fractions and equal parts"⟩, subject := .toan, stage := .s1, summary := ⟨"Chia một thanh thành các phần bằng nhau rồi so sánh những phân số có cùng giá trị.", "Split a bar into equal pieces and compare fractions that represent the same amount."⟩, sources := [{ subject := .toan, lop := 6 }] },
+  { id := "phan-tram", name := ⟨"Tỉ lệ phần trăm", "Percentages"⟩, subject := .toan, stage := .s1, summary := ⟨"Dùng bảng 100 ô để đổi phần trăm thành phân số và tính một phần của một đại lượng.", "Use a hundred-square grid to connect percentages to fractions and find a part of a quantity."⟩, sources := [{ subject := .toan, lop := 6 }] },
+  { id := "hinh-chu-nhat", name := ⟨"Diện tích và chu vi", "Area and perimeter"⟩, subject := .toan, stage := .s1, summary := ⟨"Ghép các ô vuông thành hình chữ nhật và tìm hai hình cùng chu vi nhưng khác diện tích.", "Build rectangles from unit squares and find two with equal perimeters but different areas."⟩, sources := [{ subject := .toan, lop := 6 }] },
   { id := "nguyen-tu", name := ⟨"Nguyên tử", "Atom"⟩, subject := .hoa, stage := .s1,
     summary := ⟨"Hạt nhân (proton, nơtron) và lớp vỏ electron.", "A nucleus (protons, neutrons) surrounded by electrons."⟩,
     prereqs := [], sources := [hoa 8, hoa 10] },

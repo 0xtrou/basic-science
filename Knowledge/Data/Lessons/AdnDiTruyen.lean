@@ -80,8 +80,8 @@ def lesson : Option Lesson := some {
      "When DNA copies itself, the strands separate and each one serves as a template for a new partner, so the two copies match the parent."⟩,
     ⟨"Gen là đoạn ADN mang thông tin mã hóa một chuỗi pôlipeptit hoặc một phân tử ARN. ADN cuộn với prôtêin thì thành nhiễm sắc thể.",
      "A gene is a stretch of DNA that encodes a polypeptide chain or an RNA molecule. DNA wound up with proteins forms chromosomes."⟩,
-    ⟨"Menđen cho thấy: với tính trạng do một cặp gen quy định và trội hoàn toàn, phép lai Aa × Aa cho tỉ lệ kiểu hình dự kiến 3 trội : 1 lặn.",
-     "Mendel showed that, for a trait set by one pair of genes with complete dominance, the cross Aa × Aa gives an expected ratio of 3 dominant : 1 recessive."⟩
+    ⟨"Menđen cho thấy: với tính trạng do một gen quy định, khi alen A trội hoàn toàn so với alen a, phép lai Aa × Aa cho tỉ lệ kiểu hình dự kiến 3 trội : 1 lặn.",
+     "Mendel showed that, for a single-gene trait where allele A is completely dominant over allele a, the cross Aa × Aa gives an expected ratio of 3 dominant : 1 recessive."⟩
   ]
   sections := [
     { heading := ⟨"ADN là gì?", "What is DNA?"⟩

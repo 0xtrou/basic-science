@@ -247,7 +247,7 @@ export async function runScene(canvas, sceneUrl, page) {
     tx: (x) => x[page.lang],
     fmt: (q) => formatQuantity(q, page.lang),
     requestRender() {
-      if (reducedMotion) guard(staticFrame);
+      if (reducedMotion || api?.static) guard(staticFrame);
     },
     onResize(cb) {
       resizeCallbacks.push(cb);
@@ -402,7 +402,7 @@ export async function runScene(canvas, sceneUrl, page) {
     camera.aspect = w / h;
     camera.updateProjectionMatrix();
     for (const cb of resizeCallbacks) cb(w, h);
-    if (reducedMotion) staticFrame();
+    if (reducedMotion || api?.static) staticFrame();
   }
 
   // Any error after mount (update, render, a callback) switches the page to the fallback.
@@ -434,7 +434,7 @@ export async function runScene(canvas, sceneUrl, page) {
     if (!disposed) raf = requestAnimationFrame(frameLoop);
   };
   function startLoop() {
-    if (reducedMotion || raf || disposed || !onscreen || document.hidden) return;
+    if (reducedMotion || api?.static || raf || disposed || !onscreen || document.hidden) return;
     last = null;
     raf = requestAnimationFrame(frameLoop);
   }
@@ -489,7 +489,6 @@ export async function runScene(canvas, sceneUrl, page) {
 
   guard(() => {
     resize();
-    if (reducedMotion) staticFrame();
   });
   startLoop();
 }

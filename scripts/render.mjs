@@ -13,15 +13,17 @@ const STATIC = path.join(ROOT, 'web/static');
 const SITE = 'https://learn.solo.engineer';
 // The one table of courses (order = display order). A new course is one more row here; nothing else enumerates subjects.
 export const COURSES = [
+  { key: "toan", name: { vi: "Toán", en: "Mathematics" }, route: { vi: "toan", en: "math" }, badge: "primary",
+    desc: { vi: "Khám phá phân số, phần trăm, diện tích và chu vi bằng các mô hình tương tác.", en: "Explore fractions, percentages, area and perimeter with interactive models." } },
   { key: 'ly', name: { vi: 'Vật lý', en: 'Physics' }, route: { vi: 'vat-ly', en: 'physics' }, badge: 'info',
-    desc: { vi: 'Chuyển động, năng lượng, dòng điện, ánh sáng, điện từ và chip bán dẫn, mỗi bài có hình 3D để xoay và thử.',
-      en: 'Motion, energy, electric current, light, electromagnetism and semiconductor chips, each lesson with a 3D view to rotate and try.' } },
+    desc: { vi: 'Chuyển động, năng lượng, dòng điện, ánh sáng, điện từ và chip bán dẫn, có mô hình tương tác.',
+      en: 'Motion, energy, electric current, light, electromagnetism and semiconductor chips, with interactive models.' } },
   { key: 'hoa', name: { vi: 'Hóa học', en: 'Chemistry' }, route: { vi: 'hoa-hoc', en: 'chemistry' }, badge: 'reward',
     desc: { vi: 'Nguyên tử, bảng tuần hoàn, liên kết, kim loại, axit bazơ muối và dãy hoạt động hóa học, có hình 3D để xoay và thử.',
-      en: 'Atoms, the periodic table, bonding, metals, acids, bases and salts and the reactivity series, with 3D views to rotate and try.' } },
+      en: 'Atoms, the periodic table, bonding, metals, acids, bases and salts and the reactivity series, with models to rotate and try.' } },
   { key: 'sinh', name: { vi: 'Sinh học', en: 'Biology' }, route: { vi: 'sinh-hoc', en: 'biology' }, badge: 'success',
     desc: { vi: 'Tế bào, ADN và di truyền qua các hình 3D để xoay và quan sát từng phần.',
-      en: 'Cells, DNA and heredity through 3D views you can rotate and explore part by part.' } },
+      en: 'Cells, DNA and heredity through models you can rotate and explore part by part.' } },
   { key: 'dia', name: { vi: 'Địa lý', en: 'Geography' }, route: { vi: 'dia-ly', en: 'geography' }, badge: 'accent',
     desc: { vi: 'Trái Đất, bản đồ, khí hậu, nước và con người', en: 'Earth, maps, climate, water and people, in short lessons' } },
   { key: 'luongtu', name: { vi: 'Lượng tử', en: 'Quantum physics' }, route: { vi: 'luong-tu', en: 'quantum' }, badge: 'primary',
@@ -37,16 +39,16 @@ const UI = {
     siteName: 'Kiến thức cơ bản', skip: 'Bỏ qua, tới nội dung', home: 'Trang chủ', stage: 'Giai đoạn',
     lesson: 'Bài', core: 'Ý chính', explain: 'Giải thích', mnemonicTitle: 'Câu nhớ', confusions: 'Dễ nhầm',
     check: 'Tự kiểm tra', showAnswer: 'Xem đáp án', navLabel: 'Chuyển bài',
-    fallback: 'Thiết bị của bạn không hiển thị được hình 3D. Mô tả hình:',
+    fallback: 'Thiết bị của bạn không hiển thị được mô hình. Mô tả hình:',
     breadcrumb: 'Đường dẫn', sound: 'Âm thanh',
-    footer: 'Kiến thức khoa học cơ bản cho mọi người, số liệu được kiểm tra bằng Lean 4. Hình 3D dùng số liệu trong từng bài; hình dạng, kích thước và màu sắc chỉ mang tính minh họa.',
+    footer: 'Kiến thức khoa học cơ bản cho mọi người, số liệu được kiểm tra bằng Lean 4. Mô hình dùng số liệu trong từng bài; hình dạng, kích thước và màu sắc chỉ mang tính minh họa.',
     coauthor: 'Đồng tác giả: Claude (Anthropic)', source: 'Mã nguồn mở (MIT) trên GitHub', langSwitchText: 'English',
     homeTitle: 'Kiến thức khoa học cơ bản',
     homeIntro: 'Thay đổi thông số, quan sát kết quả và tự kiểm tra sau mỗi bài học.',
     subject: byLang((c) => c.name.vi),
     stageTitle: { 1: 'Giai đoạn 1 · Nền tảng', 2: 'Giai đoạn 2 · Mở rộng', 3: 'Giai đoạn 3 · Chuyên đề' },
     curriculum: 'Nội dung khoá học', start: 'Bắt đầu học', continue: 'Học tiếp: Bài {n} · {t}', review: 'Ôn lại từ đầu',
-    done: 'Đã học', prev: 'Bài trước', next: 'Bài tiếp theo', finish: 'Hoàn thành khoá học 🎉', view3d: 'Hình 3D', labTitle: 'Thử nghiệm', labReset: 'Đặt lại', labHint: 'Đổi các giá trị bên dưới, hình 3D và các số đo cập nhật ngay.',
+    done: 'Đã học', prev: 'Bài trước', next: 'Bài tiếp theo', finish: 'Hoàn thành khoá học 🎉', view3d: 'Mô hình', labTitle: 'Thử nghiệm', labReset: 'Đặt lại', labHint: 'Đổi các giá trị bên dưới, mô hình và các số đo cập nhật ngay.',
     thisLesson: 'Trong bài này', markDone: 'Đánh dấu đã học', markedDone: 'Đã học ✓', progressText: '{n}/{total} bài đã học',
     courses: 'Khoá học', mainNav: 'Điều hướng chính', continueTag: 'Học tiếp', chooseCourse: 'Chọn khoá học', openCourse: 'Vào khoá học', coursesHeading: 'Các khoá học',
     courseName: byLang((c) => `Khoá học ${c.name.vi}`),
@@ -58,16 +60,16 @@ const UI = {
     siteName: 'Basic Science', skip: 'Skip to content', home: 'Home', stage: 'Stage',
     lesson: 'Lesson', core: 'Key ideas', explain: 'Explanation', mnemonicTitle: '(vi only, unused in en)',
     confusions: 'Common mix-ups', check: 'Check yourself', showAnswer: 'Show answer', navLabel: 'Lesson navigation',
-    fallback: 'Your device cannot show the 3D view. Description:',
+    fallback: 'Your device cannot show the model. Description:',
     breadcrumb: 'Breadcrumb', sound: 'Sound',
-    footer: 'Basic science for everyone, with every number checked in Lean 4. The 3D views use the numbers in each lesson; shapes, sizes and colours are illustrative.',
+    footer: 'Basic science for everyone, with data checks in Lean 4. The models use the numbers in each lesson; shapes, sizes and colours are illustrative.',
     coauthor: 'Co-authored with Claude (Anthropic)', source: 'Open source (MIT) on GitHub', langSwitchText: 'Tiếng Việt',
     homeTitle: 'Basic science knowledge',
     homeIntro: 'Adjust the controls, observe what changes and check your understanding after each lesson.',
     subject: byLang((c) => c.name.en),
     stageTitle: { 1: 'Stage 1 · Foundations', 2: 'Stage 2 · Expanding', 3: 'Stage 3 · Special topics' },
     curriculum: 'Course content', start: 'Start the course', continue: 'Continue: Lesson {n} · {t}', review: 'Review from the start',
-    done: 'Done', prev: 'Previous', next: 'Next lesson', finish: 'Finish the course 🎉', view3d: '3D view', labTitle: 'Try it', labReset: 'Reset', labHint: 'Change the values below; the 3D view and the readings update at once.',
+    done: 'Done', prev: 'Previous', next: 'Next lesson', finish: 'Finish the course 🎉', view3d: 'Interactive model', labTitle: 'Try it', labReset: 'Reset', labHint: 'Adjust the controls to update the model and readings.',
     thisLesson: 'In this lesson', markDone: 'Mark as done', markedDone: 'Done ✓', progressText: '{n}/{total} lessons done',
     courses: 'Courses', mainNav: 'Main navigation', continueTag: 'Continue', chooseCourse: 'Choose a course', openCourse: 'Open course', coursesHeading: 'Courses',
     courseName: byLang((c) => `${c.name.en} course`),
@@ -160,7 +162,7 @@ const artImg = (slug, staticDir, cls, lazy = false) => fs.existsSync(imageFile(s
   ? `<img class="${cls}" src="/assets/img/lessons/${slug}.webp" alt="" width="640" height="640" decoding="async"${lazy ? ' loading="lazy"' : ''}>` : '';
 
 
-// Reading time: words in the lead, key ideas, section paragraphs and mix-ups, plus 2 minutes with the 3D view.
+// Reading time: words in the lead, key ideas, section paragraphs and mix-ups, plus 2 minutes with the model.
 function minutes(lesson, lang) {
   const parts = [lesson.lead, ...lesson.core, ...lesson.sections.flatMap((s) => s.paras ?? []), ...lesson.confusions];
   const words = parts.reduce((n, p) => n + txt(p, lang).trim().split(/\s+/).length, 0);
@@ -637,7 +639,7 @@ function selftest() {
     const files = ['index.html', 'vi.html', 'bai/bai-a/index.html', 'en/lesson/bai-a/index.html',
       'bai/bai-b/index.html', 'en/lesson/bai-b/index.html', 'vat-ly/index.html', 'hoa-hoc/index.html', 'en/physics/index.html', 'en/chemistry/index.html', 'dia-ly/index.html', 'en/quantum/index.html'];
     for (const f of files) need(fs.existsSync(path.join(tmp, f)), `file exists ${f}`);
-    need(n === 16, `page count 16, got ${n}`);
+    need(n === 18, `page count 18, got ${n}`);
     const vi = read('bai/bai-a/index.html');
     const en = read('en/lesson/bai-a/index.html');
     need(vi.includes('<html lang="vi">') && en.includes('<html lang="en">'), 'html lang');
@@ -660,7 +662,7 @@ function selftest() {
     need(en.includes('href="/en/lesson/bai-b/"'), 'en lesson link');
     need(vi.includes('rel="next"') && !vi.includes('rel="prev"'), 'prev/next on first lesson');
     need(vi.includes('id="mark-done"') && vi.includes('id="curriculum-dialog"') && vi.includes('aria-current="page"') && vi.includes('Bài 1/1'), 'player markup');
-    need(vi.includes('href="#tu-kiem-tra"') && en.includes('>3D view<'), 'in-this-lesson links');
+    need(vi.includes('href="#tu-kiem-tra"') && en.includes('>Interactive model<'), 'in-this-lesson links');
     need(vi.includes('href="/vat-ly/">Vật lý</a></li>') && !vi.includes('href="/hoa-hoc/">Hóa học</a></li>'), 'breadcrumb links to the own course only');
     need(minutes(k.lessons[0], 'vi') === 3, 'minutes floor');
     const words = (n) => ({ vi: Array(n).fill('từ').join(' '), en: Array(n).fill('word').join(' ') });

@@ -2,7 +2,7 @@ import Knowledge
 open Lean Knowledge
 
 /-- `lake exe export [--release] [--complete] [out.json]`.
-    `--release`: release rules for the written lessons. `--complete`: all 71 lessons must be written. -/
+    `--release`: release rules for the written lessons. `--complete`: all planned lessons must be written. -/
 def main (args : List String) : IO UInt32 := do
   let complete := args.contains "--complete"
   let release := args.contains "--release" || complete
@@ -22,7 +22,7 @@ def main (args : List String) : IO UInt32 := do
      ("equations", toJson Data.equations), ("places", toJson Data.places), ("planets", toJson Data.planets)]
   let j := Json.mkObj
     [("plan", toJson (plan.filter fun p => allLessons.any (·.slug == p.slug))), ("concepts", toJson allConcepts),
-     ("planTotals", Json.mkObj ([Subject.ly, .hoa, .sinh, .dia, .luongtu].map fun s =>
+     ("planTotals", Json.mkObj ([Subject.ly, .hoa, .sinh, .dia, .luongtu, .toan].map fun s =>
         ((toJson s).getStr?.toOption.getD "", toJson (plan.filter (·.subject == s)).length))),
      ("facts", toJson allFacts), ("lessons", Json.arr lessons.toArray), ("datasets", datasets)]
   if let some dir := (System.FilePath.mk out).parent then IO.FS.createDirAll dir

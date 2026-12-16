@@ -8,7 +8,7 @@ namespace Knowledge
 abbrev Id := String
 
 inductive Subject where
-  | ly | hoa | sinh | dia | luongtu
+  | ly | hoa | sinh | dia | luongtu | toan
   deriving Repr, BEq, DecidableEq, Inhabited, ToJson
 
 inductive Stage where

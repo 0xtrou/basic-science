@@ -359,6 +359,19 @@ async function visit(context, prof, pg, base, root, full, summaries, requireMode
         const models = await settledModels(page);
         const wantModels = expectedModels(root, pg.slug, requireModels);
         if (models !== wantModels) reasons.push(`canvas data-models is "${models}", expected "${wantModels}"`);
+        const example = {
+          'phan-so': [8, 4, '4/8 = 0.5'],
+          'phan-tram': [25, 160, '25% = 40'],
+          'hinh-chu-nhat': [4, 3, '12 m²     2 × (4 + 3) = 14 m'],
+          'do-luong-va-don-vi': [9, 3, '60 mm = 6 cm = 0.06 m'],
+        }[pg.slug];
+        if (example) {
+          const controls = page.locator('.stage__controls input[type=range]');
+          for (const i of [0, 1]) await controls.nth(i).fill(String(example[i]));
+          const answer = await page.locator('.readout__value').textContent();
+          if (!answer.replace(',', '.').includes(example[2])) reasons.push('unexpected diagram result: ' + answer);
+          await page.locator('.lab__reset').click();
+        }
         const blank = await nonBlankProblem(page);
         if (blank) reasons.push(blank);
         if (prof.desktop) {

@@ -5,8 +5,11 @@ open Knowledge
 /-- 71 lessons: Vật lý 15, Hóa học 15, Sinh học 16, Địa lý 14, Lượng tử 11. `order` = position in the course.
     Rows are grouped by subject. -/
 def plan : List PlanEntry := [
+  ⟨1, "phan-so", ⟨"Phân số và phần bằng nhau", "Fractions and equal parts"⟩, .toan, .s1, ⟨"Chia một thanh thành các phần bằng nhau rồi so sánh những phân số có cùng giá trị.", "Split a bar into equal pieces and compare fractions that represent the same amount."⟩⟩,
+  ⟨2, "phan-tram", ⟨"Tỉ lệ phần trăm", "Percentages"⟩, .toan, .s1, ⟨"Dùng bảng 100 ô để đổi phần trăm thành phân số và tính một phần của một đại lượng.", "Use a hundred-square grid to connect percentages to fractions and find a part of a quantity."⟩⟩,
+  ⟨3, "hinh-chu-nhat", ⟨"Diện tích và chu vi", "Area and perimeter"⟩, .toan, .s1, ⟨"Ghép các ô vuông thành hình chữ nhật và tìm hai hình cùng chu vi nhưng khác diện tích.", "Build rectangles from unit squares and find two with equal perimeters but different areas."⟩⟩,
   ⟨1, "do-luong-va-don-vi", ⟨"Đo lường và đơn vị", "Measurement and units"⟩, .ly, .s1, ⟨"Mét, kilôgam, giây và cách đọc những con số rất lớn hay rất nhỏ.", "Metres, kilograms, seconds, and how to read very large and very small numbers."⟩⟩,
-  ⟨2, "chuyen-dong-va-luc", ⟨"Chuyển động và lực", "Motion and force"⟩, .ly, .s1, ⟨"Lực làm thay đổi vận tốc; F = m·a.", "A force changes velocity; F = m·a."⟩⟩,
+  ⟨2, "chuyen-dong-va-luc", ⟨"Chuyển động và lực", "Motion and force"⟩, .ly, .s1, ⟨"Hợp lực bằng khối lượng nhân với gia tốc.", "Net force equals mass times acceleration."⟩⟩,
   ⟨3, "ap-suat-va-luc-day", ⟨"Áp suất và lực đẩy Ác-si-mét", "Pressure and buoyancy"⟩, .ly, .s1, ⟨"Càng lặn sâu áp suất càng lớn; vật nổi hay chìm tùy khối lượng riêng.", "The deeper you dive the greater the pressure; things float or sink by density."⟩⟩,
   ⟨4, "nang-luong", ⟨"Năng lượng và sự chuyển hóa", "Energy and its transformations"⟩, .ly, .s1, ⟨"Năng lượng không mất đi, chỉ đổi dạng.", "Energy is never lost, it only changes form."⟩⟩,
   ⟨5, "nhiet-va-nhiet-do", ⟨"Nhiệt và nhiệt độ", "Heat and temperature"⟩, .ly, .s1, ⟨"Nhiệt truyền từ vật nóng sang vật lạnh; Q = m·c·Δt.", "Heat flows from hot to cold; Q = m·c·Δt."⟩⟩,
@@ -81,6 +84,9 @@ def plan : List PlanEntry := [
 /-- Binding map lesson -> concepts it teaches (SOW R3-00 section I10). Lessons written later must teach exactly these.
     The 14 original lessons are not listed. -/
 def lessonConcepts : List (Id × List Id) := [
+  ("phan-so", ["phan-so"]),
+  ("phan-tram", ["phan-tram"]),
+  ("hinh-chu-nhat", ["hinh-chu-nhat"]),
   ("do-luong-va-don-vi", ["do-luong"]),
   ("ap-suat-va-luc-day", ["ap-suat", "luc-day-acsimet"]),
   ("nhiet-va-nhiet-do", ["nhiet-do", "nhiet-luong"]),
