@@ -1,10 +1,12 @@
 import * as THREE from 'three';
+import { reacts, reactionFor } from '../sim/series.js';
 
 // Colours of the series entries that are not in the palette; metals not listed here use palette keys below.
 const SYMBOL_COLOR = { K: 0xd1d5db, Na: 0xe5e7eb, Mg: 0xcbd5e1, Zn: 0x9fb3c8, Pb: 0x6b7280, H: 0x38bdf8 };
 const PALETTE_KEY = { Al: 'aluminium', Fe: 'iron', Cu: 'copper', Ag: 'silver', Au: 'gold' };
 const TINT = { hcl: [0x93c5fd, 0.3], feso4: [0x86efac, 0.35], cuso4: [0x2563eb, 0.45], agno3: [0xcbd5e1, 0.25] };
 const BUBBLES = 40, DEPOSITS = 30;
+const BEAKER_R = 1.4, BEAKER_H = 2.4, BEAKER_BASE = -2.2; // wire fallback geometry; the glass model is 2.6 high on the same base
 
 function mulberry32(seed) {
   return () => {
@@ -21,6 +23,7 @@ export function mount(ctx) {
   const colourOf = (sym) => SYMBOL_COLOR[sym] ?? P[PALETTE_KEY[sym]];
   const state = { metal: 'Zn', sol: 'hcl', time: 60 };
   let cur = { react: false, acid: false };
+  let prevReact = null; // the first draw never plays the success sound
   const rand = mulberry32(11);
   const dummy = new THREE.Object3D();
   let dirty = true;
@@ -31,13 +34,13 @@ export function mount(ctx) {
     if (mounted) ctx.requestRender();
   };
 
-
   // Activity series: one sphere per entry, strongest on the left. Each sphere has a label above it.
   const top = series.map((e, i) => {
     const mesh = new THREE.Mesh(
       new THREE.SphereGeometry(e.symbol === 'H' ? 0.22 : 0.3, 20, 14),
-      new THREE.MeshStandardMaterial({ color: colourOf(e.symbol), roughness: 0.4 }),
+      ctx.plastic(colourOf(e.symbol)),
     );
+    ctx.outline(mesh);
     mesh.position.set((i - 5) * 0.85, 2.9, 0);
     const anchor = new THREE.Object3D();
     anchor.position.set(mesh.position.x, 3.35, 0);
@@ -54,21 +57,40 @@ export function mount(ctx) {
   ctx.addLabel(ctx.t('lbl-strong'), endAnchor(-4.6));
   ctx.addLabel(ctx.t('lbl-weak'), endAnchor(4.6));
 
-  // Beaker, liquid and the metal strip that goes into it.
-  const beaker = new THREE.Mesh(
-    new THREE.CylinderGeometry(1.4, 1.4, 2.4, 32, 1, true),
-    new THREE.MeshBasicMaterial({ color: P.muted, wireframe: true }),
-  );
-  beaker.position.y = -1;
-  const liquidMat = new THREE.MeshStandardMaterial({ color: 0xffffff, transparent: true, opacity: 0.3, roughness: 0.2 });
+  // Beaker: wire outline as the fallback; the glass model replaces it when it arrives.
+  const beakerWire = new THREE.CylinderGeometry(BEAKER_R, BEAKER_R, BEAKER_H, 32, 1, true);
+  const beaker = new THREE.LineSegments(new THREE.EdgesGeometry(beakerWire), new THREE.LineBasicMaterial({ color: P.ink }));
+  beakerWire.dispose();
+  beaker.position.y = BEAKER_BASE + BEAKER_H / 2;
+  // Liquid and the metal strip that goes into it. Their colour changes per click: private materials.
+  const liquidMat = new THREE.MeshStandardMaterial({ color: 0xffffff, transparent: true, opacity: 0.3, roughness: 0.62, metalness: 0.05 });
   const liquid = new THREE.Mesh(new THREE.CylinderGeometry(1.3, 1.3, 1.6, 32), liquidMat);
   liquid.position.y = -1.4;
-  const stripMat = new THREE.MeshStandardMaterial({ color: P.iron, roughness: 0.5 });
+  const stripMat = ctx.plastic(P.iron, { unique: true });
   const strip = new THREE.Mesh(new THREE.BoxGeometry(0.3, 2.2, 0.1), stripMat);
   strip.position.set(0, -0.6, 0);
   ctx.scene.add(beaker, liquid, strip);
+  ctx.contactShadow(new THREE.Vector3(0, BEAKER_BASE, 0), { radius: 1.6, opacity: 0.35, y: BEAKER_BASE });
+  ctx.loadModel('beaker').then((group) => {
+    if (!group) return;
+    group.scale.setScalar(2.6);
+    group.position.y = BEAKER_BASE;
+    group.traverse((o) => {
+      if (!o.isMesh) return;
+      for (const m of Array.isArray(o.material) ? o.material : [o.material]) {
+        m.transparent = true;
+        m.opacity = 0.35;
+        m.depthWrite = false;
+      }
+    });
+    ctx.scene.remove(beaker);
+    beaker.geometry.dispose();
+    beaker.material.dispose();
+    ctx.scene.add(group);
+    ctx.requestRender();
+  });
 
-  // Gas bubbles (acid case): fixed spots in the liquid, rising with time.
+  // Gas bubbles (acid case): fixed spots in the liquid, rising with time. Unlit.
   const bubbleMat = new THREE.MeshBasicMaterial({ color: 0xe0f2fe });
   const bubbles = new THREE.InstancedMesh(new THREE.SphereGeometry(0.06, 10, 8), bubbleMat, BUBBLES);
   const bx = [], bz = [];
@@ -78,7 +100,7 @@ export function mount(ctx) {
     bz.push(Math.sin(a) * r);
   }
   // Deposited metal (salt case): small spheres on the strip surface, as children so they follow the strip.
-  const depMat = new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 0.5 });
+  const depMat = ctx.plastic(0xffffff, { unique: true });
   const deposits = new THREE.InstancedMesh(new THREE.SphereGeometry(0.07, 10, 8), depMat, DEPOSITS);
   const dep = [];
   for (let j = 0; j < DEPOSITS; j++) dep.push([(rand() - 0.5) * 0.24, (rand() - 0.5) * 2.1]);
@@ -121,13 +143,15 @@ export function mount(ctx) {
   function rebuild() {
     const metal = series.find((e) => e.symbol === state.metal);
     const sol = data.solutions.find((s) => s.key === state.sol);
-    // The rule comes from the series order: a metal reacts when it is higher than the element it displaces (or H).
+    // The rule comes from the series order (see sim/series.js); the reaction equation comes from the dataset.
     const ion = series.find((e) => e.symbol === sol.ion);
     const same = metal.symbol === ion.symbol;
-    const react = !same && series.indexOf(metal) < series.indexOf(ion);
+    const react = reacts(series, metal.symbol, sol.ion);
     const acid = ion.symbol === 'H';
+    if (react && prevReact === false) ctx.sound.success();
+    prevReact = react;
     cur = { react, acid };
-    const eq = data.reactions.find((r) => r.metal === metal.symbol && r.solution === sol.key);
+    const eq = reactionFor(data.reactions, metal.symbol, sol.key);
 
     top.forEach((mesh, i) => {
       const s = series[i].symbol;
@@ -145,7 +169,7 @@ export function mount(ctx) {
     else if (acid) text = ctx.t(react ? 'yes-acid' : 'no-acid', { m });
     else text = ctx.t(react ? 'yes-salt' : 'no-salt', { m, x });
     ro.react.set(text);
-    ro.eq.set(react && eq ? eq.equation : ctx.t('eq-none'));
+    ro.eq.set(react && eq ? eq : ctx.t('eq-none'));
   }
 
   return {

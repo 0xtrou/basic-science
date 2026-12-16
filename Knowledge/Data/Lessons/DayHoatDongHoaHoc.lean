@@ -128,8 +128,8 @@ def lesson : Option Lesson := some {
            "Metals lined up from strong to weak; a metal strip in a solution either bubbles gas or sheds a new metal."⟩
     altLong := ⟨"Hàng quả cầu trên cùng là dãy hoạt động, từ trái sang phải giảm dần. Chọn một kim loại và một dung dịch. Nếu kim loại đứng trước, có bọt khí H₂ (với axit) hoặc kim loại mới bám lên thanh (với muối). Nếu đứng sau, không có gì xảy ra.",
                "The row of spheres on top is the series, weakening from left to right. Choose a metal and a solution. If the metal is higher, bubbles of H₂ appear (with acid) or a new metal coats the strip (with a salt). If it is lower, nothing happens."⟩
-    caption := ⟨"Chọn kim loại, dung dịch và kéo thời gian. Kim loại đứng trước trong dãy đẩy được chất đứng sau ra khỏi dung dịch. Hình chỉ minh họa.",
-               "Choose a metal, a solution and drag the time. A metal higher in the series pushes out the one below it from the solution. The picture is illustrative."⟩
+    caption := ⟨"Chọn kim loại, dung dịch và kéo thời gian. Kim loại đứng trước trong dãy đẩy được chất đứng sau ra khỏi dung dịch. Phản ứng xảy ra hay không do vị trí trong dãy quyết định; màu dung dịch và lớp kim loại bám vào chỉ mang tính minh họa.",
+               "Choose a metal, a solution and drag the time. A metal higher in the series pushes out the one below it from the solution. Whether a reaction happens is decided by the position in the series; the colours of the solutions and the metal coating are illustrative."⟩
     data := ["activitySeries", "solutions", "reactions"]
     labels := [
       { key := "metal-label", text := ⟨"Thanh kim loại", "Metal strip"⟩ },
