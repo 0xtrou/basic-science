@@ -367,7 +367,7 @@ function renderHome(k, lang, staticDir = STATIC) {
     PREVIEW: `<section class="scope" hidden>
       <header><span aria-hidden="true">● ● ●</span> ${lang === 'vi' ? 'Phòng thực hành' : 'Playground'} / 01</header>
       <svg viewBox="0 0 400 180" role="img" aria-label="${lang === 'vi' ? 'Sóng hình sin trong một giây' : 'One second of a sine wave'}">
-        <path d="M0 90H400" stroke="#94a3cb"/><polyline fill="none" stroke="#ffdf52" stroke-width="4"/>
+        <path d="M0 90H400" stroke="var(--gz-outline-soft)"/><polyline fill="none" stroke="var(--gz-primary)" stroke-width="4"/>
       </svg>
       <div><label for="frequency">${lang === 'vi' ? 'Tần số' : 'Frequency'}</label><output for="frequency"></output>
       <input id="frequency" class="kn-range" type="range" min="1" max="8" value="3">
@@ -375,7 +375,7 @@ function renderHome(k, lang, staticDir = STATIC) {
     </section>`,
     STATS: statsHtml(U, k.lessons.length, new Set(k.lessons.map((l) => l.stage)).size, k.lessons.reduce((n, l) => n + minutes(l, lang), 0)),
     HERO_CTA: `<div class="finder" hidden>
-      <input type="search" aria-label="${lang === 'vi' ? 'Tìm bài học' : 'Find a lesson'}" placeholder="${lang === 'vi' ? 'Tìm bài học, ví dụ ánh sáng…' : 'Find a lesson, e.g. light…'}">
+      <input class="gz-input" type="search" aria-label="${lang === 'vi' ? 'Tìm bài học' : 'Find a lesson'}" placeholder="${lang === 'vi' ? 'Tìm bài học, ví dụ ánh sáng…' : 'Find a lesson, e.g. light…'}">
       <p role="status"></p><div hidden>${k.lessons.map(l => `<a href="${lessonUrl(l.slug, lang)}#stage">${esc(txt(l.title, lang))}</a>`).join('')}</div>
     </div><div class="hero-actions"><a id="hero-cta" class="gz-button gz-button--primary gz-button--lg" href="#khoa-hoc">${esc(U.chooseCourse)}</a></div>`,
     BODY: `<section id="khoa-hoc" class="course-curriculum" aria-labelledby="h-khoa-hoc"><h2 class="mon__title" id="h-khoa-hoc">${esc(U.coursesHeading)}</h2><ul class="course-cards">${cards}</ul></section>`,

@@ -99,11 +99,11 @@ async function nonBlankProblem(page) {
   const r = await page.evaluate(() => {
     const src = document.querySelector('canvas[data-scene]');
     const c = document.createElement('canvas');
-    c.width = 64;
-    c.height = 64;
+    c.width = 128;
+    c.height = 128;
     const g = c.getContext('2d', { willReadFrequently: true });
-    g.drawImage(src, 0, 0, 64, 64);
-    const d = g.getImageData(0, 0, 64, 64).data;
+    g.drawImage(src, 0, 0, c.width, c.height);
+    const d = g.getImageData(0, 0, c.width, c.height).data;
     const lums = [];
     const colours = new Set();
     for (let i = 0; i < d.length; i += 4) {
@@ -198,6 +198,7 @@ async function visit(context, prof, pg, base, root, full, summaries, requireMode
       return {
         goozzCss: !!document.querySelector('link[href^="/vendor/goozz/goozz.css"]'),
         fontsCss: !!document.querySelector('link[href^="/vendor/goozz/fonts.css"]'),
+        material: document.body.dataset.material,
         gzPage: getComputedStyle(document.documentElement).getPropertyValue('--gz-page').trim(),
         fontLoaded: document.fonts.check('16px "Goozz Sans Text"'),
         bodyFont: getComputedStyle(document.body).fontFamily,
@@ -214,6 +215,7 @@ async function visit(context, prof, pg, base, root, full, summaries, requireMode
     if (!gz.goozzCss) reasons.push('missing link /vendor/goozz/goozz.css');
     if (!gz.fontsCss) reasons.push('missing link /vendor/goozz/fonts.css');
     if (!gz.gzPage) reasons.push('--gz-page is empty: Goozz CSS not loaded');
+    if (gz.material !== "business") reasons.push("missing Goozz Business material");
     if (!gz.fontLoaded) reasons.push('font "Goozz Sans Text" not loaded');
     if (!gz.bodyFont.startsWith('"Goozz Sans Text"')) reasons.push(`body font-family is ${gz.bodyFont}`);
     for (const h of gz.plainButtons) reasons.push(`button without gz class: ${h}`);

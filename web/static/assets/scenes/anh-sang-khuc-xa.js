@@ -9,7 +9,7 @@ const TINT = { nuoc: 0x2563eb, 'thuy-tinh': 0x93c5fd, 'kim-cuong': 0xa9bfd6 };
 const toRad = (deg) => (deg * Math.PI) / 180;
 const toDeg = (rad) => (rad * 180) / Math.PI;
 // Visual floors only: a ray that is almost fully reflected (or refracted) still stays visible.
-const MIN_REFL_OPACITY = 0.12;
+const MIN_REFL_OPACITY = 0.45;
 const MIN_REFR_OPACITY = 0.25;
 
 export function mount(ctx) {
