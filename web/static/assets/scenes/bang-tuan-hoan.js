@@ -24,15 +24,19 @@ function hex(n) {
   return `#${n.toString(16).padStart(6, '0')}`;
 }
 
-// Front face: symbol centred, atomic number top-left, on a 128 px square.
-function faceCanvas(e, colour) {
-  const c = document.createElement('canvas');
-  c.width = 128;
-  c.height = 128;
-  const g = c.getContext('2d');
-  g.fillStyle = colour;
+// Front face: symbol centred, atomic number top-left, on a panel-coloured square framed in the kind colour.
+// Ink is the theme text colour, so the label reads on both light and dark pages.
+function faceCanvas(e, c) {
+  const cv = document.createElement('canvas');
+  cv.width = 128;
+  cv.height = 128;
+  const g = cv.getContext('2d');
+  g.fillStyle = c.panel;
   g.fillRect(0, 0, 128, 128);
-  g.fillStyle = '#0f172a';
+  g.strokeStyle = c.kind;
+  g.lineWidth = 12;
+  g.strokeRect(6, 6, 116, 116);
+  g.fillStyle = c.ink;
   g.font = 'bold 56px sans-serif';
   g.textAlign = 'center';
   g.textBaseline = 'middle';
@@ -40,8 +44,8 @@ function faceCanvas(e, colour) {
   g.font = '22px sans-serif';
   g.textAlign = 'left';
   g.textBaseline = 'top';
-  g.fillText(String(e.z), 8, 6);
-  return c;
+  g.fillText(String(e.z), 14, 14);
+  return cv;
 }
 
 const paint = (c) => {
@@ -67,22 +71,25 @@ export function mount(ctx) {
 
   const geo = new THREE.BoxGeometry(0.8, 0.8, 0.3);
   const cubes = elements.map((e) => {
-    const base = P[KIND_COLOUR[e.kind]];
-    const tex = new THREE.CanvasTexture(faceCanvas(e, hex(base)));
+    const role = KIND_COLOUR[e.kind];
+    const base = P[role];
+    const tex = new THREE.CanvasTexture(faceCanvas(e, { panel: hex(P.panel), ink: hex(P.text), kind: hex(base) }));
     tex.colorSpace = THREE.SRGBColorSpace;
+    // Tile materials change colour when highlighted, so each one is unique (never mutate a cached plastic).
     // BoxGeometry face order: +x, -x, +y, -y, +z (front), -z.
     const sides = [0, 1, 2, 3, 5].map(() => {
-      const m = new THREE.MeshBasicMaterial({ color: base });
+      const m = ctx.plastic(role, { unique: true });
       m.userData.base = new THREE.Color(base);
       return m;
     });
-    const front = new THREE.MeshBasicMaterial({ map: tex });
+    const front = ctx.plastic(0xffffff, { unique: true });
+    front.map = tex;
     front.userData.base = new THREE.Color(0xffffff);
     const mats = [...sides.slice(0, 4), front, sides[4]];
     const mesh = new THREE.Mesh(geo, mats);
     mesh.position.set((e.column - 9.5) * 0.9, (2 - e.period) * 0.9 + 0.3, 0);
     ctx.scene.add(mesh);
-    return { e, mesh, mats, lit: false, bright: 1, painted: -1 };
+    return { e, mesh, mats, tex, lit: false, bright: 1, painted: -1 };
   });
 
   ctx.ui.buttons({
@@ -138,6 +145,10 @@ export function mount(ctx) {
     },
     dispose() {
       geo.dispose();
+      for (const c of cubes) {
+        c.tex.dispose();
+        for (const m of c.mats) m.dispose();
+      }
     },
   };
 }

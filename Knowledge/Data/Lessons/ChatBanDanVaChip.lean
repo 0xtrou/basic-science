@@ -166,6 +166,8 @@ def lesson : Option Lesson := some {
       { key := "what-p", text := ⟨"Nguyên tử bo thiếu một electron, chỗ thiếu (\"lỗ trống\") nhảy từ liên kết này sang liên kết khác.", "The boron atom is one electron short; the gap (a \"hole\") hops from bond to bond."⟩ },
       { key := "what-chip", text := ⟨"Lõi silic nhỏ được nối ra chân cắm bằng những sợi dây vàng mảnh hơn sợi tóc.", "A small silicon die is wired to the pins with gold threads thinner than a hair."⟩ },
       { key := "lbl-gold", text := ⟨"dây vàng", "gold wire"⟩ },
+      { key := "lbl-package", text := ⟨"con chip nhìn từ ngoài", "the chip seen from outside"⟩ },
+      { key := "lbl-inside", text := ⟨"bên trong: lõi silic và dây vàng", "inside: the silicon die and gold wires"⟩ },
       { key := "lbl-p", text := ⟨"phôtpho", "phosphorus"⟩ },
       { key := "lbl-b", text := ⟨"bo", "boron"⟩ },
       { key := "lbl-hole", text := ⟨"lỗ trống", "hole"⟩ }

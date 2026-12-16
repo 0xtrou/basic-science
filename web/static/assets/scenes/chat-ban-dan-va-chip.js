@@ -5,6 +5,8 @@ const N = 5, SP = 1.2, MID = 2;
 const MODES = ['pure', 'n', 'p', 'chip'];
 // Bond midpoints (grid units) next to the boron atom at (2, 2): the hole hops along them.
 const HOLE_PATH = [[2.5, 2], [2, 2.5], [2.5, 3], [3, 2.5], [2.5, 2], [2, 1.5]];
+// Chip mode: the package on the left, the cutaway (0.55 scale) on the right.
+const PKG_X = -3.4, PKG_Y = -0.55, CUT_X = 2.2, CUT_S = 0.55;
 
 // Bonds as midpoints in grid units; horizontal when x is fractional.
 const BONDS = [];
@@ -23,6 +25,8 @@ export function mount(ctx) {
   let dirty = true;
   let mounted = false;
   let built = null;
+  // Loaded package model, or null: the procedural package stays when it is missing.
+  let chipModel = null;
   // Control handlers run once at creation, before the first frame: requestRender is only safe after mount.
   const touch = () => {
     dirty = true;
@@ -39,6 +43,14 @@ export function mount(ctx) {
   });
   const ro = ctx.ui.readout(ctx.t('ro-what'), { live: false });
   mounted = true;
+  ctx.loadModel('chip').then((g) => {
+    if (!g || ctx.isDisposed()) return;
+    g.updateMatrixWorld(true);
+    ctx.outline(g);
+    chipModel = g;
+    // Rebuild only when the chip mode is showing; otherwise the model is just stored.
+    if (state.mode === 'chip') { dirty = true; ctx.requestRender(); }
+  });
 
   // Per-build state: geometry and materials are owned here and disposed on every mode switch.
   let root = null;
@@ -48,8 +60,16 @@ export function mount(ctx) {
   let free = null;
   let hole = null;
   let holeAnchor = null;
+  let chipParts = null;
 
   const own = (o) => { owned.push(o); return o; };
+  // Contact shadow: its geometry and material are per build, so they are owned; the mesh leaves with root.
+  const shadow = (root_, pos, opts) => {
+    const m = ctx.contactShadow(pos, opts);
+    root_.add(m);
+    own(m.geometry);
+    own(m.material);
+  };
 
   function teardown() {
     if (root) ctx.scene.remove(root);
@@ -61,13 +81,13 @@ export function mount(ctx) {
     free = null;
     hole = null;
     holeAnchor = null;
+    chipParts = null;
     root = null;
   }
 
   function build(mode) {
     root = new THREE.Group();
     ctx.scene.add(root);
-    const std = (color, extra = {}) => own(new THREE.MeshStandardMaterial({ color, roughness: 0.4, ...extra }));
     const addLabel = (key, target) => labels.push(ctx.addLabel(ctx.t(key), target));
     ro.set(ctx.t(`what-${mode}`));
 
@@ -75,18 +95,50 @@ export function mount(ctx) {
     ctx.camera.lookAt(0, 0, 0);
 
     if (mode === 'chip') {
-      const die = new THREE.Mesh(own(new THREE.BoxGeometry(5, 0.2, 5)), std(P.accent));
-      const base = new THREE.Mesh(own(new THREE.BoxGeometry(7, 0.3, 7)), std(P.panel));
-      base.position.y = -0.25;
-      root.add(die, base);
       const pinGeo = own(new THREE.BoxGeometry(0.2, 0.25, 0.2));
-      const pinMat = std(P.silver, { metalness: 0.6 });
+      const pinMat = ctx.plastic('silver');
+
+      // Package: the model when it has arrived, else a dark box with two rows of six pins.
+      const pkg = new THREE.Group();
+      pkg.position.set(PKG_X, PKG_Y, 0);
+      if (chipModel) {
+        chipModel.position.set(0, 0, 0);
+        pkg.add(chipModel);
+      } else {
+        const body = new THREE.Mesh(own(new THREE.BoxGeometry(2.4, 1.0, 2.4)), ctx.plastic(0x2a2a2e));
+        body.position.y = 0.5;
+        pkg.add(body);
+        for (let k = 0; k < 6; k++) {
+          const z = (k - 2.5) * 0.34;
+          for (const s of [-1, 1]) {
+            const pin = new THREE.Mesh(pinGeo, pinMat);
+            pin.position.set(s * 1.3, 0.25, z);
+            pkg.add(pin);
+          }
+        }
+        ctx.outline(pkg);
+      }
+      const pkgAnchor = new THREE.Object3D();
+      pkgAnchor.position.set(0, 1.3, 0);
+      pkg.add(pkgAnchor);
+      root.add(pkg);
+      shadow(root, new THREE.Vector3(PKG_X, 0, 0), { radius: 1.6, y: PKG_Y });
+      addLabel('lbl-package', pkgAnchor);
+
+      // Cutaway: die, base, circuit lines and twelve gold wires.
+      const cut = new THREE.Group();
+      cut.position.set(CUT_X, 0, 0);
+      cut.scale.setScalar(CUT_S);
+      const die = new THREE.Mesh(own(new THREE.BoxGeometry(5, 0.2, 5)), ctx.plastic('accent'));
+      const base = new THREE.Mesh(own(new THREE.BoxGeometry(7, 0.3, 7)), ctx.plastic('panel'));
+      base.position.y = -0.25;
+      cut.add(die, base);
       for (let k = 0; k < 6; k++) {
         const z = (k - 2.5) * 0.8;
         for (const s of [-1, 1]) {
           const pin = new THREE.Mesh(pinGeo, pinMat);
           pin.position.set(s * 3.6, -0.4, z);
-          root.add(pin);
+          cut.add(pin);
         }
       }
       // Fine lines on the die hint at circuits.
@@ -94,9 +146,9 @@ export function mount(ctx) {
       for (let v = -2; v <= 2; v += 0.5) pts.push(-2.5, 0.11, v, 2.5, 0.11, v, v, 0.11, -2.5, v, 0.11, 2.5);
       const lineGeo = own(new THREE.BufferGeometry());
       lineGeo.setAttribute('position', new THREE.Float32BufferAttribute(pts, 3));
-      root.add(new THREE.LineSegments(lineGeo, own(new THREE.LineBasicMaterial({ color: P.text, transparent: true, opacity: 0.35 }))));
+      cut.add(new THREE.LineSegments(lineGeo, own(new THREE.LineBasicMaterial({ color: P.text, transparent: true, opacity: 0.35 }))));
       // Twelve gold wires: die pad up in an arc to a pin on the left and right sides.
-      const goldMat = std(P.gold, { metalness: 0.8, roughness: 0.3 });
+      const goldMat = ctx.plastic('gold', { kind: 'wall' });
       const tubes = [];
       for (const s of [-1, 1]) {
         for (let k = 0; k < 6; k++) {
@@ -105,14 +157,21 @@ export function mount(ctx) {
           const b = new THREE.Vector3(s * 3.6, -0.3, z);
           const c = a.clone().add(b).multiplyScalar(0.5).add(new THREE.Vector3(0, 0.6, 0));
           const curve = new THREE.QuadraticBezierCurve3(a, c, b);
-          root.add(new THREE.Mesh(own(new THREE.TubeGeometry(curve, 16, 0.035, 6)), goldMat));
+          cut.add(new THREE.Mesh(own(new THREE.TubeGeometry(curve, 16, 0.035, 6)), goldMat));
           if (s === 1 && k === 0) tubes.push(c);
         }
       }
+      ctx.outline(cut);
       const goldAnchor = new THREE.Object3D();
       goldAnchor.position.copy(tubes[0]);
-      root.add(goldAnchor);
+      const insideAnchor = new THREE.Object3D();
+      insideAnchor.position.set(-2.6, -1.6, 0); // below and left of the base: clear of the gold-wire label and the frame edge
+      cut.add(goldAnchor, insideAnchor);
+      root.add(cut);
+      shadow(root, new THREE.Vector3(CUT_X, 0, 0), { radius: 2.4, y: PKG_Y + 0.33 });
       addLabel('lbl-gold', goldAnchor);
+      addLabel('lbl-inside', insideAnchor);
+      chipParts = { pkg, cut };
       return;
     }
 
@@ -120,14 +179,14 @@ export function mount(ctx) {
     const dopGeo = own(new THREE.SphereGeometry(0.4, 20, 14));
     const eGeo = own(new THREE.SphereGeometry(0.07, 12, 8));
     const bondGeo = own(new THREE.CylinderGeometry(0.03, 0.03, SP, 8));
-    const siMat = std(P.silver);
-    const bondMat = std(P.muted);
-    const eMat = std(P.electron, { roughness: 0.3 });
+    const siMat = ctx.plastic('silver');
+    const bondMat = ctx.plastic('muted');
+    const eMat = ctx.plastic('electron');
     const centre = [MID, MID];
     for (let i = 0; i < N; i++) {
       for (let j = 0; j < N; j++) {
         const doped = i === centre[0] && j === centre[1] && mode !== 'pure';
-        const atom = new THREE.Mesh(doped ? dopGeo : atomGeo, doped ? std(mode === 'n' ? P.warn : P.bad) : siMat);
+        const atom = new THREE.Mesh(doped ? dopGeo : atomGeo, doped ? ctx.plastic(mode === 'n' ? 'cation' : 'anion') : siMat);
         atom.position.set(toWorld(i), toWorld(j), 0);
         root.add(atom);
       }
@@ -146,13 +205,14 @@ export function mount(ctx) {
       }
     });
 
+    // One free electron for the one phosphorus atom (n); one hole for the one boron atom (p).
     if (mode === 'n') {
-      free = new THREE.Mesh(own(new THREE.SphereGeometry(0.12, 16, 12)), std(P.text, { emissive: P.text, emissiveIntensity: 0.6 }));
+      free = new THREE.Mesh(own(new THREE.SphereGeometry(0.12, 16, 12)), own(ctx.plastic('text', { emissive: ctx.palette.text, emissiveIntensity: 0.6, unique: true })));
       root.add(free);
       addLabel('lbl-p', new THREE.Vector3(0, 0, 0));
     }
     if (mode === 'p') {
-      hole = new THREE.Mesh(own(new THREE.TorusGeometry(0.12, 0.025, 8, 24)), std(P.bad, { emissive: P.bad, emissiveIntensity: 0.5 }));
+      hole = new THREE.Mesh(own(new THREE.TorusGeometry(0.12, 0.025, 8, 24)), own(ctx.plastic('bad', { emissive: ctx.palette.bad, emissiveIntensity: 0.5, unique: true })));
       holeAnchor = new THREE.Object3D();
       root.add(hole, holeAnchor);
       addLabel('lbl-b', new THREE.Vector3(0, 0, 0));
@@ -162,8 +222,11 @@ export function mount(ctx) {
 
   // Pure function of mode and t: update(0, t) shows the right pose in every mode.
   function place(mode, t) {
-    root.rotation.y = mode === 'chip' ? 0.2 * t : 0;
-    if (mode === 'chip') return;
+    if (mode === 'chip') {
+      chipParts.pkg.rotation.y = 0.2 * t;
+      chipParts.cut.rotation.y = 0.2 * t;
+      return;
+    }
     const holeBi = mode === 'p' ? HOLE_IDX[Math.floor(t / 2) % HOLE_IDX.length] : -1;
     for (const e of electrons) {
       const along = 0.3 * e.s + 0.03 * Math.sin(3 * t + e.i);

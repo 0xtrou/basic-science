@@ -138,6 +138,7 @@ def lesson : Option Lesson := some {
     caption := ⟨"Chọn loại liên kết, rồi kéo thanh trượt để xem từng bước.",
                "Choose a type of bond, then drag the slider to see each step."⟩
     data := []
+    facts := ["lk-nuoc-goc"]
     labels := [
       { key := "mode-label", text := ⟨"Loại liên kết", "Type of bond"⟩ },
       { key := "mode-ion", text := ⟨"Liên kết ion: NaCl", "Ionic bond: NaCl"⟩ },
