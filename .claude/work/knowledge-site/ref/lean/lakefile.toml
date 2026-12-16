@@ -1,0 +1,10 @@
+name = "knowledge"
+version = "0.1.0"
+defaultTargets = ["Knowledge", "export"]
+
+[[lean_lib]]
+name = "Knowledge"
+
+[[lean_exe]]
+name = "export"
+root = "Main"

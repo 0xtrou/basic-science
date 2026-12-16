@@ -1,0 +1,37 @@
+import Knowledge.Basic
+namespace Knowledge.Data.NguyenTuElectron
+open Knowledge
+
+def facts : List Fact := [
+  { id := "nguyen-tu-trung-hoa", concept := "nguyen-tu",
+    statement := ⟨"Nguyên tử trung hòa về điện: số proton bằng số electron.",
+                  "An atom is electrically neutral: protons = electrons."⟩,
+    sources := [{ subject := .hoa, lop := 8 }] },
+  { id := "dk-nguyen-tu", concept := "nguyen-tu",
+    statement := ⟨"Đường kính nguyên tử cỡ 10⁻¹⁰ m.", "An atom is about 10⁻¹⁰ m across."⟩,
+    quantity := some ⟨1, -10, "m"⟩ }
+]
+
+def lesson : Option Lesson := some {
+  slug := "nguyen-tu-electron"
+  description := ⟨"Nguyên tử gồm hạt nhân và electron xếp thành lớp. Xoay mô hình 3D, đổi số proton và xem ion hình thành.",
+                  "An atom is a nucleus plus electrons in shells. Rotate the 3D model, change the proton count and watch ions form."⟩
+  lead := ⟨"Mọi vật quanh ta đều làm từ nguyên tử.", "Everything around us is made of atoms."⟩
+  concepts := ["nguyen-tu", "electron-lop", "ion"]
+  core := [⟨"Nguyên tử gồm hạt nhân và electron.", "An atom is a nucleus plus electrons."⟩,
+           ⟨"Trung hòa vì p = e.", "Neutral because protons = electrons."⟩,
+           ⟨"Z quyết định nguyên tố.", "Z decides the element."⟩]
+  sections := [{
+    heading := ⟨"Ba loại hạt", "Three kinds of particles"⟩
+    paras := [⟨"Đường kính nguyên tử cỡ {q:dk-nguyen-tu}.", "An atom is about {q:dk-nguyen-tu} across."⟩]
+    table := some { caption := ⟨"Ba loại hạt", "Three kinds of particles"⟩,
+                    header := [⟨"Hạt", "Particle"⟩, ⟨"Điện tích", "Charge"⟩],
+                    rows := [[⟨"Proton", "Proton"⟩, .both "+"]] } }]
+  confusions := [⟨"Electron không chạy vòng tròn như hành tinh.", "Electrons do not orbit like planets."⟩]
+  selfCheck := [{ q := ⟨"Na có bao nhiêu electron?", "How many electrons does Na have?"⟩, a := .both "11" },
+                { q := ⟨"Vì sao trung hòa?", "Why is it neutral?"⟩, a := ⟨"p = e", "p = e"⟩ }]
+  scene := { alt := ⟨"Mô hình nguyên tử.", "An atom model."⟩, altLong := ⟨"Hạt nhân ở giữa.", "Nucleus in the middle."⟩,
+             caption := ⟨"Kéo để xoay.", "Drag to rotate."⟩, data := ["elements"],
+             labels := [{ key := "slider-z", text := ⟨"Số proton Z", "Number of protons Z"⟩ }] }
+}
+end Knowledge.Data.NguyenTuElectron
