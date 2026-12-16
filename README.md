@@ -1,6 +1,6 @@
 # Basic Science · Kiến thức khoa học cơ bản
 
-Free bilingual (Vietnamese and English) courses in physics, chemistry and biology, checked against the pre-2016 Vietnamese textbooks. Every lesson has an interactive Three.js simulation computed from the lesson's own facts. Site: https://knowledge.solo.engineer
+Free bilingual (Vietnamese and English) courses in physics, chemistry and biology, checked against the pre-2016 Vietnamese textbooks. Every lesson has an interactive Three.js simulation computed from the lesson's own facts. Site: https://learn.solo.engineer
 
 ## How it works
 

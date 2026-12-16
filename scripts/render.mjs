@@ -10,7 +10,7 @@ import { formatQuantity } from '../web/static/assets/js/format.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const STATIC = path.join(ROOT, 'web/static');
-const SITE = 'https://knowledge.solo.engineer';
+const SITE = 'https://learn.solo.engineer';
 // The one table of courses (order = display order). A new course is one more row here; nothing else enumerates subjects.
 export const COURSES = [
   { key: 'ly', name: { vi: 'Vật lý', en: 'Physics' }, route: { vi: 'vat-ly', en: 'physics' }, badge: 'info',
@@ -365,7 +365,10 @@ function renderHome(k, lang, staticDir = STATIC) {
     LANG_SWITCH: langSwitch(lang, homeUrl(otherLang(lang))),
     EYEBROW: subjects.map((s) => badge(U, s)).join(''),
     STATS: statsHtml(U, k.lessons.length, new Set(k.lessons.map((l) => l.stage)).size, k.lessons.reduce((n, l) => n + minutes(l, lang), 0)),
-    HERO_CTA: `<a id="hero-cta" class="gz-button gz-button--primary gz-button--lg" href="#khoa-hoc">${esc(U.chooseCourse)}</a>`,
+    HERO_CTA: `<div class="finder" hidden>
+      <input type="search" aria-label="${lang === 'vi' ? 'Tìm bài học' : 'Find a lesson'}" placeholder="${lang === 'vi' ? 'Tìm bài học, ví dụ ánh sáng…' : 'Find a lesson, e.g. light…'}">
+      <p role="status"></p><div hidden>${k.lessons.map(l => `<a href="${lessonUrl(l.slug, lang)}#stage">${esc(txt(l.title, lang))}</a>`).join('')}</div>
+    </div><a id="hero-cta" class="gz-button gz-button--primary gz-button--lg" href="#khoa-hoc">${esc(U.chooseCourse)}</a>`,
     BODY: `<section id="khoa-hoc" class="course-curriculum" aria-labelledby="h-khoa-hoc"><h2 class="mon__title" id="h-khoa-hoc">${esc(U.coursesHeading)}</h2><ul class="course-cards">${cards}</ul></section>`,
   });
 }
@@ -584,12 +587,12 @@ function selftest() {
     const pageB = read('bai/bai-b/index.html');
     need(!pageB.includes('rel="prev"') && pageB.includes('rel="next" href="/hoa-hoc/"') && pageB.includes('Hoàn thành khoá học'), 'no prev across courses, finish link to the course page');
     const home = read('index.html');
-    need(home.includes('href="/vat-ly/"') && home.includes('href="/hoa-hoc/"') && home.includes('href="/dia-ly/"') && !home.includes('href="/bai/'), 'academy home lists every course, not lessons');
+    need(home.includes('href="/vat-ly/"') && home.includes('href="/hoa-hoc/"') && home.includes('href="/dia-ly/"') && home.includes('class="finder" hidden') && home.includes('href="/bai/' + k.lessons[0].slug + '/#stage"'), 'academy home lists courses and links search results to simulations');
     need(home.includes('Sắp ra mắt') && read('dia-ly/index.html').includes('Sắp có 3 bài.') && read('en/quantum/index.html').includes('Coming soon') && !/sách giáo khoa|textbook|lớp \d/i.test(home), 'empty courses: soon label and count from planTotals');
     need(home.includes('data-slugs="bai-a"') && home.includes('id="khoa-hoc"') && home.includes('aria-valuemax="1"'), 'course cards with slugs and progress');
     const course = read('vat-ly/index.html');
     need(course.includes('href="/bai/bai-a/"') && !course.includes('bai-b') && course.includes('id="course-cta"') && course.includes('id="noi-dung"'), 'course page lists only its lessons');
-    need(course.includes('1 bài · 1 giai đoạn · ≈ 3 phút') && course.includes('Ý một.') && course.includes('hreflang="en" href="https://knowledge.solo.engineer/en/physics/"'), 'course summary, learn list and hreflang');
+    need(course.includes('1 bài · 1 giai đoạn · ≈ 3 phút') && course.includes('Ý một.') && course.includes('hreflang="en" href="https://learn.solo.engineer/en/physics/"'), 'course summary, learn list and hreflang');
     need(read('en/chemistry/index.html').includes('href="/vat-ly/"') === false && read('en/physics/index.html').includes('href="/en/physics/#noi-dung"'), 'en course pages');
     need(/<script type="importmap">/.test(home) && home.split('type="importmap"').length === 2 && vi.split('type="importmap"').length === 2, 'one import map per page');
     for (const html of [vi, home]) {

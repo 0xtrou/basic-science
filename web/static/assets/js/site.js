@@ -36,3 +36,52 @@ document.addEventListener('input', (e) => {
     sound.tick();
   }
 });
+
+const finder = document.querySelector('.finder');
+if (finder) {
+  const normalize = value => value.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replaceAll('đ', 'd').trim();
+  const input = finder.querySelector('input');
+  const results = finder.querySelector('div');
+  const items = Array.from(results.children, link => [link, normalize(link.textContent)]);
+  input.addEventListener('input', () => {
+    const query = normalize(input.value);
+    let count = 0;
+    for (const [link, title] of items) {
+      link.hidden = !title.includes(query);
+      if (!link.hidden) count++;
+    }
+    results.hidden = !query;
+    finder.querySelector('p').textContent = query ? count + (document.documentElement.lang === 'vi' ? ' bài học' : ' lessons') : '';
+  });
+  finder.hidden = false;
+}
+
+const playground = document.querySelector('#stage');
+if (playground) {
+  const vi = document.documentElement.lang === 'vi';
+  const toggle = document.createElement('button');
+  toggle.className = 'expand-lab gz-button gz-button--outline';
+  const modal = document.createElement('dialog');
+  modal.className = 'play-dialog';
+  modal.setAttribute('aria-label', document.querySelector('h1').textContent);
+  document.body.append(modal);
+  const anchor = document.createComment('playground');
+  playground.before(anchor);
+  playground.prepend(toggle);
+  const label = () => toggle.textContent = modal.open
+    ? (vi ? 'Đóng' : 'Close')
+    : (vi ? '⛶  Mở rộng mô phỏng' : '⛶  Expand simulation');
+  label();
+  toggle.onclick = () => {
+    if (modal.open) return modal.close();
+    modal.append(playground);
+    modal.showModal();
+    label();
+    toggle.focus();
+  };
+  modal.onclose = () => {
+    anchor.after(playground);
+    label();
+    toggle.focus();
+  };
+}

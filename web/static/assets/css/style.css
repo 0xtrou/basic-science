@@ -221,3 +221,45 @@ details[open] > summary.gz-accordion__trigger { box-shadow: inset 0 -2px 0 var(-
   .stage__frame, .curriculum__row, .gz-progress__fill, .kn-range::-webkit-slider-thumb { transition: none !important; }
   dialog.gz-dialog { animation: none; }
 }
+
+.course-hero {
+  background: radial-gradient(circle at 93% 10%, var(--gz-tint-success), transparent 45%), var(--gz-surface);
+  border: 1px solid var(--gz-outline-soft);
+  border-radius: 1.75rem;
+  padding: clamp(1.2rem, 4vw, 3.5rem);
+  margin-block: 1.5rem 2.5rem;
+}
+.course-hero h1 { letter-spacing: -.035em; text-wrap: balance; }
+.finder { max-width: 36rem; margin: 1rem 0; }
+.finder input, .finder > div {
+  width: 100%; background: var(--gz-surface); color: var(--gz-text);
+  border: 2px solid var(--gz-outline); border-radius: 1rem; padding: .85rem 1rem; font: inherit;
+}
+.finder p:empty { display: none; }
+.finder > div { max-height: 15rem; overflow: auto; }
+.finder a:not([hidden]) { display: block; padding: .6rem; }
+.finder a:is(:hover,:focus) { background: var(--gz-tint-success); }
+.course-cards .course-card {
+  background: linear-gradient(color-mix(in srgb, var(--tone) 12%, var(--gz-surface)), var(--gz-surface) 45%);
+  border-top-width: 4px; border-radius: 1.5rem;
+}
+.course-card__art { order: -1; }
+.stage { scroll-margin-top: 6rem; }
+.expand-lab { justify-self: end; }
+.stage__frame { background-image: radial-gradient(var(--gz-outline-soft) 1px, transparent 1px); background-size: 20px 20px; }
+body:has(.play-dialog[open]) { overflow: hidden; }
+.play-dialog {
+  width: 96vw; max-width: 100rem; max-height: 94dvh;
+  padding: clamp(.75rem, 2vw, 2rem); border: 0; border-radius: 1.5rem;
+  background: var(--gz-page); color: var(--gz-text);
+}
+.play-dialog::backdrop { background: #07142acc; }
+.play-dialog .stage { margin: 0; grid-template-columns: minmax(0,1fr); }
+.play-dialog .expand-lab { position: sticky; top: 0; z-index: 5; background: var(--gz-surface); }
+@media (min-width: 54rem) {
+  .play-dialog .stage:has(.lab:not([hidden])) { grid-template-columns: minmax(0,1fr) minmax(18rem,30%); align-items: start; }
+  .play-dialog :is(.expand-lab,figcaption) { grid-column: 1/-1; }
+  .play-dialog .stage__frame { width: min(100%, 92dvh); justify-self: center; }
+  .play-dialog .lab { max-height: 69dvh; overflow: auto; }
+  .play-dialog .stage__controls { grid-template-columns: 1fr; }
+}
