@@ -29,10 +29,6 @@ export function mount(ctx) {
     if (mounted) ctx.requestRender();
   };
 
-  ctx.scene.add(new THREE.AmbientLight(0xffffff, 0.8));
-  const sun = new THREE.DirectionalLight(0xffffff, 1.2);
-  sun.position.set(3, 5, 6);
-  ctx.scene.add(sun);
   ctx.orbit();
 
   ctx.ui.buttons({

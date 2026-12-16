@@ -20,3 +20,19 @@ export function formatQuantity(q, lang) {
   }
   return neg + num + (q.unit ? ' ' + q.unit : '');
 }
+
+// Localised fixed decimals. Never "-0.0"; U+2212 minus as formatQuantity does.
+export function formatNumber(v, digits = 1, lang = 'en') {
+  const x = Math.abs(v) < 0.5 * 10 ** -digits ? 0 : v;
+  const s = x.toFixed(digits).replace('-', '−');
+  return lang === 'vi' ? s.replace('.', ',') : s;
+}
+
+// Localised significant digits: plain decimals for 10⁻³..10³, otherwise "m × 10ⁿ".
+export function formatSci(v, sig = 3, lang = 'en') {
+  if (!Number.isFinite(v) || v === 0) return formatNumber(v || 0, 0, lang);
+  const e = Math.floor(Math.log10(Math.abs(v)));
+  if (e >= -3 && e <= 2) return formatNumber(v, Math.max(0, sig - 1 - e), lang);
+  const [m, ex] = v.toExponential(sig - 1).split('e');
+  return formatNumber(Number(m), sig - 1, lang) + ' × 10' + String(Number(ex)).split('').map((c) => SUP[c]).join('');
+}

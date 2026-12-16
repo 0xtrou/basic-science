@@ -28,10 +28,6 @@ export function mount(ctx) {
   const ringGeo = RADIUS.map((r) => new THREE.TorusGeometry(r, 0.012, 8, 128));
   const ringMat = new THREE.MeshBasicMaterial({ color: P.muted, transparent: true, opacity: 0.5 });
 
-  ctx.scene.add(new THREE.AmbientLight(0xffffff, 0.7));
-  const sun = new THREE.DirectionalLight(0xffffff, 1.5);
-  sun.position.set(3, 4, 5);
-  ctx.scene.add(sun);
 
   const nucleus = new THREE.Group();
   const nucleusAnchor = new THREE.Object3D();

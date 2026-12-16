@@ -22,10 +22,6 @@ export function mount(ctx) {
     if (mounted) ctx.requestRender();
   };
 
-  ctx.scene.add(new THREE.AmbientLight(0xffffff, 0.7));
-  const sun = new THREE.DirectionalLight(0xffffff, 1.4);
-  sun.position.set(3, 4, 5);
-  ctx.scene.add(sun);
 
   // Beaker: open wire cylinder with a translucent liquid inside.
   const beaker = new THREE.LineSegments(

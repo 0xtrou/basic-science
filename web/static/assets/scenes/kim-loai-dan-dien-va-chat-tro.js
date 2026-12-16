@@ -33,10 +33,6 @@ export function mount(ctx) {
   const color = new THREE.Color();
   const pos = new THREE.Vector3();
 
-  ctx.scene.add(new THREE.AmbientLight(0xffffff, 0.8));
-  const sun = new THREE.DirectionalLight(0xffffff, 1.2);
-  sun.position.set(3, 5, 6);
-  ctx.scene.add(sun);
 
   // Fixed metal ions in a lattice; colour set per material in rebuild().
   const lattice = new THREE.InstancedMesh(

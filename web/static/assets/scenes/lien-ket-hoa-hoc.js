@@ -17,10 +17,6 @@ export function mount(ctx) {
     if (mounted) ctx.requestRender();
   };
 
-  ctx.scene.add(new THREE.AmbientLight(0xffffff, 0.7));
-  const sun = new THREE.DirectionalLight(0xffffff, 1.5);
-  sun.position.set(3, 4, 5);
-  ctx.scene.add(sun);
 
   const sphereGeo = new THREE.SphereGeometry(1, 32, 24);
   const ringGeo = (r) => new THREE.TorusGeometry(r, 0.012, 8, 128);
