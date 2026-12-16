@@ -1,11 +1,13 @@
 import Knowledge
 open Lean Knowledge
 
-/-- `lake exe export [--release] [out.json]` -/
+/-- `lake exe export [--release] [--complete] [out.json]`.
+    `--release`: release rules for the written lessons. `--complete`: all 71 lessons must be written. -/
 def main (args : List String) : IO UInt32 := do
-  let release := args.contains "--release"
-  let out := (args.filter (· != "--release")).head?.getD "build/knowledge.json"
-  let errs := errors ++ (if release then releaseErrors else [])
+  let complete := args.contains "--complete"
+  let release := args.contains "--release" || complete
+  let out := (args.filter (fun a => a != "--release" && a != "--complete")).head?.getD "build/knowledge.json"
+  let errs := errors ++ (if release then releaseErrors else []) ++ (if complete then completeErrors else [])
   unless errs.isEmpty do
     IO.eprintln ("KIỂM TRA THẤT BẠI:\n" ++ "\n".intercalate (errs.map ("  - " ++ ·)))
     return 1
@@ -14,9 +16,12 @@ def main (args : List String) : IO UInt32 := do
   let datasets := Json.mkObj
     [("elements", toJson Data.elements), ("activitySeries", toJson Data.activitySeries),
      ("resistivity", toJson Data.resistivity), ("media", toJson Data.media),
-     ("solutions", toJson Data.solutions), ("reactions", toJson Data.reactions)]
+     ("solutions", toJson Data.solutions), ("reactions", toJson Data.reactions),
+     ("codons", toJson Data.codons), ("isotopes", toJson Data.isotopes),
+     ("specificHeats", toJson Data.specificHeats), ("standardPotentials", toJson Data.potentials),
+     ("equations", toJson Data.equations), ("places", toJson Data.places), ("planets", toJson Data.planets)]
   let j := Json.mkObj
-    [("plan", toJson plan), ("concepts", toJson allConcepts),
+    [("plan", toJson (plan.filter fun p => allLessons.any (·.slug == p.slug))), ("concepts", toJson allConcepts),
      ("facts", toJson allFacts), ("lessons", Json.arr lessons.toArray), ("datasets", datasets)]
   if let some dir := (System.FilePath.mk out).parent then IO.FS.createDirAll dir
   IO.FS.writeFile out (j.pretty ++ "\n")
