@@ -18,10 +18,6 @@ export function mount(ctx) {
     if (mounted) ctx.requestRender();
   };
 
-  ctx.scene.add(new THREE.AmbientLight(0xffffff, 0.7));
-  const sun = new THREE.DirectionalLight(0xffffff, 1.5);
-  sun.position.set(3, 4, 5);
-  ctx.scene.add(sun);
   ctx.camera.position.set(3.5, 2.5, 8.5);
   ctx.camera.lookAt(0, 0, 0);
   ctx.orbit();

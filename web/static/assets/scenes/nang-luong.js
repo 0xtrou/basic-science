@@ -25,10 +25,6 @@ export function mount(ctx) {
     if (mounted) ctx.requestRender();
   };
 
-  ctx.scene.add(new THREE.AmbientLight(0xffffff, 0.7));
-  const sun = new THREE.DirectionalLight(0xffffff, 1.5);
-  sun.position.set(3, 4, 6);
-  ctx.scene.add(sun);
 
   // Pendulum: rod, bob and the faint arc the bob sweeps through.
   const rod = new THREE.Mesh(new THREE.BoxGeometry(0.04, L, 0.04), new THREE.MeshBasicMaterial({ color: P.muted }));

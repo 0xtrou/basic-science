@@ -19,7 +19,6 @@ export function mount(ctx) {
     if (mounted) ctx.requestRender();
   };
 
-  ctx.scene.add(new THREE.AmbientLight(0xffffff, 0.8));
   ctx.camera.position.set(0, 0, 9);
   ctx.camera.lookAt(0, 0, 0);
 

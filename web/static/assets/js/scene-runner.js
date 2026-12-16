@@ -1,15 +1,46 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
-import { formatQuantity } from './format.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { mergeVertices } from 'three/addons/utils/BufferGeometryUtils.js';
+import { formatQuantity, formatNumber, formatSci } from './format.js';
+import { sound } from './sound.js';
+import { createModelLoader } from './models.js';
 
 const STATIC_T = 2;
-const PALETTE = { bg: 0x0f172a, panel: 0x1e293b, text: 0xe2e8f0, muted: 0x94a3b8, proton: 0xef4444, neutron: 0x94a3b8, electron: 0x38bdf8, cation: 0xfb923c, anion: 0xa78bfa, gold: 0xf5c542, silver: 0xcbd5e1, copper: 0xc9772f, aluminium: 0xa8b4c4, iron: 0x8b8f98, accent: 0x2dd4bf, warn: 0xfacc15, good: 0x22c55e, bad: 0xf43f5e };
+// Scene colours that are not Goozz tokens; the same keys release 1 scenes use.
+const FIXED = { proton: 0xB04A2C, neutron: 0xA89880, electron: 0x3E88B5, cation: 0xD9772B, anion: 0x7E63A8, gold: 0xE2A93A, silver: 0xB8C0C8, copper: 0xB8672E, aluminium: 0xA9B4BE, iron: 0x7A7F87, accent: 0x6FB7CF, warn: 0xE2A93A, good: 0x5E9A3A, bad: 0xC0452F };
+const TOKENS = { bg: '--gz-page', panel: '--gz-surface', text: '--gz-text', muted: '--gz-text-muted', ink: '--gz-outline', primary: '--gz-primary', secondary: '--gz-secondary', success: '--gz-success', reward: '--gz-reward', danger: '--gz-danger', info: '--gz-info' };
+const FALLBACK = { bg: 0xF3E7C9, panel: 0xFBF4E2, text: 0x3B2618, muted: 0x6B4E36, ink: 0x5A3A28, primary: 0xB04A2C, secondary: 0xE9C77E, success: 0x4F7330, reward: 0xE2A93A, danger: 0x9E3A2C, info: 0x5D7486 };
+const PLASTIC = { plastic: [0.62, 0.05], wall: [0.38, 0.04] };
 const MAP_KEYS = ['map', 'alphaMap', 'emissiveMap', 'normalMap', 'roughnessMap', 'metalnessMap', 'aoMap', 'lightMap', 'bumpMap', 'displacementMap', 'envMap'];
 let uid = 0;
+
+// Token colours come from the page CSS at mount; a missing token falls back to a fixed colour.
+function readPalette() {
+  const palette = { ...FIXED };
+  const root = getComputedStyle(document.documentElement);
+  for (const [key, token] of Object.entries(TOKENS)) {
+    if (!root.getPropertyValue(token).trim()) {
+      palette[key] = FALLBACK[key];
+      continue;
+    }
+    const span = document.createElement('span');
+    span.style.color = `var(${token})`;
+    document.body.append(span);
+    const [r, g, b] = getComputedStyle(span).color.match(/[\d.]+/g).map(Number);
+    span.remove();
+    palette[key] = (r << 16) | (g << 8) | b;
+  }
+  return palette;
+}
+
+// Decimals shown for a slider step: 0.5 gives 1, 1 gives 0, 0.25 gives 2.
+const decimalsOf = (step) => (String(step).split('.')[1] ?? '').length;
 
 // Runs one lesson scene. Any failure puts the page into its text fallback instead of breaking the lesson.
 export async function runScene(canvas, sceneUrl, page) {
   canvas.dataset.sceneState = 'loading';
+  canvas.dataset.models = 'none';
   const stage = canvas.closest('.stage');
   const frame = canvas.closest('.stage__frame');
   const controlsHost = stage.querySelector('.stage__controls');
@@ -33,15 +64,35 @@ export async function runScene(canvas, sceneUrl, page) {
   }
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
 
+  const palette = readPalette();
   const scene = new THREE.Scene();
-  scene.background = new THREE.Color(PALETTE.bg);
+  scene.background = new THREE.Color(palette.bg);
   const camera = new THREE.PerspectiveCamera(45, 1, 0.1, 100);
   camera.position.set(0, 0, 8);
+  // Runner-owned rig: scenes add no lights of their own.
+  scene.add(new THREE.HemisphereLight(0xfff4e0, 0xcdb48a, 0.9));
+  const key = new THREE.DirectionalLight(0xfff1d6, 1.6);
+  key.position.set(3, 5, 6);
+  const fill = new THREE.DirectionalLight(0xcfe3ff, 0.5);
+  fill.position.set(-5, 2, 3);
+  scene.add(key, fill);
+  let envTarget = null;
+  try {
+    const pmrem = new THREE.PMREMGenerator(renderer);
+    envTarget = pmrem.fromScene(new RoomEnvironment(), 0.04);
+    pmrem.dispose();
+    scene.environment = envTarget.texture;
+    scene.environmentIntensity = 0.35;
+  } catch (err) {
+    console.warn('[scene] environment unavailable: ' + err);
+  }
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const size = { width: 1, height: 1 };
   const resizeCallbacks = [];
   const labels = [];
   const scratch = new THREE.Vector3();
+  const materialCache = new Map();
+  let shadowTex = null;
   let api = null;
   let orbit = null;
   let raf = 0;
@@ -75,8 +126,111 @@ export async function runScene(canvas, sceneUrl, page) {
     }
   };
 
+  // Matte plastic (or glass) material. Cached by role and options: never mutate a cached one; pass unique: true instead.
+  function plastic(role, opts = {}) {
+    const color = typeof role === 'number' ? role : palette[role];
+    if (color === undefined) throw new Error('unknown palette role ' + role);
+    const kind = opts.kind ?? 'plastic';
+    const make = () => {
+      let m;
+      if (kind === 'glass') {
+        m = new THREE.MeshPhysicalMaterial({ color, roughness: 0.15, metalness: 0, clearcoat: 1, clearcoatRoughness: 0.1, transparent: true, opacity: opts.opacity ?? 0.35, depthWrite: false });
+      } else if (PLASTIC[kind]) {
+        const [roughness, metalness] = PLASTIC[kind];
+        m = new THREE.MeshStandardMaterial({ color, roughness, metalness });
+        if (opts.opacity !== undefined) {
+          m.transparent = true;
+          m.opacity = opts.opacity;
+          m.depthWrite = false;
+        }
+      } else {
+        throw new Error('unknown material kind ' + kind);
+      }
+      if (opts.emissive !== undefined) m.emissive = new THREE.Color(opts.emissive);
+      if (opts.emissiveIntensity !== undefined) m.emissiveIntensity = opts.emissiveIntensity;
+      return m;
+    };
+    if (opts.unique) return make();
+    const id = JSON.stringify([color, kind, opts]);
+    if (!materialCache.has(id)) materialCache.set(id, make());
+    return materialCache.get(id);
+  }
+
+  // Ink outline: an inverted hull child per mesh. The hull is baked at the given thickness, so it is correct only for uniform scale.
+  function outline(object, { thickness = 0.03, color = palette.ink } = {}) {
+    object.traverse((mesh) => {
+      if (!mesh.isMesh || mesh.isInstancedMesh || mesh.name.startsWith('outline:')) return;
+      const g = mesh.geometry.clone();
+      g.deleteAttribute('uv');
+      g.deleteAttribute('normal');
+      const hullGeo = mergeVertices(g);
+      hullGeo.computeVertexNormals();
+      const t = thickness / mesh.getWorldScale(new THREE.Vector3()).x;
+      const pos = hullGeo.attributes.position;
+      const nrm = hullGeo.attributes.normal;
+      for (let i = 0; i < pos.count; i++) {
+        pos.setXYZ(i, pos.getX(i) + nrm.getX(i) * t, pos.getY(i) + nrm.getY(i) * t, pos.getZ(i) + nrm.getZ(i) * t);
+      }
+      pos.needsUpdate = true;
+      const hull = new THREE.Mesh(hullGeo, new THREE.MeshBasicMaterial({ color, side: THREE.BackSide }));
+      hull.name = 'outline:' + (mesh.name || 'mesh');
+      hull.renderOrder = -1;
+      hull.raycast = () => {};
+      mesh.add(hull);
+    });
+    return object;
+  }
+
+  // Thin ink edge lines (EdgesGeometry at 30 degrees). Safe with any scale.
+  function edges(mesh, { color = palette.ink, opacity = 0.9 } = {}) {
+    const line = new THREE.LineSegments(new THREE.EdgesGeometry(mesh.geometry, 30), new THREE.LineBasicMaterial({ color, transparent: true, opacity }));
+    mesh.add(line);
+    return line;
+  }
+
+  // Soft blob on the floor under a target (an Object3D, or a Vector3 position).
+  function contactShadow(target, { radius = 1, opacity = 0.35, y = 0 } = {}) {
+    if (!shadowTex) {
+      const c = document.createElement('canvas');
+      c.width = c.height = 128;
+      const g = c.getContext('2d');
+      const grad = g.createRadialGradient(64, 64, 0, 64, 64, 64);
+      grad.addColorStop(0, 'rgba(0,0,0,1)');
+      grad.addColorStop(1, 'rgba(0,0,0,0)');
+      g.fillStyle = grad;
+      g.fillRect(0, 0, 128, 128);
+      shadowTex = new THREE.CanvasTexture(c);
+    }
+    const mesh = new THREE.Mesh(new THREE.PlaneGeometry(2 * radius, 2 * radius), new THREE.MeshBasicMaterial({ map: shadowTex, transparent: true, opacity, depthWrite: false, color: 0x000000 }));
+    mesh.rotation.x = -Math.PI / 2;
+    mesh.renderOrder = -2;
+    const p = target.isObject3D ? target.getWorldPosition(scratch) : target;
+    mesh.position.set(p.x, y + 0.004, p.z);
+    scene.add(mesh);
+    return mesh;
+  }
+
+  const modelLoader = createModelLoader(THREE, {
+    baseUrl: new URL('../models/', import.meta.url).href,
+    isDisposed: () => disposed,
+    onState: (s) => { canvas.dataset.models = s; },
+  });
+
   const ctx = {
-    THREE, canvas, renderer, scene, camera, size, reducedMotion, palette: PALETTE, lang: page.lang, data: page.data,
+    THREE, canvas, renderer, scene, camera, size, reducedMotion, palette, lang: page.lang, data: page.data,
+    plastic,
+    outline,
+    edges,
+    contactShadow,
+    loadModel: (name, opts) => modelLoader.load(name, opts),
+    isDisposed: () => disposed,
+    fact(id) {
+      if (!Object.hasOwn(page.facts ?? {}, id)) throw new Error('fact not declared in scene.facts: ' + id);
+      return page.facts[id];
+    },
+    num: (v, d = 1) => formatNumber(v, d, page.lang),
+    sci: (v, sig = 3) => formatSci(v, sig, page.lang),
+    sound: { tick: sound.tick, press: sound.press, success: sound.success },
     t(key, vars = {}) {
       if (!Object.hasOwn(page.labels, key)) throw new Error('missing label ' + key);
       return page.labels[key].replace(/\{(\w+)\}/g, (m, name) => (Object.hasOwn(vars, name) ? String(vars[name]) : m));
@@ -117,8 +271,10 @@ export async function runScene(canvas, sceneUrl, page) {
       };
     },
     ui: {
-      slider({ label, min, max, step = 1, value, unit = '', onInput }) {
+      slider({ label, min, max, step = 1, value, unit = '', digits, onInput }) {
         const id = 'ctl-' + ++uid;
+        const shown = digits ?? decimalsOf(step);
+        const suffix = unit ? (unit.startsWith(' ') ? unit : ' ' + unit) : '';
         const wrap = document.createElement('div');
         wrap.className = 'ctl ctl--slider';
         const lab = document.createElement('label');
@@ -128,11 +284,17 @@ export async function runScene(canvas, sceneUrl, page) {
         const input = document.createElement('input');
         input.id = id;
         input.type = 'range';
+        input.className = 'kn-range';
         input.min = min;
         input.max = max;
         input.step = step;
         input.value = value;
-        const show = (v) => { out.textContent = unit ? `${v} ${unit}` : String(v); };
+        const show = (v) => {
+          const text = formatNumber(v, shown, page.lang) + suffix;
+          out.textContent = text;
+          input.setAttribute('aria-valuetext', text);
+          input.style.setProperty('--fill', ((v - min) / (max - min)) * 100 + '%');
+        };
         input.addEventListener('input', () => {
           const v = Number(input.value);
           show(v);
@@ -149,16 +311,22 @@ export async function runScene(canvas, sceneUrl, page) {
         fs.className = 'ctl ctl--buttons';
         const legend = document.createElement('legend');
         legend.textContent = label;
-        fs.append(legend);
+        const group = document.createElement('div');
+        group.className = 'gz-toggle-group';
+        fs.append(legend, group);
         const btns = options.map((o) => {
           const b = document.createElement('button');
           b.type = 'button';
+          b.className = 'gz-toggle';
           b.textContent = o.text;
-          b.setAttribute('aria-pressed', 'false');
-          fs.append(b);
+          group.append(b);
           return b;
         });
-        const mark = (v) => btns.forEach((b, i) => b.setAttribute('aria-pressed', String(String(options[i].value) === String(v))));
+        const mark = (v) => btns.forEach((b, i) => {
+          const on = String(options[i].value) === String(v);
+          b.setAttribute('aria-pressed', String(on));
+          b.dataset.state = on ? 'on' : 'off';
+        });
         btns.forEach((b, i) => b.addEventListener('click', () => {
           mark(options[i].value);
           onChange(options[i].value);
@@ -288,6 +456,9 @@ export async function runScene(canvas, sceneUrl, page) {
         m.dispose();
       }
     });
+    for (const m of materialCache.values()) m.dispose();
+    envTarget?.dispose();
+    shadowTex?.dispose();
     orbit?.dispose();
     for (const l of labels) l.el.remove();
     labels.length = 0;

@@ -18,10 +18,6 @@ export function mount(ctx) {
     if (mounted) ctx.requestRender();
   };
 
-  ctx.scene.add(new THREE.AmbientLight(0xffffff, 0.7));
-  const sun = new THREE.DirectionalLight(0xffffff, 1.5);
-  sun.position.set(3, 5, 6);
-  ctx.scene.add(sun);
 
   // Track and tick marks.
   const trackMat = new THREE.MeshStandardMaterial({ color: P.muted, roughness: 0.6 });

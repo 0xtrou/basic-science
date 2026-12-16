@@ -26,10 +26,6 @@ export function mount(ctx) {
   };
   const fmt = (v, d) => v.toFixed(d).replace('.', ctx.lang === 'vi' ? ',' : '.');
 
-  ctx.scene.add(new THREE.AmbientLight(0xffffff, 0.8));
-  const sun = new THREE.DirectionalLight(0xffffff, 1.2);
-  sun.position.set(3, 5, 6);
-  ctx.scene.add(sun);
 
   // Magnet: 2.4 long along x, left half north (red), right half south (blue).
   const magnet = new THREE.Group();
