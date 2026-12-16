@@ -37,8 +37,13 @@ export function mount(ctx) {
   const ro = { part: ctx.ui.readout(ctx.t('ro-part')), desc: ctx.ui.readout(ctx.t('ro-desc')) };
   mounted = true;
 
-  const mat = (color, o = {}) => new THREE.MeshStandardMaterial({ color, roughness: 0.4, ...o });
-  const glass = (color, opacity) => mat(color, { transparent: true, opacity, side: THREE.DoubleSide, depthWrite: false });
+  // Every part is recoloured or faded by refresh(), so each one gets its own material (unique: true).
+  const solid = (color) => ctx.plastic(color, { unique: true });
+  const glass = (color, opacity) => {
+    const m = ctx.plastic(color, { opacity, unique: true });
+    m.side = THREE.DoubleSide;
+    return m;
+  };
 
   let cell = null;
   let parts = [];
@@ -92,7 +97,7 @@ export function mount(ctx) {
       CHLORO.forEach((p, i) => {
         const geo = new THREE.SphereGeometry(0.3, 16, 12);
         geo.scale(1.3, 0.8, 0.5);
-        const c = add(new THREE.Mesh(geo, mat(P.good)), 'chloro');
+        const c = add(new THREE.Mesh(geo, solid(P.good)), 'chloro');
         c.position.set(...p);
         organelles.push({ obj: c, p0: c.position.clone(), phase: i + 4 });
       });
@@ -100,19 +105,21 @@ export function mount(ctx) {
 
     const nucleus = add(new THREE.Mesh(new THREE.SphereGeometry(0.9, 32, 24), glass(P.anion, 0.75)), 'nucleus');
     nucleus.position.set(0.3, 0, 0);
-    const nucleolus = add(new THREE.Mesh(new THREE.SphereGeometry(0.4, 24, 16), mat(0x6d28d9)), 'nucleus');
+    ctx.outline(nucleus);
+    const nucleolus = add(new THREE.Mesh(new THREE.SphereGeometry(0.4, 24, 16), solid(0x6d28d9)), 'nucleus');
     nucleolus.position.set(0.3, 0.1, 0);
 
     let firstMito = null;
     MITO.forEach((p, i) => {
-      const m = add(new THREE.Mesh(new THREE.CapsuleGeometry(0.2, 0.3, 6, 12), mat(P.bad)), 'mito');
+      const m = add(new THREE.Mesh(new THREE.CapsuleGeometry(0.2, 0.3, 6, 12), solid(P.bad)), 'mito');
       m.position.set(...p);
       m.rotation.z = 0.6 * i;
       organelles.push({ obj: m, p0: m.position.clone(), phase: i });
       if (i === 0) firstMito = m;
     });
+    ctx.outline(firstMito); // one mitochondrion is outlined; the others stay plain
 
-    const ribo = new THREE.InstancedMesh(new THREE.SphereGeometry(0.05, 8, 6), mat(P.warn), RIBO_N);
+    const ribo = new THREE.InstancedMesh(new THREE.SphereGeometry(0.05, 8, 6), solid(P.warn), RIBO_N);
     const m4 = new THREE.Matrix4();
     for (let k = 0; k < RIBO_N; k++) {
       const z = 2 * hash(k) - 1;

@@ -1,16 +1,27 @@
 import * as THREE from 'three';
+import { geometry, partner, complement, hBonds } from '../sim/dna.js';
 
 // Illustrative sequence, 20 base pairs, read from the top. Strand 1 shows SEQ, strand 2 its partners.
 const SEQ = 'ATGCCGATTAGCTAGGCATC';
 const N = SEQ.length;
-const PAIR = { A: 'T', T: 'A', G: 'C', C: 'G' };
+const COMP = complement(SEQ);
 const COLOUR = { A: 'bad', T: 'warn', G: 'good', C: 'electron' };
-const STEP = 0.4;                       // height of one base pair
-const TWIST = (2 * Math.PI * 2.5) / N;  // 2.5 turns over the helix
+const STEP = 0.4;                                          // layout constant: world height of one base pair
+const HB_OFF = { 2: [-0.04, 0.04], 3: [-0.07, 0, 0.07] }; // hydrogen bonds stacked along the axis
 
 export function mount(ctx) {
   const { palette: P } = ctx;
   const state = { p: 0, view: 'all' };
+  const geo = geometry({
+    pairsPerTurn: ctx.fact('adn-cap-moi-vong').value,
+    pitch: ctx.fact('adn-buoc-xoan').value,
+    diameter: ctx.fact('adn-duong-kinh').value,
+    rise: ctx.fact('adn-khoang-cach-cap').value,
+    step: STEP,
+  });
+  const twist = geo.twist;
+  const rk0 = geo.radius;   // backbone radius at zero separation
+  const rb0 = rk0 - 0.6;    // bases sit inside the backbone
   let dirty = true;
   let mounted = false;
   // Control handlers run once at creation, before the first frame: requestRender is only safe after mount.
@@ -33,21 +44,21 @@ export function mount(ctx) {
     value: state.view,
     onChange(v) { state.view = v; touch(); },
   });
-  const ro = { pairs: ctx.ui.readout(ctx.t('ro-pairs'), { live: false }), rule: ctx.ui.readout(ctx.t('ro-rule')) };
+  const ro = {
+    pairs: ctx.ui.readout(ctx.t('ro-pairs'), { live: false }),
+    hb: ctx.ui.readout(ctx.t('ro-hbonds'), { live: false }),
+    turn: ctx.ui.readout(ctx.t('ro-turn'), { live: false }),
+    rule: ctx.ui.readout(ctx.t('ro-rule')),
+  };
   ro.rule.set(ctx.t('rule-text'));
+  ro.turn.set(ctx.t('fmt-turn', { n: ctx.fact('adn-cap-moi-vong').value, l: ctx.num(ctx.fact('adn-buoc-xoan').value, 1) }));
   mounted = true;
 
   const helix = new THREE.Group();
   ctx.scene.add(helix);
   const baseGeo = new THREE.SphereGeometry(0.17, 20, 14);
   const bbGeo = new THREE.SphereGeometry(0.08, 12, 8);
-  const silver = new THREE.MeshStandardMaterial({ color: P.silver, roughness: 0.4 });
-  const baseMat = {};
-  const ghostMat = {};
-  for (const k of Object.keys(COLOUR)) {
-    baseMat[k] = new THREE.MeshStandardMaterial({ color: P[COLOUR[k]], roughness: 0.4 });
-    ghostMat[k] = new THREE.MeshStandardMaterial({ color: P[COLOUR[k]], roughness: 0.4, transparent: true, opacity: 0.55 });
-  }
+  const silver = ctx.plastic('silver');
 
   // bases[s][i]: base of strand s at pair i. Strand 0 reads SEQ, strand 1 its partners.
   const bases = [[], []];
@@ -55,16 +66,17 @@ export function mount(ctx) {
   const bbs = [[], []];
   for (let s = 0; s < 2; s++) {
     for (let i = 0; i < N; i++) {
-      const letter = s === 0 ? SEQ[i] : PAIR[SEQ[i]];
-      bases[s][i] = new THREE.Mesh(baseGeo, baseMat[letter]);
-      ghosts[s][i] = new THREE.Mesh(baseGeo, ghostMat[PAIR[letter]]);
+      const letter = s === 0 ? SEQ[i] : COMP[i];
+      bases[s][i] = ctx.outline(new THREE.Mesh(baseGeo, ctx.plastic(COLOUR[letter])), { thickness: 0.02 });
+      ghosts[s][i] = new THREE.Mesh(baseGeo, ctx.plastic(COLOUR[partner(letter)], { opacity: 0.55 }));
       ghosts[s][i].visible = false;
       bbs[s][i] = new THREE.Mesh(bbGeo, silver);
       helix.add(bases[s][i], ghosts[s][i], bbs[s][i]);
     }
   }
 
-  // Backbone lines (one per strand) and rungs (backbone to base, plus the pair bond between the two bases).
+  // Backbone lines (one per strand), rungs (backbone to base, plus the pair bond between the two bases)
+  // and hydrogen bonds (short segments between the bases of a pair, only while the pair is joined).
   const bbPos = [new Float32Array(N * 3), new Float32Array(N * 3)];
   const bbLines = bbPos.map((arr) => {
     const g = new THREE.BufferGeometry();
@@ -79,25 +91,34 @@ export function mount(ctx) {
     new THREE.LineBasicMaterial({ color: P.muted }),
   );
   helix.add(rungs);
+  const hbPos = new Float32Array(N * 3 * 6); // up to three bonds per pair, two points each
+  const hbonds = new THREE.LineSegments(
+    new THREE.BufferGeometry().setAttribute('position', new THREE.BufferAttribute(hbPos, 3)),
+    new THREE.LineBasicMaterial({ color: P.muted }),
+  );
+  helix.add(hbonds);
 
   ctx.addLabel(ctx.t('lbl-strand'), bbs[0][12]);
   ctx.addLabel(ctx.t('lbl-pair'), bases[0][0]);
   ctx.addLabel(ctx.t('base-c'), bases[0][3]);
+  ctx.addLabel(ctx.t('lbl-hbond'), bases[0][10]);
 
   // Pure function of state.p: separation and copies are recomputed from the slider only.
   function layout() {
     let separated = 0;
+    let bonds = 0;
+    let seg = 0;
     for (let i = 0; i < N; i++) {
       const sep = Math.min(1, Math.max(0, state.p * 1.5 * N - i)); // unzipping front moves down
       if (sep > 0.5) separated++;
-      const ang = TWIST * i;
+      const ang = twist * i;
       const y = 3.8 - STEP * i;
+      const rb = rb0 + 0.7 * sep;      // base distance from the axis
+      const rk = rb + 0.6;             // backbone distance from the axis
       for (let s = 0; s < 2; s++) {
         const a = ang + s * Math.PI;
         const ux = Math.cos(a);
         const uz = Math.sin(a);
-        const rb = 0.6 + 0.7 * sep;      // base distance from the axis
-        const rk = rb + 0.6;             // backbone distance from the axis
         bases[s][i].position.set(ux * rb, y, uz * rb);
         bases[s][i].visible = true;
         ghosts[s][i].position.set(ux * rb - uz * 0.36, y, uz * rb + ux * 0.36);
@@ -117,6 +138,17 @@ export function mount(ctx) {
         r[o + j * 3 + 1] = q.y;
         r[o + j * 3 + 2] = q.z;
       });
+
+      if (sep < 0.5) {
+        const letter = SEQ[i];
+        const n = hBonds(letter);
+        for (let k = 0; k < n; k++) {
+          const dy = HB_OFF[n][k];
+          hbPos.set([b0.x, y + dy, b0.z, b1.x, y + dy, b1.z], seg * 6);
+          seg++;
+        }
+        bonds += n;
+      }
     }
     bbLines.forEach((l) => {
       l.geometry.attributes.position.needsUpdate = true;
@@ -124,7 +156,11 @@ export function mount(ctx) {
     });
     rungs.geometry.attributes.position.needsUpdate = true;
     rungs.visible = state.view === 'all';
+    hbonds.geometry.attributes.position.needsUpdate = true;
+    hbonds.geometry.setDrawRange(0, seg * 2);
+    hbonds.visible = state.view === 'all';
     ro.pairs.set(ctx.t('fmt-pairs', { n: separated }));
+    ro.hb.set(ctx.t('fmt-hb', { n: bonds }));
   }
 
   return {
