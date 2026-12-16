@@ -28,9 +28,9 @@ private def citeNobel2022 : String := "The Nobel Prize in Physics 2022, awarded 
 /-- The concept graph (owned by the Lean-core SOW; lesson SOWs only reference these ids).
     `sources`: pre-2016 Vietnamese textbooks (chương trình 2006), subject and lớp only. -/
 def concepts : List Concept := [
-  { id := "phan-so", name := ⟨"Phân số và phần bằng nhau", "Fractions and equal parts"⟩, subject := .toan, stage := .s1, summary := ⟨"Chia một thanh thành các phần bằng nhau rồi so sánh những phân số có cùng giá trị.", "Split a bar into equal pieces and compare fractions that represent the same amount."⟩, sources := [{ subject := .toan, lop := 6 }] },
-  { id := "phan-tram", name := ⟨"Tỉ lệ phần trăm", "Percentages"⟩, subject := .toan, stage := .s1, summary := ⟨"Dùng bảng 100 ô để đổi phần trăm thành phân số và tính một phần của một đại lượng.", "Use a hundred-square grid to connect percentages to fractions and find a part of a quantity."⟩, sources := [{ subject := .toan, lop := 6 }] },
-  { id := "hinh-chu-nhat", name := ⟨"Diện tích và chu vi", "Area and perimeter"⟩, subject := .toan, stage := .s1, summary := ⟨"Ghép các ô vuông thành hình chữ nhật và tìm hai hình cùng chu vi nhưng khác diện tích.", "Build rectangles from unit squares and find two with equal perimeters but different areas."⟩, sources := [{ subject := .toan, lop := 6 }] },
+  { id := "dao-ham", name := ⟨"Đạo hàm và sai phân", "Derivatives and finite differences"⟩, subject := .toan, stage := .s1, summary := ⟨"Với f(t)=t², hệ số góc cát tuyến từ 2 đến 2+h là D=(f(2+h)−f(2))/h. Khai triển bình phương cho D=4+h.", "For f(t)=t² the secant slope from 2 to 2+h is D=(f(2+h)−f(2))/h. Expanding the square gives D=4+h."⟩, sources := [ext .toan "OpenStax, Calculus Volumes 1–3"] },
+  { id := "tich-phan", name := ⟨"Tích phân và tổng Riemann", "Integration and Riemann sums"⟩, subject := .toan, stage := .s1, summary := ⟨"Chia [0,1] thành n khoảng đều. Với f(t)=t², tổng phải là S=Σk²/n³ với k từ 1 tới n. Dùng công thức tổng bình phương được S=(n+1)(2n+1)/(6n²).", "Partition [0,1] into n equal intervals. For f(t)=t² the right sum is S=Σk²/n³ for k from 1 to n. Summing squares gives S=(n+1)(2n+1)/(6n²)."⟩, sources := [ext .toan "OpenStax, Calculus Volumes 1–3"] },
+  { id := "dai-so-tuyen-tinh", name := ⟨"Định thức và biến đổi tuyến tính", "Determinants and linear maps"⟩, subject := .toan, stage := .s1, summary := ⟨"Ma trận A có hai cột (a,1) và (2,2). Hình vuông đơn vị biến thành hình bình hành có diện tích định hướng det A=2a−2.", "Matrix A has columns (a,1) and (2,2). The unit square maps to a parallelogram with signed area det A=2a−2."⟩, sources := [ext .toan "OpenStax, Calculus Volumes 1–3"] },
   { id := "nguyen-tu", name := ⟨"Nguyên tử", "Atom"⟩, subject := .hoa, stage := .s1,
     summary := ⟨"Hạt nhân (proton, nơtron) và lớp vỏ electron.", "A nucleus (protons, neutrons) surrounded by electrons."⟩,
     prereqs := [], sources := [hoa 8, hoa 10] },
@@ -406,12 +406,8 @@ def concepts : List Concept := [
   { id := "tai-nguyen", name := ⟨"Tài nguyên và bảo vệ môi trường", "Resources and the environment"⟩, subject := .dia, stage := .s3,
     summary := ⟨"Dùng hợp lí tài nguyên và giảm khí thải.", "Use resources wisely and cut emissions."⟩,
     prereqs := ["hieu-ung-nha-kinh"], sources := [dia 10, dia 12] },
-  { id := "vi-tri-viet-nam", name := ⟨"Vị trí và lãnh thổ Việt Nam", "Vietnam's position"⟩, subject := .dia, stage := .s3,
-    summary := ⟨"Nằm trong vùng nội chí tuyến Bắc bán cầu, gần như cả năm có Mặt Trời cao.", "Lies within the tropics of the Northern Hemisphere, so the Sun is high almost all year."⟩,
-    prereqs := ["toa-do-dia-li", "bon-mua"], sources := [dia 8, dia 12] },
-  { id := "khi-hau-gio-mua-vn", name := ⟨"Khí hậu gió mùa Việt Nam", "Vietnam's monsoon climate"⟩, subject := .dia, stage := .s3,
-    summary := ⟨"Gió mùa Đông Bắc lạnh khô, gió mùa Tây Nam nóng ẩm.", "The Northeast monsoon is cold and dry, the Southwest monsoon hot and humid."⟩,
-    prereqs := ["vi-tri-viet-nam", "khi-hau"], sources := [dia 8, dia 12] },
+  { id := "nhiet-dung-bien", name := ⟨"Nhiệt dung biển","Ocean heat capacity"⟩, subject := .dia, stage := .s3, summary := ⟨"Đất và biển nóng lên khác nhau. Nếu lớp nước trộn đều sâu H hấp thụ 100 MJ/m², với nhiệt dung thể tích 4,1 MJ/(m³·K), ta có ΔT=100/(4,1H).", "Land and sea heat at different rates. A mixed water layer of depth H absorbing 100 MJ/m² with volumetric heat capacity 4.1 MJ/(m³·K) warms by ΔT=100/(4.1H)."⟩, sources := [dia 10] },
+  { id := "gio-mua", name := ⟨"Nhiệt dung và gió mùa", "Heat capacity and monsoons"⟩, subject := .dia, stage := .s3, summary := ⟨"Tương phản nhiệt góp phần tạo chênh áp theo mùa. Mô hình không giải chuyển động quay, đối lưu ẩm hay hoàn lưu khí quyển.", "Thermal contrasts contribute to seasonal pressure gradients. This model omits rotation, moist convection and atmospheric circulation."⟩, sources := [dia 10] },
   { id := "giao-thoa-anh-sang", name := ⟨"Giao thoa ánh sáng", "Interference of light"⟩, subject := .luongtu, stage := .s2,
     summary := ⟨"Hai sóng ánh sáng chồng lên nhau tạo vân sáng tối; khoảng vân i = λ·D / a.", "Two light waves overlap to make bright and dark fringes; the fringe spacing is i = λ·D / a."⟩,
     prereqs := ["song-co"], sources := [lyB 12 25 "Giao thoa ánh sáng" "Interference of light"] },

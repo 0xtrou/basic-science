@@ -60,88 +60,18 @@ def facts : List Fact := [
 /-- Lesson `anh-sang-khuc-xa` (Bài 10, môn Vật lý, giai đoạn 2). -/
 def lesson : Option Lesson := some {
   slug := "anh-sang-khuc-xa"
-  description := ⟨"Ánh sáng đổi hướng khi đi qua mặt phân cách hai môi trường. Chọn nước, thủy tinh hay kim cương rồi đổi góc tới để xem tia khúc xạ.",
-                  "Light bends where two media meet. Pick water, glass or diamond, change the angle and watch the refracted ray."⟩
-  lead := ⟨"Nhúng chiếc đũa vào cốc nước, nó như gãy ở mặt nước. Không phải đũa gãy: ánh sáng đã đổi hướng.",
-           "Dip a chopstick into a glass of water and it looks broken at the surface. The stick is not broken: the light has changed direction."⟩
+  description := ⟨"Khớp pha tại mặt phân cách. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Phase matching at an interface. Examine the model, its assumptions and its limits."⟩
+  lead := ⟨"Khớp pha tại mặt phân cách. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Phase matching at an interface. Examine the model, its assumptions and its limits."⟩
   concepts := ["khuc-xa", "phan-xa-toan-phan"]
   core := [
-    ⟨"Trong một môi trường trong suốt và đồng tính, ánh sáng truyền theo đường thẳng.",
-     "In a transparent, uniform medium, light travels in straight lines."⟩,
-    ⟨"Phản xạ: góc phản xạ bằng góc tới. Các góc đo từ pháp tuyến, tức đường vuông góc với mặt phân cách.",
-     "Reflection: the angle of reflection equals the angle of incidence. Angles are measured from the normal, the line perpendicular to the boundary."⟩,
-    ⟨"Khúc xạ: khi sang môi trường khác qua mặt phân cách, tia sáng bị gãy khúc (trừ khi tia tới vuông góc với mặt phân cách). Từ không khí vào nước hay thủy tinh, tia lệch lại gần pháp tuyến.",
-     "Refraction: at a boundary into another medium, a ray bends (unless it hits the boundary at a right angle). From air into water or glass, it bends toward the normal."⟩,
-    ⟨"Phản xạ toàn phần: đi từ môi trường chiết quang hơn (ánh sáng truyền chậm hơn trong đó) ra môi trường kém hơn với góc tới đủ lớn thì toàn bộ ánh sáng bị phản xạ.",
-     "Total internal reflection: going from a denser medium (where light travels more slowly) into a rarer one at a large enough angle, all the light is reflected."⟩
-  ]
-  sections := [
-    { heading := ⟨"Truyền thẳng và phản xạ", "Straight lines and reflection"⟩
-      paras := [
-        ⟨"Ánh sáng đi thẳng trong cùng một môi trường. Khi gặp gương, ánh sáng phản xạ theo định luật phản xạ: góc phản xạ bằng góc tới. Tia tới, tia phản xạ và pháp tuyến cùng nằm trong một mặt phẳng.",
-         "Light travels in straight lines inside one medium. At a mirror it reflects by the law of reflection: the angle of reflection equals the angle of incidence. The incident ray, the reflected ray and the normal all lie in one plane."⟩
-      ]
-      bullets := []
-      table := none },
-    { heading := ⟨"Khúc xạ", "Refraction"⟩
-      paras := [
-        ⟨"Khi tia sáng đi qua mặt phân cách giữa hai môi trường trong suốt khác nhau, nó bị **khúc xạ** (gãy khúc). Nếu tia tới vuông góc với mặt phân cách thì nó đi thẳng, không gãy khúc. Góc tới và góc khúc xạ đều đo từ **pháp tuyến**, đường thẳng vuông góc với mặt phân cách, không đo từ chính mặt phân cách.",
-         "When a light ray crosses the boundary between two different transparent media, it is **refracted** (bent). If the ray hits the boundary at a right angle, it goes straight on without bending. The angle of incidence and the refraction angle are both measured from the **normal**, the line perpendicular to the boundary, not from the boundary itself."⟩,
-        ⟨"Đi từ không khí vào nước hoặc thủy tinh, tia khúc xạ lệch lại gần pháp tuyến (khi tia tới không vuông góc): góc khúc xạ nhỏ hơn góc tới.",
-         "Going from air into water or glass, the refracted ray bends toward the normal (when the ray is not perpendicular to the boundary): the refraction angle is smaller than the angle of incidence."⟩,
-        ⟨"Đó là lý do chiếc đũa trong nước trông như bị gãy: ánh sáng từ phần đũa dưới nước bị khúc xạ khi đi ra không khí.",
-         "That is why a chopstick in water looks broken: light from its underwater part is refracted as it leaves the water."⟩
-      ]
-      bullets := []
-      table := none },
-    { heading := ⟨"Chiết suất", "Refractive index"⟩
-      paras := [
-        ⟨"**Chiết suất** n cho biết ánh sáng truyền trong môi trường đó chậm hơn trong chân không bao nhiêu lần. Với cùng góc tới khác 0° và cùng môi trường tới, nếu n₂ > n₁ thì n₂ càng lớn, tia khúc xạ càng lệch về phía pháp tuyến. Định luật khúc xạ: n₁·sin i = n₂·sin r, với i là góc tới và r là góc khúc xạ.",
-         "The **refractive index** n tells how many times slower light travels in a medium than in a vacuum. For a fixed nonzero angle of incidence and a fixed incident medium, if n₂ > n₁, increasing n₂ bends the refracted ray further toward the normal. Law of refraction: n₁·sin i = n₂·sin r, where i is the angle of incidence and r is the refraction angle."⟩,
-        ⟨"Ví dụ: tia sáng từ không khí tới mặt nước với góc tới 30° có góc khúc xạ khoảng {q:kx-vi-du}.",
-         "Example: a ray from air hitting water at 30° is refracted at about {q:kx-vi-du}."⟩
-      ]
-      bullets := []
-      table := some {
-        caption := ⟨"Chiết suất của một số môi trường", "Refractive index of some media"⟩
-        header := [⟨"Môi trường", "Medium"⟩, ⟨"Chiết suất n", "Refractive index n"⟩]
-        rows := [
-          [⟨"Không khí", "Air"⟩, .both "{q:n-khong-khi}"],
-          [⟨"Nước", "Water"⟩, .both "{q:n-nuoc}"],
-          [⟨"Thủy tinh", "Glass"⟩, .both "{q:n-thuy-tinh}"],
-          [⟨"Kim cương", "Diamond"⟩, .both "{q:n-kim-cuong}"]
-        ]
-      } },
-    { heading := ⟨"Phản xạ toàn phần", "Total internal reflection"⟩
-      paras := [
-        ⟨"Khi ánh sáng đi từ môi trường chiết quang hơn sang môi trường kém hơn (ví dụ từ nước ra không khí) và góc tới đủ lớn, sẽ không còn tia khúc xạ: toàn bộ ánh sáng bị phản xạ lại. **Góc giới hạn** là góc tới ứng với góc khúc xạ 90°. Từ nước ra không khí, góc giới hạn khoảng {q:pxtp-goc-gioi-han}.",
-         "When light goes from a denser medium into a rarer one (for example from water into air) and the angle is large enough, there is no refracted ray: all the light is reflected back. The **critical angle** is the angle of incidence at which the refraction angle is 90°. From water into air, the critical angle is about {q:pxtp-goc-gioi-han}."⟩,
-        ⟨"Ứng dụng: **cáp quang** truyền tín hiệu ánh sáng nhờ phản xạ toàn phần nhiều lần bên trong sợi thủy tinh.",
-         "Application: **optical fibres** carry light signals by total internal reflection again and again inside a glass strand."⟩
-      ]
-      bullets := []
-      table := none }
-  ]
-  confusions := [
-    ⟨"Các góc luôn đo từ pháp tuyến, không đo từ mặt phân cách, nên đừng lấy góc so với mặt nước.",
-     "Angles are always measured from the normal, not from the surface, so do not measure them against the water surface."⟩,
-    ⟨"Tia khúc xạ không mang toàn bộ năng lượng của tia tới. Một phần ánh sáng vẫn phản xạ ở mặt phân cách, nên công suất truyền sang môi trường mới nhỏ hơn công suất tia tới. Khúc xạ làm đổi hướng và tốc độ ánh sáng.",
-     "The refracted ray does not carry all the energy of the incident ray. Some light is still reflected at the boundary, so less power passes into the new medium. Refraction changes the direction and speed of light."⟩,
-    ⟨"Phản xạ toàn phần chỉ xảy ra khi đi từ môi trường chiết quang hơn ra môi trường kém hơn. Từ không khí vào nước thì không xảy ra.",
-     "Total internal reflection happens only when going from a denser to a rarer medium. It does not happen going from air into water."⟩
-  ]
+    ⟨"Tính liên tục của pha dọc mặt phân cách phẳng giữ nguyên thành phần tiếp tuyến của vectơ sóng. Với k=nω/c, suy ra n₁ sin θ₁=n₂ sin θ₂.", "Phase continuity along a planar interface conserves tangential wave vector. With k=nω/c this implies n₁ sin θ₁=n₂ sin θ₂."⟩,
+    ⟨"Từ thủy tinh n₁=1,5 sang không khí n₂≈1, góc tới hạn là arcsin(1/1,5)≈41,81° so với pháp tuyến.", "From glass with n₁=1.5 into air with n₂≈1 the critical angle is arcsin(1/1.5)≈41.81° from the normal."⟩,
+    ⟨"Trường suy giảm theo khoảng cách vẫn tồn tại dù không có sóng truyền ra xa trong môi trường thứ hai lý tưởng.", "An evanescent field remains despite the absence of an outgoing propagating wave in the ideal second medium."⟩]
+  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Góc tới hạn từ thủy tinh n = 1,5 sang không khí n = 1?", "Critical angle from glass of index 1.5 to air of index 1?"⟩, ⟨"θc = arcsin(1/1.5) ≈ 41.8°", "θc = arcsin(1/1.5) ≈ 41.8°"⟩] }]
+  confusions := [⟨"Trường suy giảm theo khoảng cách vẫn tồn tại dù không có sóng truyền ra xa trong môi trường thứ hai lý tưởng.", "An evanescent field remains despite the absence of an outgoing propagating wave in the ideal second medium."⟩]
   selfCheck := [
-    { q := ⟨"Tia từ không khí vào nước với góc tới 30°: góc khúc xạ lớn hay nhỏ hơn 30°?",
-            "A ray goes from air into water at 30°. Is the refraction angle larger or smaller than 30°?"⟩,
-      a := ⟨"Nhỏ hơn, khoảng {q:kx-vi-du}.", "Smaller, about {q:kx-vi-du}."⟩ },
-    { q := ⟨"Vì sao chiếc đũa trong nước trông như bị gãy?", "Why does a chopstick in water look broken?"⟩,
-      a := ⟨"Vì ánh sáng từ phần đũa dưới nước bị khúc xạ khi đi ra không khí.",
-            "Because light from the underwater part is refracted as it leaves the water."⟩ },
-    { q := ⟨"Ánh sáng từ nước ra không khí với góc tới 60° thì sao?",
-            "What happens to light going from water into air at an angle of 60°?"⟩,
-      a := ⟨"60° lớn hơn góc giới hạn {q:pxtp-goc-gioi-han}, nên toàn bộ ánh sáng bị phản xạ.",
-            "60° is larger than the critical angle {q:pxtp-goc-gioi-han}, so all the light is reflected."⟩ }
-  ]
+    { q := ⟨"Điều gì tồn tại bên kia mặt phân cách ở 50°?", "What exists across the interface at 50°?"⟩, a := ⟨"Trường suy giảm theo khoảng cách vẫn tồn tại dù không có sóng truyền ra xa trong môi trường thứ hai lý tưởng.", "An evanescent field remains despite the absence of an outgoing propagating wave in the ideal second medium."⟩ },
+    { q := ⟨"Góc tới hạn từ thủy tinh n = 1,5 sang không khí n = 1?", "Critical angle from glass of index 1.5 to air of index 1?"⟩, a := ⟨"θc = arcsin(1/1.5) ≈ 41.8°", "θc = arcsin(1/1.5) ≈ 41.8°"⟩ }]
   scene := {
     alt := ⟨"Tia sáng tới mặt phân cách giữa không khí và một môi trường: tia tới, tia phản xạ và tia khúc xạ gặp nhau tại một điểm.",
            "A light ray hits the boundary between air and a medium: the incident, reflected and refracted rays meet at one point."⟩

@@ -15,7 +15,7 @@ const SITE = 'https://learn.solo.engineer';
 // The one table of courses (order = display order). A new course is one more row here; nothing else enumerates subjects.
 export const COURSES = [
   { key: "toan", name: { vi: "Toán", en: "Mathematics" }, route: { vi: "toan", en: "math" }, badge: "primary",
-    desc: { vi: "Khám phá phân số, phần trăm, diện tích và chu vi bằng các mô hình tương tác.", en: "Explore fractions, percentages, area and perimeter with interactive models." } },
+    desc: { vi: "Phân tích sai phân, tổng Riemann và định thức qua đồ thị tương tác.", en: "Explore finite differences, Riemann sums and determinants with interactive graphs." } },
   { key: 'ly', name: { vi: 'Vật lý', en: 'Physics' }, route: { vi: 'vat-ly', en: 'physics' }, badge: 'info',
     desc: { vi: 'Chuyển động, năng lượng, dòng điện, ánh sáng, điện từ và chip bán dẫn, có mô hình tương tác.',
       en: 'Motion, energy, electric current, light, electromagnetism and semiconductor chips, with interactive models.' } },
@@ -26,7 +26,7 @@ export const COURSES = [
     desc: { vi: 'Tế bào, ADN và di truyền qua các hình 3D để xoay và quan sát từng phần.',
       en: 'Cells, DNA and heredity through models you can rotate and explore part by part.' } },
   { key: 'dia', name: { vi: 'Địa lý', en: 'Geography' }, route: { vi: 'dia-ly', en: 'geography' }, badge: 'accent',
-    desc: { vi: 'Trái Đất, bản đồ, khí hậu, nước và con người', en: 'Earth, maps, climate, water and people, in short lessons' } },
+    desc: { vi: 'Địa lý tự nhiên, động lực học Trái Đất, khí hậu và thủy văn', en: 'Physical geography, Earth dynamics, climate and hydrology' } },
   { key: 'luongtu', name: { vi: 'Lượng tử', en: 'Quantum physics' }, route: { vi: 'luong-tu', en: 'quantum' }, badge: 'primary',
     desc: { vi: 'Từ ánh sáng và nguyên tử đến laze và máy tính lượng tử', en: 'From light and atoms to lasers and quantum computers' } },
 ];

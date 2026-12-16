@@ -50,88 +50,18 @@ def facts : List Fact := [
 /-- Lesson `bang-tuan-hoan` (Bài 2, môn Hóa học, giai đoạn 1). -/
 def lesson : Option Lesson := some {
   slug := "bang-tuan-hoan"
-  description := ⟨"Bảng tuần hoàn xếp các nguyên tố thành hàng và cột. Vị trí của một nguyên tố giúp ta đoán được tính chất của nó.",
-                  "The periodic table puts elements in rows and columns. An element's position helps you predict how it behaves."⟩
-  lead := ⟨"Bảng tuần hoàn giống một cuốn danh bạ: mỗi nguyên tố có chỗ đứng riêng, và chỗ đứng ấy giúp ta đoán được tính chất của nguyên tố.",
-           "The periodic table works like a directory: every element has its own place, and that place helps you predict its properties."⟩
+  description := ⟨"Điện tích hiệu dụng và tính tuần hoàn. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Effective charge and periodicity. Examine the model, its assumptions and its limits."⟩
+  lead := ⟨"Điện tích hiệu dụng và tính tuần hoàn. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Effective charge and periodicity. Examine the model, its assumptions and its limits."⟩
   concepts := ["bang-tuan-hoan"]
   core := [
-    ⟨"Các nguyên tố được xếp theo số hiệu nguyên tử Z tăng dần.",
-     "Elements are arranged by increasing atomic number Z."⟩,
-    ⟨"Chu kì là hàng ngang: số thứ tự chu kì bằng số lớp electron của nguyên tử.",
-     "A period is a row: the period number equals the number of electron shells of the atom."⟩,
-    ⟨"Nhóm là cột dọc: với các nhóm A, trừ heli, số thứ tự nhóm bằng số electron ở lớp ngoài cùng.",
-     "A group is a column: for the A groups, except helium, the group number equals the number of outer-shell electrons."⟩,
-    ⟨"Các nguyên tố cùng nhóm A thường có tính chất hóa học tương tự nhau, vì có cấu hình electron lớp ngoài cùng tương tự nhau.",
-     "Elements in the same A group generally have similar chemical properties because their outer-shell electron configurations are similar."⟩
-  ]
-  sections := [
-    { heading := ⟨"Đọc một ô nguyên tố", "Reading one element cell"⟩
-      paras := [
-        ⟨"Mỗi ô nguyên tố cho biết số hiệu nguyên tử, kí hiệu hóa học, tên nguyên tố và **nguyên tử khối** (khối lượng tương đối của nguyên tử). Hiện nay đã biết {q:bth-so-nguyen-to} nguyên tố.",
-         "Each cell shows the atomic number, the chemical symbol, the name and the **atomic mass** (the relative mass of the atom). There are {q:bth-so-nguyen-to} known elements today."⟩
-      ]
-      bullets := []
-      table := none },
-    { heading := ⟨"Chu kì: hàng ngang", "Periods: the rows"⟩
-      paras := [
-        ⟨"Chu kì là một hàng ngang trong bảng. Số thứ tự chu kì bằng số lớp electron: chu kì 1 có 1 lớp, chu kì 2 có 2 lớp, chu kì 3 có 3 lớp. Chu kì 1 chỉ có 2 nguyên tố, còn chu kì 2 và 3 mỗi chu kì có 8 nguyên tố.",
-         "A period is a row in the table. The period number equals the number of electron shells: period 1 has 1 shell, period 2 has 2 shells, period 3 has 3 shells. Period 1 has only 2 elements; periods 2 and 3 have 8 elements each."⟩,
-        ⟨"Từ đầu đến gần cuối một chu kì, đi từ trái sang phải, tính kim loại giảm dần và tính phi kim tăng dần. Khí hiếm ở cuối chu kì là ngoại lệ, không theo xu hướng này.",
-         "From the start to near the end of a period, moving left to right, metallic character falls and non-metallic character rises. The noble gas at the end of each period does not follow this trend."⟩,
-        ⟨"Ví dụ, **magie** (Mg) có Z = 12, electron xếp 2, 8, 2. Nó có 3 lớp nên ở chu kì 3, và có 2 electron ngoài cùng nên ở nhóm IIA.",
-         "For example, **magnesium** (Mg) has Z = 12, with electrons arranged 2, 8, 2. It has 3 shells, so it is in period 3, and 2 outer electrons, so it is in group IIA."⟩
-      ]
-      bullets := []
-      table := none },
-    { heading := ⟨"Nhóm: cột dọc", "Groups: the columns"⟩
-      paras := [
-        ⟨"Nhóm là một cột dọc. Các nguyên tố cùng nhóm A thường có cấu hình electron lớp ngoài cùng tương tự nhau, nên tính chất hóa học thường tương tự nhau.",
-         "A group is a column. Elements in the same A group usually have similar outer-shell electron configurations, so their chemical properties are generally alike."⟩,
-        ⟨"Có ba nhóm dễ nhớ nhất: nhóm IA (trừ hiđro) gồm kim loại kiềm, nhóm VIIA gồm halogen, nhóm VIIIA gồm khí hiếm. Hiđro đứng đầu nhóm IA nhưng là chất khí.",
-         "Three groups are easy to remember: group IA (except hydrogen) holds the alkali metals, group VIIA the halogens and group VIIIA the noble gases. Hydrogen sits at the top of group IA but is a gas."⟩
-      ]
-      bullets := []
-      table := some {
-        caption := ⟨"Một số nhóm quen thuộc", "Some familiar groups"⟩
-        header := [⟨"Nhóm", "Group"⟩, ⟨"Tên gọi", "Name"⟩, ⟨"Ví dụ", "Examples"⟩, ⟨"Electron lớp ngoài cùng", "Outer-shell electrons"⟩]
-        rows := [
-          [.both "IA", ⟨"Kim loại kiềm (trừ hiđro)", "Alkali metals (except hydrogen)"⟩, .both "Li, Na, K", .both "1"],
-          [.both "IIA", .both "—", .both "Be, Mg", .both "2"],
-          [.both "VIIA", ⟨"Halogen", "Halogens"⟩, .both "F, Cl, Br, I", .both "7"],
-          [.both "VIIIA", ⟨"Khí hiếm", "Noble gases"⟩, .both "He, Ne, Ar", .both "8 (He: 2)"]
-        ]
-      } },
-    { heading := ⟨"Một chút lịch sử", "A little history"⟩
-      paras := [
-        ⟨"Năm 1869, Menđêlêép xếp các nguyên tố theo nguyên tử khối tăng dần, nhưng đôi khi ưu tiên tính chất hóa học (ví dụ xếp Te trước I dù Te có nguyên tử khối lớn hơn). Ông cũng chừa chỗ trống cho những nguyên tố chưa được tìm ra. Bảng ngày nay xếp theo số hiệu nguyên tử Z.",
-         "In 1869 Mendeleev arranged the elements by increasing atomic mass, sometimes giving priority to chemical properties (for example placing Te before I although Te is heavier), and left gaps for elements not yet discovered. Today's table arranges them by atomic number Z."⟩
-      ]
-      bullets := []
-      table := none }
-  ]
-  confusions := [
-    ⟨"Chu kì là hàng ngang, nhóm là cột dọc. Mẹo nhớ: chu kì là số lớp electron; với nhóm A (trừ heli), nhóm là số electron ở lớp ngoài cùng.",
-     "A period is a row and a group is a column. A memory aid: the period is the number of shells; for the A groups (except helium), the group is the number of outer electrons."⟩,
-    ⟨"Hiđro ở nhóm IA nhưng là chất khí, không phải kim loại kiềm. Đây là ngoại lệ của nhóm IA.",
-     "Hydrogen sits in group IA but is a gas, not an alkali metal. It is the exception in that group."⟩,
-    ⟨"Khí hiếm được gọi là 'trơ' vì khó phản ứng hóa học, không phải vì chúng không dẫn điện. Xem [Bài 4](lesson:kim-loai-dan-dien-va-chat-tro).",
-     "Noble gases are called 'inert' because they hardly react chemically, not because they fail to conduct electricity. See [Lesson 4](lesson:kim-loai-dan-dien-va-chat-tro)."⟩
-  ]
+    ⟨"Trong mô hình trường trung bình, các electron khác che chắn hạt nhân. Viết Z hiệu dụng = Z−S, với S phụ thuộc độ xuyên sâu của obitan.", "In a mean-field picture other electrons screen the nucleus. Write effective charge as Z−S, where screening S depends on orbital penetration."⟩,
+    ⟨"Nếu Z=11 và giả sử S=9, thu được Z hiệu dụng bằng 2. Với cùng n, thang bán kính gần đúng n²/Z hiệu dụng giảm một nửa khi điện tích hiệu dụng tăng gấp đôi.", "For Z=11 and assumed S=9 the effective charge is 2. At fixed n, the approximate radius scale n² divided by effective charge halves when effective charge doubles."⟩,
+    ⟨"Trong nguyên tử nhiều electron, 2s xuyên sâu hơn nên chịu che chắn khác 2p.", "In a many-electron atom 2s penetrates farther and experiences different screening."⟩]
+  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Ước lượng điện tích hiệu dụng khi Z = 11 và độ che chắn bằng 8,8.", "Estimate effective nuclear charge for Z = 11 and shielding of 8.8."⟩, ⟨"Zeff = 11 − 8.8 = 2.2", "Zeff = 11 − 8.8 = 2.2"⟩] }]
+  confusions := [⟨"Trong nguyên tử nhiều electron, 2s xuyên sâu hơn nên chịu che chắn khác 2p.", "In a many-electron atom 2s penetrates farther and experiences different screening."⟩]
   selfCheck := [
-    { q := ⟨"Magie (Mg, Z = 12) ở chu kì nào và nhóm nào?",
-            "Magnesium (Mg, Z = 12): which period and which group is it in?"⟩,
-      a := ⟨"Chu kì 3 (có 3 lớp electron) và nhóm IIA (có 2 electron lớp ngoài cùng).",
-            "Period 3 (3 electron shells) and group IIA (2 outer electrons)."⟩ },
-    { q := ⟨"Vì sao Li và Na, cùng nhóm IA, có tính chất hóa học giống nhau?",
-            "Why do Li and Na, both in group IA, have similar chemical properties?"⟩,
-      a := ⟨"Vì cả hai đều có 1 electron ở lớp ngoài cùng.",
-            "Because both have 1 electron in the outer shell."⟩ },
-    { q := ⟨"Vì sao Ne và Ar được gọi là khí hiếm và rất khó phản ứng?",
-            "Why are Ne and Ar called noble gases and why do they hardly react?"⟩,
-      a := ⟨"Vì lớp ngoài cùng của chúng đã đầy 8 electron, nên không cần nhận hay nhường electron.",
-            "Because their outer shell is already full with 8 electrons, so they have no need to gain or give up electrons."⟩ }
-  ]
+    { q := ⟨"Vì sao 2s và 2p có thể khác năng lượng?", "Why can 2s and 2p differ in energy?"⟩, a := ⟨"Trong nguyên tử nhiều electron, 2s xuyên sâu hơn nên chịu che chắn khác 2p.", "In a many-electron atom 2s penetrates farther and experiences different screening."⟩ },
+    { q := ⟨"Ước lượng điện tích hiệu dụng khi Z = 11 và độ che chắn bằng 8,8.", "Estimate effective nuclear charge for Z = 11 and shielding of 8.8."⟩, a := ⟨"Zeff = 11 − 8.8 = 2.2", "Zeff = 11 − 8.8 = 2.2"⟩ }]
   scene := {
     alt := ⟨"Bảng tuần hoàn 18 nguyên tố đầu: bấm nút để làm nổi bật một chu kì hoặc một nhóm.",
            "Periodic table of the first 18 elements: press a button to highlight one period or one group."⟩

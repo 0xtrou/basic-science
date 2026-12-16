@@ -45,86 +45,18 @@ def facts : List Fact := [
 /-- Lesson `te-bao` (Bài 12, môn Sinh học, giai đoạn 2). -/
 def lesson : Option Lesson := some {
   slug := "te-bao"
-  description := ⟨"Tế bào là đơn vị cơ bản của sự sống, gồm màng, chất tế bào và nhân. Xoay mô hình 3D và xem từng bào quan.",
-                  "The cell is the basic unit of life: a membrane, cytoplasm and a nucleus. Turn the 3D model and see each organelle."⟩
-  lead := ⟨"Bạn, con mèo và cây hoa đều được xây từ những \"viên gạch\" rất nhỏ gọi là tế bào.",
-           "You, a cat and a flower are all built from tiny \"bricks\" called cells."⟩
+  description := ⟨"Khuếch tán và giới hạn kích thước tế bào. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Diffusion and cell size constraints. Examine the model, its assumptions and its limits."⟩
+  lead := ⟨"Khuếch tán và giới hạn kích thước tế bào. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Diffusion and cell size constraints. Examine the model, its assumptions and its limits."⟩
   concepts := ["te-bao", "bao-quan"]
   core := [
-    ⟨"Tế bào là đơn vị cơ bản của sự sống, gồm màng sinh chất, chất tế bào và vùng chứa ADN (ở tế bào nhân thực, vùng này là nhân có màng bao).",
-     "The cell is the basic unit of life: it has a cell membrane, cytoplasm and a region holding DNA (in eukaryotes this region is a nucleus with a membrane)."⟩,
-    ⟨"Tế bào nhân sơ (như vi khuẩn) chưa có màng nhân; tế bào nhân thực (động vật, thực vật, nấm) có nhân riêng.",
-     "A prokaryotic cell (such as bacteria) has no nuclear membrane; a eukaryotic cell (animals, plants, fungi) has a nucleus of its own."⟩,
-    ⟨"Mỗi bào quan có việc riêng: nhân giữ ADN, ti thể giải phóng năng lượng từ thức ăn và tích trữ vào ATP, ribôxôm tạo prôtêin.",
-     "Each organelle has its own job: the nucleus holds the DNA, mitochondria release energy from food and store it in ATP, ribosomes make proteins."⟩,
-    ⟨"Tế bào thực vật thường có thêm thành tế bào, lục lạp và không bào lớn; tế bào động vật thường không có.",
-     "A plant cell usually also has a cell wall, chloroplasts and a large vacuole; an animal cell usually does not."⟩
-  ]
-  sections := [
-    { heading := ⟨"Tế bào là gì?", "What is a cell?"⟩
-      paras := [
-        ⟨"Tế bào là đơn vị cấu tạo và chức năng cơ bản của mọi cơ thể sống.",
-         "The cell is the basic unit of structure and function of every living thing."⟩,
-        ⟨"Năm 1665, Rô-bơ Húc (Hooke) nhìn lát mỏng vỏ cây bần dưới kính hiển vi và gọi các ô nhỏ đó là \"tế bào\".",
-         "In 1665 Robert Hooke looked at a thin slice of cork under a microscope and called the tiny boxes \"cells\"."⟩
-      ]
-      bullets := []
-      table := none },
-    { heading := ⟨"Ba phần chính", "Three main parts"⟩
-      paras := [
-        ⟨"Một tế bào gồm **màng sinh chất** (lớp màng mỏng bao ngoài), **chất tế bào** (phần chất nằm giữa màng và nhân) và **nhân**. Tế bào nhân sơ thì chỉ có vùng nhân, không có màng nhân bao quanh.",
-         "A cell has a **cell membrane** (the thin skin on the outside), **cytoplasm** (the material between the membrane and the nucleus) and a **nucleus**. A prokaryotic cell has only a nuclear region, with no nuclear membrane around it."⟩
-      ]
-      bullets := []
-      table := none },
-    { heading := ⟨"Nhân sơ và nhân thực", "Prokaryotic and eukaryotic cells"⟩
-      paras := [
-        ⟨"Tế bào **nhân sơ** (như vi khuẩn) chưa có màng nhân, ADN nằm trong vùng nhân. Tế bào **nhân thực** (như động vật, thực vật, nấm) có nhân được màng nhân bao quanh, có nhiều bào quan, và thường lớn hơn nhiều.",
-         "A **prokaryotic** cell (such as bacteria) has no nuclear membrane; its DNA lies in a nuclear region. A **eukaryotic** cell (such as animals, plants and fungi) has a nucleus wrapped in a membrane, many organelles, and is usually much larger."⟩
-      ]
-      bullets := []
-      table := none },
-    { heading := ⟨"Các bào quan", "Organelles"⟩
-      paras := [
-        ⟨"**Bào quan** là các bộ phận nhỏ bên trong tế bào, mỗi bộ phận làm một việc riêng.",
-         "**Organelles** are the small parts inside a cell, each with its own job."⟩
-      ]
-      bullets := []
-      table := some {
-        caption := ⟨"Các bào quan chính", "Main organelles"⟩
-        header := [⟨"Bào quan", "Organelle"⟩, ⟨"Việc làm", "Job"⟩]
-        rows := [
-          [⟨"Nhân", "Nucleus"⟩, ⟨"Chứa ADN và điều khiển hoạt động của tế bào.", "Holds the DNA and directs the cell."⟩],
-          [⟨"Ti thể", "Mitochondrion"⟩, ⟨"Hô hấp tế bào: giải phóng năng lượng từ chất dinh dưỡng và tích trữ trong ATP.", "Cellular respiration: releases energy from nutrients and stores it in ATP."⟩],
-          [⟨"Lục lạp", "Chloroplast"⟩, ⟨"Chứa diệp lục, nơi quang hợp (chỉ có ở thực vật và tảo).", "Contains chlorophyll, where photosynthesis happens (only in plants and algae)."⟩],
-          [⟨"Ribôxôm", "Ribosome"⟩, ⟨"Nơi tổng hợp prôtêin.", "Where proteins are made."⟩]
-        ]
-      } },
-    { heading := ⟨"Động vật và thực vật khác nhau thế nào?", "How do animal and plant cells differ?"⟩
-      paras := [
-        ⟨"Tế bào thực vật thường có thêm **thành tế bào** (làm bằng xenlulôzơ), **lục lạp** và **không bào lớn** (một túi lớn trong tế bào). Tế bào động vật thường không có những thứ này.",
-         "A plant cell usually also has a **cell wall** (made of cellulose), **chloroplasts** and a **large vacuole** (one big sac inside the cell). An animal cell usually has none of these."⟩
-      ]
-      bullets := []
-      table := none }
-  ]
-  confusions := [
-    ⟨"Ti thể không tự \"tạo\" năng lượng từ hư không. Nó giải phóng năng lượng có sẵn trong thức ăn và tích trữ vào phân tử ATP, thứ mà tế bào dùng được. Xem thêm [Bài 6](lesson:nang-luong) về năng lượng.",
-     "Mitochondria do not make energy out of nothing. They release the energy stored in food and store it in ATP molecules, which the cell can use. See [Lesson 6](lesson:nang-luong) on energy."⟩,
-    ⟨"Vi khuẩn vẫn có ADN. Chúng không có màng nhân, nhưng ADN vẫn nằm trong vùng nhân.",
-     "Bacteria still have DNA. They have no nuclear membrane, but their DNA still lies in a nuclear region."⟩,
-    ⟨"Lục lạp không có ở tế bào động vật. Đừng nhầm với ti thể: cả hai đều là bào quan, nhưng lục lạp là nơi quang hợp.",
-     "Chloroplasts are not found in animal cells. Do not mix them up with mitochondria: both are organelles, but chloroplasts are where photosynthesis happens."⟩
-  ]
+    ⟨"Trong khuếch tán tự do một chiều, độ dịch chuyển bình phương trung bình là 2Dt. Thời gian đặc trưng để độ dịch chuyển căn quân phương đạt L là L²/(2D).", "In free one-dimensional diffusion the mean squared displacement is 2Dt. The characteristic time for root mean square displacement L is L²/(2D)."⟩,
+    ⟨"Với D=100 μm²/s, L=10 μm cho 0,5 s. Nếu L=100 μm thời gian tăng lên 50 s.", "With D=100 μm²/s, L=10 μm gives 0.5 s. At L=100 μm the time rises to 50 s."⟩,
+    ⟨"Không. Đây là thang thời gian thống kê. Trong ba chiều tự do, độ dịch chuyển bình phương trung bình là 6Dt.", "No. This is a statistical timescale. In three free dimensions the mean squared displacement is 6Dt."⟩]
+  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Thời gian để độ dời căn quân phương một chiều đạt 10 μm với D = 50 μm²/s?", "Time for 10 μm root mean square displacement in one dimension at D = 50 μm²/s?"⟩, ⟨"t = 10²/(2 × 50) = 1 s", "t = 10²/(2 × 50) = 1 s"⟩] }]
+  confusions := [⟨"Không. Đây là thang thời gian thống kê. Trong ba chiều tự do, độ dịch chuyển bình phương trung bình là 6Dt.", "No. This is a statistical timescale. In three free dimensions the mean squared displacement is 6Dt."⟩]
   selfCheck := [
-    { q := ⟨"Bộ phận nào có ở tế bào thực vật mà không có ở tế bào động vật?",
-            "Which parts does a plant cell have that an animal cell does not?"⟩,
-      a := ⟨"Thường là thành tế bào, lục lạp (ở các phần xanh) và không bào lớn.", "Usually the cell wall, chloroplasts (in green parts) and a large vacuole."⟩ },
-    { q := ⟨"ADN nằm ở đâu trong tế bào người?", "Where is the DNA in a human cell?"⟩,
-      a := ⟨"Phần lớn nằm trong nhân; ti thể cũng có ADN riêng.", "Most of it is in the nucleus; mitochondria also carry their own DNA."⟩ },
-    { q := ⟨"Vi khuẩn là tế bào nhân sơ hay nhân thực?", "Is a bacterium a prokaryotic or a eukaryotic cell?"⟩,
-      a := ⟨"Nhân sơ.", "Prokaryotic."⟩ }
-  ]
+    { q := ⟨"Đây có phải thời điểm mọi phân tử tới đích?", "Is this when every molecule reaches its destination?"⟩, a := ⟨"Không. Đây là thang thời gian thống kê. Trong ba chiều tự do, độ dịch chuyển bình phương trung bình là 6Dt.", "No. This is a statistical timescale. In three free dimensions the mean squared displacement is 6Dt."⟩ },
+    { q := ⟨"Thời gian để độ dời căn quân phương một chiều đạt 10 μm với D = 50 μm²/s?", "Time for 10 μm root mean square displacement in one dimension at D = 50 μm²/s?"⟩, a := ⟨"t = 10²/(2 × 50) = 1 s", "t = 10²/(2 × 50) = 1 s"⟩ }]
   scene := {
     alt := ⟨"Tế bào 3D cắt một góc: màng, nhân, ti thể, ribôxôm. Có thể chọn tế bào động vật hoặc thực vật.",
            "A cut-away 3D cell with membrane, nucleus, mitochondria and ribosomes. You can choose an animal or a plant cell."⟩

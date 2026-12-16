@@ -47,85 +47,18 @@ def facts : List Fact := [
 /-- Lesson `nguyen-tu-electron` (Bài 1, môn Hóa học, giai đoạn 1). -/
 def lesson : Option Lesson := some {
   slug := "nguyen-tu-electron"
-  description := ⟨"Nguyên tử gồm hạt nhân và các electron xếp thành lớp. Xoay mô hình 3D, đổi số proton và xem ion hình thành.",
-                  "An atom is a nucleus plus electrons in shells. Rotate the 3D model, change the proton count and watch ions form."⟩
-  lead := ⟨"Mọi thứ quanh ta đều làm từ nguyên tử. Mỗi nguyên tử có một hạt nhân rất nhỏ ở giữa, và các electron chuyển động xung quanh.",
-           "Everything around us is made of atoms. Each atom has a tiny nucleus in the middle with electrons moving around it."⟩
+  description := ⟨"Ion một electron và điện tích hạt nhân. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "One-electron ions and nuclear charge. Examine the model, its assumptions and its limits."⟩
+  lead := ⟨"Ion một electron và điện tích hạt nhân. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "One-electron ions and nuclear charge. Examine the model, its assumptions and its limits."⟩
   concepts := ["nguyen-tu", "electron-lop", "ion"]
   core := [
-    ⟨"Nguyên tử gồm hạt nhân (proton, và thường có nơtron) và các electron mang điện âm.",
-     "An atom is a nucleus (protons, and usually neutrons) plus electrons, which carry negative charge."⟩,
-    ⟨"Nguyên tử trung hòa về điện vì số proton bằng số electron.",
-     "An atom is electrically neutral because it has as many protons as electrons."⟩,
-    ⟨"Số proton Z quyết định nguyên tố: Z = 11 là natri, Z = 17 là clo.",
-     "The number of protons, Z, decides the element: Z = 11 is sodium, Z = 17 is chlorine."⟩,
-    ⟨"Với 18 nguyên tố đầu, electron xếp thành lớp 2, 8, 8; số electron ở lớp ngoài cùng quyết định tính chất hóa học.",
-     "For the first 18 elements, electrons sit in shells of 2, 8 and 8; the number in the outer shell decides chemical behaviour."⟩
-  ]
-  sections := [
-    { heading := ⟨"Ba loại hạt", "Three kinds of particles"⟩
-      paras := [
-        ⟨"Nguyên tử được làm từ ba loại hạt. **Proton** (hạt mang điện dương) và **nơtron** (hạt không mang điện, phần lớn nguyên tử có, riêng hiđro thường thì không) nằm trong hạt nhân ở giữa. **Electron** (hạt mang điện âm) nằm ở các lớp vỏ bên ngoài.",
-         "An atom is made of three kinds of particle. **Protons** (positively charged) and **neutrons** (no charge; most atoms have some, but ordinary hydrogen has none) sit in the nucleus in the middle. **Electrons** (negatively charged) sit in shells outside it."⟩,
-        ⟨"Một proton hoặc nơtron nặng gấp khoảng {q:nt-ti-so-khoi-luong} lần electron, nên gần như toàn bộ khối lượng nguyên tử nằm ở hạt nhân.",
-         "A proton or neutron is about {q:nt-ti-so-khoi-luong} times heavier than an electron, so nearly all of an atom's mass is in its nucleus."⟩,
-        ⟨"Đường kính nguyên tử cỡ {q:nt-duong-kinh}. Hạt nhân nhỏ hơn nguyên tử rất nhiều, nên phần lớn nguyên tử là khoảng trống.",
-         "An atom is about {q:nt-duong-kinh} across. The nucleus is far smaller than the whole atom, so most of an atom is empty space."⟩
-      ]
-      bullets := []
-      table := some {
-        caption := ⟨"Ba loại hạt", "Three kinds of particles"⟩
-        header := [⟨"Hạt", "Particle"⟩, ⟨"Điện tích", "Charge"⟩, ⟨"Vị trí", "Location"⟩]
-        rows := [
-          [.both "Proton", .both "+1", ⟨"Hạt nhân", "Nucleus"⟩],
-          [⟨"Nơtron", "Neutron"⟩, .both "0", ⟨"Hạt nhân", "Nucleus"⟩],
-          [.both "Electron", .both "−1", ⟨"Lớp vỏ", "Shells"⟩]
-        ]
-      } },
-    { heading := ⟨"Electron xếp thành lớp", "Electrons sit in shells"⟩
-      paras := [
-        ⟨"Electron không nằm lung tung. Chúng xếp thành từng **lớp**, tức là các nhóm electron có mức năng lượng gần nhau; hình vòng đồng tâm chỉ là cách vẽ minh họa. Với 18 nguyên tố đầu tiên: lớp 1 chứa tối đa 2 electron, lớp 2 tối đa 8, lớp 3 tối đa 8. Nguyên tử lớn hơn có nhiều lớp hơn; ở đây ta chỉ xét ba lớp đầu.",
-         "Electrons do not wander at random. They sit in **shells**: groups of electrons with similar energies. Nested rings are only a way to draw them. For the first 18 elements, shell 1 holds at most 2 electrons, shell 2 at most 8 and shell 3 at most 8. Bigger atoms have more shells; here we look at the first three."⟩
-      ]
-      bullets := [
-        ⟨"Natri (Na, Z = 11): 11 electron xếp 2, 8, 1.", "Sodium (Na, Z = 11): 11 electrons arranged 2, 8, 1."⟩,
-        ⟨"Clo (Cl, Z = 17): 17 electron xếp 2, 8, 7.", "Chlorine (Cl, Z = 17): 17 electrons arranged 2, 8, 7."⟩,
-        ⟨"Agon (Ar, Z = 18): 18 electron xếp 2, 8, 8.", "Argon (Ar, Z = 18): 18 electrons arranged 2, 8, 8."⟩
-      ]
-      table := none },
-    { heading := ⟨"Ion: khi nguyên tử mất hoặc nhận electron", "Ions: when an atom loses or gains electrons"⟩
-      paras := [
-        ⟨"Ion là nguyên tử (hoặc nhóm nguyên tử) đã mất hoặc nhận thêm electron, nên mang điện tích. **Số proton không đổi**, nên nó vẫn là nguyên tố cũ. Nguyên tử mất electron thành **ion dương**; nguyên tử nhận electron thành **ion âm**.",
-         "An ion is an atom (or group of atoms) that has lost or gained electrons, so it carries a charge. The **number of protons does not change**, so it is still the same element. An atom that loses electrons becomes a **positive ion**; one that gains electrons becomes a **negative ion**."⟩
-      ]
-      bullets := [
-        ⟨"Natri mất 1 electron: Na → Na⁺ (ion dương, còn 10 electron).",
-         "Sodium loses 1 electron: Na → Na⁺ (positive ion, 10 electrons left)."⟩,
-        ⟨"Clo nhận 1 electron: Cl → Cl⁻ (ion âm, có 18 electron, xếp 2, 8, 8 giống agon).",
-         "Chlorine gains 1 electron: Cl → Cl⁻ (negative ion, 18 electrons, arranged 2, 8, 8 like argon)."⟩
-      ]
-      table := none }
-  ]
-  confusions := [
-    ⟨"Electron không chạy theo vòng tròn như hành tinh quanh Mặt Trời. Các vòng trong hình chỉ là mô hình đơn giản; các môn học sau sẽ mô tả electron bằng đám mây xác suất.",
-     "Electrons do not circle the nucleus like planets around the Sun. The rings are a simple model; later courses describe electrons as a probability cloud."⟩,
-    ⟨"Hạt nhân trong hình được vẽ to hơn thật rất nhiều so với cả nguyên tử, để dễ nhìn.",
-     "The nucleus in the picture is drawn much larger than it really is compared with the whole atom, so it is easier to see."⟩,
-    ⟨"Đổi số electron chỉ tạo ra ion của cùng một nguyên tố. Muốn ra nguyên tố khác phải đổi số proton.",
-     "Changing only the electron count gives an ion of the same element. To get a different element you must change the number of protons."⟩
-  ]
+    ⟨"Trong thế Coulomb của hạt nhân điện tích Ze, năng lượng liên kết tỉ lệ Z². Với hạt nhân rất nặng so với electron, Eₙ≈−13,6Z²/n² eV.", "For a Coulomb potential with nuclear charge Ze, binding energy scales as Z². For a nucleus much heavier than the electron, Eₙ≈−13.6Z²/n² eV."⟩,
+    ⟨"He⁺ có Z=2 và một electron. Từ n=2 về n=1, năng lượng photon bằng 54,4−13,6=40,8 eV.", "He⁺ has Z=2 and one electron. From n=2 to n=1 the emitted photon carries 54.4−13.6=40.8 eV."⟩,
+    ⟨"Không. Tương tác đẩy giữa hai electron khiến bài toán không còn là hệ một electron.", "No. Electron repulsion makes it a many-body problem."⟩]
+  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Năng lượng mức n = 2 của He⁺?", "Energy of the n = 2 state in He⁺?"⟩, ⟨"E₂ = −13.6 × 2²/2² = −13.6 eV", "E₂ = −13.6 × 2²/2² = −13.6 eV"⟩] }]
+  confusions := [⟨"Không. Tương tác đẩy giữa hai electron khiến bài toán không còn là hệ một electron.", "No. Electron repulsion makes it a many-body problem."⟩]
   selfCheck := [
-    { q := ⟨"Natri có Z = 11. Nó có bao nhiêu electron và xếp thế nào?",
-            "Sodium has Z = 11. How many electrons does it have, and how are they arranged?"⟩,
-      a := ⟨"11 electron, xếp 2, 8, 1.", "11 electrons, arranged 2, 8, 1."⟩ },
-    { q := ⟨"Vì sao nguyên tử trung hòa về điện?", "Why is an atom electrically neutral?"⟩,
-      a := ⟨"Vì số proton (điện dương) bằng số electron (điện âm), nên các điện tích triệt tiêu nhau.",
-            "Because the number of protons (positive) equals the number of electrons (negative), so the charges cancel."⟩ },
-    { q := ⟨"Clo (Z = 17) nhận thêm 1 electron. Nó thành ion gì và có bao nhiêu electron?",
-            "Chlorine (Z = 17) gains one electron. Which ion is it, and how many electrons does it have?"⟩,
-      a := ⟨"Ion âm Cl⁻, có 18 electron, xếp 2, 8, 8 giống agon.",
-            "The negative ion Cl⁻, with 18 electrons arranged 2, 8, 8 like argon."⟩ }
-  ]
+    { q := ⟨"Có thể áp dụng trực tiếp cho heli trung hòa không?", "Can this formula directly describe neutral helium?"⟩, a := ⟨"Không. Tương tác đẩy giữa hai electron khiến bài toán không còn là hệ một electron.", "No. Electron repulsion makes it a many-body problem."⟩ },
+    { q := ⟨"Năng lượng mức n = 2 của He⁺?", "Energy of the n = 2 state in He⁺?"⟩, a := ⟨"E₂ = −13.6 × 2²/2² = −13.6 eV", "E₂ = −13.6 × 2²/2² = −13.6 eV"⟩ }]
   scene := {
     alt := ⟨"Mô hình nguyên tử: hạt nhân ở giữa, các electron chạy trên ba lớp vòng quanh.",
            "Atom model: a nucleus in the middle with electrons moving on three shells around it."⟩

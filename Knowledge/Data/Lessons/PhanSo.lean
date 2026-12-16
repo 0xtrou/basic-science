@@ -3,31 +3,27 @@ namespace Knowledge.Data.PhanSo
 open Knowledge
 
 def facts : List Fact := [
-  { id := "phan-so-rule", concept := "phan-so", statement := ⟨"Mẫu số cho biết một đơn vị được chia thành bao nhiêu phần bằng nhau.", "The denominator tells how many equal parts make one whole."⟩ }
-]
+  { id := "dao-ham-model-0", concept := "dao-ham", statement := ⟨"Với f(t)=t², hệ số góc cát tuyến từ 2 đến 2+h là D=(f(2+h)−f(2))/h. Khai triển bình phương cho D=4+h.", "For f(t)=t² the secant slope from 2 to 2+h is D=(f(2+h)−f(2))/h. Expanding the square gives D=4+h."⟩ }]
 
 def lesson : Option Lesson := some {
-  slug := "phan-so"
-  description := ⟨"Chia một thanh thành các phần bằng nhau rồi so sánh những phân số có cùng giá trị.", "Split a bar into equal pieces and compare fractions that represent the same amount."⟩
-  lead := ⟨"Hai bạn cùng ăn ba miếng bánh. Làm sao biết ai ăn nhiều hơn?", "Two friends each eat three slices of cake. How can you tell who ate more?"⟩
-  concepts := ["phan-so"]
+  slug := "dao-ham"
+  description := ⟨"Xét đạo hàm và sai phân. Đại lượng D biến đổi ra sao theo h?", "Explore derivatives and finite differences. How does D vary with h?"⟩
+  lead := ⟨"Xét đạo hàm và sai phân. Đại lượng D biến đổi ra sao theo h?", "Explore derivatives and finite differences. How does D vary with h?"⟩
+  concepts := ["dao-ham"]
   core := [
-    ⟨"Mẫu số cho biết một đơn vị được chia thành bao nhiêu phần bằng nhau.", "The denominator tells how many equal parts make one whole."⟩,
-    ⟨"Tử số đếm số phần được lấy. Trong 3/4, ta lấy ba phần tư.", "The numerator counts the parts taken. In 3/4 we take three quarters."⟩,
-    ⟨"Nhân cả tử và mẫu với cùng một số nguyên dương giữ nguyên giá trị phân số.", "Multiplying both terms by the same positive integer preserves the fraction."⟩]
-  sections := [{ heading := ⟨"Một nửa có thể là mấy miếng?", "How many pieces make half?"⟩, paras := [
-    ⟨"Chia bánh thành bốn phần bằng nhau rồi lấy hai phần. Cắt đôi từng phần, kể cả phần chưa lấy. Ta có bốn trong tám miếng, vẫn là nửa chiếc bánh.", "Take two equal quarters of a cake. Cut every piece in half, including the remaining pieces. You now have four of eight slices, still half the cake."⟩,
-    ⟨"So sánh 2/4 và 4/8. Quan sát độ dài phần được tô khi số miếng thay đổi.", "Compare 2/4 with 4/8. Watch the shaded length as the number of pieces changes."⟩] }]
-  confusions := [⟨"Cùng tử số chưa đủ để so sánh số bánh đã ăn. Cần biết kích thước bánh và kích thước mỗi miếng.", "Equal numerators alone cannot tell you how much cake was eaten. Both cake size and slice size matter."⟩]
+    ⟨"Với f(t)=t², hệ số góc cát tuyến từ 2 đến 2+h là D=(f(2+h)−f(2))/h. Khai triển bình phương cho D=4+h.", "For f(t)=t² the secant slope from 2 to 2+h is D=(f(2+h)−f(2))/h. Expanding the square gives D=4+h."⟩,
+    ⟨"h=0.5 → D=4.5", "h=0.5 → D=4.5"⟩,
+    ⟨"Giới hạn khi h tiến đến 0 là 4. Thế trực tiếp h=0 vào thương ban đầu gây phép chia cho 0.", "The limit as h tends to zero is 4. Substituting zero in the original quotient divides by zero."⟩]
+  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Tốc độ biến thiên trung bình ΔD/Δh trên toàn miền bằng (5 − (4.01)) / (1 − (0.01)) ≈ 1.", "The average rate of change ΔD/Δh over the full interval is (5 − (4.01)) / (1 − (0.01)) ≈ 1."⟩, ⟨"Nội suy tuyến tính từ hai đầu miền tại h = 0.5 cho 4.5. Sai lệch của mô hình so với đường cát tuyến là 4.5 − (4.5) ≈ 0.", "Linear interpolation between the endpoints at h = 0.5 predicts 4.5. The residual from the secant line is 4.5 − (4.5) ≈ 0."⟩] }]
+  confusions := [⟨"Hai đầu miền chỉ xác định đường cát tuyến. Kiểm tra thêm các điểm bên trong trước khi kết luận quan hệ tuyến tính.", "The endpoints determine only a secant line. Test interior points before inferring linearity."⟩]
   selfCheck := [
-    { q := ⟨"3/6 bằng bao nhiêu phần hai?", "How many halves is 3/6?"⟩, a := ⟨"Một nửa. Chia cả tử và mẫu cho 3 được 1/2.", "One half. Divide both terms by 3 to get 1/2."⟩ },
-    { q := ⟨"Cùng một thanh, 3/4 hay 3/8 dài hơn?", "On the same bar, which is longer, 3/4 or 3/8?"⟩, a := ⟨"3/4 dài gấp đôi vì mỗi phần tư bằng hai phần tám.", "3/4 is twice as long because each quarter is two eighths."⟩ }]
+    { q := ⟨"Tính D khi h = 0.5.", "Find D for h = 0.5."⟩, a := ⟨"h=0.5 → D=4.5", "h=0.5 → D=4.5"⟩ },
+    { q := ⟨"Khi h tăng từ 0.01 đến 1, độ biến thiên của D bằng bao nhiêu?", "As h changes from 0.01 to 1, what is the net change in D?"⟩, a := ⟨"Lấy giá trị cuối trừ giá trị đầu: 5 − (4.01) ≈ 0.99", "Subtract the initial value from the final value: 5 − (4.01) ≈ 0.99"⟩ }]
   scene := {
-    alt := ⟨"Thanh chia thành các phần bằng nhau, tô từ trái sang phải.", "A bar split into equal parts, shaded from left to right."⟩
-    altLong := ⟨"Thanh chia thành các phần bằng nhau, tô từ trái sang phải.", "A bar split into equal parts, shaded from left to right."⟩
-    caption := ⟨"So sánh 2/4 và 4/8. Quan sát độ dài phần được tô khi số miếng thay đổi.", "Compare 2/4 with 4/8. Watch the shaded length as the number of pieces changes."⟩
-    labels := [
-      ⟨"first", ⟨"Số phần bằng nhau", "Equal parts"⟩⟩, ⟨"second", ⟨"Số phần muốn tô", "Pieces to shade"⟩⟩, ⟨"result", ⟨"Phân số được tô", "Shaded fraction"⟩⟩]
+    alt := ⟨"Đồ thị D theo h trên miền từ 0.01 tới 1.", "Graph of D against h over the interval from 0.01 to 1."⟩
+    altLong := ⟨"Với f(t)=t², hệ số góc cát tuyến từ 2 đến 2+h là D=(f(2+h)−f(2))/h. Khai triển bình phương cho D=4+h.", "For f(t)=t² the secant slope from 2 to 2+h is D=(f(2+h)−f(2))/h. Expanding the square gives D=4+h."⟩
+    caption := ⟨"Thay đổi h và so sánh với điểm chuẩn h=0.5 → D=4.5.", "Vary h and compare with the reference point h=0.5 → D=4.5."⟩
+    labels := [⟨"first", ⟨"h", "h"⟩⟩, ⟨"result", ⟨"D", "D"⟩⟩]
   }
 }
 end Knowledge.Data.PhanSo

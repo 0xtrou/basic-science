@@ -59,86 +59,18 @@ def facts : List Fact := [
 /-- Lesson `nang-luong` (Bài 6, môn Vật lý, giai đoạn 1). -/
 def lesson : Option Lesson := some {
   slug := "nang-luong"
-  description := ⟨"Động năng, thế năng và cơ năng. Năng lượng không tự mất đi: ma sát biến một phần thành nhiệt. Xem con lắc đổi năng lượng.",
-                  "Kinetic and potential energy. Energy is never lost on its own: friction turns part of it into heat. Watch a pendulum trade energy."⟩
-  lead := ⟨"Quả bóng rơi, con lắc đung đưa, bóng đèn sáng: ở đâu cũng có năng lượng đổi từ dạng này sang dạng khác. Điều kỳ diệu là tổng của chúng không đổi.",
-           "A falling ball, a swinging pendulum, a glowing bulb: energy changes from one form to another everywhere. The remarkable part is that the total stays the same."⟩
+  description := ⟨"Dao động và tuyến tính hóa. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Oscillations and linearization. Examine the model, its assumptions and its limits."⟩
+  lead := ⟨"Dao động và tuyến tính hóa. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Oscillations and linearization. Examine the model, its assumptions and its limits."⟩
   concepts := ["nang-luong", "bao-toan-nang-luong"]
   core := [
-    ⟨"Động năng là năng lượng của vật đang chuyển động; thế năng trọng trường là năng lượng của vật ở trên cao, phụ thuộc vào mốc đã chọn. Vật bị biến dạng đàn hồi cũng có thế năng đàn hồi.",
-     "Kinetic energy belongs to a moving object; gravitational potential energy belongs to an object held up high and depends on the chosen reference level. An elastically deformed object also has elastic potential energy."⟩,
-    ⟨"Cơ năng là tổng động năng và thế năng.",
-     "Mechanical energy is kinetic plus potential energy."⟩,
-    ⟨"Năng lượng không tự sinh ra cũng không tự mất đi; nó chỉ đổi dạng hoặc chuyển từ vật này sang vật khác.",
-     "Energy is neither created nor destroyed on its own; it only changes form or moves from one object to another."⟩,
-    ⟨"Ma sát và sức cản thường biến một phần cơ năng thành nhiệt năng, nên cơ năng giảm đi. Ma sát nghỉ không nhất thiết làm giảm cơ năng.",
-     "Friction and drag usually convert part of the mechanical energy into internal (thermal) energy, so the mechanical energy drops; static friction does not necessarily reduce it."⟩
-  ]
-  sections := [
-    { heading := ⟨"Động năng và thế năng", "Kinetic and potential energy"⟩
-      paras := [
-        ⟨"**Động năng** là năng lượng của vật đang chuyển động, tính bằng Wđ = ½·m·v². Vật càng nặng hoặc càng nhanh thì động năng càng lớn.",
-         "**Kinetic energy** is the energy of a moving object: K = ½·m·v². The heavier or faster the object, the more kinetic energy it has."⟩,
-        ⟨"**Thế năng trọng trường** là năng lượng của vật ở trên cao. Trong trọng trường đều, Wt = m·g·h, với h là độ cao so với mốc đã chọn.",
-         "**Gravitational potential energy** is the energy of an object up high. In a uniform gravitational field, U = m·g·h, where h is its height above a chosen level."⟩
-      ]
-      bullets := [
-        ⟨"Cơ năng là tổng của động năng và thế năng.",
-         "Mechanical energy is kinetic energy plus potential energy."⟩,
-        ⟨"Năng lượng đo bằng **jun** (J).",
-         "Energy is measured in **joules** (J)."⟩
-      ]
-      table := none },
-    { heading := ⟨"Ví dụ: vật rơi", "Example: a falling object"⟩
-      paras := [
-        ⟨"Thả một vật 2 kg từ độ cao 5 m (lấy g = 10 m/s²). Lúc đầu nó có thế năng {q:nl-vi-du}.",
-         "Drop a 2 kg object from 5 m up (taking g = 10 m/s²). At the start it has {q:nl-vi-du} of potential energy."⟩,
-        ⟨"Khi chạm đất, nếu không có ma sát thì toàn bộ thế năng đã chuyển thành động năng: ½·2·v² = 100, nên v = 10 m/s.",
-         "On landing, with no friction, all the potential energy has become kinetic energy: ½·2·v² = 100, so v = 10 m/s."⟩
-      ]
-      bullets := []
-      table := none },
-    { heading := ⟨"Bảo toàn năng lượng", "Conservation of energy"⟩
-      paras := [
-        ⟨"Năng lượng **không tự sinh ra và không tự mất đi**. Nó chỉ chuyển từ dạng này sang dạng khác, hoặc từ vật này sang vật khác.",
-         "Energy is **never created or destroyed on its own**. It only changes form, or moves from one object to another."⟩,
-        ⟨"Khi có **ma sát** hoặc sức cản, một phần cơ năng biến thành **nhiệt**. Cơ năng giảm đi, nhưng tổng năng lượng vẫn không đổi.",
-         "When **friction** or drag is present, part of the mechanical energy turns into **heat**. Mechanical energy drops, but the total energy stays the same."⟩
-      ]
-      bullets := []
-      table := none },
-    { heading := ⟨"Năng lượng trong hóa đơn tiền điện", "Energy on your electricity bill"⟩
-      paras := [
-        ⟨"Điện năng dùng bằng công suất nhân với thời gian (khi công suất không đổi; nếu công suất thay đổi thì dùng công suất trung bình). Một thiết bị 1 kW chạy trong 1 giờ dùng hết **1 kWh**, đơn vị thường thấy trên hóa đơn điện.",
-         "Electrical energy used equals power times time (if power is constant; otherwise use the average power). A 1 kW device running for 1 hour uses **1 kWh**, the unit you see on an electricity bill."⟩,
-        ⟨"Một kWh bằng {q:nl-kwh-jun}.",
-         "One kWh equals {q:nl-kwh-jun}."⟩
-      ]
-      bullets := []
-      table := none }
-  ]
-  confusions := [
-    ⟨"Năng lượng 'bị mất' thường đã chuyển thành nhiệt, truyền sang vật khác, hoặc đổi sang dạng khác như âm thanh. Nó vẫn còn, chỉ không còn ở dạng ta cần.",
-     "Energy that seems 'lost' has usually turned into heat, passed to other objects, or changed into another form such as sound. It still exists, just not in the form we wanted."⟩,
-    ⟨"Năng lượng không phải là lực. Lực đo bằng N, còn năng lượng đo bằng J; xem thêm [Bài 5](lesson:chuyen-dong-va-luc).",
-     "Energy is not force. Force is measured in N and energy in J; see also [Lesson 5](lesson:chuyen-dong-va-luc)."⟩,
-    ⟨"kWh là đơn vị năng lượng, không phải công suất. Công suất cho biết năng lượng được dùng nhanh hay chậm.",
-     "kWh is a unit of energy, not power. Power tells how quickly energy is used."⟩
-  ]
+    ⟨"Mômen trọng lực quanh điểm treo cho θ″+(g/L)sin θ=0. Khi góc nhỏ tính bằng radian, sin θ≈θ và ω²=g/L.", "Gravitational torque gives θ″+(g/L)sin θ=0. At small angles in radians, sin θ≈θ and ω²=g/L."⟩,
+    ⟨"Từ T=2π√(L/g), với L=1 m và g=9,81 m/s² ta được 2,006 s. Sai số tương đối bậc đầu của chu kỳ do biên độ là θ₀²/16.", "From T=2π√(L/g), L=1 m and g=9.81 m/s² give 2.006 s. The leading relative period correction is θ₀²/16."⟩,
+    ⟨"Chu kỳ tăng gấp đôi ở cùng g và biên độ nhỏ. Ma sát làm cơ năng giảm.", "It doubles at fixed g and small amplitude. Friction dissipates mechanical energy."⟩]
+  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Chu kỳ con lắc đơn dài 0,25 m ở góc nhỏ?", "Small-angle period of a 0.25 m pendulum?"⟩, ⟨"T = 2π√(0.25/9.81) ≈ 1.00 s", "T = 2π√(0.25/9.81) ≈ 1.00 s"⟩] }]
+  confusions := [⟨"Chu kỳ tăng gấp đôi ở cùng g và biên độ nhỏ. Ma sát làm cơ năng giảm.", "It doubles at fixed g and small amplitude. Friction dissipates mechanical energy."⟩]
   selfCheck := [
-    { q := ⟨"Một vật 2 kg ở độ cao 5 m, lấy g = 10 m/s². Nó có thế năng bao nhiêu?",
-            "An object of 2 kg is 5 m up, taking g = 10 m/s². How much potential energy does it have?"⟩,
-      a := ⟨"Wt = m·g·h = 2 × 10 × 5 = 100 J.",
-            "U = m·g·h = 2 × 10 × 5 = 100 J."⟩ },
-    { q := ⟨"Thả vật đó từ trạng thái nghỉ, khi chạm đất nếu không có ma sát thì vận tốc bằng bao nhiêu?",
-            "Released from rest, when that object hits the ground with no friction, what is its speed?"⟩,
-      a := ⟨"Động năng ngay trước khi chạm đất bằng thế năng ban đầu: ½·2·v² = 100, nên v = 10 m/s.",
-            "Kinetic energy just before impact equals the initial gravitational potential energy: ½·2·v² = 100, so v = 10 m/s."⟩ },
-    { q := ⟨"Bóng đèn 100 W bật liên tục trong 10 giờ dùng bao nhiêu kWh?",
-            "A 100 W bulb is on for 10 hours. How many kWh does it use?"⟩,
-      a := ⟨"100 W = 0,1 kW; 0,1 kW × 10 giờ = 1 kWh.",
-            "100 W = 0.1 kW; 0.1 kW × 10 hours = 1 kWh."⟩ }
-  ]
+    { q := ⟨"Tăng chiều dài bốn lần có làm chu kỳ tăng bốn lần?", "Does quadrupling length quadruple the period?"⟩, a := ⟨"Chu kỳ tăng gấp đôi ở cùng g và biên độ nhỏ. Ma sát làm cơ năng giảm.", "It doubles at fixed g and small amplitude. Friction dissipates mechanical energy."⟩ },
+    { q := ⟨"Chu kỳ con lắc đơn dài 0,25 m ở góc nhỏ?", "Small-angle period of a 0.25 m pendulum?"⟩, a := ⟨"T = 2π√(0.25/9.81) ≈ 1.00 s", "T = 2π√(0.25/9.81) ≈ 1.00 s"⟩ }]
   scene := {
     alt := ⟨"Con lắc đung đưa; ba cột bên phải cho thấy thế năng, động năng và nhiệt đổi theo thời gian.",
            "A swinging pendulum; three bars on the right show how potential energy, kinetic energy and heat change over time."⟩

@@ -200,7 +200,7 @@ async function visit(context, prof, pg, base, root, full, summaries, requireMode
         fontsCss: !!document.querySelector('link[href^="/vendor/goozz/fonts.css"]'),
         material: document.body.dataset.material,
         gzPage: getComputedStyle(document.documentElement).getPropertyValue('--gz-page').trim(),
-        fontLoaded: document.fonts.check('16px "Space Grotesk"'),
+        fontLoaded: document.fonts.check('16px "Goozz Sans Text"'),
         bodyFont: getComputedStyle(document.body).fontFamily,
         plainButtons: [...document.querySelectorAll('button')].filter((b) => !gzClass.test(b.className)).map((b) => b.outerHTML.slice(0, 120)),
         plainRanges: [...document.querySelectorAll('input[type=range]')].filter((r) => !r.classList.contains('kn-range')).map((r) => r.outerHTML.slice(0, 120)),
@@ -216,8 +216,8 @@ async function visit(context, prof, pg, base, root, full, summaries, requireMode
     if (!gz.fontsCss) reasons.push('missing link /vendor/goozz/fonts.css');
     if (!gz.gzPage) reasons.push('--gz-page is empty: Goozz CSS not loaded');
     if (gz.material !== "business") reasons.push("missing Goozz Business material");
-    if (!gz.fontLoaded) reasons.push('font "Space Grotesk" not loaded');
-    if (!gz.bodyFont.startsWith('"Space Grotesk"')) reasons.push(`body font-family is ${gz.bodyFont}`);
+    if (!gz.fontLoaded) reasons.push('font "Goozz Sans Text" not loaded');
+    if (!gz.bodyFont.startsWith('"Goozz Sans Text"')) reasons.push(`body font-family is ${gz.bodyFont}`);
     for (const h of gz.plainButtons) reasons.push(`button without gz class: ${h}`);
     for (const h of gz.plainRanges) reasons.push(`range without kn-range class: ${h}`);
     if (gz.toggleOutside) reasons.push(`${gz.toggleOutside} gz-toggle outside a .gz-toggle-group`);
@@ -364,16 +364,16 @@ async function visit(context, prof, pg, base, root, full, summaries, requireMode
         const wantModels = expectedModels(root, pg.slug, requireModels);
         if (models !== wantModels) reasons.push(`canvas data-models is "${models}", expected "${wantModels}"`);
         const example = {
-          'phan-so': [8, 4, '4/8 = 0.5'],
-          'phan-tram': [25, 160, '25% = 40'],
-          'hinh-chu-nhat': [4, 3, '12 m²     2 × (4 + 3) = 14 m'],
-          'do-luong-va-don-vi': [9, 3, '60 mm = 6 cm = 0.06 m'],
+          'dao-ham': [0.25, 'D = 4.25'],
+          'tich-phan': [2, 'S = 0.625'],
+          'dai-so-tuyen-tinh': [1, 'det A = 0'],
+          'bat-dinh-do': [4, 'u (m) = 5'],
         }[pg.slug];
         if (example) {
           const controls = page.locator('.stage__controls input[type=range]');
-          for (const i of [0, 1]) await controls.nth(i).fill(String(example[i]));
+          await controls.first().fill(String(example[0]));
           const answer = await page.locator('.readout__value').textContent();
-          if (!answer.replace(',', '.').includes(example[2])) reasons.push('unexpected diagram result: ' + answer);
+          if (!answer.replace(',', '.').includes(example[1])) reasons.push('unexpected diagram result: ' + answer);
           await page.locator('.lab__reset').click();
         }
         const blank = await nonBlankProblem(page);
@@ -502,11 +502,13 @@ async function layoutChecks(browser, base, slug) {
       await page.goto(`${base}/bai/${slug}/`, { waitUntil: 'load', timeout: 60000 });
       const r = await page.evaluate(() => {
         const vis = (el) => !!el && getComputedStyle(el).display !== 'none' && el.getBoundingClientRect().width > 0;
-        return { side: vis(document.querySelector('.course-sidebar')), opener: vis(document.querySelector('#curriculum-open')),
+        const sticky = [...document.querySelectorAll('body *')].filter(el => getComputedStyle(el).position === 'sticky' && vis(el));
+        return { sticky: sticky.map(el => el.className).join(','), side: vis(document.querySelector('.course-sidebar')), opener: vis(document.querySelector('#curriculum-open')),
           listStyle: getComputedStyle(document.querySelector('ol.curriculum')).listStyleType, overflow: document.documentElement.scrollWidth - innerWidth };
       });
       const ok = want === 'sidebar' ? r.side && !r.opener : want === 'opener' ? r.opener && !r.side : r.side !== r.opener;
       if (!ok) problems.push(`layout ${width}px: sidebar visible=${r.side}, opener visible=${r.opener}`);
+      if (r.sticky !== (r.side ? 'course-sidebar' : '')) problems.push(`layout ${width}px: unexpected sticky elements ${r.sticky}`);
       if (r.listStyle !== 'none') problems.push(`layout ${width}px: ol.curriculum list-style-type is "${r.listStyle}"`);
       if (r.overflow > 0) problems.push(`layout ${width}px: horizontal overflow of ${r.overflow} px`);
     } finally {

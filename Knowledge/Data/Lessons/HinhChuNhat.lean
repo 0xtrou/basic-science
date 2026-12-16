@@ -3,31 +3,27 @@ namespace Knowledge.Data.HinhChuNhat
 open Knowledge
 
 def facts : List Fact := [
-  { id := "hinh-chu-nhat-rule", concept := "hinh-chu-nhat", statement := ⟨"Hình chữ nhật có diện tích bằng chiều dài nhân chiều rộng.", "The area of a rectangle is its length times its width."⟩ }
-]
+  { id := "dai-so-tuyen-tinh-model-0", concept := "dai-so-tuyen-tinh", statement := ⟨"Ma trận A có hai cột (a,1) và (2,2). Hình vuông đơn vị biến thành hình bình hành có diện tích định hướng det A=2a−2.", "Matrix A has columns (a,1) and (2,2). The unit square maps to a parallelogram with signed area det A=2a−2."⟩ }]
 
 def lesson : Option Lesson := some {
-  slug := "hinh-chu-nhat"
-  description := ⟨"Ghép các ô vuông thành hình chữ nhật và tìm hai hình cùng chu vi nhưng khác diện tích.", "Build rectangles from unit squares and find two with equal perimeters but different areas."⟩
-  lead := ⟨"Cùng 14 mét hàng rào, bạn có thể quây được những mảnh vườn rộng bao nhiêu?", "How much garden space can you enclose with 14 metres of fencing?"⟩
-  concepts := ["hinh-chu-nhat"]
+  slug := "dai-so-tuyen-tinh"
+  description := ⟨"Xét định thức và biến đổi tuyến tính. Đại lượng det A biến đổi ra sao theo a?", "Explore determinants and linear maps. How does det A vary with a?"⟩
+  lead := ⟨"Xét định thức và biến đổi tuyến tính. Đại lượng det A biến đổi ra sao theo a?", "Explore determinants and linear maps. How does det A vary with a?"⟩
+  concepts := ["dai-so-tuyen-tinh"]
   core := [
-    ⟨"Hình chữ nhật có diện tích bằng chiều dài nhân chiều rộng.", "The area of a rectangle is its length times its width."⟩,
-    ⟨"Chu vi là tổng độ dài bốn cạnh, bằng hai lần tổng chiều dài và chiều rộng.", "The perimeter is the sum of the four sides, twice the sum of length and width."⟩,
-    ⟨"Nếu cạnh đo bằng mét thì chu vi tính bằng m và diện tích tính bằng m².", "For sides measured in metres, perimeter is in m and area is in m²."⟩]
-  sections := [{ heading := ⟨"Đếm ô và đi quanh mép", "Count tiles and walk the edge"⟩, paras := [
-    ⟨"Vườn 5 m × 2 m có hai hàng, mỗi hàng năm ô vuông cạnh 1 m. Diện tích là 10 m². Đi quanh mép hết 5 + 2 + 5 + 2 = 14 m.", "A 5 m by 2 m garden has two rows of five unit squares. Its area is 10 m². Walking the edge covers 5 + 2 + 5 + 2 = 14 m."⟩,
-    ⟨"Thử đổi từ 5 × 2 sang 4 × 3. Chu vi vẫn là 14 m nhưng diện tích tăng thêm 2 m².", "Change 5 × 2 to 4 × 3. The perimeter stays at 14 m but the area grows by 2 m²."⟩] }]
-  confusions := [⟨"Các cạnh chung giữa hai ô nằm trong vườn nên không tính vào chu vi.", "Shared edges inside the garden do not count towards its perimeter."⟩]
+    ⟨"Ma trận A có hai cột (a,1) và (2,2). Hình vuông đơn vị biến thành hình bình hành có diện tích định hướng det A=2a−2.", "Matrix A has columns (a,1) and (2,2). The unit square maps to a parallelogram with signed area det A=2a−2."⟩,
+    ⟨"a=3 → det A=4", "a=3 → det A=4"⟩,
+    ⟨"Tại a=1 hai cột phụ thuộc tuyến tính nên không có nghịch đảo. Định thức âm đảo hướng, diện tích hình học vẫn dương.", "At a=1 the columns are dependent and no inverse exists. A negative determinant reverses orientation while geometric area remains positive."⟩]
+  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Tốc độ biến thiên trung bình Δdet A/Δa trên toàn miền bằng (8 − (-12)) / (5 − (-5)) ≈ 2.", "The average rate of change Δdet A/Δa over the full interval is (8 − (-12)) / (5 − (-5)) ≈ 2."⟩, ⟨"Nội suy tuyến tính từ hai đầu miền tại a = 3 cho 4. Sai lệch của mô hình so với đường cát tuyến là 4 − (4) ≈ 0.", "Linear interpolation between the endpoints at a = 3 predicts 4. The residual from the secant line is 4 − (4) ≈ 0."⟩] }]
+  confusions := [⟨"Hai đầu miền chỉ xác định đường cát tuyến. Kiểm tra thêm các điểm bên trong trước khi kết luận quan hệ tuyến tính.", "The endpoints determine only a secant line. Test interior points before inferring linearity."⟩]
   selfCheck := [
-    { q := ⟨"Hình vuông cạnh 3 m có diện tích bao nhiêu?", "What is the area of a square with side 3 m?"⟩, a := ⟨"3 × 3 = 9 m².", "3 × 3 = 9 m²."⟩ },
-    { q := ⟨"Gấp đôi cả hai cạnh thì diện tích thay đổi thế nào?", "What happens to the area if both dimensions double?"⟩, a := ⟨"Diện tích gấp bốn vì mỗi thừa số đều gấp đôi.", "It quadruples because each factor doubles."⟩ }]
+    { q := ⟨"Tính det A khi a = 3.", "Find det A for a = 3."⟩, a := ⟨"a=3 → det A=4", "a=3 → det A=4"⟩ },
+    { q := ⟨"Khi a tăng từ -5 đến 5, độ biến thiên của det A bằng bao nhiêu?", "As a changes from -5 to 5, what is the net change in det A?"⟩, a := ⟨"Lấy giá trị cuối trừ giá trị đầu: 8 − (-12) ≈ 20", "Subtract the initial value from the final value: 8 − (-12) ≈ 20"⟩ }]
   scene := {
-    alt := ⟨"Các ô vuông cạnh 1 m xếp thành hình chữ nhật.", "Squares with one-metre sides form a rectangle."⟩
-    altLong := ⟨"Các ô vuông cạnh 1 m xếp thành hình chữ nhật.", "Squares with one-metre sides form a rectangle."⟩
-    caption := ⟨"Thử đổi từ 5 × 2 sang 4 × 3. Chu vi vẫn là 14 m nhưng diện tích tăng thêm 2 m².", "Change 5 × 2 to 4 × 3. The perimeter stays at 14 m but the area grows by 2 m²."⟩
-    labels := [
-      ⟨"first", ⟨"Chiều dài (m)", "Length (m)"⟩⟩, ⟨"second", ⟨"Chiều rộng (m)", "Width (m)"⟩⟩, ⟨"result", ⟨"Diện tích và chu vi", "Area and perimeter"⟩⟩]
+    alt := ⟨"Đồ thị det A theo a trên miền từ -5 tới 5.", "Graph of det A against a over the interval from -5 to 5."⟩
+    altLong := ⟨"Ma trận A có hai cột (a,1) và (2,2). Hình vuông đơn vị biến thành hình bình hành có diện tích định hướng det A=2a−2.", "Matrix A has columns (a,1) and (2,2). The unit square maps to a parallelogram with signed area det A=2a−2."⟩
+    caption := ⟨"Thay đổi a và so sánh với điểm chuẩn a=3 → det A=4.", "Vary a and compare with the reference point a=3 → det A=4."⟩
+    labels := [⟨"first", ⟨"a", "a"⟩⟩, ⟨"result", ⟨"det A", "det A"⟩⟩]
   }
 }
 end Knowledge.Data.HinhChuNhat

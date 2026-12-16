@@ -11,7 +11,7 @@ const STATIC_T = 2;
 const FIXED = { proton: 0xB04A2C, neutron: 0xA89880, electron: 0x3E88B5, cation: 0xD9772B, anion: 0x7E63A8, gold: 0xE2A93A, silver: 0xB8C0C8, copper: 0xB8672E, aluminium: 0xA9B4BE, iron: 0x7A7F87, accent: 0x6FB7CF, warn: 0xE2A93A, good: 0x5E9A3A, bad: 0xC0452F };
 const TOKENS = { bg: '--gz-page', panel: '--gz-surface', text: '--gz-text', muted: '--gz-text-muted', ink: '--gz-outline', primary: '--gz-primary', secondary: '--gz-secondary', success: '--gz-success', reward: '--gz-reward', danger: '--gz-danger', info: '--gz-info' };
 const FALLBACK = { bg: 0xF3E7C9, panel: 0xFBF4E2, text: 0x3B2618, muted: 0x6B4E36, ink: 0x5A3A28, primary: 0xB04A2C, secondary: 0xE9C77E, success: 0x4F7330, reward: 0xE2A93A, danger: 0x9E3A2C, info: 0x5D7486 };
-const PLASTIC = { plastic: [0.62, 0.05], wall: [0.38, 0.04] };
+const PLASTIC = { plastic: [0.46, 0.07], wall: [0.38, 0.04] };
 const MAP_KEYS = ['map', 'alphaMap', 'emissiveMap', 'normalMap', 'roughnessMap', 'metalnessMap', 'aoMap', 'lightMap', 'bumpMap', 'displacementMap', 'envMap'];
 let uid = 0;
 
@@ -78,14 +78,16 @@ export async function runScene(canvas, sceneUrl, page) {
   key.position.set(3, 5, 6);
   const fill = new THREE.DirectionalLight(0xcfe3ff, 0.5);
   fill.position.set(-5, 2, 3);
-  scene.add(key, fill);
+  const rim = new THREE.DirectionalLight(0x91dfff, 1.05);
+  rim.position.set(-3, 4, -5);
+  scene.add(key, fill, rim);
   let envTarget = null;
   try {
     const pmrem = new THREE.PMREMGenerator(renderer);
     envTarget = pmrem.fromScene(new RoomEnvironment(), 0.04);
     pmrem.dispose();
     scene.environment = envTarget.texture;
-    scene.environmentIntensity = 0.35;
+    scene.environmentIntensity = 0.46;
   } catch (err) {
     console.warn('[scene] environment unavailable: ' + err);
   }
@@ -458,7 +460,15 @@ export async function runScene(canvas, sceneUrl, page) {
   document.addEventListener('visibilitychange', onVisibility);
   window.addEventListener('pagehide', dispose, { once: true });
 
+  function themeChanged() {
+    Object.assign(palette, readPalette());
+    if (scene.background?.isColor) scene.background.set(palette.bg);
+    api?.refresh?.();
+    if (reducedMotion) guard(staticFrame);
+  }
+  window.addEventListener('academy-theme', themeChanged);
   function dispose() {
+    window.removeEventListener('academy-theme', themeChanged);
     if (disposed) return;
     disposed = true;
     stopLoop();

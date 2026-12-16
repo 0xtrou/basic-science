@@ -1,5 +1,5 @@
-// Course progress kept in localStorage ("kn-progress"); every link works without it.
-const KEY = 'kn-progress';
+// Course progress kept in localStorage ("kn-progress-v2"); every link works without it.
+const KEY = 'kn-progress-v2';
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => [...document.querySelectorAll(s)];
 const rows = $$('a[data-slug]');
@@ -98,7 +98,7 @@ if (tocLinks.length && 'IntersectionObserver' in window) {
     if (!hit) return;
     for (const a of tocLinks) a.toggleAttribute('aria-current', a.getAttribute('href') === `#${hit.target.id}`);
     for (const a of tocLinks) if (a.hasAttribute('aria-current')) a.setAttribute('aria-current', 'location');
-  }, { rootMargin: '-80px 0px -65% 0px' });
+  }, { rootMargin: '-16px 0px -65% 0px' });
   for (const id of new Set(tocLinks.map((a) => a.getAttribute('href').slice(1)))) { const el = document.getElementById(id); if (el) spy.observe(el); }
 }
 render();
@@ -106,14 +106,14 @@ render();
 const vi = document.documentElement.lang === 'vi';
 const tr = (en, vn) => vi ? vn : en;
 function studyTime() {
-  try { return Number(localStorage.getItem('kn-study-ms')) || 0; } catch { return 0; }
+  try { return Number(localStorage.getItem('kn-study-ms-v2')) || 0; } catch { return 0; }
 }
 if (slug) {
   let since = document.hidden ? null : performance.now();
   function record() {
     const now = performance.now();
     if (since !== null) {
-      try { localStorage.setItem('kn-study-ms', studyTime() + now - since); } catch {}
+      try { localStorage.setItem('kn-study-ms-v2', studyTime() + now - since); } catch {}
     }
     since = document.hidden ? null : now;
   }
@@ -122,7 +122,7 @@ if (slug) {
   window.addEventListener('pageshow', () => { if (!document.hidden) since = performance.now(); });
 }
 const results = {};
-try { Object.assign(results, JSON.parse(localStorage.getItem('kn-quiz'))); } catch {}
+try { Object.assign(results, JSON.parse(localStorage.getItem('kn-quiz-v2'))); } catch {}
 const library = $$('.experiments a');
 if (library.length) {
   const done = library.filter(a => state.done.includes(a.dataset.id)).length;
@@ -160,7 +160,7 @@ for (const prediction of $$('.prediction')) {
     results[prediction.dataset.quiz] = right;
     prediction.dataset.correct = right;
     if (chapter) chapter.querySelector('summary span').textContent = chapter.querySelectorAll('[data-correct=true]').length + ' / ' + chapter.querySelectorAll('.prediction').length;
-    try { localStorage.setItem('kn-quiz', JSON.stringify(results)); } catch {}
+    try { localStorage.setItem('kn-quiz-v2', JSON.stringify(results)); } catch {}
     prediction.querySelector('output').textContent = right ? tr('Correct · 1/1','Đúng · 1/1') :
       tr('0/1 · Review the key ideas and try again.','0/1 · Xem lại ý chính rồi thử lại.');
     for (const b of prediction.querySelectorAll('button')) b.setAttribute('aria-pressed',String(b === button));

@@ -51,85 +51,18 @@ def facts : List Fact := [
 /-- Lesson `lien-ket-hoa-hoc` (Bài 3, môn Hóa học, giai đoạn 1). -/
 def lesson : Option Lesson := some {
   slug := "lien-ket-hoa-hoc"
-  description := ⟨"Nguyên tử nối với nhau bằng cách cho, nhận hoặc dùng chung electron. Xem liên kết ion trong NaCl và cộng hóa trị trong H₂O.",
-                  "Atoms bond by giving, taking or sharing electrons. Watch the ionic bond in NaCl and the covalent bond in H₂O."⟩
-  lead := ⟨"Nguyên tử đứng một mình thường chưa 'ổn'. Chúng nối với nhau bằng cách cho, nhận hoặc dùng chung electron.",
-           "A lone atom is often not yet 'settled'. Atoms join together by giving, taking or sharing electrons."⟩
+  description := ⟨"Obitan phân tử và bậc liên kết. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Molecular orbitals and bond order. Examine the model, its assumptions and its limits."⟩
+  lead := ⟨"Obitan phân tử và bậc liên kết. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Molecular orbitals and bond order. Examine the model, its assumptions and its limits."⟩
   concepts := ["lien-ket-ion", "lien-ket-cong-hoa-tri"]
   core := [
-    ⟨"Nguyên tử thường liên kết để lớp electron ngoài cùng đầy, giống khí hiếm.",
-     "Atoms usually bond so that their outer shell fills up, like a noble gas."⟩,
-    ⟨"Liên kết ion: thường gặp giữa kim loại (cho electron) và phi kim (nhận electron). Bản chất là lực hút tĩnh điện giữa hai ion trái dấu; ví dụ NH₄Cl có ion amoni NH₄⁺ không chứa kim loại.",
-     "Ionic bond: often formed between a metal (gives electrons) and a non-metal (takes them). At heart it is electrostatic attraction between oppositely charged ions; for example NH₄Cl contains the ammonium ion NH₄⁺, which has no metal."⟩,
-    ⟨"Liên kết cộng hóa trị: các nguyên tử phi kim dùng chung cặp electron.",
-     "Covalent bond: non-metal atoms share pairs of electrons."⟩,
-    ⟨"Kim loại với phi kim thường tạo liên kết ion; phi kim với phi kim thường tạo liên kết cộng hóa trị.",
-     "A metal with a non-metal usually forms an ionic bond; two non-metals usually form a covalent bond."⟩
-  ]
-  sections := [
-    { heading := ⟨"Vì sao nguyên tử liên kết?", "Why do atoms bond?"⟩
-      paras := [
-        ⟨"Lớp electron ngoài cùng đủ 8 electron (riêng hiđro và heli là 2) thì nguyên tử bền, giống khí hiếm. Đây gọi là **quy tắc bát tử**. Đó là một xu hướng chứ không phải luật tuyệt đối.",
-         "An atom is stable when its outer shell holds 8 electrons (2 for hydrogen and helium), like a noble gas. This is the **octet rule**. It is a tendency, not a strict law."⟩
-      ]
-      bullets := []
-      table := none },
-    { heading := ⟨"Liên kết ion: cho và nhận", "Ionic bond: giving and taking"⟩
-      paras := [
-        ⟨"Trong **muối ăn** (natri clorua, NaCl), natri (Na) có 1 electron ở lớp ngoài cùng, còn clo (Cl) có 7. Na nhường 1 electron cho Cl. Khi đó hai nguyên tử trở thành hai ion trái dấu và hút nhau.",
-         "In **table salt** (sodium chloride, NaCl), sodium (Na) has 1 outer electron and chlorine (Cl) has 7. Na gives one electron to Cl. The two atoms then become oppositely charged ions that attract each other."⟩,
-        ⟨"Ở thể rắn, NaCl không tồn tại thành từng phân tử riêng lẻ. Nó là tinh thể gồm rất nhiều ion Na⁺ và Cl⁻ xếp xen kẽ, và nóng chảy ở khoảng {q:lk-nacl-nong-chay}.",
-         "In the solid state NaCl does not exist as separate molecules. It is a crystal of countless Na⁺ and Cl⁻ ions packed side by side, and it melts at about {q:lk-nacl-nong-chay}."⟩
-      ]
-      bullets := [
-        ⟨"Na (2, 8, 1) nhường 1 electron thành Na⁺ (2, 8).", "Na (2, 8, 1) gives 1 electron and becomes Na⁺ (2, 8)."⟩,
-        ⟨"Cl (2, 8, 7) nhận 1 electron thành Cl⁻ (2, 8, 8).", "Cl (2, 8, 7) takes 1 electron and becomes Cl⁻ (2, 8, 8)."⟩
-      ]
-      table := none },
-    { heading := ⟨"Liên kết cộng hóa trị: dùng chung", "Covalent bond: sharing"⟩
-      paras := [
-        ⟨"Trong **phân tử** nước H₂O (nhóm các nguyên tử liên kết với nhau), oxi (O, 2, 6) dùng chung 2 cặp electron với 2 nguyên tử hiđro. Nhờ vậy O có đủ 8 electron ngoài cùng, và mỗi H có đủ 2.",
-         "In a water **molecule** H₂O (a group of atoms bonded together), oxygen (O, 2, 6) shares 2 pairs of electrons with 2 hydrogen atoms. So O gets 8 outer electrons, and each H gets 2."⟩,
-        ⟨"Phân tử nước có dạng gấp khúc, góc liên kết khoảng {q:lk-nuoc-goc}. Phân tử O₂ có liên kết đôi, còn N₂ có liên kết ba.",
-         "The water molecule is bent, with a bond angle of about {q:lk-nuoc-goc}. O₂ has a double bond and N₂ has a triple bond."⟩
-      ]
-      bullets := []
-      table := none },
-    { heading := ⟨"So sánh hai loại", "Comparing the two kinds"⟩
-      paras := []
-      bullets := []
-      table := some {
-        caption := ⟨"Liên kết ion và liên kết cộng hóa trị", "Ionic and covalent bonds"⟩
-        header := [⟨"Tiêu chí", "Aspect"⟩, ⟨"Liên kết ion", "Ionic bond"⟩, ⟨"Liên kết cộng hóa trị", "Covalent bond"⟩]
-        rows := [
-          [⟨"Tạo bởi", "Formed between"⟩, ⟨"Kim loại và phi kim", "A metal and a non-metal"⟩, ⟨"Các phi kim", "Non-metals"⟩],
-          [⟨"Electron", "Electrons"⟩, ⟨"Cho và nhận, tạo thành ion", "Given and taken, forming ions"⟩, ⟨"Dùng chung thành cặp", "Shared as pairs"⟩],
-          [⟨"Ví dụ", "Example"⟩, .both "NaCl", .both "H₂O, O₂, N₂"]
-        ]
-      } }
-  ]
-  confusions := [
-    ⟨"Ở thể rắn, NaCl không phải là một phân tử riêng lẻ mà là một tinh thể gồm vô số ion Na⁺ và Cl⁻. (Trong hơi, NaCl có thể tồn tại dưới dạng phân tử riêng lẻ.)",
-     "In the solid, NaCl is not a single molecule; it is a crystal made of countless Na⁺ and Cl⁻ ions. (In vapour, NaCl can exist as separate molecules.)"⟩,
-    ⟨"Muối ăn rắn có ion nhưng không dẫn điện, vì các ion bị giữ cố định. Khi nóng chảy hoặc tan trong nước, các ion mới di chuyển tự do và dẫn điện. Kim loại dẫn điện theo cách khác, xem [Bài 4](lesson:kim-loai-dan-dien-va-chat-tro).",
-     "Solid table salt contains ions but does not conduct, because its ions are held in place. Melted or dissolved in water, the ions move freely and conduct. Metals conduct in a different way; see [Lesson 4](lesson:kim-loai-dan-dien-va-chat-tro)."⟩,
-    ⟨"Ion không phải nguyên tử 'hỏng'. Na⁺ và Cl⁻ bền vì lớp ngoài cùng của chúng đã đủ 8 electron.",
-     "An ion is not a 'broken' atom. Na⁺ and Cl⁻ are stable because their outer shells already hold 8 electrons."⟩
-  ]
+    ⟨"Hai obitan nguyên tử tổ hợp thành trạng thái liên kết và phản liên kết. Bậc liên kết gần đúng bằng nửa hiệu số electron ở hai nhóm trạng thái.", "Two atomic orbitals combine into bonding and antibonding states. The approximate bond order is half the difference in their electron populations."⟩,
+    ⟨"Trong H₂, hai electron ở σ liên kết cho bậc 1. Ion hóa thành H₂⁺ để lại một electron, bậc liên kết còn 0,5.", "In H₂ two bonding σ electrons give order 1. Ionization to H₂⁺ leaves one electron and bond order 0.5."⟩,
+    ⟨"Bậc liên kết giảm 0,5 nếu các mức khác không đổi. Đây không phải phép tính trực tiếp năng lượng phân ly.", "Bond order falls by 0.5 if other occupations stay fixed. This does not directly predict dissociation energy."⟩]
+  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Bậc liên kết với 8 electron liên kết và 4 electron phản liên kết?", "Bond order for 8 bonding and 4 antibonding electrons?"⟩, ⟨"BO = (8−4)/2 = 2", "BO = (8−4)/2 = 2"⟩] }]
+  confusions := [⟨"Bậc liên kết giảm 0,5 nếu các mức khác không đổi. Đây không phải phép tính trực tiếp năng lượng phân ly.", "Bond order falls by 0.5 if other occupations stay fixed. This does not directly predict dissociation energy."⟩]
   selfCheck := [
-    { q := ⟨"Liên kết trong NaCl là loại nào, và electron đi đâu?",
-            "What kind of bond is in NaCl, and where do the electrons go?"⟩,
-      a := ⟨"Liên kết ion. Na nhường 1 electron cho Cl.",
-            "An ionic bond. Na gives one electron to Cl."⟩ },
-    { q := ⟨"Vì sao các liên kết O–H trong phân tử H₂O là liên kết cộng hóa trị?",
-            "Why are the O–H bonds in a water molecule covalent?"⟩,
-      a := ⟨"Vì O và H đều là phi kim, và chúng dùng chung các cặp electron.",
-            "Because O and H are both non-metals, and they share pairs of electrons."⟩ },
-    { q := ⟨"Vì sao NaCl rắn không dẫn điện, còn nước muối thì dẫn điện?",
-            "Why does solid NaCl not conduct, while salt water does?"⟩,
-      a := ⟨"Trong tinh thể NaCl rắn, các ion bị giữ cố định. Trong nước, các ion tự do di chuyển.",
-            "In solid NaCl the ions are held in place. In water they move freely."⟩ }
-  ]
+    { q := ⟨"Thêm một electron vào obitan phản liên kết làm gì?", "What does adding one antibonding electron do?"⟩, a := ⟨"Bậc liên kết giảm 0,5 nếu các mức khác không đổi. Đây không phải phép tính trực tiếp năng lượng phân ly.", "Bond order falls by 0.5 if other occupations stay fixed. This does not directly predict dissociation energy."⟩ },
+    { q := ⟨"Bậc liên kết với 8 electron liên kết và 4 electron phản liên kết?", "Bond order for 8 bonding and 4 antibonding electrons?"⟩, a := ⟨"BO = (8−4)/2 = 2", "BO = (8−4)/2 = 2"⟩ }]
   scene := {
     alt := ⟨"Hai mô hình: Na nhường electron cho Cl để tạo ion, hoặc O dùng chung electron với hai H.",
            "Two models: Na hands an electron to Cl to form ions, or O shares electrons with two H atoms."⟩

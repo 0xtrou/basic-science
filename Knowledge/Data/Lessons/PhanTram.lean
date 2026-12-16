@@ -3,31 +3,27 @@ namespace Knowledge.Data.PhanTram
 open Knowledge
 
 def facts : List Fact := [
-  { id := "phan-tram-rule", concept := "phan-tram", statement := ⟨"Chia một đơn vị thành 100 phần bằng nhau. Mỗi phần là 1% hay 1/100.", "One percent is one hundredth of a whole, or 1/100."⟩ }
-]
+  { id := "tich-phan-model-0", concept := "tich-phan", statement := ⟨"Chia [0,1] thành n khoảng đều. Với f(t)=t², tổng phải là S=Σk²/n³ với k từ 1 tới n. Dùng công thức tổng bình phương được S=(n+1)(2n+1)/(6n²).", "Partition [0,1] into n equal intervals. For f(t)=t² the right sum is S=Σk²/n³ for k from 1 to n. Summing squares gives S=(n+1)(2n+1)/(6n²)."⟩ }]
 
 def lesson : Option Lesson := some {
-  slug := "phan-tram"
-  description := ⟨"Dùng bảng 100 ô để đổi phần trăm thành phân số và tính một phần của một đại lượng.", "Use a hundred-square grid to connect percentages to fractions and find a part of a quantity."⟩
-  lead := ⟨"Cửa hàng giảm 25% cho món đồ giá 80 nghìn đồng. Bạn tiết kiệm bao nhiêu?", "A shop takes 25% off an item priced at 80 dollars. How much do you save?"⟩
-  concepts := ["phan-tram"]
+  slug := "tich-phan"
+  description := ⟨"Xét tích phân và tổng riemann. Đại lượng S biến đổi ra sao theo n?", "Explore integration and riemann sums. How does S vary with n?"⟩
+  lead := ⟨"Xét tích phân và tổng riemann. Đại lượng S biến đổi ra sao theo n?", "Explore integration and riemann sums. How does S vary with n?"⟩
+  concepts := ["tich-phan"]
   core := [
-    ⟨"Chia một đơn vị thành 100 phần bằng nhau. Mỗi phần là 1% hay 1/100.", "One percent is one hundredth of a whole, or 1/100."⟩,
-    ⟨"Muốn tính p% của N, lấy N × p rồi chia cho 100.", "To find p% of N, multiply N by p and divide by 100."⟩,
-    ⟨"Cùng một tỉ lệ có thể cho hai kết quả khác nhau nếu giá trị ban đầu khác nhau.", "The same percentage can give different amounts when the starting totals differ."⟩]
-  sections := [{ heading := ⟨"Tách phần giảm giá", "Separate the discount from the price"⟩, paras := [
-    ⟨"25 ô trong 100 ô là một phần tư. Một phần tư của 80 là 20. Sau khi trừ phần giảm, ta còn trả 60.", "25 squares out of 100 make one quarter. One quarter of 80 is 20. Subtract that discount to get a final price of 60."⟩,
-    ⟨"Giữ mức 25% và tăng tổng từ 80 lên 160. Số ô tô giữ nguyên, giá trị phần tô tăng gấp đôi.", "Keep 25% and change the total from 80 to 160. The shaded area stays the same while its value doubles."⟩] }]
-  confusions := [⟨"Giảm 25% nghĩa là còn trả 75% giá gốc.", "A discount of 25% leaves 75% of the original price to pay."⟩]
+    ⟨"Chia [0,1] thành n khoảng đều. Với f(t)=t², tổng phải là S=Σk²/n³ với k từ 1 tới n. Dùng công thức tổng bình phương được S=(n+1)(2n+1)/(6n²).", "Partition [0,1] into n equal intervals. For f(t)=t² the right sum is S=Σk²/n³ for k from 1 to n. Summing squares gives S=(n+1)(2n+1)/(6n²)."⟩,
+    ⟨"n=4 → S=30/64=0.46875", "n=4 → S=30/64=0.46875"⟩,
+    ⟨"Hàm tăng nên tổng phải ước lượng cao. Sai số 1/(2n)+1/(6n²) tiến về 0, cho tích phân 1/3.", "The increasing function makes this an overestimate. The error 1/(2n)+1/(6n²) vanishes, leaving the integral 1/3."⟩]
+  sections := [{ heading := ⟨"Phân tích định lượng", "Quantitative analysis"⟩, paras := [⟨"Tốc độ biến thiên trung bình ΔS/Δn trên toàn miền bằng (0.341713 − (1)) / (60 − (1)) ≈ -0.0111574.", "The average rate of change ΔS/Δn over the full interval is (0.341713 − (1)) / (60 − (1)) ≈ -0.0111574."⟩, ⟨"Nội suy tuyến tính từ hai đầu miền tại n = 4 cho 0.966528. Sai lệch của mô hình so với đường cát tuyến là 0.46875 − (0.966528) ≈ -0.49778.", "Linear interpolation between the endpoints at n = 4 predicts 0.966528. The residual from the secant line is 0.46875 − (0.966528) ≈ -0.49778."⟩] }]
+  confusions := [⟨"Hai đầu miền chỉ xác định đường cát tuyến. Kiểm tra thêm các điểm bên trong trước khi kết luận quan hệ tuyến tính.", "The endpoints determine only a secant line. Test interior points before inferring linearity."⟩]
   selfCheck := [
-    { q := ⟨"15% của 200 bằng bao nhiêu?", "What is 15% of 200?"⟩, a := ⟨"30, vì 200 × 15 / 100 = 30.", "30, because 200 × 15 / 100 = 30."⟩ },
-    { q := ⟨"Tăng từ 20% lên 25% là tăng mấy điểm phần trăm?", "How many percentage points separate 20% and 25%?"⟩, a := ⟨"5 điểm phần trăm. So với mức 20% ban đầu, mức tăng tương đối là 5/20 = 25%.", "Five percentage points. Relative to the initial 20%, the increase is 5/20 = 25%."⟩ }]
+    { q := ⟨"Tính S khi n = 4.", "Find S for n = 4."⟩, a := ⟨"n=4 → S=30/64=0.46875", "n=4 → S=30/64=0.46875"⟩ },
+    { q := ⟨"Khi n tăng từ 1 đến 60, độ biến thiên của S bằng bao nhiêu?", "As n changes from 1 to 60, what is the net change in S?"⟩, a := ⟨"Lấy giá trị cuối trừ giá trị đầu: 0.34171 − (1) ≈ -0.65829", "Subtract the initial value from the final value: 0.34171 − (1) ≈ -0.65829"⟩ }]
   scene := {
-    alt := ⟨"Bảng 10 hàng, mỗi hàng 10 ô. Mỗi ô biểu diễn 1% tổng.", "Ten rows of ten squares. Each square represents 1% of the total."⟩
-    altLong := ⟨"Bảng 10 hàng, mỗi hàng 10 ô. Mỗi ô biểu diễn 1% tổng.", "Ten rows of ten squares. Each square represents 1% of the total."⟩
-    caption := ⟨"Giữ mức 25% và tăng tổng từ 80 lên 160. Số ô tô giữ nguyên, giá trị phần tô tăng gấp đôi.", "Keep 25% and change the total from 80 to 160. The shaded area stays the same while its value doubles."⟩
-    labels := [
-      ⟨"first", ⟨"Phần trăm", "Percent"⟩⟩, ⟨"second", ⟨"Tổng ban đầu", "Starting total"⟩⟩, ⟨"result", ⟨"Giá trị phần tô", "Shaded value"⟩⟩]
+    alt := ⟨"Đồ thị S theo n trên miền từ 1 tới 60.", "Graph of S against n over the interval from 1 to 60."⟩
+    altLong := ⟨"Chia [0,1] thành n khoảng đều. Với f(t)=t², tổng phải là S=Σk²/n³ với k từ 1 tới n. Dùng công thức tổng bình phương được S=(n+1)(2n+1)/(6n²).", "Partition [0,1] into n equal intervals. For f(t)=t² the right sum is S=Σk²/n³ for k from 1 to n. Summing squares gives S=(n+1)(2n+1)/(6n²)."⟩
+    caption := ⟨"Thay đổi n và so sánh với điểm chuẩn n=4 → S=30/64=0.46875.", "Vary n and compare with the reference point n=4 → S=30/64=0.46875."⟩
+    labels := [⟨"first", ⟨"n", "n"⟩⟩, ⟨"result", ⟨"S", "S"⟩⟩]
   }
 }
 end Knowledge.Data.PhanTram
