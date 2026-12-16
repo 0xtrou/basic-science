@@ -330,10 +330,6 @@ function renderLesson(k, lesson, lang, staticDir = STATIC) {
 const navCourse = (subject, lang) => `<a class="gz-button gz-button--ghost gz-button--sm" href="${courseUrl(subject, lang)}#noi-dung">${esc(UI[lang].subject[subject])}</a>`;
 const statsHtml = (U, total, stages, mins) => `<li>${total} ${esc(U.lessons)}</li><li>${stages} ${esc(U.stages)}</li><li>≈ ${mins} ${esc(U.min)}</li>`;
 const badge = (U, s) => `<span class="gz-badge gz-badge--${BADGE_CLASS[s]}">${esc(U.subject[s])}</span>`;
-const heroArt = (list, staticDir) => {
-  const art = list.slice(0, 4).map((l) => artImg(l.slug, staticDir, 'hero__art')).join('');
-  return art ? `<div class="course-hero__art" aria-hidden="true">${art}</div>` : '';
-};
 
 function landing(k, lang, slots) {
   const U = UI[lang];
@@ -359,8 +355,6 @@ function renderHome(k, lang, staticDir = STATIC) {
       `<div class="course-card__progress">${progressBar(U, list.length, ' gz-progress--sm')}${progressText(U, list.length)}</div>` +
       `<a class="course-card__cta gz-button gz-button--primary" href="${courseUrl(s, lang)}" data-continue="${esc(U.continueTag)}">${esc(U.openCourse)}</a></article></li>`;
   }).join('');
-  // one image per course first, so the collage shows all three subjects
-  const mix = [0, 1].flatMap((i) => subjects.map((s) => courseList(k, s)[i])).filter(Boolean);
   return landing(k, lang, {
     TITLE: esc(U.homeTitle), DESCRIPTION: esc(U.homeIntro), H1: esc(U.homeTitle), INTRO: esc(U.homeIntro),
     CANONICAL: SITE + homeUrl(lang), ALT_LINKS: altLinks('/', '/en/'),
@@ -368,7 +362,6 @@ function renderHome(k, lang, staticDir = STATIC) {
     EYEBROW: subjects.map((s) => badge(U, s)).join(''),
     STATS: statsHtml(U, k.lessons.length, new Set(k.lessons.map((l) => l.stage)).size, k.lessons.reduce((n, l) => n + minutes(l, lang), 0)),
     HERO_CTA: `<a id="hero-cta" class="gz-button gz-button--primary gz-button--lg" href="#khoa-hoc">${esc(U.chooseCourse)}</a>`,
-    HERO_ART: heroArt(mix, staticDir),
     BODY: `<section id="khoa-hoc" class="course-curriculum" aria-labelledby="h-khoa-hoc"><h2 class="mon__title" id="h-khoa-hoc">${esc(U.coursesHeading)}</h2><ul class="course-cards">${cards}</ul></section>`,
   });
 }
@@ -391,7 +384,6 @@ function renderCourse(k, subject, lang, staticDir = STATIC) {
     STATS: statsHtml(U, total, stages, mins),
     HERO_CTA: `<a id="course-cta" class="gz-button gz-button--primary gz-button--lg" href="${lessonUrl(list[0].slug, lang)}" data-continue="${esc(U.continue)}" data-review="${esc(U.review)}">${esc(U.start)}</a>`,
     HERO_PROGRESS: `<div id="course-progress" class="course-progress" hidden>${progressBar(U, total)}${progressText(U, total)}</div>`,
-    HERO_ART: heroArt(list, staticDir),
     BODY: `<section class="course-learn" aria-labelledby="h-learn"><h2 id="h-learn">${esc(U.learn)}</h2><ul class="course-learn__list">${learn}</ul></section>` +
       `<section id="noi-dung" class="course-curriculum" aria-labelledby="h-noi-dung"><h2 class="mon__title" id="h-noi-dung">${esc(U.curriculum)}</h2>` +
       `<p class="course-curriculum__sum">${total} ${esc(U.lessons)} · ${stages} ${esc(U.stages)} · ≈ ${mins} ${esc(U.min)}</p>${curriculumHtml(k, lang, undefined, staticDir, list)}</section>`,
@@ -608,7 +600,7 @@ function selftest() {
       need(r2('bai/bai-a/index.html').includes('class="lesson__art"'), 'lesson image on bai-a');
       need(!r2('bai/bai-b/index.html').includes('class="lesson__art"'), 'no lesson image on bai-b');
       const home2 = r2('vat-ly/index.html');
-      need(home2.split('class="curriculum__img"').length - 1 === 1 && home2.split('class="hero__art"').length - 1 === 1, 'course thumb and hero image once');
+      need(home2.split('class="curriculum__img"').length - 1 === 1 && !home2.includes('hero__art'), 'course thumb once, no hero collage');
       need(r2('assets/models/index.json') === '{"models":["chip"]}', 'models index');
       writeModelsIndex(out2, path.join(img, 'missing'));
       need(r2('assets/models/index.json') === '{"models":[]}', 'models index empty when folder absent');
