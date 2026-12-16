@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ui.homeTitle}} · {{ui.siteName}}</title>
-  <meta name="description" content="{{ui.homeIntro}}">
+  <title>{{TITLE}} · {{ui.siteName}}</title>
+  <meta name="description" content="{{DESCRIPTION}}">
   <link rel="canonical" href="{{CANONICAL}}">
   {{ALT_LINKS}}
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -17,34 +17,30 @@
   <link rel="stylesheet" href="/vendor/goozz/fonts.css">
   <link rel="stylesheet" href="/vendor/goozz/goozz.css">
   <link rel="stylesheet" href="/assets/css/style.css">
+  <script type="importmap">{ "imports": {} }</script>
 </head>
 <body>
   <a class="skip-link" href="#main">{{ui.skip}}</a>
   <header class="site-header">
-    <a class="site-header__brand" href="{{HOME_HREF}}"><img src="/assets/img/logo.svg" alt="" width="32" height="32"> {{ui.siteName}}</a>
-    <div class="site-header__tools"><a class="gz-button gz-button--ghost gz-button--sm" href="{{HOME_HREF}}#noi-dung">{{ui.curriculum}}</a>{{SOUND_TOGGLE}}{{LANG_SWITCH}}</div>
+    <div class="site-header__in">
+      <a class="site-header__brand" href="{{HOME_HREF}}"><img src="/assets/img/logo.svg" alt="" width="32" height="32"><span class="site-header__name">{{ui.siteName}}</span></a>
+      <nav class="site-nav" aria-label="{{ui.mainNav}}"><a class="gz-button gz-button--ghost gz-button--sm" href="{{HOME_HREF}}">{{ui.courses}}</a>{{NAV_COURSE}}</nav>
+      <div class="site-header__tools">{{SOUND_TOGGLE}}{{LANG_SWITCH}}</div>
+    </div>
   </header>
   <main id="main">
     <section class="course-hero">
       <div class="course-hero__body">
         <p class="course-hero__eyebrow">{{EYEBROW}}</p>
-        <h1>{{ui.homeTitle}}</h1>
-        <p class="lead">{{ui.homeIntro}}</p>
+        <h1>{{H1}}</h1>
+        <p class="lead">{{INTRO}}</p>
         <ul class="course-stats">{{STATS}}</ul>
-        <a id="course-cta" class="gz-button gz-button--primary gz-button--lg" href="{{CTA_HREF}}" data-continue="{{ui.continue}}" data-review="{{CTA_REVIEW}}">{{ui.start}}</a>
-        <div id="course-progress" class="course-progress" hidden>{{PROGRESS_BAR}}{{PROGRESS_TEXT}}</div>
+        {{HERO_CTA}}
+        {{HERO_PROGRESS}}
       </div>
       {{HERO_ART}}
     </section>
-    <section class="course-learn" aria-labelledby="h-learn">
-      <h2 id="h-learn">{{ui.learn}}</h2>
-      <ul class="course-learn__list">{{LEARN}}</ul>
-    </section>
-    <section id="noi-dung" class="course-curriculum" aria-labelledby="h-noi-dung">
-      <h2 class="mon__title" id="h-noi-dung">{{ui.curriculum}}</h2>
-      <p class="course-curriculum__sum">{{SUMMARY}}</p>
-      {{CURRICULUM}}
-    </section>
+    {{BODY}}
   </main>
   <footer class="site-footer"><p>{{ui.footer}}</p><p class="site-footer__credit">{{ui.coauthor}}</p></footer>
   <script type="module" src="/assets/js/site.js"></script>

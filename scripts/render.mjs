@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import os from 'node:os';
+import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { formatQuantity } from '../web/static/assets/js/format.js';
 
@@ -31,6 +32,13 @@ const UI = {
     curriculum: 'Nội dung khoá học', start: 'Bắt đầu học', continue: 'Học tiếp: Bài {n} · {t}', review: 'Ôn lại từ đầu',
     done: 'Đã học', prev: 'Bài trước', next: 'Bài tiếp theo', finish: 'Hoàn thành khoá học 🎉', view3d: 'Hình 3D',
     thisLesson: 'Trong bài này', markDone: 'Đánh dấu đã học', markedDone: 'Đã học ✓', progressText: '{n}/{total} bài đã học',
+    courses: 'Khoá học', mainNav: 'Điều hướng chính', continueTag: 'Học tiếp', chooseCourse: 'Chọn khoá học', openCourse: 'Vào khoá học', coursesHeading: 'Ba khoá học',
+    courseName: { ly: 'Khoá học Vật lý', hoa: 'Khoá học Hóa học', sinh: 'Khoá học Sinh học' },
+    courseDesc: {
+      ly: 'Chuyển động, năng lượng, dòng điện, ánh sáng, điện từ và chip bán dẫn, mỗi bài có hình 3D để xoay và thử.',
+      hoa: 'Nguyên tử, bảng tuần hoàn, liên kết, kim loại, axit bazơ muối và dãy hoạt động hóa học, có hình 3D để xoay và thử.',
+      sinh: 'Tế bào, ADN và di truyền qua các hình 3D để xoay và quan sát từng phần.',
+    },
     progress: 'Tiến độ học', close: 'Đóng', lessons: 'bài', stages: 'giai đoạn', min: 'phút', learn: 'Bạn sẽ học được gì', courseNav: 'Nội dung khoá học',
   },
   en: {
@@ -49,6 +57,13 @@ const UI = {
     curriculum: 'Course content', start: 'Start the course', continue: 'Continue: Lesson {n} · {t}', review: 'Review from the start',
     done: 'Done', prev: 'Previous', next: 'Next lesson', finish: 'Finish the course 🎉', view3d: '3D view',
     thisLesson: 'In this lesson', markDone: 'Mark as done', markedDone: 'Done ✓', progressText: '{n}/{total} lessons done',
+    courses: 'Courses', mainNav: 'Main navigation', continueTag: 'Continue', chooseCourse: 'Choose a course', openCourse: 'Open course', coursesHeading: 'Three courses',
+    courseName: { ly: 'Physics course', hoa: 'Chemistry course', sinh: 'Biology course' },
+    courseDesc: {
+      ly: 'Motion, energy, electric current, light, electromagnetism and semiconductor chips, each lesson with a 3D view to rotate and try.',
+      hoa: 'Atoms, the periodic table, bonding, metals, acids, bases and salts and the reactivity series, with 3D views to rotate and try.',
+      sinh: 'Cells, DNA and heredity through 3D views you can rotate and explore part by part.',
+    },
     progress: 'Course progress', close: 'Close', lessons: 'lessons', stages: 'stages', min: 'min', learn: 'What you will learn', courseNav: 'Course content',
   },
 };
@@ -66,6 +81,14 @@ const lessonUrl = (slug, lang) => (lang === 'vi' ? `/bai/${slug}/` : `/en/lesson
 const homeUrl = (lang) => (lang === 'vi' ? '/' : '/en/');
 const otherLang = (lang) => (lang === 'vi' ? 'en' : 'vi');
 const sortedLessons = (k) => [...k.lessons].sort((a, b) => a.order - b.order);
+const COURSE_SLUG = { vi: { ly: 'vat-ly', hoa: 'hoa-hoc', sinh: 'sinh-hoc' }, en: { ly: 'physics', hoa: 'chemistry', sinh: 'biology' } };
+const courseUrl = (subject, lang) => `${lang === 'vi' ? '/' : '/en/'}${COURSE_SLUG[lang][subject]}/`;
+const courseList = (k, subject) => sortedLessons(k).filter((l) => l.subject === subject);
+// Lesson numbers count inside each course (subject), following the Lean order.
+function numberByCourse(k) {
+  const n = {};
+  return { ...k, lessons: sortedLessons(k).map((l) => ({ ...l, order: (n[l.subject] = (n[l.subject] ?? 0) + 1) })) };
+}
 
 function quantityText(k, id, lang) {
   const fact = k.facts.find((f) => f.id === id);
@@ -133,8 +156,8 @@ const soundToggle = (lang) => `<button type="button" id="sound-toggle" class="gz
 
 // Lesson image, optional: empty string when the file is absent, so a page is valid without it.
 const imageFile = (slug, staticDir) => path.join(staticDir, 'assets/img/lessons', slug + '.webp');
-const artImg = (slug, staticDir, cls) => fs.existsSync(imageFile(slug, staticDir))
-  ? `<img class="${cls}" src="/assets/img/lessons/${slug}.webp" alt="" width="640" height="640" decoding="async">` : '';
+const artImg = (slug, staticDir, cls, lazy = false) => fs.existsSync(imageFile(slug, staticDir))
+  ? `<img class="${cls}" src="/assets/img/lessons/${slug}.webp" alt="" width="640" height="640" decoding="async"${lazy ? ' loading="lazy"' : ''}>` : '';
 
 const BADGE_CLASS = { ly: 'info', hoa: 'reward', sinh: 'success' };
 
@@ -147,32 +170,40 @@ function minutes(lesson, lang) {
 
 const CHECK = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>';
 
-// Stage accordions of lesson rows. Without `current` the rows are full (home); with it they are compact (sidebar, dialog).
-function curriculumHtml(k, lang, current, staticDir = STATIC) {
+const tocHtml = (U, cls) => `<ul class="${cls}" aria-label="${esc(U.thisLesson)}">${[['stage', U.view3d], ['y-chinh', U.core], ['giai-thich', U.explain], ['de-nham', U.confusions], ['tu-kiem-tra', U.check]]
+  .map(([id, label]) => `<li><a href="#${id}">${esc(label)}</a></li>`).join('')}</ul>`;
+
+// `lessons` is one course. Without `current` (course page): each stage is a heading plus a grid of lesson cards.
+// With it (sidebar, dialog): stage accordions of compact rows.
+function curriculumHtml(k, lang, current, staticDir, lessons) {
   const U = UI[lang];
-  const lessons = sortedLessons(k);
-  const tocLinks = [['stage', U.view3d], ['y-chinh', U.core], ['giai-thich', U.explain], ['de-nham', U.confusions], ['tu-kiem-tra', U.check]];
+  const home = current === undefined;
+  const attrs = (l, title) => `href="${lessonUrl(l.slug, lang)}" data-slug="${esc(l.slug)}" data-order="${l.order}" data-title="${esc(title)}"`;
+  const doneMark = `<span class="curriculum__done" role="img" aria-label="${esc(U.done)}" hidden>${CHECK}</span>`;
+  const card = (l) => {
+    const title = txt(l.title, lang);
+    return `<li><a class="curriculum__card gz-card gz-card--interactive" ${attrs(l, title)}>${artImg(l.slug, staticDir, 'curriculum__img', true)}` +
+      `<span class="curriculum__body"><span class="curriculum__order">${esc(U.lesson)} ${l.order}</span><span class="curriculum__title">${esc(title)}</span>` +
+      `<span class="curriculum__sum">${esc(txt(l.summary, lang))}</span>` +
+      `<span class="curriculum__foot"><span class="gz-badge gz-badge--${BADGE_CLASS[l.subject]}">${esc(U.subject[l.subject])}</span><span class="curriculum__min">${minutes(l, lang)} ${esc(U.min)}</span></span></span>` +
+      `${doneMark}<span class="curriculum__continue gz-badge gz-badge--primary" hidden>${esc(U.continueTag)}</span></a></li>`;
+  };
   const row = (l) => {
     const title = txt(l.title, lang);
     const isCur = l.slug === current;
-    const doneMark = `<span class="curriculum__done" role="img" aria-label="${esc(U.done)}" hidden>${CHECK}</span>`;
-    const body = current === undefined
-      ? `<span class="curriculum__no">${l.order}</span>${artImg(l.slug, staticDir, 'curriculum__thumb')}` +
-        `<span class="curriculum__text"><span class="curriculum__title">${esc(title)}</span><span class="curriculum__sum">${esc(txt(l.summary, lang))}</span></span>` +
-        `<span class="gz-badge gz-badge--${BADGE_CLASS[l.subject]}">${esc(U.subject[l.subject])}</span>` +
-        `<span class="curriculum__min">${minutes(l, lang)} ${esc(U.min)}</span>${doneMark}`
-      : `<span class="curriculum__no">${l.order}</span><span class="curriculum__text"><span class="curriculum__title">${esc(title)}</span></span>${doneMark}`;
-    const toc = isCur ? `<ul class="curriculum__toc" aria-label="${esc(U.thisLesson)}">${tocLinks.map(([id, label]) => `<li><a href="#${id}">${esc(label)}</a></li>`).join('')}</ul>` : '';
-    return `<li><a class="curriculum__row" href="${lessonUrl(l.slug, lang)}" data-slug="${esc(l.slug)}" data-order="${l.order}" data-title="${esc(title)}"${isCur ? ' aria-current="page"' : ''}>${body}</a>${toc}</li>`;
+    return `<li><a class="curriculum__row" ${attrs(l, title)}${isCur ? ' aria-current="page"' : ''}><span class="curriculum__no">${l.order}</span>` +
+      `<span class="curriculum__text"><span class="curriculum__title">${esc(title)}</span></span>${doneMark}</a>${isCur ? tocHtml(U, 'curriculum__toc') : ''}</li>`;
   };
   const curStage = lessons.find((l) => l.slug === current)?.stage;
   return [1, 2, 3].map((g) => {
     const items = lessons.filter((l) => l.stage === g);
     if (!items.length) return '';
-    const open = current === undefined || g === curStage ? ' open' : '';
-    const mins = items.reduce((n, l) => n + minutes(l, lang), 0);
-    return `<details class="gz-accordion__item"${open}><summary class="gz-accordion__trigger"><span class="curriculum__stage">${esc(U.stageTitle[g])}</span>` +
-      `<span class="curriculum__meta">${items.length} ${esc(U.lessons)} · ${mins} ${esc(U.min)}</span>${CHEVRON}</summary>` +
+    if (home) {
+      const mins = items.reduce((n, l) => n + minutes(l, lang), 0);
+      return `<section class="stage-block" aria-labelledby="h-stage-${g}"><header class="stage-block__head"><h3 id="h-stage-${g}" class="stage-block__title">${esc(U.stageTitle[g])}</h3>` +
+        `<span class="stage-block__meta">${items.length} ${esc(U.lessons)} · ${mins} ${esc(U.min)}</span></header><ol class="curriculum curriculum--grid">${items.map(card).join('')}</ol></section>`;
+    }
+    return `<details class="gz-accordion__item"${g === curStage ? ' open' : ''}><summary class="gz-accordion__trigger"><span class="curriculum__stage">${esc(U.stageTitle[g])}</span>${CHEVRON}</summary>` +
       `<div class="gz-accordion__inner"><ol class="curriculum">${items.map(row).join('')}</ol></div></details>`;
   }).join('');
 }
@@ -233,7 +264,7 @@ function renderLesson(k, lesson, lang, staticDir = STATIC) {
   const sub = U.subject[lesson.subject];
   if (!sub) throw new Error(`unknown subject "${lesson.subject}" in ${lesson.slug}`);
   const { scene } = lesson;
-  const list = sortedLessons(k);
+  const list = courseList(k, lesson.subject);
   const i = list.findIndex((l) => l.slug === lesson.slug);
   const prev = list[i - 1];
   const next = list[i + 1];
@@ -241,11 +272,11 @@ function renderLesson(k, lesson, lang, staticDir = STATIC) {
   let nav = '';
   if (prev) nav += navCard(prev, 'prev', 'outline', U.prev);
   if (next) nav += navCard(next, 'next', 'primary', U.next);
-  else nav += `<a class="gz-button gz-button--primary" rel="next" href="${homeUrl(lang)}"><span>${esc(U.finish)}</span></a>`;
+  else nav += `<a class="gz-button gz-button--primary" rel="next" href="${courseUrl(lesson.subject, lang)}"><span>${esc(U.finish)}</span></a>`;
   const crumbItem = (html) => `<li class="gz-breadcrumb__item">${html}</li>`;
   const sep = '<li class="gz-breadcrumb__sep" aria-hidden="true">›</li>';
   const breadcrumb = `<ol class="gz-breadcrumb">${crumbItem(`<a class="gz-breadcrumb__link" href="${homeUrl(lang)}">${esc(U.home)}</a>`)}${sep}` +
-    `${crumbItem(`<span>${esc(U.stage)} ${lesson.stage}</span>`)}${sep}` +
+    `${crumbItem(`<a class="gz-breadcrumb__link" href="${courseUrl(lesson.subject, lang)}">${esc(sub)}</a>`)}${sep}` +
     `${crumbItem(`<span class="gz-breadcrumb__page" aria-current="page">${esc(t(lesson.title))}</span>`)}</ol>`;
   const badge = (cls, text, extra = '') => `<span class="tag gz-badge gz-badge--${cls}"${extra}>${text}</span>`;
   const tags = [
@@ -261,6 +292,7 @@ function renderLesson(k, lesson, lang, staticDir = STATIC) {
     CANONICAL: SITE + lessonUrl(lesson.slug, lang),
     ALT_LINKS: altLinks(lessonUrl(lesson.slug, 'vi'), lessonUrl(lesson.slug, 'en')),
     HOME_HREF: homeUrl(lang),
+    NAV_COURSE: navCourse(lesson.subject, lang),
     LANG_SWITCH: langSwitch(lang, lessonUrl(lesson.slug, otherLang(lang))),
     SOUND_TOGGLE: soundToggle(lang),
     ART: artImg(lesson.slug, staticDir, 'lesson__art'),
@@ -281,7 +313,11 @@ function renderLesson(k, lesson, lang, staticDir = STATIC) {
     CONFUSIONS: lesson.confusions.map((x) => `<li>${inline(t(x), lang, k)}</li>`).join(''),
     SELFCHECK: lesson.selfCheck.map((qa) => `<li><p>${inline(t(qa.q), lang, k)}</p><details class="gz-accordion__item"><summary class="gz-accordion__trigger">${esc(U.showAnswer)}${CHEVRON}</summary><div class="gz-accordion__inner"><p>${inline(t(qa.a), lang, k)}</p></div></details></li>`).join(''),
     NAV: nav,
-    CURRICULUM: curriculumHtml(k, lang, lesson.slug, staticDir),
+    CURRICULUM: curriculumHtml(k, lang, lesson.slug, staticDir, list),
+    COURSE_NAME: esc(U.courseName[lesson.subject]),
+    COURSE_HREF: courseUrl(lesson.subject, lang),
+    TOC: tocHtml(U, 'lesson-toc__list'),
+    PILL: `<span class="progress-pill" data-progress-text data-tpl="{n}/{total}" title="${esc(U.progress)}">0/${list.length}</span>`,
     ORDER_TOTAL: `${esc(U.lesson)} ${lesson.order}/${list.length}`,
     PROGRESS_BAR: progressBar(U, list.length),
     PROGRESS_BAR_SM: progressBar(U, list.length, ' gz-progress--sm'),
@@ -291,49 +327,131 @@ function renderLesson(k, lesson, lang, staticDir = STATIC) {
   return fill(readTemplate('lesson.html'), slots, lang);
 }
 
+const navCourse = (subject, lang) => `<a class="gz-button gz-button--ghost gz-button--sm" href="${courseUrl(subject, lang)}#noi-dung">${esc(UI[lang].subject[subject])}</a>`;
+const statsHtml = (U, total, stages, mins) => `<li>${total} ${esc(U.lessons)}</li><li>${stages} ${esc(U.stages)}</li><li>≈ ${mins} ${esc(U.min)}</li>`;
+const badge = (U, s) => `<span class="gz-badge gz-badge--${BADGE_CLASS[s]}">${esc(U.subject[s])}</span>`;
+const heroArt = (list, staticDir) => {
+  const art = list.slice(0, 4).map((l) => artImg(l.slug, staticDir, 'hero__art')).join('');
+  return art ? `<div class="course-hero__art" aria-hidden="true">${art}</div>` : '';
+};
+
+function landing(k, lang, slots) {
+  const U = UI[lang];
+  return fill(readTemplate('home.html'), {
+    LANG: lang, HOME_HREF: homeUrl(lang), SOUND_TOGGLE: soundToggle(lang), NAV_COURSE: '', HERO_PROGRESS: '', ...slots,
+  }, lang);
+}
+
+// Academy home: intro and one card per course.
 function renderHome(k, lang, staticDir = STATIC) {
   const U = UI[lang];
-  const lessons = sortedLessons(k);
-  const total = lessons.length;
-  const mins = lessons.reduce((n, l) => n + minutes(l, lang), 0);
-  const stages = new Set(lessons.map((l) => l.stage)).size;
-  const first = lessons[0];
-  const eyebrow = SUBJECTS.filter((s) => lessons.some((l) => l.subject === s))
-    .map((s) => `<span class="gz-badge gz-badge--${BADGE_CLASS[s]}">${esc(U.subject[s])}</span>`).join('');
-  const art = lessons.slice(0, 4).map((l) => artImg(l.slug, staticDir, 'hero__art')).join('');
-  const learn = [1, 2, 5, 7, 12, 14].map((o) => lessons.find((l) => l.order === o)).filter(Boolean)
-    .map((l) => `<li>${CHECK}<span>${inline(txt(l.core[0], lang), lang, k).replace(/<[^>]+>/g, '')}</span></li>`).join('');
-  const slots = {
-    LANG: lang,
-    CANONICAL: SITE + homeUrl(lang),
-    ALT_LINKS: altLinks('/', '/en/'),
-    HOME_HREF: homeUrl(lang),
+  const subjects = SUBJECTS.filter((s) => k.lessons.some((l) => l.subject === s));
+  const cards = subjects.map((s) => {
+    const list = courseList(k, s);
+    const mins = list.reduce((n, l) => n + minutes(l, lang), 0);
+    const stages = new Set(list.map((l) => l.stage)).size;
+    const strip = list.slice(0, 3).map((l) => artImg(l.slug, staticDir, 'course-card__img', true)).join('');
+    return `<li><article class="course-card course-card--${s} gz-card" data-course data-slugs="${list.map((l) => esc(l.slug)).join(' ')}">` +
+      `<header class="course-card__head">${badge(U, s)}<h3 class="course-card__title">${esc(U.courseName[s])}</h3></header>` +
+      `<p class="course-card__desc">${esc(U.courseDesc[s])}</p>` +
+      `<p class="course-card__stats">${list.length} ${esc(U.lessons)} · ${stages} ${esc(U.stages)} · ≈ ${mins} ${esc(U.min)}</p>` +
+      (strip ? `<div class="course-card__art" aria-hidden="true">${strip}</div>` : '') +
+      `<div class="course-card__progress">${progressBar(U, list.length, ' gz-progress--sm')}${progressText(U, list.length)}</div>` +
+      `<a class="course-card__cta gz-button gz-button--primary" href="${courseUrl(s, lang)}" data-continue="${esc(U.continueTag)}">${esc(U.openCourse)}</a></article></li>`;
+  }).join('');
+  // one image per course first, so the collage shows all three subjects
+  const mix = [0, 1].flatMap((i) => subjects.map((s) => courseList(k, s)[i])).filter(Boolean);
+  return landing(k, lang, {
+    TITLE: esc(U.homeTitle), DESCRIPTION: esc(U.homeIntro), H1: esc(U.homeTitle), INTRO: esc(U.homeIntro),
+    CANONICAL: SITE + homeUrl(lang), ALT_LINKS: altLinks('/', '/en/'),
     LANG_SWITCH: langSwitch(lang, homeUrl(otherLang(lang))),
-    SOUND_TOGGLE: soundToggle(lang),
-    EYEBROW: eyebrow,
-    STATS: `<li>${total} ${esc(U.lessons)}</li><li>${stages} ${esc(U.stages)}</li><li>≈ ${mins} ${esc(U.min)}</li>`,
-    CTA_HREF: lessonUrl(first.slug, lang),
-    CTA_REVIEW: esc(U.review),
-    HERO_ART: art ? `<div class="course-hero__art" aria-hidden="true">${art}</div>` : '',
-    PROGRESS_BAR: progressBar(U, total),
-    PROGRESS_TEXT: progressText(U, total),
-    LEARN: learn,
-    SUMMARY: `${total} ${esc(U.lessons)} · ${stages} ${esc(U.stages)} · ≈ ${mins} ${esc(U.min)}`,
-    CURRICULUM: curriculumHtml(k, lang, undefined, staticDir),
-  };
-  return fill(readTemplate('home.html'), slots, lang);
+    EYEBROW: subjects.map((s) => badge(U, s)).join(''),
+    STATS: statsHtml(U, k.lessons.length, new Set(k.lessons.map((l) => l.stage)).size, k.lessons.reduce((n, l) => n + minutes(l, lang), 0)),
+    HERO_CTA: `<a id="hero-cta" class="gz-button gz-button--primary gz-button--lg" href="#khoa-hoc">${esc(U.chooseCourse)}</a>`,
+    HERO_ART: heroArt(mix, staticDir),
+    BODY: `<section id="khoa-hoc" class="course-curriculum" aria-labelledby="h-khoa-hoc"><h2 class="mon__title" id="h-khoa-hoc">${esc(U.coursesHeading)}</h2><ul class="course-cards">${cards}</ul></section>`,
+  });
+}
+
+// One course landing page (a subject).
+function renderCourse(k, subject, lang, staticDir = STATIC) {
+  const U = UI[lang];
+  const list = courseList(k, subject);
+  const total = list.length;
+  const mins = list.reduce((n, l) => n + minutes(l, lang), 0);
+  const stages = new Set(list.map((l) => l.stage)).size;
+  const learn = list.slice(0, 6)
+    .map((l) => `<li>${CHECK}<span>${inline(txt(l.core[0], lang), lang, k).replace(/<[^>]+>/g, '')}</span></li>`).join('');
+  return landing(k, lang, {
+    TITLE: esc(U.courseName[subject]), DESCRIPTION: esc(U.courseDesc[subject]), H1: esc(U.courseName[subject]), INTRO: esc(U.courseDesc[subject]),
+    CANONICAL: SITE + courseUrl(subject, lang), ALT_LINKS: altLinks(courseUrl(subject, 'vi'), courseUrl(subject, 'en')),
+    LANG_SWITCH: langSwitch(lang, courseUrl(subject, otherLang(lang))),
+    NAV_COURSE: navCourse(subject, lang),
+    EYEBROW: badge(U, subject),
+    STATS: statsHtml(U, total, stages, mins),
+    HERO_CTA: `<a id="course-cta" class="gz-button gz-button--primary gz-button--lg" href="${lessonUrl(list[0].slug, lang)}" data-continue="${esc(U.continue)}" data-review="${esc(U.review)}">${esc(U.start)}</a>`,
+    HERO_PROGRESS: `<div id="course-progress" class="course-progress" hidden>${progressBar(U, total)}${progressText(U, total)}</div>`,
+    HERO_ART: heroArt(list, staticDir),
+    BODY: `<section class="course-learn" aria-labelledby="h-learn"><h2 id="h-learn">${esc(U.learn)}</h2><ul class="course-learn__list">${learn}</ul></section>` +
+      `<section id="noi-dung" class="course-curriculum" aria-labelledby="h-noi-dung"><h2 class="mon__title" id="h-noi-dung">${esc(U.curriculum)}</h2>` +
+      `<p class="course-curriculum__sum">${total} ${esc(U.lessons)} · ${stages} ${esc(U.stages)} · ≈ ${mins} ${esc(U.min)}</p>${curriculumHtml(k, lang, undefined, staticDir, list)}</section>`,
+  });
 }
 
 // Returns [relativePath, html] for every page; nothing is written here.
-function renderPages(k, staticDir = STATIC) {
+function renderPages(k0, staticDir = STATIC) {
+  const k = numberByCourse(k0);
   const pages = [];
+  const subjects = SUBJECTS.filter((s) => k.lessons.some((l) => l.subject === s));
   for (const lang of LANGS) {
     pages.push([lang === 'vi' ? 'index.html' : 'en/index.html', renderHome(k, lang, staticDir)]);
+    for (const s of subjects) pages.push([`${courseUrl(s, lang).slice(1)}index.html`, renderCourse(k, s, lang, staticDir)]);
     for (const l of sortedLessons(k)) {
       pages.push([lang === 'vi' ? `bai/${l.slug}/index.html` : `en/lesson/${l.slug}/index.html`, renderLesson(k, l, lang, staticDir)]);
     }
   }
   return pages;
+}
+
+const sha8 = (buf) => crypto.createHash('sha1').update(buf).digest('hex').slice(0, 8);
+const walk = (dir) => (fs.existsSync(dir) ? fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(dir, e.name)) : [path.join(dir, e.name)])) : []);
+
+// Cache busting: every local static URL gets ?v=<content hash>, so a deploy is seen at once even though the zone caches non-HTML files.
+// ES module imports (relative and dynamic) resolve to bare URLs, so each page's import map sends every local .js URL to its versioned one.
+// shortcut: fetch() calls (models/index.json, .glb) are not versioned; upgrade by passing the hash through lesson-data if models change often.
+export function versionAssets(out) {
+  const files = [...walk(path.join(out, 'assets')), ...walk(path.join(out, 'vendor')),
+    ...fs.readdirSync(out).filter((f) => /^(favicon|apple-touch-icon)/.test(f)).map((f) => path.join(out, f))];
+  const urlOf = (f) => '/' + path.relative(out, f).split(path.sep).join('/');
+  const hashes = new Map();
+  for (const f of files.filter((x) => !x.endsWith('.css'))) hashes.set(urlOf(f), sha8(fs.readFileSync(f)));
+  for (const f of files.filter((x) => x.endsWith('.css'))) { // fonts and images are hashed above, so the CSS hash covers its rewritten text
+    const text = fs.readFileSync(f, 'utf8').replace(/url\((["']?)([^)"']+)\1\)/g, (m, q, u) => {
+      if (/^(data:|https?:|#)/.test(u)) return m;
+      const h = hashes.get(u.startsWith('/') ? u : path.posix.join(path.posix.dirname(urlOf(f)), u));
+      return h ? `url(${q}${u}?v=${h}${q})` : m;
+    });
+    fs.writeFileSync(f, text);
+    hashes.set(urlOf(f), sha8(text));
+  }
+  const ver = (u) => {
+    if (!/^\/(assets\/|vendor\/|favicon|apple-touch-icon)/.test(u)) return u;
+    const h = hashes.get(u.split('?')[0]);
+    return h ? `${u.split('?')[0]}?v=${h}` : u;
+  };
+  const jsMap = Object.fromEntries([...hashes].filter(([u]) => u.endsWith('.js')).map(([u, h]) => [u, `${u}?v=${h}`]));
+  for (const f of walk(out).filter((x) => x.endsWith('.html'))) {
+    let n = 0;
+    const html = fs.readFileSync(f, 'utf8')
+      .replace(/\b(href|src)="([^"]*)"/g, (m, a, u) => `${a}="${ver(u)}"`)
+      .replace(/\bsrcset="([^"]*)"/g, (m, v) => `srcset="${v.split(',').map((x) => { const [u, ...r] = x.trim().split(/\s+/); return [ver(u), ...r].join(' '); }).join(', ')}"`)
+      .replace(/<script type="importmap">([\s\S]*?)<\/script>/g, (m, json) => {
+        n++;
+        return `<script type="importmap">${JSON.stringify({ imports: { ...JSON.parse(json).imports, ...jsMap } })}</script>`;
+      });
+    if (n !== 1) throw new Error(`${path.relative(out, f)} has ${n} import maps, expected 1`);
+    fs.writeFileSync(f, html);
+  }
 }
 
 // Lists the GLB models that exist, so the runner never requests a missing one.
@@ -406,13 +524,15 @@ function selftest() {
   const k = sampleKnowledge();
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'knowledge-render-'));
   try {
+    fs.cpSync(STATIC, tmp, { recursive: true });
     const n = writePages(k, tmp);
+    versionAssets(tmp);
     const need = (cond, msg) => { if (!cond) throw new Error('assertion failed: ' + msg); };
     const read = (rel) => fs.readFileSync(path.join(tmp, rel), 'utf8');
     const files = ['index.html', 'en/index.html', 'bai/bai-a/index.html', 'en/lesson/bai-a/index.html',
-      'bai/bai-b/index.html', 'en/lesson/bai-b/index.html'];
+      'bai/bai-b/index.html', 'en/lesson/bai-b/index.html', 'vat-ly/index.html', 'hoa-hoc/index.html', 'en/physics/index.html', 'en/chemistry/index.html'];
     for (const f of files) need(fs.existsSync(path.join(tmp, f)), `file exists ${f}`);
-    need(n === 6, `page count 6, got ${n}`);
+    need(n === 10, `page count 10, got ${n}`);
     const vi = read('bai/bai-a/index.html');
     const en = read('en/lesson/bai-a/index.html');
     need(vi.includes('<html lang="vi">') && en.includes('<html lang="en">'), 'html lang');
@@ -435,9 +555,9 @@ function selftest() {
     need(vi.includes('href="/bai/bai-b/"') && !vi.includes('href="/en/lesson/bai-b/"'), 'vi lesson link');
     need(en.includes('href="/en/lesson/bai-b/"'), 'en lesson link');
     need(vi.includes('rel="next"') && !vi.includes('rel="prev"'), 'prev/next on first lesson');
-    need(vi.includes('id="mark-done"') && vi.includes('id="curriculum-dialog"') && vi.includes('aria-current="page"') && vi.includes('Bài 1/2'), 'player markup');
+    need(vi.includes('id="mark-done"') && vi.includes('id="curriculum-dialog"') && vi.includes('aria-current="page"') && vi.includes('Bài 1/1'), 'player markup');
     need(vi.includes('href="#tu-kiem-tra"') && en.includes('>3D view<'), 'in-this-lesson links');
-    need(vi.includes('Giai đoạn 1</span>') && !vi.includes('<span>Vật lý</span></li>'), 'short breadcrumb');
+    need(vi.includes('href="/vat-ly/">Vật lý</a></li>') && !vi.includes('href="/hoa-hoc/">Hóa học</a></li>'), 'breadcrumb links to the own course only');
     need(minutes(k.lessons[0], 'vi') === 3, 'minutes floor');
     const words = (n) => ({ vi: Array(n).fill('từ').join(' '), en: Array(n).fill('word').join(' ') });
     need(minutes({ ...k.lessons[0], lead: words(1800) }, 'en') === 12, 'minutes: 1800 words is 10 + 2');
@@ -453,12 +573,20 @@ function selftest() {
     const bLesson = read('bai/bai-b/index.html');
     need(bLesson.includes('gz-badge--reward'), 'hoa badge colour');
     const pageB = read('bai/bai-b/index.html');
-    need(pageB.includes('rel="prev"') && pageB.includes('rel="next" href="/"') && pageB.includes('Hoàn thành khoá học'), 'prev and finish link on last lesson');
+    need(!pageB.includes('rel="prev"') && pageB.includes('rel="next" href="/hoa-hoc/"') && pageB.includes('Hoàn thành khoá học'), 'no prev across courses, finish link to the course page');
     const home = read('index.html');
-    need(home.includes('href="/bai/bai-a/"') && home.includes('href="/bai/bai-b/"'), 'home links both lessons');
-    need(home.includes('id="course-cta"') && home.includes('href="/bai/bai-a/"') && home.includes('2 bài · 1 giai đoạn · ≈ 6 phút'), 'home cta and summary');
-    need(home.includes('id="noi-dung"') && home.includes('data-slug="bai-b"') && home.includes('Ý một.') && home.includes('Ý B.'), 'home curriculum and learn list');
-    need(home.includes('aria-valuemax="2"'), 'home progress bar');
+    need(home.includes('href="/vat-ly/"') && home.includes('href="/hoa-hoc/"') && !home.includes('/sinh-hoc/') && !home.includes('href="/bai/'), 'academy home lists the courses present, not lessons');
+    need(home.includes('data-slugs="bai-a"') && home.includes('id="khoa-hoc"') && home.includes('aria-valuemax="1"'), 'course cards with slugs and progress');
+    const course = read('vat-ly/index.html');
+    need(course.includes('href="/bai/bai-a/"') && !course.includes('bai-b') && course.includes('id="course-cta"') && course.includes('id="noi-dung"'), 'course page lists only its lessons');
+    need(course.includes('1 bài · 1 giai đoạn · ≈ 3 phút') && course.includes('Ý một.') && course.includes('hreflang="en" href="https://knowledge.solo.engineer/en/physics/"'), 'course summary, learn list and hreflang');
+    need(read('en/chemistry/index.html').includes('href="/vat-ly/"') === false && read('en/physics/index.html').includes('href="/en/physics/#noi-dung"'), 'en course pages');
+    need(/<script type="importmap">/.test(home) && home.split('type="importmap"').length === 2 && vi.split('type="importmap"').length === 2, 'one import map per page');
+    for (const html of [vi, home]) {
+      need(html.includes('/assets/css/style.css?v=') && html.includes('/assets/js/site.js?v='), 'versioned style and site urls');
+      need(/"\/assets\/js\/sound\.js":"\/assets\/js\/sound\.js\?v=[0-9a-f]{8}"/.test(html), 'import map holds sound.js');
+    }
+    need(vi.includes('"three":"https://cdn.jsdelivr.net') && /fonts\/GoozzSansText-Regular\.woff2\?v=[0-9a-f]{8}/.test(read('vendor/goozz/fonts.css')), 'three kept in the map, font urls versioned');
     const B = k.lessons[1];
     expectThrow(() => renderLesson(k, { ...B, core: [T('Hỏng {q:khong-co}.', 'Bad {q:khong-co}.')] }, 'vi'), 'unknown {q:} throws');
     expectThrow(() => renderLesson(k, { ...B, sections: [{ heading: T('h', 'h'), paras: [T('[x](lesson:khong-co)', 'x')], bullets: [], table: null }] }, 'vi'), 'unknown lesson slug throws');
@@ -479,8 +607,8 @@ function selftest() {
       const r2 = (rel) => fs.readFileSync(path.join(out2, rel), 'utf8');
       need(r2('bai/bai-a/index.html').includes('class="lesson__art"'), 'lesson image on bai-a');
       need(!r2('bai/bai-b/index.html').includes('class="lesson__art"'), 'no lesson image on bai-b');
-      const home2 = r2('index.html');
-      need(home2.split('class="curriculum__thumb"').length - 1 === 1 && home2.split('class="hero__art"').length - 1 === 1, 'home thumb and hero image once');
+      const home2 = r2('vat-ly/index.html');
+      need(home2.split('class="curriculum__img"').length - 1 === 1 && home2.split('class="hero__art"').length - 1 === 1, 'course thumb and hero image once');
       need(r2('assets/models/index.json') === '{"models":["chip"]}', 'models index');
       writeModelsIndex(out2, path.join(img, 'missing'));
       need(r2('assets/models/index.json') === '{"models":[]}', 'models index empty when folder absent');
@@ -532,6 +660,7 @@ function main() {
   fs.copyFileSync(args.in, path.join(args.out, 'knowledge.json'));
   writeModelsIndex(args.out);
   const n = writePages(k, args.out);
+  versionAssets(args.out);
   console.log(`rendered ${n} pages into ${args.out}`);
 }
 

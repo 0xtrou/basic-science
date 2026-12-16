@@ -27,13 +27,16 @@
 <body>
   <a class="skip-link" href="#main">{{ui.skip}}</a>
   <header class="site-header">
-    <a class="site-header__brand" href="{{HOME_HREF}}"><img src="/assets/img/logo.svg" alt="" width="32" height="32"> {{ui.siteName}}</a>
-    <div class="site-header__tools"><a class="gz-button gz-button--ghost gz-button--sm" href="{{HOME_HREF}}#noi-dung">{{ui.curriculum}}</a>{{SOUND_TOGGLE}}{{LANG_SWITCH}}</div>
+    <div class="site-header__in">
+      <a class="site-header__brand" href="{{HOME_HREF}}"><img src="/assets/img/logo.svg" alt="" width="32" height="32"><span class="site-header__name">{{ui.siteName}}</span></a>
+      <nav class="site-nav" aria-label="{{ui.mainNav}}"><a class="gz-button gz-button--ghost gz-button--sm" href="{{HOME_HREF}}">{{ui.courses}}</a>{{NAV_COURSE}}</nav>
+      <div class="site-header__tools">{{PILL}}{{SOUND_TOGGLE}}{{LANG_SWITCH}}</div>
+    </div>
   </header>
   <main id="main">
     <div class="course-layout">
     <aside class="course-sidebar" aria-label="{{ui.courseNav}}">
-      <a class="course-sidebar__title" href="{{HOME_HREF}}">{{ui.siteName}}</a>
+      <a class="course-sidebar__title" href="{{COURSE_HREF}}">{{COURSE_NAME}}</a>
       {{PROGRESS_BAR}}{{PROGRESS_TEXT}}
       {{CURRICULUM}}
     </aside>
@@ -70,13 +73,14 @@
       </div>
     </article>
     </div>
+    <nav class="lesson-toc" aria-label="{{ui.thisLesson}}"><p class="lesson-toc__title">{{ui.thisLesson}}</p>{{TOC}}</nav>
     </div>
     <dialog id="curriculum-dialog" class="gz-dialog" aria-labelledby="curriculum-dialog-title">
-      <button type="button" class="gz-button gz-button--icon gz-button--ghost gz-dialog__close" aria-label="{{ui.close}}"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
-      <div class="curriculum-dialog__body">
-        <h2 class="gz-dialog__title" id="curriculum-dialog-title">{{ui.curriculum}}</h2>
-        {{CURRICULUM}}
+      <div class="curriculum-dialog__head">
+        <h2 class="gz-dialog__title" id="curriculum-dialog-title">{{COURSE_NAME}}</h2>
+        <button type="button" class="gz-button gz-button--icon gz-button--ghost gz-dialog__close" aria-label="{{ui.close}}"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
       </div>
+      <div class="curriculum-dialog__body">{{CURRICULUM}}</div>
     </dialog>
   </main>
   <footer class="site-footer"><p>{{ui.footer}}</p><p class="site-footer__credit">{{ui.coauthor}}</p></footer>

@@ -25,6 +25,7 @@ const SCENE_MODELS = {
   'chat-ban-dan-va-chip': ['chip'], 'dong-dien-va-dien-tro': ['battery', 'bulb'],
   'axit-bazo-muoi': ['beaker'], 'day-hoat-dong-hoa-hoc': ['beaker'], 'kim-loai-dan-dien-va-chat-tro': ['gold-bar'],
 };
+let SUBJECT_OF = {}; // lesson slug -> subject, from the built knowledge.json
 const MODELS = ['chip', 'battery', 'bulb', 'beaker', 'gold-bar'];
 const FIXTURE = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', 'tests', 'fixtures', 'triangle.glb');
 
@@ -178,6 +179,11 @@ async function visit(context, prof, pg, base, root, full, summaries, requireMode
         tags: document.querySelectorAll('.tags .tag').length,
         mnemonics: document.querySelectorAll('.mnemonic').length,
         monTitles: document.querySelectorAll('h2.mon__title').length,
+        importMaps: document.querySelectorAll('script[type=importmap]').length,
+        unversioned: [...document.querySelectorAll('link[href], script[src]')].map((e) => e.getAttribute('href') ?? e.getAttribute('src'))
+          .filter((u) => u.startsWith('/') && !u.includes('?v=')),
+        navLinks: [...document.querySelectorAll('a[rel=prev], a[rel=next]')].map((a) => a.getAttribute('href')),
+        courseLessons: [...document.querySelectorAll('main a[data-slug]')].map((a) => a.dataset.slug),
         cards: [...document.querySelectorAll('.card')].map((c) => c.querySelector('.card__src')?.textContent.trim() ?? ''),
       };
     }, SECTION_IDS);
@@ -188,8 +194,8 @@ async function visit(context, prof, pg, base, root, full, summaries, requireMode
       const gzClass = /\bgz-(button|toggle)\b/;
       const toggles = [...document.querySelectorAll('.stage__controls .gz-toggle')];
       return {
-        goozzCss: !!document.querySelector('link[href="/vendor/goozz/goozz.css"]'),
-        fontsCss: !!document.querySelector('link[href="/vendor/goozz/fonts.css"]'),
+        goozzCss: !!document.querySelector('link[href^="/vendor/goozz/goozz.css"]'),
+        fontsCss: !!document.querySelector('link[href^="/vendor/goozz/fonts.css"]'),
         gzPage: getComputedStyle(document.documentElement).getPropertyValue('--gz-page').trim(),
         fontLoaded: document.fonts.check('16px "Goozz Sans Text"'),
         bodyFont: getComputedStyle(document.body).fontFamily,
@@ -241,11 +247,13 @@ async function visit(context, prof, pg, base, root, full, summaries, requireMode
         i.addEventListener('error', r, { once: true });
         setTimeout(r, 10000);
       }))));
-      return list.map((i) => ({ src: i.getAttribute('src'), w: i.naturalWidth, hasAlt: i.hasAttribute('alt') }));
+      return list.map((i) => { const r = i.getBoundingClientRect(); return { src: i.getAttribute('src'), w: i.naturalWidth, nh: i.naturalHeight, bw: r.width, bh: r.height, hasAlt: i.hasAttribute('alt') }; });
     });
     for (const i of imgs) {
       if (!i.w) reasons.push(`image did not load or is corrupt: ${i.src}`);
       if (!i.hasAlt) reasons.push(`img without alt attribute: ${i.src}`);
+      // a box with the image's own ratio (object-fit: cover is fine only then); hidden images (no box) are skipped
+      if (i.w && i.bh > 0 && Math.abs(i.bw / i.bh - i.w / i.nh) >= 0.02) reasons.push(`image shown with the wrong aspect ratio ${(i.bw / i.bh).toFixed(2)} (natural ${(i.w / i.nh).toFixed(2)}): ${i.src}`);
     }
 
     // Contrast of the main text and controls (background of a control taken from itself, skipped when transparent).
@@ -286,6 +294,8 @@ async function visit(context, prof, pg, base, root, full, summaries, requireMode
       if (info.langSwitch.hreflang !== other) reasons.push(`lang switch hreflang is "${info.langSwitch.hreflang}", expected "${other}"`);
       if (!resolveFile(root, new URL(info.langSwitch.href, base).pathname)) reasons.push(`lang switch target missing: ${info.langSwitch.href}`);
     }
+    if (info.importMaps !== 1) reasons.push(`expected exactly one import map, found ${info.importMaps}`);
+    for (const u of info.unversioned) reasons.push(`local url without ?v=: ${u}`);
     if (info.credit !== CREDIT[pg.lang]) reasons.push(`footer credit is "${info.credit}"`);
     if (prof.mobile && info.overflow > 0) reasons.push(`horizontal overflow of ${info.overflow} px on mobile`);
     if (full) {
@@ -295,10 +305,16 @@ async function visit(context, prof, pg, base, root, full, summaries, requireMode
       }
     }
 
-    if (pg.kind === 'home') {
+    if (pg.kind !== 'lesson') {
       // At least 1: partial builds have only some subjects (SOW acceptance expects a one-subject home to pass).
       if (info.monTitles < 1) reasons.push(`expected at least 1 h2.mon__title, found ${info.monTitles}`);
       if (info.canvases !== 0) reasons.push('home page must have no canvas');
+      if (pg.kind === 'course') {
+        const want = Object.keys(SUBJECT_OF).filter((sl) => SUBJECT_OF[sl] === pg.subject);
+        if ([...info.courseLessons].sort().join() !== [...new Set(info.courseLessons)].sort().join() || [...new Set(info.courseLessons)].sort().join() !== want.sort().join()) {
+          reasons.push(`course page lists ${[...new Set(info.courseLessons)].length} lessons, expected exactly the ${want.length} of ${pg.subject}`);
+        }
+      }
       const empty = info.cards.filter((s) => !s).length;
       if (empty) reasons.push(`${empty} card(s) without .card__src`);
     } else {
@@ -309,6 +325,10 @@ async function visit(context, prof, pg, base, root, full, summaries, requireMode
       if (info.details < 2 || info.details > 3) reasons.push(`#tu-kiem-tra has ${info.details} details (need 2 to 3)`);
       if (info.coreItems < 3 || info.coreItems > 5) reasons.push(`#y-chinh has ${info.coreItems} items (need 3 to 5)`);
       if (info.tags !== 4) reasons.push(`expected 4 tags, found ${info.tags}`);
+      for (const h of info.navLinks) {
+        const sl = isLessonHref(h) ?? isEnLessonHref(h);
+        if (sl && SUBJECT_OF[sl] !== SUBJECT_OF[pg.slug]) reasons.push(`prev/next crosses courses: ${h}`);
+      }
       if (pg.lang === 'en' && info.mnemonics > 0) reasons.push('mnemonic shown on an English page');
 
       // Vietnamese and English versions of the same lesson: translated heading, same sections.
@@ -417,6 +437,10 @@ async function modelTests(browser, base, root, only) {
   return problems;
 }
 
+const COURSE_HREF = { vi: /^\/(vat-ly|hoa-hoc|sinh-hoc)\/$/, en: /^\/en\/(physics|chemistry|biology)\/$/ };
+const COURSE_SUBJECT = { 'vat-ly': 'ly', 'hoa-hoc': 'hoa', 'sinh-hoc': 'sinh', physics: 'ly', chemistry: 'hoa', biology: 'sinh' };
+
+// The academy home links the courses; the course pages link the lessons.
 async function readHomes(browser, base) {
   const context = await browser.newContext(PROFILES[0].opts);
   const page = await context.newPage();
@@ -425,10 +449,43 @@ async function readHomes(browser, base) {
       await page.goto(base + url, { waitUntil: 'load', timeout: 60000 });
       return page.$$eval('main a[href]', (as) => as.map((a) => a.getAttribute('href')));
     };
-    return { vi: await links('/'), en: await links('/en/') };
+    const out = {};
+    for (const lang of ['vi', 'en']) {
+      const courses = [...new Set((await links(lang === 'vi' ? '/' : '/en/')).filter((h) => COURSE_HREF[lang].test(h)))];
+      out[lang] = { courses, lessons: [] };
+      for (const c of courses) out[lang].lessons.push(...await links(c));
+    }
+    return out;
   } finally {
     await context.close();
   }
+}
+
+// Layout at fixed widths: the course sidebar and the dialog opener are never both visible, and lists carry no browser numbering.
+async function layoutChecks(browser, base, slug) {
+  const problems = [];
+  const widths = [[1280, 800, 'sidebar'], [390, 844, 'opener'], [990, 800, 'one'], [1920, 1080, 'sidebar']];
+  for (const [width, height, want] of widths) {
+    const context = await browser.newContext({ viewport: { width, height } });
+    const page = await context.newPage();
+    try {
+      await page.goto(`${base}/bai/${slug}/`, { waitUntil: 'load', timeout: 60000 });
+      const r = await page.evaluate(() => {
+        const vis = (el) => !!el && getComputedStyle(el).display !== 'none' && el.getBoundingClientRect().width > 0;
+        return { side: vis(document.querySelector('.course-sidebar')), opener: vis(document.querySelector('#curriculum-open')),
+          listStyle: getComputedStyle(document.querySelector('ol.curriculum')).listStyleType, overflow: document.documentElement.scrollWidth - innerWidth };
+      });
+      const ok = want === 'sidebar' ? r.side && !r.opener : want === 'opener' ? r.opener && !r.side : r.side !== r.opener;
+      if (!ok) problems.push(`layout ${width}px: sidebar visible=${r.side}, opener visible=${r.opener}`);
+      if (r.listStyle !== 'none') problems.push(`layout ${width}px: ol.curriculum list-style-type is "${r.listStyle}"`);
+      if (r.overflow > 0) problems.push(`layout ${width}px: horizontal overflow of ${r.overflow} px`);
+    } finally {
+      await context.close();
+    }
+  }
+  for (const p of problems) console.log(`FAIL ${p}`);
+  if (!problems.length) console.log('ok   layout 1280/390/990/1920');
+  return problems;
 }
 
 async function main() {
@@ -447,8 +504,10 @@ async function main() {
   try {
     browser = await chromium.launch();
     const homes = await readHomes(browser, base);
-    const viSlugs = [...new Set(homes.vi.map(isLessonHref).filter(Boolean))];
-    const enSlugs = [...new Set(homes.en.map(isEnLessonHref).filter(Boolean))];
+    const viSlugs = [...new Set(homes.vi.lessons.map(isLessonHref).filter(Boolean))];
+    const enSlugs = [...new Set(homes.en.lessons.map(isEnLessonHref).filter(Boolean))];
+    const kj = path.join(root, 'knowledge.json');
+    SUBJECT_OF = fs.existsSync(kj) ? Object.fromEntries(JSON.parse(fs.readFileSync(kj, 'utf8')).lessons.map((l) => [l.slug, l.subject])) : {};
 
     if (opts.only) {
       const unknown = opts.only.filter((s) => !viSlugs.includes(s));
@@ -469,12 +528,16 @@ async function main() {
 
     const slugs = opts.only ?? viSlugs;
     const pages = [{ lang: 'vi', url: '/', kind: 'home' }, { lang: 'en', url: '/en/', kind: 'home' }];
+    const coursePages = ['vi', 'en'].flatMap((lang) => homes[lang].courses.map((url) => ({ lang, url, kind: 'course', subject: COURSE_SUBJECT[url.split('/').filter(Boolean).pop()] })));
     if (!opts.homeOnly) {
       for (const s of slugs) {
         pages.push({ lang: 'vi', url: `/bai/${s}/`, kind: 'lesson', slug: s });
         pages.push({ lang: 'en', url: `/en/lesson/${s}/`, kind: 'lesson', slug: s });
       }
     }
+    pages.push(...coursePages);
+    if (full && coursePages.length !== 6) problems.push(`expected 6 course pages, found ${coursePages.length}`);
+    if (full) problems.push(...await layoutChecks(browser, base, viSlugs.includes('dong-dien-va-dien-tro') ? 'dong-dien-va-dien-tro' : viSlugs[0]));
     if (opts.requireModels) {
       const missing = MODELS.filter((m) => !fs.existsSync(path.join(root, 'assets/models', `${m}.glb`)));
       if (missing.length) {
