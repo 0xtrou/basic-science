@@ -28,6 +28,10 @@ const UI = {
     homeIntro: 'Các bài ngắn về Vật lý, Hóa học, Sinh học. Mỗi bài có hình 3D để xoay và thử. Đọc theo thứ tự từ Bài 1 đến Bài 14 sẽ dễ hiểu nhất.',
     subject: { ly: 'Vật lý', hoa: 'Hóa học', sinh: 'Sinh học' },
     stageTitle: { 1: 'Giai đoạn 1 · Nền tảng', 2: 'Giai đoạn 2 · Mở rộng', 3: 'Giai đoạn 3 · Chuyên đề' },
+    curriculum: 'Nội dung khoá học', start: 'Bắt đầu học', continue: 'Học tiếp: Bài {n} · {t}', review: 'Ôn lại từ đầu',
+    done: 'Đã học', prev: 'Bài trước', next: 'Bài tiếp theo', finish: 'Hoàn thành khoá học 🎉', view3d: 'Hình 3D',
+    thisLesson: 'Trong bài này', markDone: 'Đánh dấu đã học', markedDone: 'Đã học ✓', progressText: '{n}/{total} bài đã học',
+    progress: 'Tiến độ học', close: 'Đóng', lessons: 'bài', stages: 'giai đoạn', min: 'phút', learn: 'Bạn sẽ học được gì', courseNav: 'Nội dung khoá học',
   },
   en: {
     siteName: 'Basic Science', skip: 'Skip to content', home: 'Home', stage: 'Stage',
@@ -42,6 +46,10 @@ const UI = {
     homeIntro: 'Short lessons in Physics, Chemistry and Biology. Each has a 3D view you can rotate and try. Reading Lesson 1 to 14 in order works best.',
     subject: { ly: 'Physics', hoa: 'Chemistry', sinh: 'Biology' },
     stageTitle: { 1: 'Stage 1 · Foundations', 2: 'Stage 2 · Expanding', 3: 'Stage 3 · Special topics' },
+    curriculum: 'Course content', start: 'Start the course', continue: 'Continue: Lesson {n} · {t}', review: 'Review from the start',
+    done: 'Done', prev: 'Previous', next: 'Next lesson', finish: 'Finish the course 🎉', view3d: '3D view',
+    thisLesson: 'In this lesson', markDone: 'Mark as done', markedDone: 'Done ✓', progressText: '{n}/{total} lessons done',
+    progress: 'Course progress', close: 'Close', lessons: 'lessons', stages: 'stages', min: 'min', learn: 'What you will learn', courseNav: 'Course content',
   },
 };
 
@@ -126,9 +134,51 @@ const soundToggle = (lang) => `<button type="button" id="sound-toggle" class="gz
 // Lesson image, optional: empty string when the file is absent, so a page is valid without it.
 const imageFile = (slug, staticDir) => path.join(staticDir, 'assets/img/lessons', slug + '.webp');
 const artImg = (slug, staticDir, cls) => fs.existsSync(imageFile(slug, staticDir))
-  ? `<img class="${cls}" src="/assets/img/lessons/${slug}.webp" alt="" width="640" height="640" decoding="async"${cls === 'card__art' ? ' loading="lazy"' : ''}>` : '';
+  ? `<img class="${cls}" src="/assets/img/lessons/${slug}.webp" alt="" width="640" height="640" decoding="async">` : '';
 
 const BADGE_CLASS = { ly: 'info', hoa: 'reward', sinh: 'success' };
+
+// Reading time: words in the lead, key ideas, section paragraphs and mix-ups, plus 2 minutes with the 3D view.
+function minutes(lesson, lang) {
+  const parts = [lesson.lead, ...lesson.core, ...lesson.sections.flatMap((s) => s.paras ?? []), ...lesson.confusions];
+  const words = parts.reduce((n, p) => n + txt(p, lang).trim().split(/\s+/).length, 0);
+  return Math.max(3, Math.round(words / 180) + 2);
+}
+
+const CHECK = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>';
+
+// Stage accordions of lesson rows. Without `current` the rows are full (home); with it they are compact (sidebar, dialog).
+function curriculumHtml(k, lang, current, staticDir = STATIC) {
+  const U = UI[lang];
+  const lessons = sortedLessons(k);
+  const tocLinks = [['stage', U.view3d], ['y-chinh', U.core], ['giai-thich', U.explain], ['de-nham', U.confusions], ['tu-kiem-tra', U.check]];
+  const row = (l) => {
+    const title = txt(l.title, lang);
+    const isCur = l.slug === current;
+    const doneMark = `<span class="curriculum__done" role="img" aria-label="${esc(U.done)}" hidden>${CHECK}</span>`;
+    const body = current === undefined
+      ? `<span class="curriculum__no">${l.order}</span>${artImg(l.slug, staticDir, 'curriculum__thumb')}` +
+        `<span class="curriculum__text"><span class="curriculum__title">${esc(title)}</span><span class="curriculum__sum">${esc(txt(l.summary, lang))}</span></span>` +
+        `<span class="gz-badge gz-badge--${BADGE_CLASS[l.subject]}">${esc(U.subject[l.subject])}</span>` +
+        `<span class="curriculum__min">${minutes(l, lang)} ${esc(U.min)}</span>${doneMark}`
+      : `<span class="curriculum__no">${l.order}</span><span class="curriculum__text"><span class="curriculum__title">${esc(title)}</span></span>${doneMark}`;
+    const toc = isCur ? `<ul class="curriculum__toc" aria-label="${esc(U.thisLesson)}">${tocLinks.map(([id, label]) => `<li><a href="#${id}">${esc(label)}</a></li>`).join('')}</ul>` : '';
+    return `<li><a class="curriculum__row" href="${lessonUrl(l.slug, lang)}" data-slug="${esc(l.slug)}" data-order="${l.order}" data-title="${esc(title)}"${isCur ? ' aria-current="page"' : ''}>${body}</a>${toc}</li>`;
+  };
+  const curStage = lessons.find((l) => l.slug === current)?.stage;
+  return [1, 2, 3].map((g) => {
+    const items = lessons.filter((l) => l.stage === g);
+    if (!items.length) return '';
+    const open = current === undefined || g === curStage ? ' open' : '';
+    const mins = items.reduce((n, l) => n + minutes(l, lang), 0);
+    return `<details class="gz-accordion__item"${open}><summary class="gz-accordion__trigger"><span class="curriculum__stage">${esc(U.stageTitle[g])}</span>` +
+      `<span class="curriculum__meta">${items.length} ${esc(U.lessons)} · ${mins} ${esc(U.min)}</span>${CHEVRON}</summary>` +
+      `<div class="gz-accordion__inner"><ol class="curriculum">${items.map(row).join('')}</ol></div></details>`;
+  }).join('');
+}
+
+const progressBar = (U, total, cls = '') => `<div class="gz-progress gz-progress--success${cls}" role="progressbar" aria-label="${esc(U.progress)}" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="0"><div class="gz-progress__fill" style="width:0%"></div></div>`;
+const progressText = (U, total) => `<span data-progress-text data-tpl="${esc(U.progressText)}">${esc(U.progressText.replace('{n}', '0').replace('{total}', total))}</span>`;
 
 function sectionsHtml(k, lesson, lang) {
   const t = (x) => inline(txt(x, lang), lang, k);
@@ -187,13 +237,15 @@ function renderLesson(k, lesson, lang, staticDir = STATIC) {
   const i = list.findIndex((l) => l.slug === lesson.slug);
   const prev = list[i - 1];
   const next = list[i + 1];
+  const navCard = (l, rel, cls, label) => `<a class="gz-button gz-button--${cls}" rel="${rel}" href="${lessonUrl(l.slug, lang)}"><small>${esc(label)}</small><span>${esc(t(l.title))}</span></a>`;
   let nav = '';
-  if (prev) nav += `<a rel="prev" href="${lessonUrl(prev.slug, lang)}">← ${esc(t(prev.title))}</a>`;
-  if (next) nav += `<a rel="next" href="${lessonUrl(next.slug, lang)}">${esc(t(next.title))} →</a>`;
+  if (prev) nav += navCard(prev, 'prev', 'outline', U.prev);
+  if (next) nav += navCard(next, 'next', 'primary', U.next);
+  else nav += `<a class="gz-button gz-button--primary" rel="next" href="${homeUrl(lang)}"><span>${esc(U.finish)}</span></a>`;
   const crumbItem = (html) => `<li class="gz-breadcrumb__item">${html}</li>`;
   const sep = '<li class="gz-breadcrumb__sep" aria-hidden="true">›</li>';
   const breadcrumb = `<ol class="gz-breadcrumb">${crumbItem(`<a class="gz-breadcrumb__link" href="${homeUrl(lang)}">${esc(U.home)}</a>`)}${sep}` +
-    `${crumbItem(`<span>${esc(sub)}</span>`)}${sep}${crumbItem(`<span>${esc(U.stage)} ${lesson.stage}</span>`)}${sep}` +
+    `${crumbItem(`<span>${esc(U.stage)} ${lesson.stage}</span>`)}${sep}` +
     `${crumbItem(`<span class="gz-breadcrumb__page" aria-current="page">${esc(t(lesson.title))}</span>`)}</ol>`;
   const badge = (cls, text, extra = '') => `<span class="tag gz-badge gz-badge--${cls}"${extra}>${text}</span>`;
   const tags = [
@@ -229,6 +281,11 @@ function renderLesson(k, lesson, lang, staticDir = STATIC) {
     CONFUSIONS: lesson.confusions.map((x) => `<li>${inline(t(x), lang, k)}</li>`).join(''),
     SELFCHECK: lesson.selfCheck.map((qa) => `<li><p>${inline(t(qa.q), lang, k)}</p><details class="gz-accordion__item"><summary class="gz-accordion__trigger">${esc(U.showAnswer)}${CHEVRON}</summary><div class="gz-accordion__inner"><p>${inline(t(qa.a), lang, k)}</p></div></details></li>`).join(''),
     NAV: nav,
+    CURRICULUM: curriculumHtml(k, lang, lesson.slug, staticDir),
+    ORDER_TOTAL: `${esc(U.lesson)} ${lesson.order}/${list.length}`,
+    PROGRESS_BAR: progressBar(U, list.length),
+    PROGRESS_BAR_SM: progressBar(U, list.length, ' gz-progress--sm'),
+    PROGRESS_TEXT: progressText(U, list.length),
     DATA_JSON: dataJson(k, lesson, lang),
   };
   return fill(readTemplate('lesson.html'), slots, lang);
@@ -237,24 +294,15 @@ function renderLesson(k, lesson, lang, staticDir = STATIC) {
 function renderHome(k, lang, staticDir = STATIC) {
   const U = UI[lang];
   const lessons = sortedLessons(k);
-  const mon = SUBJECTS.map((s) => {
-    const inSubject = lessons.filter((l) => l.subject === s);
-    if (!inSubject.length) return '';
-    const groups = [1, 2, 3].map((g) => {
-      const items = inSubject.filter((l) => l.stage === g);
-      if (!items.length) return '';
-      const cards = items.map((l) => `<li class="card"><a class="gz-card gz-card--interactive home-card" href="${lessonUrl(l.slug, lang)}">` +
-        artImg(l.slug, staticDir, 'card__art') +
-        `<span class="home-card__badges"><span class="gz-badge gz-badge--${BADGE_CLASS[s]}">${esc(U.subject[s])}</span>` +
-        `<span class="gz-badge gz-badge--secondary">${esc(U.stage)} ${g}</span></span>` +
-        `<span class="card__no">${esc(U.lesson)} ${l.order}</span>` +
-        `<span class="gz-card__title card__title">${esc(txt(l.title, lang))}</span>` +
-        `<span class="gz-card__description card__desc">${esc(txt(l.summary, lang))}</span>` +
-        `<span class="card__src">${esc(sourceLabel(k, l, lang))}</span></a></li>`).join('');
-      return `<div class="gd"><h3 class="gd__title">${esc(U.stageTitle[g])}</h3><ul class="cards">${cards}</ul></div>`;
-    }).join('');
-    return `<section class="mon" aria-labelledby="mon-${s}"><h2 class="mon__title" id="mon-${s}">${esc(U.subject[s])}</h2>${groups}</section>`;
-  }).filter(Boolean).join('\n');
+  const total = lessons.length;
+  const mins = lessons.reduce((n, l) => n + minutes(l, lang), 0);
+  const stages = new Set(lessons.map((l) => l.stage)).size;
+  const first = lessons[0];
+  const eyebrow = SUBJECTS.filter((s) => lessons.some((l) => l.subject === s))
+    .map((s) => `<span class="gz-badge gz-badge--${BADGE_CLASS[s]}">${esc(U.subject[s])}</span>`).join('');
+  const art = lessons.slice(0, 4).map((l) => artImg(l.slug, staticDir, 'hero__art')).join('');
+  const learn = [1, 2, 5, 7, 12, 14].map((o) => lessons.find((l) => l.order === o)).filter(Boolean)
+    .map((l) => `<li>${CHECK}<span>${inline(txt(l.core[0], lang), lang, k).replace(/<[^>]+>/g, '')}</span></li>`).join('');
   const slots = {
     LANG: lang,
     CANONICAL: SITE + homeUrl(lang),
@@ -262,7 +310,16 @@ function renderHome(k, lang, staticDir = STATIC) {
     HOME_HREF: homeUrl(lang),
     LANG_SWITCH: langSwitch(lang, homeUrl(otherLang(lang))),
     SOUND_TOGGLE: soundToggle(lang),
-    MON_SECTIONS: mon,
+    EYEBROW: eyebrow,
+    STATS: `<li>${total} ${esc(U.lessons)}</li><li>${stages} ${esc(U.stages)}</li><li>≈ ${mins} ${esc(U.min)}</li>`,
+    CTA_HREF: lessonUrl(first.slug, lang),
+    CTA_REVIEW: esc(U.review),
+    HERO_ART: art ? `<div class="course-hero__art" aria-hidden="true">${art}</div>` : '',
+    PROGRESS_BAR: progressBar(U, total),
+    PROGRESS_TEXT: progressText(U, total),
+    LEARN: learn,
+    SUMMARY: `${total} ${esc(U.lessons)} · ${stages} ${esc(U.stages)} · ≈ ${mins} ${esc(U.min)}`,
+    CURRICULUM: curriculumHtml(k, lang, undefined, staticDir),
   };
   return fill(readTemplate('home.html'), slots, lang);
 }
@@ -378,6 +435,12 @@ function selftest() {
     need(vi.includes('href="/bai/bai-b/"') && !vi.includes('href="/en/lesson/bai-b/"'), 'vi lesson link');
     need(en.includes('href="/en/lesson/bai-b/"'), 'en lesson link');
     need(vi.includes('rel="next"') && !vi.includes('rel="prev"'), 'prev/next on first lesson');
+    need(vi.includes('id="mark-done"') && vi.includes('id="curriculum-dialog"') && vi.includes('aria-current="page"') && vi.includes('Bài 1/2'), 'player markup');
+    need(vi.includes('href="#tu-kiem-tra"') && en.includes('>3D view<'), 'in-this-lesson links');
+    need(vi.includes('Giai đoạn 1</span>') && !vi.includes('<span>Vật lý</span></li>'), 'short breadcrumb');
+    need(minutes(k.lessons[0], 'vi') === 3, 'minutes floor');
+    const words = (n) => ({ vi: Array(n).fill('từ').join(' '), en: Array(n).fill('word').join(' ') });
+    need(minutes({ ...k.lessons[0], lead: words(1800) }, 'en') === 12, 'minutes: 1800 words is 10 + 2');
     const json = JSON.parse(vi.match(/<script type="application\/json" id="lesson-data">([\s\S]*?)<\/script>/)[1]);
     need(json.lang === 'vi' && json.labels['slider-z'] === 'Số proton' && json.data.elements, 'DATA_JSON');
     need(json.facts['rho-test'].value === 2.44e-8, 'DATA_JSON facts');
@@ -390,10 +453,12 @@ function selftest() {
     const bLesson = read('bai/bai-b/index.html');
     need(bLesson.includes('gz-badge--reward'), 'hoa badge colour');
     const pageB = read('bai/bai-b/index.html');
-    need(pageB.includes('rel="prev"') && !pageB.includes('rel="next"'), 'prev on last lesson');
+    need(pageB.includes('rel="prev"') && pageB.includes('rel="next" href="/"') && pageB.includes('Hoàn thành khoá học'), 'prev and finish link on last lesson');
     const home = read('index.html');
-    need(home.includes('href="/bai/bai-a/"') && home.includes('href="/bai/bai-b/"'), 'home cards link both lessons');
-    need(home.includes('Vật lý 7, 9 · Hóa học 10') && home.includes('card__no">Bài 1<'), 'home card label and number');
+    need(home.includes('href="/bai/bai-a/"') && home.includes('href="/bai/bai-b/"'), 'home links both lessons');
+    need(home.includes('id="course-cta"') && home.includes('href="/bai/bai-a/"') && home.includes('2 bài · 1 giai đoạn · ≈ 6 phút'), 'home cta and summary');
+    need(home.includes('id="noi-dung"') && home.includes('data-slug="bai-b"') && home.includes('Ý một.') && home.includes('Ý B.'), 'home curriculum and learn list');
+    need(home.includes('aria-valuemax="2"'), 'home progress bar');
     const B = k.lessons[1];
     expectThrow(() => renderLesson(k, { ...B, core: [T('Hỏng {q:khong-co}.', 'Bad {q:khong-co}.')] }, 'vi'), 'unknown {q:} throws');
     expectThrow(() => renderLesson(k, { ...B, sections: [{ heading: T('h', 'h'), paras: [T('[x](lesson:khong-co)', 'x')], bullets: [], table: null }] }, 'vi'), 'unknown lesson slug throws');
@@ -415,7 +480,7 @@ function selftest() {
       need(r2('bai/bai-a/index.html').includes('class="lesson__art"'), 'lesson image on bai-a');
       need(!r2('bai/bai-b/index.html').includes('class="lesson__art"'), 'no lesson image on bai-b');
       const home2 = r2('index.html');
-      need(home2.split('card__art').length - 1 === 1, 'home card image exactly once');
+      need(home2.split('class="curriculum__thumb"').length - 1 === 1 && home2.split('class="hero__art"').length - 1 === 1, 'home thumb and hero image once');
       need(r2('assets/models/index.json') === '{"models":["chip"]}', 'models index');
       writeModelsIndex(out2, path.join(img, 'missing'));
       need(r2('assets/models/index.json') === '{"models":[]}', 'models index empty when folder absent');
