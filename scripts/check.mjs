@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Browser check of the built site: every page in vi and en, in a desktop and a reduced-motion mobile profile.
-// Usage: node scripts/check.mjs [--root dist] [--only slug1,slug2] [--home-only]
+// Usage: node scripts/check.mjs [--root dist] [--only slug1,slug2] [--home-only] [--require-models]
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -12,20 +12,29 @@ const DEFAULT_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), 
 const TYPES = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8',
   '.svg': 'image/svg+xml', '.json': 'application/json; charset=utf-8', '.txt': 'text/plain; charset=utf-8',
+  '.glb': 'model/gltf-binary', '.webp': 'image/webp', '.woff2': 'font/woff2', '.png': 'image/png', '.jpg': 'image/jpeg',
 };
 const SECTION_IDS = ['y-chinh', 'giai-thich', 'de-nham', 'tu-kiem-tra'];
 const CREDIT = { vi: 'Đồng tác giả: Claude (Anthropic)', en: 'Co-authored with Claude (Anthropic)' };
 const PROFILES = [
   { name: 'desktop', opts: { viewport: { width: 1280, height: 800 } }, desktop: true },
   { name: 'mobile-reduced', opts: { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, reducedMotion: 'reduce' }, mobile: true },
+  { name: 'dark', opts: { viewport: { width: 1280, height: 800 }, colorScheme: 'dark' }, dark: true, limit: 4 },
 ];
+const SCENE_MODELS = {
+  'chat-ban-dan-va-chip': ['chip'], 'dong-dien-va-dien-tro': ['battery', 'bulb'], 'dien-tu': ['magnet'],
+  'axit-bazo-muoi': ['beaker'], 'day-hoat-dong-hoa-hoc': ['beaker'], 'kim-loai-dan-dien-va-chat-tro': ['gold-bar'],
+};
+const MODELS = ['chip', 'battery', 'bulb', 'magnet', 'beaker', 'gold-bar'];
+const FIXTURE = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', 'tests', 'fixtures', 'triangle.glb');
 
 function parseArgs(argv) {
-  const o = { root: DEFAULT_ROOT, only: null, homeOnly: false };
+  const o = { root: DEFAULT_ROOT, only: null, homeOnly: false, requireModels: false };
   for (let i = 0; i < argv.length; i++) {
     if (argv[i] === '--root') o.root = path.resolve(argv[++i] ?? '');
     else if (argv[i] === '--only') o.only = (argv[++i] ?? '').split(',').filter(Boolean);
     else if (argv[i] === '--home-only') o.homeOnly = true;
+    else if (argv[i] === '--require-models') o.requireModels = true;
     else throw new Error(`unknown argument: ${argv[i]}`);
   }
   return o;
@@ -63,6 +72,24 @@ function startServer(root) {
 
 const isLessonHref = (h) => h.match(/^\/bai\/([a-z0-9-]+)\/$/)?.[1] ?? null;
 const isEnLessonHref = (h) => h.match(/^\/en\/lesson\/([a-z0-9-]+)\/$/)?.[1] ?? null;
+
+// Expected canvas.dataset.models for a lesson: 'loaded' or 'fallback' only for scenes that call loadModel(.
+function expectedModels(root, slug, requireModels) {
+  const models = SCENE_MODELS[slug];
+  if (!models) return 'none';
+  if (requireModels) return 'loaded';
+  const src = fs.existsSync(path.join(root, 'assets/scenes', `${slug}.js`))
+    ? fs.readFileSync(path.join(root, 'assets/scenes', `${slug}.js`), 'utf8') : '';
+  if (!src.includes('loadModel(')) return 'none';
+  return models.every((m) => fs.existsSync(path.join(root, 'assets/models', `${m}.glb`))) ? 'loaded' : 'fallback';
+}
+
+// Waits up to 8 s for the scene to leave "loading", then returns its canvas.dataset.models.
+async function settledModels(page) {
+  await page.waitForFunction(() => document.querySelector('canvas[data-scene]').dataset.models !== 'loading',
+    null, { timeout: 8000 }).catch(() => {});
+  return page.evaluate(() => document.querySelector('canvas[data-scene]').dataset.models);
+}
 
 // Pixel test on the WebGL canvas: a blank or flat frame has almost no luminance spread or few colours.
 async function nonBlankProblem(page) {
@@ -108,7 +135,7 @@ async function waitScene(page) {
 }
 
 // Visits one page in one profile; returns the list of problems found (empty = ok).
-async function visit(context, prof, pg, base, root, full, summaries) {
+async function visit(context, prof, pg, base, root, full, summaries, requireModels) {
   const reasons = [];
   const page = await context.newPage();
   page.on('console', (m) => { if (m.type() === 'error') reasons.push(`console error: ${m.text()}`); });
@@ -118,6 +145,12 @@ async function visit(context, prof, pg, base, root, full, summaries) {
   });
   page.on('response', (r) => {
     if (r.status() >= 400 && !r.url().endsWith('/favicon.ico')) reasons.push(`HTTP ${r.status()} ${r.url()}`);
+  });
+  page.on('request', (r) => {
+    const u = new URL(r.url());
+    if (!u.protocol.startsWith('http') || u.hostname === '127.0.0.1') return;
+    if (pg.kind === 'lesson' && u.hostname === 'cdn.jsdelivr.net') return;
+    reasons.push(`external request ${r.url()}`);
   });
   try {
     await page.goto(base + pg.url, { waitUntil: 'load', timeout: 60000 });
@@ -148,6 +181,94 @@ async function visit(context, prof, pg, base, root, full, summaries) {
         cards: [...document.querySelectorAll('.card')].map((c) => c.querySelector('.card__src')?.textContent.trim() ?? ''),
       };
     }, SECTION_IDS);
+
+    // Goozz CSS, fonts, controls, sound toggle presence (every page).
+    const gz = await page.evaluate(async () => {
+      await document.fonts.ready;
+      const gzClass = /\bgz-(button|toggle)\b/;
+      const toggles = [...document.querySelectorAll('.stage__controls .gz-toggle')];
+      return {
+        goozzCss: !!document.querySelector('link[href="/vendor/goozz/goozz.css"]'),
+        fontsCss: !!document.querySelector('link[href="/vendor/goozz/fonts.css"]'),
+        gzPage: getComputedStyle(document.documentElement).getPropertyValue('--gz-page').trim(),
+        fontLoaded: document.fonts.check('16px "Goozz Sans Text"'),
+        bodyFont: getComputedStyle(document.body).fontFamily,
+        plainButtons: [...document.querySelectorAll('button')].filter((b) => !gzClass.test(b.className)).map((b) => b.outerHTML.slice(0, 120)),
+        plainRanges: [...document.querySelectorAll('input[type=range]')].filter((r) => !r.classList.contains('kn-range')).map((r) => r.outerHTML.slice(0, 120)),
+        toggleOutside: toggles.filter((t) => !t.closest('.gz-toggle-group')).length,
+        toggleState: toggles.filter((t) => t.dataset.state !== (t.getAttribute('aria-pressed') === 'true' ? 'on' : 'off')).length,
+        detailsNoTrigger: [...document.querySelectorAll('#tu-kiem-tra details')].filter((d) => !d.querySelector(':scope > summary.gz-accordion__trigger')).length,
+        tableNoWrap: [...document.querySelectorAll('table')].filter((t) => !t.closest('.gz-table-wrap')).length,
+        soundTag: document.querySelector('#sound-toggle')?.tagName ?? null,
+        soundPressed: document.querySelector('#sound-toggle')?.getAttribute('aria-pressed') ?? null,
+      };
+    });
+    if (!gz.goozzCss) reasons.push('missing link /vendor/goozz/goozz.css');
+    if (!gz.fontsCss) reasons.push('missing link /vendor/goozz/fonts.css');
+    if (!gz.gzPage) reasons.push('--gz-page is empty: Goozz CSS not loaded');
+    if (!gz.fontLoaded) reasons.push('font "Goozz Sans Text" not loaded');
+    if (!gz.bodyFont.startsWith('"Goozz Sans Text"')) reasons.push(`body font-family is ${gz.bodyFont}`);
+    for (const h of gz.plainButtons) reasons.push(`button without gz class: ${h}`);
+    for (const h of gz.plainRanges) reasons.push(`range without kn-range class: ${h}`);
+    if (gz.toggleOutside) reasons.push(`${gz.toggleOutside} gz-toggle outside a .gz-toggle-group`);
+    if (gz.toggleState) reasons.push(`${gz.toggleState} gz-toggle with data-state not matching aria-pressed`);
+    if (gz.detailsNoTrigger) reasons.push(`${gz.detailsNoTrigger} answer details without summary.gz-accordion__trigger`);
+    if (gz.tableNoWrap) reasons.push(`${gz.tableNoWrap} table outside .gz-table-wrap`);
+    if (gz.soundTag !== 'BUTTON') reasons.push('missing button #sound-toggle');
+
+    // Sound toggle: on by default on desktop, off by default under reduced motion; the choice persists.
+    const soundPressed = () => page.$eval('#sound-toggle', (b) => b.getAttribute('aria-pressed'));
+    const stored = () => page.evaluate(() => localStorage.getItem('kn-sound'));
+    if (prof.desktop && pg.url === '/') {
+      if (gz.soundPressed !== 'true') reasons.push(`sound toggle starts with aria-pressed="${gz.soundPressed}", expected "true"`);
+      await page.click('#sound-toggle');
+      if ((await soundPressed()) !== 'false' || (await stored()) !== 'off') reasons.push('sound toggle click did not turn sound off');
+      await page.reload({ waitUntil: 'load', timeout: 60000 });
+      if ((await soundPressed()) !== 'false') reasons.push('sound off not kept after reload');
+      await page.click('#sound-toggle');
+      if ((await soundPressed()) !== 'true') reasons.push('sound toggle did not turn sound back on');
+    }
+    if (prof.mobile && pg.url === '/' && gz.soundPressed !== 'false') {
+      reasons.push(`sound toggle starts with aria-pressed="${gz.soundPressed}" under reduced motion, expected "false"`);
+    }
+
+    // Images in main decode and have an alt attribute (empty is fine).
+    const imgs = await page.evaluate(async () => {
+      const list = [...document.querySelectorAll('main img')];
+      list.forEach((i) => { i.loading = 'eager'; });
+      await Promise.all(list.map((i) => (i.complete ? null : new Promise((r) => {
+        i.addEventListener('load', r, { once: true });
+        i.addEventListener('error', r, { once: true });
+        setTimeout(r, 10000);
+      }))));
+      return list.map((i) => ({ src: i.getAttribute('src'), w: i.naturalWidth, hasAlt: i.hasAttribute('alt') }));
+    });
+    for (const i of imgs) {
+      if (!i.w) reasons.push(`image did not load or is corrupt: ${i.src}`);
+      if (!i.hasAlt) reasons.push(`img without alt attribute: ${i.src}`);
+    }
+
+    // Contrast of the main text and controls (background of a control taken from itself, skipped when transparent).
+    const contrast = await page.evaluate(() => {
+      // rgb(r, g, b) or color(srgb r g b / a) with channels in 0..1 (after a pressed toggle); alpha ignored.
+      const rgb = (s) => (s.startsWith('color(') ? s.match(/[\d.]+/g).slice(0, 3).map((v) => Number(v) * 255)
+        : s.match(/[\d.]+/g).slice(0, 3).map(Number));
+      const lin = (c) => { c /= 255; return c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4; };
+      const L = ([r, g, b]) => 0.2126 * lin(r) + 0.7152 * lin(g) + 0.0722 * lin(b);
+      const ratio = (a, b) => { const [x, y] = [L(a), L(b)].sort((m, n) => n - m); return (x + 0.05) / (y + 0.05); };
+      const bodyBg = rgb(getComputedStyle(document.body).backgroundColor);
+      const out = [];
+      const test = (sel, bgOf) => { const el = document.querySelector(sel); if (!el) return; const cs = getComputedStyle(el);
+        if (bgOf && getComputedStyle(bgOf(el)).backgroundColor === 'rgba(0, 0, 0, 0)') return;
+        out.push([sel, ratio(rgb(cs.color), bgOf ? rgb(getComputedStyle(bgOf(el)).backgroundColor) : bodyBg)]); };
+      test('body'); test('.lead'); test('.site-footer p'); test('.crumbs, .gz-breadcrumb__link'); test('a');
+      for (const sel of ['.gz-badge', '.gz-button']) test(sel, (el) => el);
+      return { out, scheme: getComputedStyle(document.documentElement).colorScheme };
+    });
+    for (const [sel, r] of contrast.out) {
+      if (r < 4.5) reasons.push(`contrast ${sel} = ${r.toFixed(2)} (need 4.5)`);
+    }
+    if (prof.dark && !contrast.scheme.includes('dark')) reasons.push(`color-scheme is "${contrast.scheme}", expected dark`);
 
     // Checks on every page.
     const other = pg.lang === 'vi' ? 'en' : 'vi';
@@ -203,6 +324,9 @@ async function visit(context, prof, pg, base, root, full, summaries) {
       const sceneProblem = await waitScene(page);
       if (sceneProblem) reasons.push(sceneProblem);
       else {
+        const models = await settledModels(page);
+        const wantModels = expectedModels(root, pg.slug, requireModels);
+        if (models !== wantModels) reasons.push(`canvas data-models is "${models}", expected "${wantModels}"`);
         const blank = await nonBlankProblem(page);
         if (blank) reasons.push(blank);
         if (prof.desktop) {
@@ -229,6 +353,65 @@ async function visit(context, prof, pg, base, root, full, summaries) {
     await page.close();
   }
   return reasons;
+}
+
+// Model loading with a fixture GLB: routed (loads) and aborted (falls back). One desktop page, one scene.
+async function modelTests(browser, base, root, only) {
+  const slug = 'chat-ban-dan-va-chip';
+  const srcFile = path.join(root, 'assets/scenes', `${slug}.js`);
+  if (only && !only.includes(slug)) return [];
+  if (!fs.existsSync(srcFile) || !fs.readFileSync(srcFile, 'utf8').includes('loadModel(')) {
+    console.log(`skip models (${slug} does not call loadModel yet)`);
+    return [];
+  }
+  if (!fs.existsSync(FIXTURE)) {
+    console.log('FAIL models: fixture missing: tests/fixtures/triangle.glb');
+    return ['models: fixture missing'];
+  }
+  const cases = [
+    { name: 'models loaded (fixture)', abort: false, want: 'loaded' },
+    { name: 'models fallback (aborted)', abort: true, want: 'fallback' },
+  ];
+  const problems = [];
+  const context = await browser.newContext(PROFILES[0].opts);
+  try {
+    for (const c of cases) {
+      const reasons = [];
+      const page = await context.newPage();
+      page.on('console', (m) => { if (m.type() === 'error') reasons.push(`console error: ${m.text()}`); });
+      page.on('pageerror', (e) => reasons.push(`page error: ${e.message}`));
+      page.on('requestfailed', (r) => {
+        if (!(c.abort && r.url().endsWith('.glb'))) reasons.push(`request failed ${r.url()}: ${r.failure()?.errorText}`);
+      });
+      try {
+        await page.route('**/assets/models/index.json', (r) => r.fulfill({ contentType: 'application/json', body: '{"models":["chip"]}' }));
+        if (c.abort) await page.route('**/chip.glb', (r) => r.abort());
+        else await page.route('**/assets/models/chip.glb', (r) => r.fulfill({ contentType: 'model/gltf-binary', body: fs.readFileSync(FIXTURE) }));
+        await page.goto(`${base}/bai/${slug}/`, { waitUntil: 'load', timeout: 60000 });
+        const sceneProblem = await waitScene(page);
+        if (sceneProblem) reasons.push(sceneProblem);
+        else {
+          const got = await settledModels(page);
+          if (got !== c.want) reasons.push(`canvas data-models is "${got}", expected "${c.want}"`);
+          const blank = await nonBlankProblem(page);
+          if (blank) reasons.push(blank);
+        }
+      } catch (err) {
+        reasons.push(`exception: ${err.message.split('\n')[0]}`);
+      } finally {
+        await page.close();
+      }
+      if (reasons.length) {
+        console.log(`FAIL ${c.name}: ${reasons.join('; ')}`);
+        problems.push(...reasons.map((r) => `${c.name}: ${r}`));
+      } else {
+        console.log(`ok   ${c.name}`);
+      }
+    }
+  } finally {
+    await context.close();
+  }
+  return problems;
 }
 
 async function readHomes(browser, base) {
@@ -289,13 +472,20 @@ async function main() {
         pages.push({ lang: 'en', url: `/en/lesson/${s}/`, kind: 'lesson', slug: s });
       }
     }
+    if (opts.requireModels) {
+      const missing = MODELS.filter((m) => !fs.existsSync(path.join(root, 'assets/models', `${m}.glb`)));
+      if (missing.length) {
+        console.log(`FAIL models missing: ${missing.join(', ')}`);
+        problems.push(`models missing: ${missing.join(', ')}`);
+      }
+    }
     const summaries = new Map();
     for (const prof of PROFILES) {
       const context = await browser.newContext(prof.opts);
       try {
-        for (const pg of pages) {
+        for (const pg of prof.limit ? pages.slice(0, prof.limit) : pages) {
           visited.add(pg.url);
-          const reasons = await visit(context, prof, pg, base, root, full, summaries);
+          const reasons = await visit(context, prof, pg, base, root, full, summaries, opts.requireModels);
           if (reasons.length) {
             console.log(`FAIL ${prof.name} ${pg.url}: ${reasons.join('; ')}`);
             problems.push(...reasons.map((r) => `${prof.name} ${pg.url}: ${r}`));
@@ -307,6 +497,7 @@ async function main() {
         await context.close();
       }
     }
+    problems.push(...await modelTests(browser, base, root, opts.only));
   } finally {
     await browser?.close();
     server.closeAllConnections();
