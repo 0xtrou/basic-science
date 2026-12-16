@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { formatQuantity } from '../web/static/assets/js/format.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const STATIC = path.join(ROOT, 'web/static');
 const SITE = 'https://knowledge.solo.engineer';
 const SUBJECTS = ['ly', 'hoa', 'sinh'];
 const LANGS = ['vi', 'en'];
@@ -20,7 +21,8 @@ const UI = {
     check: 'Tự kiểm tra', showAnswer: 'Xem đáp án', navLabel: 'Chuyển bài',
     fallback: 'Thiết bị của bạn không hiển thị được hình 3D. Mô tả hình:',
     sources: 'Theo SGK (chương trình trước 2016)',
-    footer: 'Nội dung học tập cơ bản, đối chiếu với sách giáo khoa Việt Nam trước 2016. Hình 3D chỉ để minh họa, không phải mô phỏng chính xác.',
+    breadcrumb: 'Đường dẫn', sound: 'Âm thanh',
+    footer: 'Nội dung học tập cơ bản, đối chiếu với sách giáo khoa Việt Nam trước 2016. Hình 3D dùng số liệu trong từng bài; hình dạng, kích thước và màu sắc chỉ mang tính minh họa.',
     coauthor: 'Đồng tác giả: Claude (Anthropic)', langSwitchText: 'English',
     homeTitle: 'Kiến thức khoa học cơ bản',
     homeIntro: 'Các bài ngắn về Vật lý, Hóa học, Sinh học. Mỗi bài có hình 3D để xoay và thử. Đọc theo thứ tự từ Bài 1 đến Bài 14 sẽ dễ hiểu nhất.',
@@ -33,7 +35,8 @@ const UI = {
     confusions: 'Common mix-ups', check: 'Check yourself', showAnswer: 'Show answer', navLabel: 'Lesson navigation',
     fallback: 'Your device cannot show the 3D view. Description:',
     sources: 'Vietnamese textbooks (pre-2016 curriculum)',
-    footer: 'Basic study notes, checked against pre-2016 Vietnamese textbooks. The 3D views are illustrations, not exact simulations.',
+    breadcrumb: 'Breadcrumb', sound: 'Sound',
+    footer: 'Basic study notes, checked against pre-2016 Vietnamese textbooks. The 3D views use the numbers in each lesson; shapes, sizes and colours are illustrative.',
     coauthor: 'Co-authored with Claude (Anthropic)', langSwitchText: 'Tiếng Việt',
     homeTitle: 'Basic science knowledge',
     homeIntro: 'Short lessons in Physics, Chemistry and Biology. Each has a 3D view you can rotate and try. Reading Lesson 1 to 14 in order works best.',
@@ -93,23 +96,39 @@ function altLinks(viPath, enPath) {
 
 function langSwitch(lang, href) {
   const target = otherLang(lang);
-  return `<a class="lang-switch" lang="${target}" hreflang="${target}" href="${href}">${esc(UI[lang].langSwitchText)}</a>`;
+  return `<a class="lang-switch gz-button gz-button--outline gz-button--sm" lang="${target}" hreflang="${target}" href="${href}">${esc(UI[lang].langSwitchText)}</a>`;
+}
+
+const CHEVRON = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>';
+
+// Goozz table markup. heads: html strings; rows: arrays of html cells, first cell is the row header.
+function gzTable(capHtml, heads, rows) {
+  const head = `<thead class="gz-table__header"><tr>${heads.map((h) => `<th class="gz-table__head" scope="col">${h}</th>`).join('')}</tr></thead>`;
+  const body = rows.map((r) => `<tr class="gz-table__row">${r.map((c, i) => (i === 0 ? `<th class="gz-table__head" scope="row">${c}</th>` : `<td class="gz-table__cell">${c}</td>`)).join('')}</tr>`).join('');
+  return `<div class="gz-table-wrap"><table class="gz-table"><caption class="gz-table__caption">${capHtml}</caption>${head}<tbody class="gz-table__body">${body}</tbody></table></div>`;
 }
 
 function tableHtml(tb, lang, k) {
   const cell = (x) => inline(txt(x, lang), lang, k);
-  const head = `<thead><tr>${tb.header.map((h) => `<th scope="col">${cell(h)}</th>`).join('')}</tr></thead>`;
-  const body = tb.rows.map((r) => `<tr>${r.map((c, i) => (i === 0 ? `<th scope="row">${cell(c)}</th>` : `<td>${cell(c)}</td>`)).join('')}</tr>`).join('');
-  return `<table><caption>${cell(tb.caption)}</caption>${head}<tbody>${body}</tbody></table>`;
+  return gzTable(cell(tb.caption), tb.header.map(cell), tb.rows.map((r) => r.map(cell)));
 }
 
 // Vietnamese-only aside. Its header cells are interface text kept here on purpose (the UI table has no entry for them).
 function mnemonicHtml(m) {
-  const rows = m.pairs.map(([w, s]) => `<tr><th scope="row">${esc(w)}</th><td>${esc(s)}</td></tr>`).join('');
-  return `<aside class="mnemonic"><h3>${esc(UI.vi.mnemonicTitle)}</h3><p><strong>${esc(m.phrase)}</strong></p>` +
-    `<table><caption>${esc(m.phrase)}</caption><thead><tr><th scope="col">Từ</th><th scope="col">Ký hiệu</th></tr></thead>` +
-    `<tbody>${rows}</tbody></table></aside>`;
+  return `<aside class="mnemonic gz-card"><h3>${esc(UI.vi.mnemonicTitle)}</h3><p><strong>${esc(m.phrase)}</strong></p>` +
+    gzTable(esc(m.phrase), ['Từ', 'Ký hiệu'].map(esc), m.pairs.map(([w, s]) => [esc(w), esc(s)])) + '</aside>';
 }
+
+const soundToggle = (lang) => `<button type="button" id="sound-toggle" class="gz-button gz-button--ghost gz-button--icon gz-button--sm" aria-pressed="false" aria-label="${esc(UI[lang].sound)}" title="${esc(UI[lang].sound)}">` +
+  `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">` +
+  `<path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="snd-on" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/><path class="snd-off" d="M16 9l5 6M21 9l-5 6"/></svg></button>`;
+
+// Lesson image, optional: empty string when the file is absent, so a page is valid without it.
+const imageFile = (slug, staticDir) => path.join(staticDir, 'assets/img/lessons', slug + '.webp');
+const artImg = (slug, staticDir, cls) => fs.existsSync(imageFile(slug, staticDir))
+  ? `<img class="${cls}" src="/assets/img/lessons/${slug}.webp" alt="" width="640" height="640" decoding="async"${cls === 'card__art' ? ' loading="lazy"' : ''}>` : '';
+
+const BADGE_CLASS = { ly: 'info', hoa: 'reward', sinh: 'success' };
 
 function sectionsHtml(k, lesson, lang) {
   const t = (x) => inline(txt(x, lang), lang, k);
@@ -132,7 +151,13 @@ function dataJson(k, lesson, lang) {
     if (!Object.hasOwn(k.datasets, name)) throw new Error(`unknown dataset "${name}" in ${lesson.slug}`);
     data[name] = k.datasets[name];
   }
-  return JSON.stringify({ lang, labels, data })
+  const facts = {};
+  for (const id of lesson.scene.facts ?? []) {
+    const f = k.facts.find((x) => x.id === id);
+    if (!f?.quantity) throw new Error(`scene.facts: unknown or non-numeric fact "${id}" in ${lesson.slug}`);
+    facts[id] = f.quantity;
+  }
+  return JSON.stringify({ lang, labels, data, facts })
     .replace(/[<>&\u2028\u2029]/g, (c) => '\\u' + c.charCodeAt(0).toString(16).padStart(4, '0'));
 }
 
@@ -152,7 +177,7 @@ function fill(tpl, slots, lang) {
 
 const readTemplate = (name) => fs.readFileSync(path.join(ROOT, 'web/templates', name), 'utf8');
 
-function renderLesson(k, lesson, lang) {
+function renderLesson(k, lesson, lang, staticDir = STATIC) {
   const U = UI[lang];
   const t = (x) => txt(x, lang);
   const sub = U.subject[lesson.subject];
@@ -165,6 +190,18 @@ function renderLesson(k, lesson, lang) {
   let nav = '';
   if (prev) nav += `<a rel="prev" href="${lessonUrl(prev.slug, lang)}">← ${esc(t(prev.title))}</a>`;
   if (next) nav += `<a rel="next" href="${lessonUrl(next.slug, lang)}">${esc(t(next.title))} →</a>`;
+  const crumbItem = (html) => `<li class="gz-breadcrumb__item">${html}</li>`;
+  const sep = '<li class="gz-breadcrumb__sep" aria-hidden="true">›</li>';
+  const breadcrumb = `<ol class="gz-breadcrumb">${crumbItem(`<a class="gz-breadcrumb__link" href="${homeUrl(lang)}">${esc(U.home)}</a>`)}${sep}` +
+    `${crumbItem(`<span>${esc(sub)}</span>`)}${sep}${crumbItem(`<span>${esc(U.stage)} ${lesson.stage}</span>`)}${sep}` +
+    `${crumbItem(`<span class="gz-breadcrumb__page" aria-current="page">${esc(t(lesson.title))}</span>`)}</ol>`;
+  const badge = (cls, text, extra = '') => `<span class="tag gz-badge gz-badge--${cls}"${extra}>${text}</span>`;
+  const tags = [
+    badge(BADGE_CLASS[lesson.subject], esc(sub)),
+    badge('secondary', `${esc(U.stage)} ${lesson.stage}`),
+    badge('outline', `${esc(U.lesson)} ${lesson.order}`),
+    badge('outline', esc(sourceLabel(k, lesson, lang)), ` title="${esc(U.sources)}"`),
+  ].join('');
   const slots = {
     LANG: lang,
     TITLE: esc(t(lesson.title)),
@@ -173,6 +210,10 @@ function renderLesson(k, lesson, lang) {
     ALT_LINKS: altLinks(lessonUrl(lesson.slug, 'vi'), lessonUrl(lesson.slug, 'en')),
     HOME_HREF: homeUrl(lang),
     LANG_SWITCH: langSwitch(lang, lessonUrl(lesson.slug, otherLang(lang))),
+    SOUND_TOGGLE: soundToggle(lang),
+    ART: artImg(lesson.slug, staticDir, 'lesson__art'),
+    BREADCRUMB: breadcrumb,
+    TAGS: tags,
     MON: esc(sub),
     MON_KEY: lesson.subject,
     GD: String(lesson.stage),
@@ -186,14 +227,14 @@ function renderLesson(k, lesson, lang) {
     CORE: lesson.core.map((x) => `<li>${inline(t(x), lang, k)}</li>`).join(''),
     SECTIONS: sectionsHtml(k, lesson, lang),
     CONFUSIONS: lesson.confusions.map((x) => `<li>${inline(t(x), lang, k)}</li>`).join(''),
-    SELFCHECK: lesson.selfCheck.map((qa) => `<li><p>${inline(t(qa.q), lang, k)}</p><details><summary>${esc(U.showAnswer)}</summary><p>${inline(t(qa.a), lang, k)}</p></details></li>`).join(''),
+    SELFCHECK: lesson.selfCheck.map((qa) => `<li><p>${inline(t(qa.q), lang, k)}</p><details class="gz-accordion__item"><summary class="gz-accordion__trigger">${esc(U.showAnswer)}${CHEVRON}</summary><div class="gz-accordion__inner"><p>${inline(t(qa.a), lang, k)}</p></div></details></li>`).join(''),
     NAV: nav,
     DATA_JSON: dataJson(k, lesson, lang),
   };
   return fill(readTemplate('lesson.html'), slots, lang);
 }
 
-function renderHome(k, lang) {
+function renderHome(k, lang, staticDir = STATIC) {
   const U = UI[lang];
   const lessons = sortedLessons(k);
   const mon = SUBJECTS.map((s) => {
@@ -202,10 +243,13 @@ function renderHome(k, lang) {
     const groups = [1, 2, 3].map((g) => {
       const items = inSubject.filter((l) => l.stage === g);
       if (!items.length) return '';
-      const cards = items.map((l) => `<li class="card"><a href="${lessonUrl(l.slug, lang)}">` +
+      const cards = items.map((l) => `<li class="card"><a class="gz-card gz-card--interactive home-card" href="${lessonUrl(l.slug, lang)}">` +
+        artImg(l.slug, staticDir, 'card__art') +
+        `<span class="home-card__badges"><span class="gz-badge gz-badge--${BADGE_CLASS[s]}">${esc(U.subject[s])}</span>` +
+        `<span class="gz-badge gz-badge--secondary">${esc(U.stage)} ${g}</span></span>` +
         `<span class="card__no">${esc(U.lesson)} ${l.order}</span>` +
-        `<span class="card__title">${esc(txt(l.title, lang))}</span>` +
-        `<span class="card__desc">${esc(txt(l.summary, lang))}</span>` +
+        `<span class="gz-card__title card__title">${esc(txt(l.title, lang))}</span>` +
+        `<span class="gz-card__description card__desc">${esc(txt(l.summary, lang))}</span>` +
         `<span class="card__src">${esc(sourceLabel(k, l, lang))}</span></a></li>`).join('');
       return `<div class="gd"><h3 class="gd__title">${esc(U.stageTitle[g])}</h3><ul class="cards">${cards}</ul></div>`;
     }).join('');
@@ -217,25 +261,36 @@ function renderHome(k, lang) {
     ALT_LINKS: altLinks('/', '/en/'),
     HOME_HREF: homeUrl(lang),
     LANG_SWITCH: langSwitch(lang, homeUrl(otherLang(lang))),
+    SOUND_TOGGLE: soundToggle(lang),
     MON_SECTIONS: mon,
   };
   return fill(readTemplate('home.html'), slots, lang);
 }
 
 // Returns [relativePath, html] for every page; nothing is written here.
-function renderPages(k) {
+function renderPages(k, staticDir = STATIC) {
   const pages = [];
   for (const lang of LANGS) {
-    pages.push([lang === 'vi' ? 'index.html' : 'en/index.html', renderHome(k, lang)]);
+    pages.push([lang === 'vi' ? 'index.html' : 'en/index.html', renderHome(k, lang, staticDir)]);
     for (const l of sortedLessons(k)) {
-      pages.push([lang === 'vi' ? `bai/${l.slug}/index.html` : `en/lesson/${l.slug}/index.html`, renderLesson(k, l, lang)]);
+      pages.push([lang === 'vi' ? `bai/${l.slug}/index.html` : `en/lesson/${l.slug}/index.html`, renderLesson(k, l, lang, staticDir)]);
     }
   }
   return pages;
 }
 
-function writePages(k, out) {
-  const pages = renderPages(k);
+// Lists the GLB models that exist, so the runner never requests a missing one.
+export function writeModelsIndex(out, staticDir = STATIC) {
+  const dir = path.join(staticDir, 'assets/models');
+  const models = fs.existsSync(dir)
+    ? fs.readdirSync(dir).filter((f) => f.endsWith('.glb')).map((f) => f.slice(0, -4)).sort()
+    : [];
+  fs.mkdirSync(path.join(out, 'assets/models'), { recursive: true });
+  fs.writeFileSync(path.join(out, 'assets/models/index.json'), JSON.stringify({ models }));
+}
+
+function writePages(k, out, staticDir = STATIC) {
+  const pages = renderPages(k, staticDir);
   for (const [rel, html] of pages) {
     const file = path.join(out, rel);
     fs.mkdirSync(path.dirname(file), { recursive: true });
@@ -261,7 +316,7 @@ function sampleKnowledge() {
     confusions: [T('Nhầm lẫn một.', 'Mix-up one.')],
     selfCheck: [{ q: T('Hỏi?', 'Question?'), a: T('Đáp.', 'Answer.') }],
     scene: { alt: T('Mô tả ngắn.', 'Short alt.'), altLong: T('Mô tả dài.', 'Long alt.'), caption: T('Kéo để xoay.', 'Drag to rotate.'),
-      labels: [{ key: 'slider-z', text: T('Số proton', 'Number of protons') }], data: ['elements'] },
+      labels: [{ key: 'slider-z', text: T('Số proton', 'Number of protons') }], data: ['elements'], facts: ['rho-test'] },
     mnemonic: { phrase: 'Khi Nào May Áo Giáp Sắt', pairs: [['Khi', 'K'], ['Nào', 'Na']] },
   };
   const lessonB = {
@@ -283,6 +338,7 @@ function sampleKnowledge() {
     facts: [
       { id: 'rho-test', concept: 'dien-tro-suat', statement: T('Điện trở suất.', 'Resistivity.'), quantity: { mantissa: 244, exp10: -10, unit: 'Ω·m', value: 2.44e-8 }, sources: [src('ly', 9)] },
       { id: 'dk-test', concept: 'dien-tro-suat', statement: T('Kích thước.', 'Size.'), quantity: { mantissa: 1, exp10: -10, unit: 'm', value: 1e-10 }, sources: [src('ly', 9)] },
+      { id: 'khong-so', concept: 'dien-tro-suat', statement: T('Không có số.', 'No number.'), quantity: null, sources: [src('ly', 9)] },
     ],
     lessons: [lessonA, lessonB],
     datasets: { elements: [{ symbol: T('H', 'H'), name: T('Hiđro', 'Hydrogen') }] },
@@ -317,13 +373,22 @@ function selftest() {
     need(en.includes('2.44 × 10⁻⁸ Ω·m') && en.includes('1 × 10⁻¹⁰ m'), 'en formatted quantities');
     need(vi.includes('Vật lý 7, 9 · Hóa học 10'), 'vi source label');
     need(en.includes('Physics 7, 9 · Chemistry 10'), 'en source label');
-    need(vi.includes('class="mnemonic"') && !en.includes('class="mnemonic"'), 'mnemonic only in vi');
+    need(vi.includes('class="mnemonic gz-card"') && !en.includes('class="mnemonic'), 'mnemonic only in vi');
     need(!en.includes('Khi Nào'), 'mnemonic phrase absent in en');
     need(vi.includes('href="/bai/bai-b/"') && !vi.includes('href="/en/lesson/bai-b/"'), 'vi lesson link');
     need(en.includes('href="/en/lesson/bai-b/"'), 'en lesson link');
     need(vi.includes('rel="next"') && !vi.includes('rel="prev"'), 'prev/next on first lesson');
     const json = JSON.parse(vi.match(/<script type="application\/json" id="lesson-data">([\s\S]*?)<\/script>/)[1]);
     need(json.lang === 'vi' && json.labels['slider-z'] === 'Số proton' && json.data.elements, 'DATA_JSON');
+    need(json.facts['rho-test'].value === 2.44e-8, 'DATA_JSON facts');
+    need(vi.includes('gz-breadcrumb') && vi.includes('gz-badge--info') && en.includes('gz-badge--info'), 'lesson badges and breadcrumb');
+    need(vi.includes('gz-accordion__trigger') && vi.includes('gz-table__row') && vi.includes('gz-table-wrap'), 'goozz table and answer markup');
+    need(vi.includes('id="sound-toggle"') && vi.includes('class="lang-switch gz-button'), 'header controls');
+    need(vi.includes('Đường dẫn') && vi.includes('Âm thanh') && en.includes('Breadcrumb') && en.includes('Sound'), 'breadcrumb and sound labels');
+    need(vi.includes(esc(UI.vi.footer)) && en.includes(esc(UI.en.footer)), 'new footer sentence');
+    need(!vi.includes('class="lesson__art"'), 'no lesson image when file absent');
+    const bLesson = read('bai/bai-b/index.html');
+    need(bLesson.includes('gz-badge--reward'), 'hoa badge colour');
     const pageB = read('bai/bai-b/index.html');
     need(pageB.includes('rel="prev"') && !pageB.includes('rel="next"'), 'prev on last lesson');
     const home = read('index.html');
@@ -332,6 +397,32 @@ function selftest() {
     const B = k.lessons[1];
     expectThrow(() => renderLesson(k, { ...B, core: [T('Hỏng {q:khong-co}.', 'Bad {q:khong-co}.')] }, 'vi'), 'unknown {q:} throws');
     expectThrow(() => renderLesson(k, { ...B, sections: [{ heading: T('h', 'h'), paras: [T('[x](lesson:khong-co)', 'x')], bullets: [], table: null }] }, 'vi'), 'unknown lesson slug throws');
+    const A = k.lessons[0];
+    expectThrow(() => dataJson(k, { ...A, scene: { ...A.scene, facts: ['khong-co'] } }, 'vi'), 'unknown scene fact throws');
+    expectThrow(() => dataJson(k, { ...A, scene: { ...A.scene, facts: ['khong-so'] } }, 'vi'), 'non-numeric scene fact throws');
+
+    // Lesson image and models index: a static dir that has one image and one model.
+    const img = fs.mkdtempSync(path.join(os.tmpdir(), 'knowledge-static-'));
+    const out2 = fs.mkdtempSync(path.join(os.tmpdir(), 'knowledge-img-'));
+    try {
+      fs.mkdirSync(path.join(img, 'assets/img/lessons'), { recursive: true });
+      fs.mkdirSync(path.join(img, 'assets/models'), { recursive: true });
+      fs.writeFileSync(path.join(img, 'assets/img/lessons/bai-a.webp'), 'x');
+      fs.writeFileSync(path.join(img, 'assets/models/chip.glb'), 'x');
+      writePages(k, out2, img);
+      writeModelsIndex(out2, img);
+      const r2 = (rel) => fs.readFileSync(path.join(out2, rel), 'utf8');
+      need(r2('bai/bai-a/index.html').includes('class="lesson__art"'), 'lesson image on bai-a');
+      need(!r2('bai/bai-b/index.html').includes('class="lesson__art"'), 'no lesson image on bai-b');
+      const home2 = r2('index.html');
+      need(home2.split('card__art').length - 1 === 1, 'home card image exactly once');
+      need(r2('assets/models/index.json') === '{"models":["chip"]}', 'models index');
+      writeModelsIndex(out2, path.join(img, 'missing'));
+      need(r2('assets/models/index.json') === '{"models":[]}', 'models index empty when folder absent');
+    } finally {
+      fs.rmSync(img, { recursive: true, force: true });
+      fs.rmSync(out2, { recursive: true, force: true });
+    }
     console.log('SELFTEST OK');
   } finally {
     fs.rmSync(tmp, { recursive: true, force: true });
@@ -374,13 +465,16 @@ function main() {
   fs.mkdirSync(args.out, { recursive: true });
   fs.cpSync(path.join(ROOT, 'web/static'), args.out, { recursive: true });
   fs.copyFileSync(args.in, path.join(args.out, 'knowledge.json'));
+  writeModelsIndex(args.out);
   const n = writePages(k, args.out);
   console.log(`rendered ${n} pages into ${args.out}`);
 }
 
-try {
-  main();
-} catch (err) {
-  console.error(`RENDER FAILED: ${err.message}`);
-  process.exitCode = 1;
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  try {
+    main();
+  } catch (err) {
+    console.error(`RENDER FAILED: ${err.message}`);
+    process.exitCode = 1;
+  }
 }

@@ -8,13 +8,19 @@
   <link rel="canonical" href="{{CANONICAL}}">
   {{ALT_LINKS}}
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F3E7C9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1B1828" media="(prefers-color-scheme: dark)">
+  <link rel="preload" href="/vendor/goozz/fonts/GoozzSansText-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/vendor/goozz/fonts.css">
+  <link rel="stylesheet" href="/vendor/goozz/goozz.css">
   <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body>
   <a class="skip-link" href="#main">{{ui.skip}}</a>
   <header class="site-header">
     <a class="site-header__brand" href="{{HOME_HREF}}">{{ui.siteName}}</a>
-    {{LANG_SWITCH}}
+    <div class="site-header__tools">{{SOUND_TOGGLE}}{{LANG_SWITCH}}</div>
   </header>
   <main id="main">
     <section class="home-hero">
@@ -24,5 +30,6 @@
     {{MON_SECTIONS}}
   </main>
   <footer class="site-footer"><p>{{ui.footer}}</p><p class="site-footer__credit">{{ui.coauthor}}</p></footer>
+  <script type="module" src="/assets/js/site.js"></script>
 </body>
 </html>
