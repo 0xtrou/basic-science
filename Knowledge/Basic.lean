@@ -113,6 +113,8 @@ structure Scene where
   labels : List Label := []
   /-- names from `datasetNames` that are embedded in the page as `ctx.data` -/
   data : List String := []
+  /-- ids of facts (with a `quantity`) the scene reads through `ctx.fact(id)` -/
+  facts : List Id := []
   deriving Repr, ToJson
 
 /-- Fixed by the plan (`Knowledge.Data.Plan`): order, slug, title, subject, stage, home-card summary. -/

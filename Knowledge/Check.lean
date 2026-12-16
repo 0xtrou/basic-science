@@ -95,6 +95,11 @@ def lessonErrors : List String :=
      | some m => if m == activityMnemonic then [] else [tag ++ "mnemonic phải là Data.activityMnemonic"]) ++
     (dupes (l.scene.labels.map (·.key))).map (fun k => tag ++ s!"label trùng: {k}") ++
     l.scene.data.flatMap (fun d => if datasetNames.contains d then [] else [tag ++ s!"dataset không tồn tại: {d}"]) ++
+    l.scene.facts.flatMap (fun id =>
+      match allFacts.find? (·.id == id) with
+      | none => [tag ++ s!"scene.facts: fact không tồn tại: {id}"]
+      | some f => if f.quantity.isSome then [] else [tag ++ s!"scene.facts: fact {id} không có quantity"]) ++
+    (dupes l.scene.facts).map (fun id => tag ++ s!"scene.facts trùng: {id}") ++
     (lessonTexts l).flatMap (fun t =>
       textErr tag t ++
       (if qRefs t.vi == qRefs t.en then [] else [tag ++ "{q:...} ở hai ngôn ngữ phải giống nhau: " ++ t.vi]) ++
