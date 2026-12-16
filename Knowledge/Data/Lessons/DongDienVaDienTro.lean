@@ -39,7 +39,15 @@ def facts : List Fact := [
   { id := "dt-cong-suat", concept := "dien-tro",
     statement := ⟨"Công suất điện P = U·I, đơn vị oát (W).",
                   "Electrical power P = U·I, in watts (W)."⟩,
-    sources := [{ subject := .ly, lop := 9 }] }
+    sources := [{ subject := .ly, lop := 9 }] },
+  { id := "dt-day-dai", concept := "dien-tro",
+    statement := ⟨"Dây dẫn trong hình dài 10 m (khi thanh trượt chiều dài ở mức 1).",
+                  "The wire in the picture is 10 m long (length slider at 1)."⟩,
+    quantity := some ⟨10, 0, "m"⟩ },
+  { id := "dt-day-tiet-dien", concept := "dien-tro",
+    statement := ⟨"Dây dẫn trong hình có tiết diện 0,05 mm² (khi thanh trượt tiết diện ở mức 1).",
+                  "The wire in the picture has a cross-section of 0.05 mm² (thickness slider at 1)."⟩,
+    quantity := some ⟨5, -2, "mm²"⟩ }
 ]
 
 /-- Lesson `dong-dien-va-dien-tro` (Bài 7, môn Vật lí, giai đoạn 1). -/
@@ -135,14 +143,18 @@ def lesson : Option Lesson := some {
            "A wire connected to a source and a lamp, with electrons running along it. Buttons pick the material; sliders change U, length and thickness."⟩
     altLong := ⟨"Một sợi dây nằm ngang. Bên trái là pin, bên phải là cực dương đánh dấu màu đỏ. Các chấm xanh là electron chạy từ cực âm về phía cực dương. Mũi tên vàng chỉ chiều dòng điện quy ước, ngược chiều electron. Dây phía dưới dẫn về một bóng đèn. Số liệu R, I, P đổi theo vật liệu, chiều dài, tiết diện và hiệu điện thế.",
                "A horizontal wire. On the left is a battery, on the right a red positive terminal. Blue dots are electrons moving from the negative end toward the positive end. A yellow arrow shows the conventional current, which runs opposite to the electrons. A thin wire below leads to a lamp. R, I and P change with material, length, thickness and voltage."⟩
-    caption := ⟨"Hình minh họa, không đúng tỉ lệ thật: electron được vẽ chạy nhanh hơn nhiều so với thực tế. Chọn vật liệu, kéo thanh trượt để đổi U, chiều dài và tiết diện dây.",
-               "An illustration, not to scale: the electrons are drawn moving much faster than in reality. Choose a material and drag the sliders to change U, the wire length and its thickness."⟩
+    caption := ⟨"Chọn vật liệu, kéo thanh trượt để đổi U, chiều dài và tiết diện dây. R, I và P tính đúng theo R = ρ·l / S với điện trở suất thật; dây vẽ không theo tỉ lệ và electron vẽ chạy nhanh hơn thật nhiều.",
+               "Choose a material and drag the sliders to change U, the wire length and its thickness. R, I and P are computed exactly from R = ρ·l / S with the real resistivity; the wire is not drawn to scale and the electrons are drawn moving much faster than in reality."⟩
     data := ["resistivity"]
+    facts := ["dt-day-dai", "dt-day-tiet-dien"]
     labels := [
       { key := "mat-label", text := ⟨"Vật liệu dây", "Wire material"⟩ },
       { key := "u-label", text := ⟨"Hiệu điện thế U", "Voltage U"⟩ },
       { key := "len-label", text := ⟨"Chiều dài dây (so với dây gốc)", "Wire length (compared with the base wire)"⟩ },
       { key := "area-label", text := ⟨"Tiết diện dây (so với dây gốc)", "Wire thickness (compared with the base wire)"⟩ },
+      { key := "ro-rho", text := ⟨"Điện trở suất ρ", "Resistivity ρ"⟩ },
+      { key := "ro-len", text := ⟨"Chiều dài l", "Length l"⟩ },
+      { key := "ro-area", text := ⟨"Tiết diện S", "Cross-section S"⟩ },
       { key := "ro-r", text := ⟨"Điện trở R", "Resistance R"⟩ },
       { key := "ro-i", text := ⟨"Cường độ I", "Current I"⟩ },
       { key := "ro-p", text := ⟨"Công suất P", "Power P"⟩ },

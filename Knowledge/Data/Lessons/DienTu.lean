@@ -35,7 +35,11 @@ def facts : List Fact := [
   { id := "cu-may-phat", concept := "cam-ung-dien-tu",
     statement := ⟨"Máy phát điện dựa trên cảm ứng điện từ: quay nam châm hoặc cuộn dây làm số đường sức từ qua cuộn dây biến thiên, nhờ đó tạo ra dòng điện.",
                   "Generators rely on induction: turning a magnet or a coil changes the field lines through the coil, which produces current."⟩,
-    sources := [{ subject := .ly, lop := 9 }] }
+    sources := [{ subject := .ly, lop := 9 }] },
+  { id := "dtu-so-vong", concept := "cam-ung-dien-tu",
+    statement := ⟨"Cuộn dây trong hình có 7 vòng.",
+                  "The coil in the picture has 7 turns."⟩,
+    quantity := some ⟨7, 0, ""⟩ }
 ]
 
 /-- Lesson `dien-tu` (Bài 11, môn Vật lí, giai đoạn 2). -/
@@ -113,14 +117,21 @@ def lesson : Option Lesson := some {
            "A magnet moves in and out of a coil wired to a lamp; the lamp glows while the magnet is moving."⟩
     altLong := ⟨"Một thanh nam châm có nửa trái đỏ (cực Bắc N) và nửa phải xanh (cực Nam S) đi qua một cuộn dây tròn. Cuộn dây nối bằng hai dây dẫn tới một bóng đèn phía dưới. Nút chọn đưa nam châm qua lại hoặc để nó đứng yên; thanh trượt đổi tốc độ. Khi nam châm chuyển động, đèn sáng và dòng chữ giải thích hiện ra.",
                "A bar magnet with a red north half and a blue south half passes through a round coil. Two wires connect the coil to a lamp below. A button swings the magnet or keeps it still; a slider sets the speed. While the magnet moves, the lamp glows and a note explains why."⟩
-    caption := ⟨"Hình minh họa, không đúng tỉ lệ thật: đường sức từ chỉ là cách vẽ để hình dung. Đưa nam châm qua lại hoặc để nó đứng yên, rồi quan sát đèn.",
-               "An illustration, not to scale: the field lines are only a drawing to help picture the field. Swing the magnet or keep it still, then watch the lamp."⟩
+    caption := ⟨"Đưa nam châm qua lại hoặc để nó đứng yên, rồi quan sát đèn và đồ thị. Độ lớn suất điện động cảm ứng tính theo sự biến thiên của từ thông qua cuộn dây, ở đơn vị tương đối; đường sức từ chỉ là cách vẽ để hình dung.",
+               "Swing the magnet or keep it still, then watch the lamp and the graph. The size of the induced EMF is computed from the change of the magnetic flux through the coil, in relative units; the field lines are only a drawing to help picture the field."⟩
+    facts := ["dtu-so-vong"]
     labels := [
       { key := "move-label", text := ⟨"Chuyển động của nam châm", "Magnet motion"⟩ },
       { key := "move-swing", text := ⟨"Đưa qua lại", "Swing back and forth"⟩ },
       { key := "move-still", text := ⟨"Đứng yên trong cuộn dây", "Rest inside the coil"⟩ },
       { key := "speed-label", text := ⟨"Tốc độ", "Speed"⟩ },
-      { key := "ro-induced", text := ⟨"Dòng điện cảm ứng (đơn vị minh họa)", "Induced current (illustrative units)"⟩ },
+      { key := "ro-induced", text := ⟨"Suất điện động cảm ứng (tương đối)", "Induced EMF (relative units)"⟩ },
+      { key := "ro-flux", text := ⟨"Từ thông qua cuộn dây (tương đối)", "Flux through the coil (relative)"⟩ },
+      { key := "ro-dir", text := ⟨"Chiều dòng điện", "Current direction"⟩ },
+      { key := "dir-pos", text := ⟨"chiều thuận", "forward"⟩ },
+      { key := "dir-neg", text := ⟨"chiều ngược", "reverse"⟩ },
+      { key := "dir-none", text := ⟨"không có dòng điện", "no current"⟩ },
+      { key := "lbl-plot", text := ⟨"Suất điện động theo thời gian", "EMF over time"⟩ },
       { key := "ro-explain", text := ⟨"Nhận xét", "Note"⟩ },
       { key := "fmt-emf", text := ⟨"{v}", "{v}"⟩ },
       { key := "explain-on", text := ⟨"Nam châm đang chuyển động: số đường sức qua cuộn dây thay đổi nên có dòng điện cảm ứng, đèn sáng.",
