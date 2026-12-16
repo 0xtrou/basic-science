@@ -91,3 +91,8 @@ Expected: `lake build` without errors; `# fail 0` for your tests and for `npm te
 - the output tail of `lake build`, your `node --test` runs, `npm test`, `check.mjs`;
 - screenshot paths;
 - every deviation from the SOW and anything you could not do, and every fact you doubt.
+
+## Owner rules added 2026-12-16 (binding for every wave SOW)
+- **Audience:** adults and curious people of every age, not children. Plain, respectful tone; no childish wording or imagery.
+- **No textbook mention in reader-facing text:** no "SGK", "sách giáo khoa", "textbook", grade (lớp) or bài numbers in any Text that reaches a page (titles, body, captions, scene labels, meta). `Source` records stay in Lean as internal provenance and are never rendered. `scripts/check.mjs` fails a page that mentions a textbook.
+- **Images:** `scripts/gen-images.mjs` uses a refined editorial 3D style (no toys, mascots or faces).

@@ -21,9 +21,8 @@ const UI = {
     lesson: 'Bài', core: 'Ý chính', explain: 'Giải thích', mnemonicTitle: 'Câu nhớ', confusions: 'Dễ nhầm',
     check: 'Tự kiểm tra', showAnswer: 'Xem đáp án', navLabel: 'Chuyển bài',
     fallback: 'Thiết bị của bạn không hiển thị được hình 3D. Mô tả hình:',
-    sources: 'Theo SGK (chương trình trước 2016)',
     breadcrumb: 'Đường dẫn', sound: 'Âm thanh',
-    footer: 'Nội dung học tập cơ bản, đối chiếu với sách giáo khoa Việt Nam trước 2016. Hình 3D dùng số liệu trong từng bài; hình dạng, kích thước và màu sắc chỉ mang tính minh họa.',
+    footer: 'Kiến thức khoa học cơ bản cho mọi người, số liệu được kiểm tra bằng Lean 4. Hình 3D dùng số liệu trong từng bài; hình dạng, kích thước và màu sắc chỉ mang tính minh họa.',
     coauthor: 'Đồng tác giả: Claude (Anthropic)', source: 'Mã nguồn mở (MIT) trên GitHub', langSwitchText: 'English',
     homeTitle: 'Kiến thức khoa học cơ bản',
     homeIntro: 'Các bài ngắn về Vật lý, Hóa học, Sinh học. Ba khoá học riêng, mỗi bài có hình 3D để xoay và thử. Chọn một khoá và học theo thứ tự bài sẽ dễ hiểu nhất.',
@@ -46,9 +45,8 @@ const UI = {
     lesson: 'Lesson', core: 'Key ideas', explain: 'Explanation', mnemonicTitle: '(vi only, unused in en)',
     confusions: 'Common mix-ups', check: 'Check yourself', showAnswer: 'Show answer', navLabel: 'Lesson navigation',
     fallback: 'Your device cannot show the 3D view. Description:',
-    sources: 'Vietnamese textbooks (pre-2016 curriculum)',
     breadcrumb: 'Breadcrumb', sound: 'Sound',
-    footer: 'Basic study notes, checked against pre-2016 Vietnamese textbooks. The 3D views use the numbers in each lesson; shapes, sizes and colours are illustrative.',
+    footer: 'Basic science for everyone, with every number checked in Lean 4. The 3D views use the numbers in each lesson; shapes, sizes and colours are illustrative.',
     coauthor: 'Co-authored with Claude (Anthropic)', source: 'Open source (MIT) on GitHub', langSwitchText: 'Tiếng Việt',
     homeTitle: 'Basic science knowledge',
     homeIntro: 'Short lessons in Physics, Chemistry and Biology. Three separate courses with a 3D view in every lesson. Pick one and follow its lessons in order.',
@@ -106,18 +104,6 @@ function inline(s, lang, k) {
       return `<a href="${lessonUrl(slug, lang)}">${label}</a>`;
     });
   return out.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
-}
-
-function sourceLabel(k, lesson, lang) {
-  const sources = lesson.concepts.flatMap((id) => {
-    const c = k.concepts.find((x) => x.id === id);
-    if (!c) throw new Error(`lesson ${lesson.slug} uses unknown concept ${id}`);
-    return c.sources;
-  });
-  return SUBJECTS.map((s) => {
-    const lops = [...new Set(sources.filter((x) => x.subject === s).map((x) => x.lop))].sort((a, b) => a - b);
-    return lops.length ? `${UI[lang].subject[s]} ${lops.join(', ')}` : '';
-  }).filter(Boolean).join(' · ');
 }
 
 function altLinks(viPath, enPath) {
@@ -283,7 +269,6 @@ function renderLesson(k, lesson, lang, staticDir = STATIC) {
     badge(BADGE_CLASS[lesson.subject], esc(sub)),
     badge('secondary', `${esc(U.stage)} ${lesson.stage}`),
     badge('outline', `${esc(U.lesson)} ${lesson.order}`),
-    badge('outline', esc(sourceLabel(k, lesson, lang)), ` title="${esc(U.sources)}"`),
   ].join('');
   const slots = {
     LANG: lang,
@@ -302,7 +287,6 @@ function renderLesson(k, lesson, lang, staticDir = STATIC) {
     MON_KEY: lesson.subject,
     GD: String(lesson.stage),
     ORDER: String(lesson.order),
-    SOURCES: esc(sourceLabel(k, lesson, lang)),
     SLUG: esc(lesson.slug),
     ALT_SHORT: esc(t(scene.alt)),
     ALT_LONG: esc(t(scene.altLong)),
@@ -540,8 +524,7 @@ function selftest() {
     need(vi.includes('&lt;script&gt;x&lt;/script&gt;') && !vi.includes('<script>x</script>'), 'escaping of <');
     need(vi.includes('2,44 × 10⁻⁸ Ω·m') && vi.includes('1 × 10⁻¹⁰ m'), 'vi formatted quantities');
     need(en.includes('2.44 × 10⁻⁸ Ω·m') && en.includes('1 × 10⁻¹⁰ m'), 'en formatted quantities');
-    need(vi.includes('Vật lý 7, 9 · Hóa học 10'), 'vi source label');
-    need(en.includes('Physics 7, 9 · Chemistry 10'), 'en source label');
+    need(!/Vật lý 7, 9|sách giáo khoa|textbook/i.test(vi + en), 'no grade or textbook label');
     need(vi.includes('class="mnemonic gz-card"') && !en.includes('class="mnemonic'), 'mnemonic only in vi');
     need(!en.includes('Khi Nào'), 'mnemonic phrase absent in en');
     need(vi.includes('href="/bai/bai-b/"') && !vi.includes('href="/en/lesson/bai-b/"'), 'vi lesson link');

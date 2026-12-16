@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Generates one soft-plastic illustration per lesson through the gateway image model, then converts it to WebP.
+// Generates one editorial 3D illustration per lesson through the gateway image model, then converts it to WebP.
 // Usage: node scripts/gen-images.mjs [--in build/knowledge.json] [--out web/static/assets/img/lessons] [--only a,b]
 //          [--force] [--size 1024x1024] [--quality medium] [--api-url URL] [--src-dir build/images-src]
 //          [--backoff-ms 1000] [--selftest]
@@ -13,7 +13,7 @@ import { fileURLToPath } from 'node:url';
 
 const SELF = fileURLToPath(import.meta.url);
 const ROOT = path.resolve(path.dirname(SELF), '..');
-const STYLE = 'Moulded soft-plastic toy style, chunky rounded shapes, thick warm brown outline, matte satin finish, gentle highlights, warm cream background, one centred subject with a few simple supporting objects, no text, no letters, no numbers, no logos, no watermark, soft studio lighting.';
+const STYLE = 'Refined modern 3D illustration for a general science course read by adults of all ages: accurate scientific proportions and detail, believable materials (glass, brushed metal, matte ceramic, liquids), soft studio lighting, calm muted palette with a few warm accents, plain warm cream background, one centred subject with a few supporting objects, editorial and elegant. No cartoon faces, no toys, no mascots, no childish style, no text, no letters, no numbers, no logos, no watermark.';
 const PY_WEBP = "import sys,io\nfrom PIL import Image\nim=Image.open(io.BytesIO(sys.stdin.buffer.read())).convert('RGB').resize((640,640),Image.LANCZOS)\nim.save(sys.argv[1],'WEBP',quality=82,method=6)";
 const TIMEOUT_MS = 300000;
 const MAX_RETRY_AFTER_MS = 60000;
@@ -49,7 +49,7 @@ function imagesEndpoint(raw) {
 }
 
 function promptFor(entry) {
-  return `Soft plastic toy illustration of "${entry.title.en}": ${entry.summary.en} ${STYLE}`;
+  return `Illustration of "${entry.title.en}": ${entry.summary.en} ${STYLE}`;
 }
 
 // Returns PNG bytes. Throws UsageLimit (stop the run) or Failure (this lesson only).
@@ -263,7 +263,8 @@ async function selftest() {
     for (const s of seen) {
       expect(s.auth === `Bearer ${KEY}`, 'authorization header wrong');
       expect(s.body.model === 'codex/gpt-image-2', `model ${s.body.model}`);
-      expect(s.body.prompt.startsWith(`Soft plastic toy illustration of "${s.title}": `), 'prompt prefix');
+      expect(s.body.prompt.startsWith(`Illustration of "${s.title}": `), 'prompt prefix');
+      expect(!/toy|plastic|cute/i.test(s.body.prompt.replace(/no toys/i, "")), 'adult style');
       expect(s.body.prompt.endsWith(' ' + STYLE), 'prompt STYLE suffix');
       expect(s.body.size === '1024x1024' && s.body.n === 1 && s.body.quality === 'medium', 'size/n/quality');
       expect(!('response_format' in s.body), 'response_format must not be sent');

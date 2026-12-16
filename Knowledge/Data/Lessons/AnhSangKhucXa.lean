@@ -147,8 +147,8 @@ def lesson : Option Lesson := some {
            "A light ray hits the boundary between air and a medium: the incident, reflected and refracted rays meet at one point."⟩
     altLong := ⟨"Mặt phân cách nằm ngang. Phía trên là không khí, phía dưới là môi trường bạn chọn (nước, thủy tinh hoặc kim cương). Tia xanh lá là tia tới, tia vàng là tia phản xạ, tia đỏ là tia khúc xạ. Đường chấm là pháp tuyến. Thanh trượt đổi góc tới.",
                "The boundary is horizontal. Air is above and the medium you choose (water, glass or diamond) is below. The green ray is the incident ray, the yellow ray is the reflected ray and the red ray is the refracted ray. The dotted line is the normal. A slider changes the angle of incidence."⟩
-    caption := ⟨"Chọn môi trường và hướng đi của tia sáng, rồi đổi góc tới. Các góc tính đúng theo định luật khúc xạ n₁·sin i = n₂·sin r với chiết suất thật; độ sáng tia phản xạ tính theo công thức Fresnel (kiến thức ngoài sách giáo khoa, chỉ để hình sát thực tế).",
-               "Choose the medium and the direction of the light, then change the angle of incidence. The angles follow the law of refraction n₁·sin i = n₂·sin r with real refractive indices; the brightness of the reflected ray follows the Fresnel formula (beyond the textbook, only to keep the picture close to reality)."⟩
+    caption := ⟨"Chọn môi trường và hướng đi của tia sáng, rồi đổi góc tới. Các góc tính đúng theo định luật khúc xạ n₁·sin i = n₂·sin r với chiết suất thật; độ sáng tia phản xạ tính theo công thức Fresnel (thêm vào để hình sát thực tế).",
+               "Choose the medium and the direction of the light, then change the angle of incidence. The angles follow the law of refraction n₁·sin i = n₂·sin r with real refractive indices; the brightness of the reflected ray follows the Fresnel formula (added to keep the picture close to reality)."⟩
     data := ["media"]
     facts := ["kx-van-toc-as"]
     labels := [

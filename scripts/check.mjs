@@ -168,6 +168,7 @@ async function visit(context, prof, pg, base, root, full, summaries, requireMode
         canonical: !!document.querySelector('link[rel=canonical]'),
         langSwitch: sw ? { hreflang: sw.getAttribute('hreflang'), href: sw.getAttribute('href') } : null,
         credit: document.querySelector('.site-footer__credit')?.textContent.trim() ?? null,
+        textbook: (document.body.innerText + ' ' + document.title + ' ' + (document.querySelector('meta[name=description]')?.content ?? '')).match(/sách giáo khoa|\bSGK\b|textbook/i)?.[0] ?? null,
         overflow: document.documentElement.scrollWidth - (window.innerWidth + 1),
         links: [...document.querySelectorAll('a[href^="/"]')].map((a) => a.getAttribute('href')),
         canvases: document.querySelectorAll('canvas').length,
@@ -297,6 +298,8 @@ async function visit(context, prof, pg, base, root, full, summaries, requireMode
     if (info.importMaps !== 1) reasons.push(`expected exactly one import map, found ${info.importMaps}`);
     for (const u of info.unversioned) reasons.push(`local url without ?v=: ${u}`);
     if (info.credit !== CREDIT[pg.lang]) reasons.push(`footer credit is "${info.credit}"`);
+    // owner rule: reader-facing text names no textbook
+    if (info.textbook) reasons.push(`page mentions a textbook: "${info.textbook}"`);
     if (prof.mobile && info.overflow > 0) reasons.push(`horizontal overflow of ${info.overflow} px on mobile`);
     if (full) {
       for (const href of new Set(info.links)) {
@@ -324,7 +327,7 @@ async function visit(context, prof, pg, base, root, full, summaries, requireMode
       if (missing.length) reasons.push(`missing section ids: ${missing.join(', ')}`);
       if (info.details < 2 || info.details > 3) reasons.push(`#tu-kiem-tra has ${info.details} details (need 2 to 3)`);
       if (info.coreItems < 3 || info.coreItems > 5) reasons.push(`#y-chinh has ${info.coreItems} items (need 3 to 5)`);
-      if (info.tags !== 4) reasons.push(`expected 4 tags, found ${info.tags}`);
+      if (info.tags !== 3) reasons.push(`expected 3 tags, found ${info.tags}`);
       for (const h of info.navLinks) {
         const sl = isLessonHref(h) ?? isEnLessonHref(h);
         if (sl && SUBJECT_OF[sl] !== SUBJECT_OF[pg.slug]) reasons.push(`prev/next crosses courses: ${h}`);
