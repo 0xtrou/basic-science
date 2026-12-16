@@ -49,4 +49,8 @@ Accounts, comments, search backend, quizzes with scoring, CMS.
 - 2026-12-16: Owner: "làm chuẩn từ đầu" → go straight to repo + Cloudflare Pages + custom domain (skip artifact preview).
 
 ## Outcome
-(filled at the end)
+2026-12-16, release 1 live at https://knowledge.solo.engineer (Cloudflare Pages project `knowledge-solo-engineer`, proxied CNAME in zone solo.engineer).
+- 14 bilingual lessons (vi `/bai/<slug>/`, en `/en/lesson/<slug>/`), each with a Three.js scene; 29 concepts; Lean checks pass in `--release` mode.
+- `npm run release` passes: CHECK PASSED (30 pages). Live pages load in Chromium with 0 console errors.
+- Deploy: `npx wrangler pages deploy dist --project-name knowledge-solo-engineer --branch main`.
+- Open: GitHub repo 0xtrou/knowledge-solo-engineer not created (session cannot create repos); code is only in this container. Textbook sources mapped from memory, no bài numbers; English needs a native review; done-means #6 pending.
