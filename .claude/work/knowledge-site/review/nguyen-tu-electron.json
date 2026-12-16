@@ -1,0 +1,48 @@
+{
+  "lessonSlug": "nguyen-tu-electron",
+  "model": "auto/best-reasoning",
+  "status": "ok",
+  "findings": [
+    {
+      "lessonSlug": "nguyen-tu-electron",
+      "severity": "warning",
+      "field": "core[0]",
+      "claim": "Hạt nhân (proton và nơtron) / nucleus (protons and neutrons)",
+      "problem": "Both versions imply every nucleus contains neutrons. Ordinary hydrogen (¹H) has one proton and no neutrons. Same issue in sections[0].paras[0] and facts[0].statement.",
+      "suggestion": "VI: Hạt nhân gồm proton và thường có cả nơtron. EN: A nucleus contains protons and usually neutrons."
+    },
+    {
+      "lessonSlug": "nguyen-tu-electron",
+      "severity": "warning",
+      "field": "core[3]",
+      "claim": "Electron xếp thành lớp 2, 8, 8 / Electrons sit in shells of 2, 8 and 8",
+      "problem": "Missing restriction to first 18 elements. Third shell can hold 18 electrons, not 8. Hóa học 10 distinguishes shell capacity from electron distribution in first 18 elements.",
+      "suggestion": "VI: Với 18 nguyên tố đầu tiên, số electron ở ba lớp lần lượt không vượt quá 2, 8, 8. EN: For the first 18 elements, electron counts in the first three shells do not exceed 2, 8 and 8, respectively."
+    },
+    {
+      "lessonSlug": "nguyen-tu-electron",
+      "severity": "warning",
+      "field": "sections[1].paras[0]",
+      "claim": "Các vùng hình vòng bao quanh hạt nhân, giống các vòng đồng tâm / ring-shaped layers around the nucleus, like nested rings",
+      "problem": "Electron shells are groups of electrons with similar energies, not physical rings. Both versions present diagram geometry as atomic structure, contradicting confusions[0] and Hóa học 10.",
+      "suggestion": "VI: Các electron có mức năng lượng gần bằng nhau được xếp vào cùng một lớp. Trên sơ đồ đơn giản, các lớp được biểu diễn bằng những vòng tròn đồng tâm. EN: Electrons with similar energies belong to the same shell. Simple diagrams represent shells as concentric circles."
+    },
+    {
+      "lessonSlug": "nguyen-tu-electron",
+      "severity": "warning",
+      "field": "sections[2].paras[0]",
+      "claim": "Ion là nguyên tử đã mất hoặc nhận thêm electron / An ion is an atom that has lost or gained electrons",
+      "problem": "Definition excludes polyatomic ions. Hóa học 10 distinguishes monatomic and polyatomic ions.",
+      "suggestion": "VI: Ion đơn nguyên tử được tạo thành khi một nguyên tử mất hoặc nhận thêm electron. EN: A monatomic ion forms when an atom loses or gains electrons."
+    },
+    {
+      "lessonSlug": "nguyen-tu-electron",
+      "severity": "note",
+      "field": "facts[4].statement.en",
+      "claim": "The nucleus is tens of thousands of times smaller",
+      "problem": "Vietnamese specifies factor of 10,000–100,000; English omits upper end. Neither version explicitly identifies diameter as quantity compared.",
+      "suggestion": "VI: Đường kính hạt nhân nhỏ hơn đường kính nguyên tử khoảng 10⁴–10⁵ lần. EN: Nuclear diameter is about 1/10,000 to 1/100,000 of atomic diameter."
+    }
+  ],
+  "reviewedAt": "2026-12-16T07:04:02.879Z"
+}

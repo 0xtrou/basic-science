@@ -1,0 +1,48 @@
+{
+  "lessonSlug": "bang-tuan-hoan",
+  "model": "auto/best-reasoning",
+  "status": "ok",
+  "findings": [
+    {
+      "lessonSlug": "bang-tuan-hoan",
+      "severity": "error",
+      "field": "core[2].vi",
+      "claim": "Với nhóm A, số thứ tự nhóm bằng số electron ở lớp ngoài cùng.",
+      "problem": "Cả hai bản bỏ sót ngoại lệ heli: He thuộc nhóm VIIIA nhưng chỉ có 2 electron lớp ngoài cùng. facts[5] đã nêu đúng ngoại lệ này.",
+      "suggestion": "VI: Với các nhóm A, trừ heli, số thứ tự nhóm bằng số electron lớp ngoài cùng. EN: For the A groups, the group number equals the number of outer-shell electrons, except for helium."
+    },
+    {
+      "lessonSlug": "bang-tuan-hoan",
+      "severity": "error",
+      "field": "core[3].vi",
+      "claim": "Các nguyên tố cùng nhóm có tính chất hóa học giống nhau, vì có cùng số electron lớp ngoài cùng.",
+      "problem": "Không đúng cho mọi nhóm. Các nguyên tố nhóm B có thể có số electron lớp ngoài cùng khác nhau. He và Ne cùng nhóm VIIIA nhưng có lần lượt 2 và 8 electron lớp ngoài cùng. Bản Việt dùng “giống nhau” mạnh hơn “similar” trong bản Anh. Lỗi khái quát hóa cũng có ở sections[2].paras[0] và facts[6].",
+      "suggestion": "VI: Các nguyên tố cùng nhóm A thường có tính chất hóa học tương tự nhau vì có cấu hình electron lớp ngoài cùng tương tự nhau. EN: Elements in the same A group generally have similar chemical properties because they have similar outer-shell electron configurations."
+    },
+    {
+      "lessonSlug": "bang-tuan-hoan",
+      "severity": "warning",
+      "field": "sections[1].paras[1].vi",
+      "claim": "Đi từ trái sang phải trong một chu kì, tính kim loại giảm dần và tính phi kim tăng dần.",
+      "problem": "Cả hai bản trình bày xu hướng như quy luật tuyệt đối, không loại trừ khí hiếm cuối chu kì. SGK Hóa học 9 giới hạn xu hướng này từ đầu chu kì đến gần cuối chu kì. facts[7] lặp lại vấn đề.",
+      "suggestion": "VI: Trong một chu kì, từ đầu chu kì đến gần cuối chu kì, tính kim loại của các nguyên tố nhìn chung giảm dần, còn tính phi kim tăng dần. EN: Across a period, up to but excluding the noble gas, metallic character generally decreases and non-metallic character increases."
+    },
+    {
+      "lessonSlug": "bang-tuan-hoan",
+      "severity": "warning",
+      "field": "confusions[0].vi",
+      "claim": "Nhóm là số electron ở lớp ngoài cùng.",
+      "problem": "Cả hai bản áp dụng mẹo nhớ cho mọi nhóm, trong khi quy tắc chỉ áp dụng cho số thứ tự nhóm A, trừ heli.",
+      "suggestion": "VI: Số thứ tự chu kì bằng số lớp electron; số thứ tự nhóm A bằng số electron lớp ngoài cùng, trừ heli. EN: The period number equals the number of electron shells; the A-group number equals the number of outer-shell electrons, except for helium."
+    },
+    {
+      "lessonSlug": "bang-tuan-hoan",
+      "severity": "warning",
+      "field": "sections[3].paras[0].vi",
+      "claim": "Năm 1869, Menđêlêép xếp các nguyên tố theo nguyên tử khối tăng dần.",
+      "problem": "Cả hai bản dễ khiến người đọc hiểu rằng Menđêlêép tuân thủ tuyệt đối thứ tự nguyên tử khối. Ông ưu tiên tính chất hóa học trong một số trường hợp, như xếp Te trước I dù Te có nguyên tử khối lớn hơn. facts[2] lặp lại vấn đề.",
+      "suggestion": "VI: Năm 1869, Menđêlêép sắp xếp các nguyên tố chủ yếu theo chiều tăng dần của nguyên tử khối, có xét đến tính chất hóa học, và chừa chỗ trống cho các nguyên tố chưa được tìm ra. EN: In 1869, Mendeleev arranged elements mainly by increasing atomic mass, taking chemical properties into account, and left gaps for undiscovered elements."
+    }
+  ],
+  "reviewedAt": "2026-12-16T07:04:08.629Z"
+}

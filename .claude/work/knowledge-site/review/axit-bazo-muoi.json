@@ -1,0 +1,64 @@
+{
+  "lessonSlug": "axit-bazo-muoi",
+  "model": "auto/best-reasoning",
+  "status": "ok",
+  "findings": [
+    {
+      "lessonSlug": "axit-bazo-muoi",
+      "severity": "warning",
+      "field": "core[0].vi",
+      "claim": "bazơ (kiềm) cho ion OH⁻",
+      "problem": "Đồng nhất bazơ với kiềm. Theo SGK Hóa học 8, chỉ bazơ tan trong nước mới gọi là kiềm. Bản tiếng Anh mắc cùng lỗi.",
+      "suggestion": "VI: Bazơ tan trong nước gọi là kiềm; khi tan, chúng phân li ra ion OH⁻. EN: Water-soluble bases are called alkalis; they release OH⁻ ions in water."
+    },
+    {
+      "lessonSlug": "axit-bazo-muoi",
+      "severity": "warning",
+      "field": "core[3].vi",
+      "claim": "Thang pH chạy từ 0 đến 14: nhỏ hơn 7 là axit, bằng 7 là trung tính, lớn hơn 7 là bazơ.",
+      "problem": "0–14 là khoảng pH thường gặp, không phải giới hạn tuyệt đối. Mốc trung tính pH 7 phụ thuộc nhiệt độ, đúng ở 25 °C. Cả hai bản đều thiếu điều kiện này; lỗi lặp lại ở sections[4].paras[0] và facts[5].statement.",
+      "suggestion": "VI: Thang pH thường được biểu diễn từ 0 đến 14. Ở 25 °C, pH < 7 là môi trường axit, pH = 7 là trung tính, pH > 7 là môi trường bazơ. EN: The pH scale is commonly shown from 0 to 14. At 25 °C, pH below 7 is acidic, 7 is neutral and above 7 is basic."
+    },
+    {
+      "lessonSlug": "axit-bazo-muoi",
+      "severity": "warning",
+      "field": "sections[3].paras[0].vi",
+      "claim": "gốc axit, tức phần còn lại của axit sau khi bỏ đi hiđro",
+      "problem": "Dễ hiểu thành phải loại hết hiđro. Theo SGK Hóa học 8, gốc axit trong muối axit vẫn có thể chứa hiđro có thể thay thế bằng kim loại, ví dụ HCO₃⁻ trong NaHCO₃. Bản tiếng Anh cũng gây hiểu nhầm.",
+      "suggestion": "VI: Gốc axit là phần còn lại khi phân tử axit mất một hoặc nhiều ion H⁺. EN: An acid residue is what remains when an acid molecule loses one or more H⁺ ions."
+    },
+    {
+      "lessonSlug": "axit-bazo-muoi",
+      "severity": "note",
+      "field": "sections[3].paras[0].vi",
+      "claim": "CuSO₄ (đồng sunfat)",
+      "problem": "Thiếu hóa trị của đồng theo quy tắc gọi tên muối trong SGK Hóa học 8. Đồng có nhiều hóa trị. Bản tiếng Anh cũng thiếu số oxi hóa.",
+      "suggestion": "VI: CuSO₄ (đồng(II) sunfat). EN: CuSO₄ (copper(II) sulfate)."
+    },
+    {
+      "lessonSlug": "axit-bazo-muoi",
+      "severity": "warning",
+      "field": "sections[4].paras[1].vi",
+      "claim": "mỗi bậc chênh nhau 10 lần lượng H⁺",
+      "problem": "pH liên quan đến hoạt độ H⁺, gần đúng bằng nồng độ H⁺ trong dung dịch loãng, không phải tổng lượng H⁺. Hai dung dịch khác thể tích không nhất thiết có lượng H⁺ chênh nhau 10 lần. Bản tiếng Anh dùng “amount” cũng sai. Câu hỏi selfCheck[1] có cùng vấn đề.",
+      "suggestion": "VI: Trong dung dịch loãng, mỗi đơn vị pH ứng với mức chênh lệch khoảng 10 lần về nồng độ H⁺. Dung dịch pH 3 có nồng độ H⁺ gấp khoảng 10 lần dung dịch pH 4. EN: In dilute solutions, each pH unit corresponds to roughly a tenfold difference in H⁺ concentration. A pH 3 solution has about ten times the H⁺ concentration of a pH 4 solution."
+    },
+    {
+      "lessonSlug": "axit-bazo-muoi",
+      "severity": "warning",
+      "field": "confusions[1].vi",
+      "claim": "chanh và giấm là axit yếu",
+      "problem": "Chanh và giấm là hỗn hợp chứa axit yếu, không phải bản thân các axit yếu. Bản tiếng Anh cũng đồng nhất hỗn hợp với chất tan.",
+      "suggestion": "VI: Chanh chứa axit citric, giấm chứa axit axetic; cả hai axit này đều là axit yếu. EN: Lemons contain citric acid and vinegar contains acetic acid; both acids are weak."
+    },
+    {
+      "lessonSlug": "axit-bazo-muoi",
+      "severity": "warning",
+      "field": "caption.vi",
+      "claim": "pH thật thay đổi theo logarit",
+      "problem": "Trong ngữ cảnh thêm từng giọt axit hoặc bazơ, câu này dễ khiến người đọc hiểu pH là hàm logarit của số giọt. pH phụ thuộc theo logarit vào hoạt độ H⁺, không trực tiếp vào số giọt. Bản tiếng Anh có cùng vấn đề.",
+      "suggestion": "VI: Trong hình, pH thay đổi đều theo số giọt để dễ minh họa. Trong thực tế, pH phụ thuộc theo logarit vào nồng độ H⁺ trong dung dịch loãng và thường không thay đổi đều theo số giọt. EN: The illustration changes pH evenly with each drop. In real dilute solutions, pH depends logarithmically on H⁺ concentration and usually does not change evenly with each drop."
+    }
+  ],
+  "reviewedAt": "2026-12-16T07:05:27.437Z"
+}

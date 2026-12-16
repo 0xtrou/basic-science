@@ -1,0 +1,64 @@
+{
+  "lessonSlug": "nang-luong",
+  "model": "auto/best-reasoning",
+  "status": "ok",
+  "findings": [
+    {
+      "lessonSlug": "nang-luong",
+      "severity": "error",
+      "field": "core[0].vi",
+      "claim": "Thế năng là năng lượng của vật ở trên cao.",
+      "problem": "Cả hai bản đồng nhất thế năng với thế năng trọng trường, bỏ qua thế năng đàn hồi được dạy trong Vật lí 8 và 10. Thế năng trọng trường còn phụ thuộc vào mốc chọn.",
+      "suggestion": "VI: Thế năng trọng trường phụ thuộc vào vị trí của vật so với mốc đã chọn. Vật bị biến dạng đàn hồi cũng có thể có thế năng đàn hồi. EN: Gravitational potential energy depends on an object's position relative to a chosen reference level. An elastically deformed object can also have elastic potential energy."
+    },
+    {
+      "lessonSlug": "nang-luong",
+      "severity": "error",
+      "field": "sections[0].paras[1].vi",
+      "claim": "Thế năng là năng lượng của vật ở trên cao, tính bằng Wt = m·g·h.",
+      "problem": "Cả hai bản trình bày mgh như công thức chung của thế năng. Công thức này chỉ áp dụng cho thế năng trọng trường trong trọng trường đều.",
+      "suggestion": "VI: Trong trọng trường đều, thế năng trọng trường của vật là Wt = m·g·h, với h là độ cao so với mốc đã chọn. EN: In a uniform gravitational field, gravitational potential energy is U = m·g·h, where h is the height relative to a chosen reference level."
+    },
+    {
+      "lessonSlug": "nang-luong",
+      "severity": "warning",
+      "field": "core[3].vi",
+      "claim": "Ma sát và sức cản biến một phần cơ năng thành nhiệt, nên cơ năng giảm đi.",
+      "problem": "SGK dùng thuật ngữ “nhiệt năng” cho dạng năng lượng này. Trong tiếng Anh, “heat” chỉ năng lượng truyền do chênh lệch nhiệt độ, không phải dạng năng lượng tích trữ. Ngoài ra, không phải mọi lực ma sát đều làm giảm cơ năng, chẳng hạn ma sát nghỉ khi lăn không trượt trên mặt đường cố định. Vấn đề cũng xuất hiện ở sections[2].paras[1], facts[5].statement và cách gọi cột nhiệt trong caption.",
+      "suggestion": "VI: Ma sát trượt và sức cản của môi trường có thể làm một phần cơ năng chuyển hóa thành nhiệt năng của vật và môi trường. EN: Sliding friction and drag can convert some mechanical energy into thermal energy of the object and its surroundings. Dùng “nhiệt năng” và “thermal energy” cho tên cột."
+    },
+    {
+      "lessonSlug": "nang-luong",
+      "severity": "warning",
+      "field": "confusions[0].vi",
+      "claim": "Năng lượng 'bị mất' thật ra đã biến thành nhiệt.",
+      "problem": "Cả hai bản khẳng định mọi năng lượng tưởng như bị mất đều chuyển thành nhiệt năng. Năng lượng cũng có thể truyền sang vật khác hoặc chuyển thành dạng khác như năng lượng âm thanh.",
+      "suggestion": "VI: Năng lượng tưởng như bị mất đã chuyển sang vật khác hoặc đổi dạng, chẳng hạn thành nhiệt năng hoặc năng lượng âm thanh. EN: Energy that seems lost has been transferred to another object or converted into another form, such as thermal or sound energy."
+    },
+    {
+      "lessonSlug": "nang-luong",
+      "severity": "warning",
+      "field": "selfCheck[1].q.vi",
+      "claim": "Khi vật đó chạm đất, nếu không có ma sát thì vận tốc bằng bao nhiêu?",
+      "problem": "Cả hai bản thiếu điều kiện thả vật từ trạng thái nghỉ. Câu trước chỉ cho khối lượng và độ cao, nên chưa đủ dữ kiện để xác định tốc độ khi chạm đất. facts[6].statement cũng thiếu điều kiện này.",
+      "suggestion": "VI: Thả vật đó từ trạng thái nghỉ ở độ cao 5 m. Bỏ qua sức cản không khí, tốc độ của vật ngay trước khi chạm đất là bao nhiêu? EN: Release the object from rest at a height of 5 m. Neglecting air resistance, what is its speed just before it hits the ground?"
+    },
+    {
+      "lessonSlug": "nang-luong",
+      "severity": "error",
+      "field": "selfCheck[1].a.vi",
+      "claim": "Động năng bằng thế năng: ½·2·v² = 100.",
+      "problem": "Cả hai bản không phân biệt hai thời điểm. Ngay trước khi chạm đất, nếu chọn mặt đất làm mốc, thế năng bằng 0 còn động năng bằng 100 J. Động năng lúc cuối bằng thế năng lúc đầu, không phải thế năng cùng thời điểm.",
+      "suggestion": "VI: Động năng ngay trước khi chạm đất bằng thế năng ban đầu: ½·2·v² = 100, nên v = 10 m/s. EN: Kinetic energy just before impact equals the initial gravitational potential energy: ½·2·v² = 100, so v = 10 m/s."
+    },
+    {
+      "lessonSlug": "nang-luong",
+      "severity": "warning",
+      "field": "sections[3].paras[0].vi",
+      "claim": "Điện năng dùng bằng công suất nhân với thời gian.",
+      "problem": "Cả hai bản thiếu điều kiện công suất không đổi hoặc phải dùng công suất trung bình trong khoảng thời gian xét. Công thức ở facts[7].statement cũng thiếu điều kiện này.",
+      "suggestion": "VI: Điện năng tiêu thụ bằng công suất trung bình nhân với thời gian sử dụng. EN: Electrical energy consumed equals average power multiplied by operating time."
+    }
+  ],
+  "reviewedAt": "2026-12-16T07:04:54.367Z"
+}

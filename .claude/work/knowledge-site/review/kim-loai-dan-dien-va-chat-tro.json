@@ -1,0 +1,40 @@
+{
+  "lessonSlug": "kim-loai-dan-dien-va-chat-tro",
+  "model": "auto/best-reasoning",
+  "status": "ok",
+  "findings": [
+    {
+      "lessonSlug": "kim-loai-dan-dien-va-chat-tro",
+      "severity": "warning",
+      "field": "sections[0].paras[0].vi",
+      "claim": "Giữa chúng là các electron tự do, có thể chuyển động khắp mạng. Đó gọi là liên kết kim loại.",
+      "problem": "Mô tả cấu tạo tinh thể nhưng chưa nêu bản chất liên kết kim loại. Theo Hóa học 12, liên kết kim loại hình thành do sự tham gia của các electron tự do, với lực hút tĩnh điện giữa electron tự do và ion dương kim loại. Bản tiếng Anh và facts[0] cũng thiếu ý này.",
+      "suggestion": "VI: Lực hút tĩnh điện giữa các ion dương kim loại và các electron tự do tạo nên liên kết kim loại. EN: Electrostatic attraction between positive metal ions and free electrons forms the metallic bond."
+    },
+    {
+      "lessonSlug": "kim-loai-dan-dien-va-chat-tro",
+      "severity": "warning",
+      "field": "sections[1].table.rows[3][2].vi",
+      "claim": "Nhẹ, dẫn điện kém đồng một chút / Light, conducts a little worse than copper",
+      "problem": "Theo số liệu trong bảng, độ dẫn điện của nhôm bằng khoảng 63% của đồng, tức thấp hơn khoảng 37%. Cả hai bản đều đánh giá thấp mức chênh lệch.",
+      "suggestion": "VI: Nhẹ, độ dẫn điện bằng khoảng 63% của đồng. EN: Light, with about 63% of copper’s electrical conductivity."
+    },
+    {
+      "lessonSlug": "kim-loai-dan-dien-va-chat-tro",
+      "severity": "warning",
+      "field": "sections[2].paras[0].vi",
+      "claim": "“Trơ” nghĩa là khó phản ứng hóa học: khó bị oxi hóa (khó kết hợp với oxi, như gỉ sắt).",
+      "problem": "Cả hai bản dễ khiến người đọc đồng nhất tính trơ với khả năng chống oxi hóa và đồng nhất sự oxi hóa với sự kết hợp với oxi. Theo Hóa học 10, sự oxi hóa là quá trình nhường electron, không nhất thiết có oxi tham gia. facts[7] cũng thu hẹp nghĩa của tính trơ.",
+      "suggestion": "VI: “Trơ” nghĩa là ít phản ứng hóa học trong những điều kiện nhất định. Ví dụ, vàng khó bị oxi hóa trong không khí ở điều kiện thường. EN: “Inert” means having low chemical reactivity under given conditions. For example, gold resists oxidation in air under ordinary conditions."
+    },
+    {
+      "lessonSlug": "kim-loai-dan-dien-va-chat-tro",
+      "severity": "error",
+      "field": "caption.vi",
+      "claim": "Electron xanh trôi nhanh hơn nghĩa là kim loại đó dẫn điện tốt hơn. / Blue electrons drifting faster means that metal conducts better.",
+      "problem": "Tốc độ trôi không trực tiếp biểu thị độ dẫn điện khi so sánh các kim loại khác nhau. Với cùng điện trường E, tốc độ trôi v = σE/(ne), trong đó σ là độ dẫn điện, n là mật độ electron dẫn và e là độ lớn điện tích electron. Mật độ electron dẫn khác nhau giữa các kim loại. Ghi chú tốc độ chỉ mang tính minh họa chưa làm rõ giả định này.",
+      "suggestion": "VI: Trong mô hình này, quy ước mật độ electron dẫn như nhau và các mẫu có cùng kích thước. Ở cùng hiệu điện thế, electron xanh trôi nhanh hơn biểu thị độ dẫn điện lớn hơn. EN: This model assumes equal conduction-electron densities and identical sample dimensions. At the same voltage, faster blue-electron drift represents higher conductivity."
+    }
+  ],
+  "reviewedAt": "2026-12-16T07:04:28.577Z"
+}

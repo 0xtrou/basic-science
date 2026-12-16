@@ -1,0 +1,32 @@
+{
+  "lessonSlug": "lien-ket-hoa-hoc",
+  "model": "auto/best-reasoning",
+  "status": "ok",
+  "findings": [
+    {
+      "lessonSlug": "lien-ket-hoa-hoc",
+      "severity": "warning",
+      "field": "core[1]",
+      "claim": "Liên kết ion: kim loại cho electron, phi kim nhận electron, hai ion trái dấu hút nhau. / Ionic bond: a metal gives electrons, a non-metal takes them, and the opposite ions attract.",
+      "problem": "Mô tả trường hợp thường gặp như định nghĩa chung. Liên kết ion do lực hút tĩnh điện giữa các ion mang điện tích trái dấu, không nhất thiết có nguyên tố kim loại. NH₄Cl là phản ví dụ. Lỗi tương tự ở facts[1].statement và sections[3].table.rows[0][1].",
+      "suggestion": "Liên kết ion hình thành do lực hút tĩnh điện giữa các ion mang điện tích trái dấu, thường gặp trong hợp chất của kim loại và phi kim. / Ionic bonds arise from electrostatic attraction between oppositely charged ions and commonly occur in compounds of metals and non-metals."
+    },
+    {
+      "lessonSlug": "lien-ket-hoa-hoc",
+      "severity": "warning",
+      "field": "sections[1].paras[1]",
+      "claim": "NaCl không tồn tại thành từng phân tử riêng lẻ. / NaCl does not exist as separate molecules.",
+      "problem": "Khẳng định tuyệt đối, thiếu điều kiện trạng thái. NaCl rắn có mạng tinh thể ion, nhưng trong hơi NaCl có phân tử NaCl riêng lẻ. Lỗi tương tự ở confusions[0] và facts[3].statement.",
+      "suggestion": "Ở trạng thái rắn, NaCl tạo thành mạng tinh thể ion, không gồm các phân tử NaCl riêng lẻ. / Solid NaCl forms an ionic crystal lattice rather than consisting of separate NaCl molecules."
+    },
+    {
+      "lessonSlug": "lien-ket-hoa-hoc",
+      "severity": "error",
+      "field": "selfCheck[1].q",
+      "claim": "Vì sao H₂O là liên kết cộng hóa trị? / Why is H₂O a covalent bond?",
+      "problem": "H₂O là công thức phân tử của nước, không phải một liên kết. Các liên kết O–H trong phân tử nước là liên kết cộng hóa trị.",
+      "suggestion": "Vì sao các liên kết O–H trong phân tử H₂O là liên kết cộng hóa trị? / Why are the O–H bonds in a water molecule covalent?"
+    }
+  ],
+  "reviewedAt": "2026-12-16T07:04:15.615Z"
+}

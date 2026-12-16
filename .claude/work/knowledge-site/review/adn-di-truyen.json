@@ -1,0 +1,88 @@
+{
+  "lessonSlug": "adn-di-truyen",
+  "model": "auto/best-reasoning",
+  "status": "ok",
+  "findings": [
+    {
+      "lessonSlug": "adn-di-truyen",
+      "severity": "warning",
+      "field": "lead.vi",
+      "claim": "Trong nhân mỗi tế bào có một phân tử dài mang thông tin để xây dựng nên bạn.",
+      "problem": "Cả hai bản dễ khiến người đọc hiểu mọi tế bào đều có nhân và mỗi nhân chỉ chứa một phân tử ADN. Hồng cầu trưởng thành ở người không có nhân; nhân tế bào người thường chứa nhiều phân tử ADN.",
+      "suggestion": "VI: Trong nhân của hầu hết tế bào cơ thể bạn có nhiều phân tử ADN mang thông tin di truyền. EN: The nuclei of most cells in your body contain many DNA molecules carrying genetic information."
+    },
+    {
+      "lessonSlug": "adn-di-truyen",
+      "severity": "warning",
+      "field": "sections[0].paras[0].vi",
+      "claim": "Hai mạch chạy song song và xoắn quanh nhau.",
+      "problem": "Thiếu đặc điểm hai mạch ngược chiều nhau, được nêu trong Sinh học 10. Bản Anh cũng thiếu đặc điểm này; facts[0].statement.en dùng “parallel” thay vì “antiparallel”.",
+      "suggestion": "VI: Hai mạch pôlinuclêôtit chạy song song, ngược chiều nhau và xoắn quanh một trục chung. EN: Two antiparallel polynucleotide strands twist around a common axis. Sửa cả facts[0].statement."
+    },
+    {
+      "lessonSlug": "adn-di-truyen",
+      "severity": "error",
+      "field": "core[3].vi",
+      "claim": "Gen là đoạn ADN mang thông tin cho một prôtêin.",
+      "problem": "Cả hai bản loại bỏ gen mã hóa ARN và đồng nhất sản phẩm của gen với một prôtêin hoàn chỉnh. Sinh học 12 định nghĩa gen là đoạn ADN mang thông tin mã hóa một chuỗi pôlipeptit hoặc một phân tử ARN.",
+      "suggestion": "VI: Gen là một đoạn ADN mang thông tin mã hóa một chuỗi pôlipeptit hoặc một phân tử ARN. EN: A gene is a stretch of DNA that encodes a polypeptide chain or an RNA molecule. Sửa cả sections[2].paras[0], selfCheck[2].a và facts[4].statement."
+    },
+    {
+      "lessonSlug": "adn-di-truyen",
+      "severity": "warning",
+      "field": "sections[2].paras[1].vi",
+      "claim": "Tế bào người có 46 NST, tức 23 cặp.",
+      "problem": "Cả hai bản khái quát số NST lưỡng bội cho mọi tế bào người. Giao tử bình thường chỉ có 23 NST; hồng cầu trưởng thành không có nhân.",
+      "suggestion": "VI: Tế bào sinh dưỡng lưỡng bội bình thường ở người có 46 NST, tức 23 cặp. EN: A normal diploid human somatic cell has 46 chromosomes arranged in 23 pairs. Sửa cả facts[5].statement."
+    },
+    {
+      "lessonSlug": "adn-di-truyen",
+      "severity": "note",
+      "field": "sections[2].paras[1].en",
+      "claim": "chromosomes (NST)",
+      "problem": "NST là chữ viết tắt tiếng Việt của “nhiễm sắc thể”, không phải chữ viết tắt tiếng Anh của “chromosomes”.",
+      "suggestion": "Dùng “chromosomes” hoặc “chromosomes (abbreviated NST in Vietnamese)”."
+    },
+    {
+      "lessonSlug": "adn-di-truyen",
+      "severity": "error",
+      "field": "core[4].vi",
+      "claim": "Menđen cho thấy mỗi tính trạng do một cặp gen quy định, và tỉ lệ đời con là 3 trội : 1 lặn.",
+      "problem": "Cả hai bản biến kết quả của một trường hợp lai thành quy luật chung. Nhiều tính trạng do nhiều gen chi phối. Tỉ lệ kiểu hình 3 : 1 là tỉ lệ lí thuyết khi lai hai cá thể dị hợp về một gen có trội hoàn toàn, không phải tỉ lệ chung của đời con.",
+      "suggestion": "VI: Với tính trạng do một gen quy định và có trội hoàn toàn, phép lai Aa × Aa cho tỉ lệ kiểu hình dự kiến 3 trội : 1 lặn. EN: For a trait controlled by one gene with complete dominance, the cross Aa × Aa gives an expected phenotype ratio of 3 dominant : 1 recessive."
+    },
+    {
+      "lessonSlug": "adn-di-truyen",
+      "severity": "warning",
+      "field": "sections[3].paras[0].vi",
+      "claim": "Menđen lai các giống đậu Hà Lan khác nhau về một tính trạng. Đời con F₁ đều mang tính trạng trội; đời F₂ phân li theo tỉ lệ 3 trội : 1 lặn.",
+      "problem": "Cả hai bản thiếu điều kiện bố mẹ thuần chủng khác nhau về một cặp tính trạng tương phản và F₁ tự thụ phấn tạo F₂. Tỉ lệ thực nghiệm F₂ chỉ xấp xỉ 3 : 1.",
+      "suggestion": "VI: Menđen lai hai giống đậu Hà Lan thuần chủng khác nhau về một cặp tính trạng tương phản. F₁ đều biểu hiện tính trạng trội. Khi F₁ tự thụ phấn, F₂ phân li xấp xỉ 3 trội : 1 lặn. EN: Mendel crossed two true-breeding pea varieties with contrasting forms of one trait. All F₁ plants showed the dominant form. When F₁ plants self-pollinated, F₂ showed approximately 3 dominant : 1 recessive. Sửa cả facts[6].statement."
+    },
+    {
+      "lessonSlug": "adn-di-truyen",
+      "severity": "error",
+      "field": "sections[3].paras[1].vi",
+      "claim": "Mỗi tính trạng do một cặp gen quy định. Gen trội (viết hoa, A) lấn át gen lặn (viết thường, a).",
+      "problem": "Cả hai bản khái quát mô hình một gen cho mọi tính trạng và không phân biệt gen với alen. A và a là hai alen của cùng một gen. Kiểu gen Aa biểu hiện kiểu hình như AA trong trường hợp trội hoàn toàn.",
+      "suggestion": "VI: Trong ví dụ này, một gen có hai alen A và a quy định tính trạng. Alen A trội hoàn toàn so với alen a, nên AA và Aa biểu hiện tính trạng trội, còn aa biểu hiện tính trạng lặn. EN: In this example, one gene with two alleles, A and a, controls the trait. A is completely dominant over a, so AA and Aa show the dominant phenotype, while aa shows the recessive phenotype. Sửa cả facts[7].statement."
+    },
+    {
+      "lessonSlug": "adn-di-truyen",
+      "severity": "warning",
+      "field": "confusions[1].vi",
+      "claim": "Gen trội chỉ là gen lấn át khi có mặt.",
+      "problem": "Cả hai bản mô tả tính trội như thuộc tính tuyệt đối của gen. Tính trội là quan hệ giữa các alen của cùng một gen, xét theo kiểu hình ở thể dị hợp.",
+      "suggestion": "VI: Trong trường hợp trội hoàn toàn, alen trội quy định kiểu hình ở thể dị hợp giống kiểu hình ở thể đồng hợp trội. EN: With complete dominance, the heterozygote has the same phenotype as the homozygote carrying two copies of the dominant allele."
+    },
+    {
+      "lessonSlug": "adn-di-truyen",
+      "severity": "warning",
+      "field": "selfCheck[1].q.vi",
+      "claim": "Lai Aa × Aa, tỉ lệ kiểu hình ở đời con là bao nhiêu?",
+      "problem": "Cả hai bản thiếu giả thiết trội hoàn toàn. Chỉ biết kiểu gen bố mẹ chưa đủ để kết luận tỉ lệ kiểu hình 3 : 1; trội không hoàn toàn có thể cho 1 : 2 : 1.",
+      "suggestion": "VI: Nếu A trội hoàn toàn so với a, phép lai Aa × Aa cho tỉ lệ kiểu hình lí thuyết nào ở đời con? EN: If A is completely dominant over a, what is the expected offspring phenotype ratio for Aa × Aa? Nêu cùng điều kiện trong sections[3].paras[2] và facts[8].statement."
+    }
+  ],
+  "reviewedAt": "2026-12-16T07:06:28.726Z"
+}

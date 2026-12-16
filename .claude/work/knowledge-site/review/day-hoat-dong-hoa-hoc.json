@@ -1,0 +1,40 @@
+{
+  "lessonSlug": "day-hoat-dong-hoa-hoc",
+  "model": "auto/best-reasoning",
+  "status": "ok",
+  "findings": [
+    {
+      "lessonSlug": "day-hoat-dong-hoa-hoc",
+      "severity": "warning",
+      "field": "core[1]",
+      "claim": "Kim loại đứng trước H đẩy được hiđro ra khỏi axit loãng; kim loại đứng sau H thì không.",
+      "problem": "Cả hai bản khái quát quá rộng. Quy tắc không áp dụng chung cho mọi axit loãng. HNO₃ loãng có tính oxi hóa, có thể phản ứng với Cu mà không giải phóng H₂.",
+      "suggestion": "Giới hạn quy tắc ở dung dịch HCl và H₂SO₄ loãng trong cả hai bản. Sửa tương ứng sections[1].paras[0] và facts[1].statement."
+    },
+    {
+      "lessonSlug": "day-hoat-dong-hoa-hoc",
+      "severity": "warning",
+      "field": "core[2]",
+      "claim": "Kim loại đứng trước đẩy được kim loại đứng sau ra khỏi dung dịch muối của nó.",
+      "problem": "Cả hai bản thiếu điều kiện ngay trong quy tắc. SGK Hóa học 9 nêu kim loại đứng trước (trừ Na, K, ...) đẩy kim loại đứng sau ra khỏi dung dịch muối. Ngoại lệ còn gồm Ca và các kim loại khác phản ứng mạnh với nước.",
+      "suggestion": "Thêm điều kiện loại trừ kim loại phản ứng mạnh với nước ở nhiệt độ thường. Sửa tương ứng sections[2].paras[0], facts[2].statement và caption."
+    },
+    {
+      "lessonSlug": "day-hoat-dong-hoa-hoc",
+      "severity": "error",
+      "field": "sections[4].paras[0]",
+      "claim": "Vàng chỉ tan trong nước cường toan. / Gold dissolves only in aqua regia.",
+      "problem": "Từ “chỉ” và “only” sai. Ngoài nước cường toan, vàng còn tan trong dung dịch xianua khi có oxi, như đề cập trong SGK Hóa học 12.",
+      "suggestion": "Đổi thành “Vàng không tan trong HCl hoặc HNO₃ riêng rẽ nhưng tan trong nước cường toan.” / “Gold does not dissolve in HCl or HNO₃ alone but dissolves in aqua regia.” Sửa cả facts[4].statement."
+    },
+    {
+      "lessonSlug": "day-hoat-dong-hoa-hoc",
+      "severity": "warning",
+      "field": "selfCheck[2].q",
+      "claim": "Đồ vàng không xỉn. / Gold jewellery does not tarnish.",
+      "problem": "Đồ trang sức bằng vàng thường là hợp kim chứa bạc, đồng hoặc kim loại khác nên vẫn có thể xỉn màu. Tính chất của vàng nguyên chất không áp dụng cho mọi đồ vàng.",
+      "suggestion": "Đổi thành “vàng nguyên chất khó bị xỉn màu” / “pure gold resists tarnishing”. Sửa tương ứng selfCheck[2].a."
+    }
+  ],
+  "reviewedAt": "2026-12-16T07:05:14.699Z"
+}

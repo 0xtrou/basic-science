@@ -1,0 +1,40 @@
+{
+  "lessonSlug": "anh-sang-khuc-xa",
+  "model": "auto/best-reasoning",
+  "status": "ok",
+  "findings": [
+    {
+      "lessonSlug": "anh-sang-khuc-xa",
+      "severity": "warning",
+      "field": "core[2]",
+      "claim": "Khi sang môi trường khác qua mặt phân cách, tia sáng bị gãy khúc. / At a boundary into another medium, a ray bends.",
+      "problem": "Tia tới vuông góc với mặt phân cách truyền thẳng, không đổi hướng. Khi đó góc tới và góc khúc xạ đều bằng 0°. Thiếu điều kiện này cả ở sections[1].paras[0], sections[1].paras[1], facts[2] và facts[3].",
+      "suggestion": "VI: Khi truyền xiên góc qua mặt phân cách giữa hai môi trường trong suốt có chiết suất khác nhau, tia sáng bị đổi hướng. EN: When a light ray crosses obliquely between two transparent media with different refractive indices, it changes direction."
+    },
+    {
+      "lessonSlug": "anh-sang-khuc-xa",
+      "severity": "error",
+      "field": "sections[2].paras[0]",
+      "claim": "Chiết suất càng lớn thì tia sáng càng bị bẻ nhiều. / The larger n is, the more a ray is bent.",
+      "problem": "Độ lệch phụ thuộc vào góc tới và tỉ số chiết suất hai môi trường, không chỉ vào chiết suất của một môi trường. Lỗi lặp lại ở facts[4].",
+      "suggestion": "VI: Với cùng góc tới khác 0° và cùng môi trường tới, nếu n₂ > n₁ thì n₂ càng lớn, tia khúc xạ càng lệch về phía pháp tuyến. EN: For a fixed nonzero angle of incidence and a fixed incident medium, if n₂ > n₁, increasing n₂ bends the refracted ray further toward the normal."
+    },
+    {
+      "lessonSlug": "anh-sang-khuc-xa",
+      "severity": "error",
+      "field": "sections[3].paras[0]",
+      "claim": "Góc tới tối thiểu để xảy ra điều này gọi là góc giới hạn. / The smallest angle at which this happens is called the critical angle.",
+      "problem": "Theo cách trình bày trong Vật lí 11, tại góc giới hạn, góc khúc xạ bằng 90°, tia khúc xạ đi sát mặt phân cách. Phản xạ toàn phần xảy ra khi góc tới lớn hơn góc giới hạn. Định nghĩa hiện tại mâu thuẫn với facts[8].",
+      "suggestion": "VI: Góc giới hạn phản xạ toàn phần là góc tới ứng với góc khúc xạ 90°. Khi góc tới lớn hơn góc giới hạn, xảy ra phản xạ toàn phần. EN: The critical angle is the angle of incidence for which the angle of refraction is 90°. Total internal reflection occurs when the angle of incidence exceeds the critical angle."
+    },
+    {
+      "lessonSlug": "anh-sang-khuc-xa",
+      "severity": "warning",
+      "field": "confusions[1]",
+      "claim": "Khúc xạ không làm ánh sáng “yếu đi”; nó chỉ đổi hướng. / Refraction does not make light “weaker”; it only changes its direction.",
+      "problem": "Dễ khiến người đọc hiểu rằng tia khúc xạ luôn mang toàn bộ năng lượng của tia tới. Khi một phần ánh sáng bị phản xạ, công suất truyền qua mặt phân cách nhỏ hơn công suất tới. Ánh sáng còn thay đổi tốc độ khi sang môi trường có chiết suất khác.",
+      "suggestion": "VI: Khúc xạ không đồng nghĩa với hấp thụ ánh sáng. Ở mặt phân cách, một phần ánh sáng thường bị phản xạ, phần còn lại truyền sang môi trường thứ hai với tốc độ khác. EN: Refraction is not absorption. At the boundary, some light is usually reflected, while the rest enters the second medium at a different speed."
+    }
+  ],
+  "reviewedAt": "2026-12-16T07:05:34.780Z"
+}

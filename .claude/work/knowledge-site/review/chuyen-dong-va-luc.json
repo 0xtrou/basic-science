@@ -1,0 +1,40 @@
+{
+  "lessonSlug": "chuyen-dong-va-luc",
+  "model": "auto/best-reasoning",
+  "status": "ok",
+  "findings": [
+    {
+      "lessonSlug": "chuyen-dong-va-luc",
+      "severity": "warning",
+      "field": "core[0].vi",
+      "claim": "Vận tốc là quãng đường chia cho thời gian.",
+      "problem": "Công thức s/t cho tốc độ trung bình trong trường hợp tổng quát, không phải vận tốc tức thời hay vận tốc trung bình có hướng. Vật lí 8 dùng v = s/t cho chuyển động đều; Vật lí 10 phân biệt tốc độ và vận tốc. Cùng vấn đề ở core[0].en, sections[0].paras[0] và facts[0].statement.",
+      "suggestion": "VI: Tốc độ trung bình bằng quãng đường đi được chia cho thời gian đi hết quãng đường đó: v_tb = s/t. EN: Average speed equals distance traveled divided by elapsed time: v_avg = s/t."
+    },
+    {
+      "lessonSlug": "chuyen-dong-va-luc",
+      "severity": "warning",
+      "field": "core[1].vi",
+      "claim": "Gia tốc a = F / m: lực càng lớn thì vật càng tăng tốc nhanh.",
+      "problem": "F phải là hợp lực, không nhất thiết là lực kéo. Gia tốc lớn hơn không nhất thiết làm tốc độ tăng nhanh hơn: hợp lực có thể làm vật chậm lại hoặc đổi hướng. Cùng vấn đề ở bản tiếng Anh, lead, sections[2].paras[0] và facts[4].statement.",
+      "suggestion": "VI: Gia tốc cùng hướng với hợp lực và có độ lớn a = F_hợp/m. Khi hợp lực cùng hướng chuyển động, hợp lực càng lớn thì tốc độ tăng càng nhanh nếu khối lượng không đổi. EN: Acceleration points in the direction of the net force and has magnitude a = F_net/m. For fixed mass, a larger net force in the direction of motion increases speed faster."
+    },
+    {
+      "lessonSlug": "chuyen-dong-va-luc",
+      "severity": "warning",
+      "field": "core[2].vi",
+      "claim": "Ma sát là lực cản làm vật chậm lại.",
+      "problem": "Ma sát không phải lúc nào cũng làm vật chậm lại. Ma sát nghỉ có thể giúp vật tăng tốc, như khi xe bắt đầu chạy. Bản tiếng Anh cũng khái quát quá mức.",
+      "suggestion": "VI: Ma sát cản trở chuyển động tương đối hoặc xu hướng chuyển động tương đối giữa hai bề mặt tiếp xúc. EN: Friction opposes relative motion or the tendency for relative motion between two surfaces in contact."
+    },
+    {
+      "lessonSlug": "chuyen-dong-va-luc",
+      "severity": "warning",
+      "field": "sections[3].paras[0].vi",
+      "claim": "Trên mặt phẳng ngang, ma sát trượt bằng F = μ·m·g, với μ là hệ số ma sát.",
+      "problem": "Công thức tổng quát là F_mst = μ_tN. Mặt phẳng ngang chưa đủ để suy ra N = mg nếu có thêm lực theo phương thẳng đứng, chẳng hạn lực kéo chếch lên. Cùng vấn đề ở bản tiếng Anh và facts[9].statement.",
+      "suggestion": "VI: Độ lớn lực ma sát trượt là F_mst = μ_tN, với μ_t là hệ số ma sát trượt và N là độ lớn phản lực pháp tuyến. Trên mặt phẳng ngang, nếu N = mg thì F_mst = μ_tmg. EN: Sliding friction has magnitude F_k = μ_kN, where μ_k is the coefficient of kinetic friction and N is the normal force magnitude. On a horizontal surface, if N = mg, then F_k = μ_kmg."
+    }
+  ],
+  "reviewedAt": "2026-12-16T07:04:33.174Z"
+}

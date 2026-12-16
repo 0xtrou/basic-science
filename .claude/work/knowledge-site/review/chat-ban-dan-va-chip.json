@@ -1,0 +1,64 @@
+{
+  "lessonSlug": "chat-ban-dan-va-chip",
+  "model": "auto/best-reasoning",
+  "status": "ok",
+  "findings": [
+    {
+      "lessonSlug": "chat-ban-dan-va-chip",
+      "severity": "warning",
+      "field": "core[0]",
+      "claim": "Chất bán dẫn dẫn điện kém kim loại nhiều nhưng tốt hơn chất cách điện nhiều, và dẫn tốt hơn khi nóng lên.",
+      "problem": "Cả hai bản khái quát quá mức. Theo Vật lí 11, điện trở suất của bán dẫn tinh khiết giảm mạnh khi nhiệt độ tăng. Với bán dẫn pha tạp, điện trở suất có thể tăng theo nhiệt độ trong một số khoảng nhiệt độ. Bán dẫn pha tạp mạnh cũng có thể dẫn điện gần như kim loại.",
+      "suggestion": "VI: Ở nhiệt độ phòng, chất bán dẫn tinh khiết thường dẫn điện kém kim loại nhưng tốt hơn chất cách điện. Khi nhiệt độ tăng, khả năng dẫn điện của nó tăng mạnh. EN: At room temperature, an intrinsic semiconductor generally conducts less well than a metal but better than an insulator. Its conductivity increases sharply with temperature. Sửa tương ứng sections[0].paras[0], sections[1].paras[1], confusions[1], facts[0] và facts[6]."
+    },
+    {
+      "lessonSlug": "chat-ban-dan-va-chip",
+      "severity": "warning",
+      "field": "sections[0].table",
+      "claim": "Kim loại: 1 × 10⁻⁸ Ω·m; silic tinh khiết: 1000 Ω·m; thủy tinh, cao su: 1 × 10¹⁰ Ω·m.",
+      "problem": "Bảng trình bày các giá trị bậc độ lớn như số liệu xác định, không nêu nhiệt độ. Điện trở suất phụ thuộc nhiệt độ, đặc biệt mạnh với silic tinh khiết. Các kim loại và chất cách điện khác nhau có điện trở suất khác nhau nhiều.",
+      "suggestion": "VI: Đổi tiêu đề cột thành “Điện trở suất gần đúng ở nhiệt độ phòng”; ghi “cỡ 10⁻⁸ Ω·m” cho kim loại dẫn điện tốt, “cỡ 10³ Ω·m” cho silic tinh khiết và “10¹⁰ Ω·m trở lên” cho thủy tinh, cao su. EN: Use “Approximate resistivity at room temperature”, “around 10⁻⁸ Ω·m”, “around 10³ Ω·m” and “10¹⁰ Ω·m or more”, respectively."
+    },
+    {
+      "lessonSlug": "chat-ban-dan-va-chip",
+      "severity": "warning",
+      "field": "sections[3].paras[0]",
+      "claim": "Mối nối p-n, cho dòng điện đi qua theo một chiều / a p-n junction that lets current pass one way only.",
+      "problem": "Điốt thực vẫn có dòng điện ngược nhỏ trước khi đánh thủng. Bản Anh và facts[8] khẳng định tuyệt đối. Vật lí 11 dùng thuật ngữ “lớp chuyển tiếp p-n” và mô tả dòng thuận lớn, dòng ngược rất nhỏ.",
+      "suggestion": "VI: Lớp chuyển tiếp p-n trong điôt bán dẫn cho dòng điện đi qua dễ dàng theo chiều thuận, còn dòng điện ngược thường rất nhỏ khi chưa xảy ra đánh thủng. EN: The p-n junction in a semiconductor diode conducts readily in the forward direction, while reverse current is normally very small before breakdown. Sửa tương ứng facts[8]."
+    },
+    {
+      "lessonSlug": "chat-ban-dan-va-chip",
+      "severity": "warning",
+      "field": "sections[3].paras[0]",
+      "claim": "Một con chip hiện đại chứa hàng tỉ tranzito. / A modern chip holds billions of transistors.",
+      "problem": "Không phải mọi chip hiện đại đều chứa hàng tỉ tranzito. Nhiều chip điều khiển, chip tương tự và chip chức năng đơn giản chứa ít hơn rất nhiều.",
+      "suggestion": "VI: Một số chip hiện đại, như bộ xử lí hiệu năng cao, chứa hàng tỉ tranzito. EN: Some modern chips, such as high-performance processors, contain billions of transistors. Sửa tương ứng core[2] và facts[10]."
+    },
+    {
+      "lessonSlug": "chat-ban-dan-va-chip",
+      "severity": "warning",
+      "field": "sections[4].paras[1]",
+      "claim": "Vàng không được lọt vào lõi silic, vì nó làm hỏng tính chất bán dẫn; các đường dẫn bên trong chip vì thế là đồng hoặc nhôm.",
+      "problem": "Cả hai bản khẳng định quá tuyệt đối. Vàng tạo các mức năng lượng sâu trong silic, làm giảm thời gian sống của hạt tải điện thiểu số, nhưng không làm silic mất tính bán dẫn. Người ta từng chủ động pha vàng vào silic để chế tạo linh kiện chuyển mạch nhanh. Việc chọn vật liệu liên kết trong chip còn phụ thuộc điện trở suất, chi phí và công nghệ chế tạo; không chỉ có đồng và nhôm.",
+      "suggestion": "VI: Trong chế tạo chip silic thông thường, người ta tránh để vàng lẫn vào silic vì nó có thể làm suy giảm hoạt động của linh kiện. Các đường dẫn bên trong chip thường làm bằng đồng hoặc nhôm. EN: In conventional silicon chip fabrication, gold contamination is avoided because it can impair device performance. Internal interconnects are commonly made of copper or aluminium."
+    },
+    {
+      "lessonSlug": "chat-ban-dan-va-chip",
+      "severity": "warning",
+      "field": "confusions[2]",
+      "claim": "Chúng chỉ khác nhau ở hạt tải điện: electron ở loại n, lỗ trống ở loại p. / They differ only in their charge carriers: electrons in n-type, holes in p-type.",
+      "problem": "Cả hai loại bán dẫn đều có electron và lỗ trống tham gia dẫn điện. Khác biệt chính là loại hạt tải điện đa số, không phải chỉ có một loại hạt tải điện. Hai loại còn khác nhau về tạp chất và vị trí mức Fermi.",
+      "suggestion": "VI: Cả hai loại đều trung hòa về điện và đều có electron cùng lỗ trống. Hạt tải điện đa số là electron ở bán dẫn loại n và lỗ trống ở bán dẫn loại p. EN: Both types are electrically neutral and contain both electrons and holes. The majority carriers are electrons in n-type semiconductors and holes in p-type semiconductors."
+    },
+    {
+      "lessonSlug": "chat-ban-dan-va-chip",
+      "severity": "note",
+      "field": "sections[3].paras[0].vi",
+      "claim": "mối nối p-n; đi-ốt",
+      "problem": "Thuật ngữ và cách viết khác SGK Vật lí 11 chương trình 2006: “lớp chuyển tiếp p-n”, “điôt bán dẫn”.",
+      "suggestion": "Dùng “lớp chuyển tiếp p-n” và “điôt” nhất quán trong core[2].vi, sections[3].heading.vi, sections[3].paras[0].vi và facts[8].statement.vi."
+    }
+  ],
+  "reviewedAt": "2026-12-16T07:06:35.183Z"
+}

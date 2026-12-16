@@ -1,0 +1,48 @@
+{
+  "lessonSlug": "dong-dien-va-dien-tro",
+  "model": "auto/best-reasoning",
+  "status": "ok",
+  "findings": [
+    {
+      "lessonSlug": "dong-dien-va-dien-tro",
+      "severity": "warning",
+      "field": "core[0].vi",
+      "claim": "Dòng điện là dòng các electron chuyển dời có hướng trong dây dẫn.",
+      "problem": "Định nghĩa quá hẹp ở cả hai ngôn ngữ. Hạt tải điện không phải lúc nào cũng là electron. SGK Vật lí 7 định nghĩa dòng điện là dòng các điện tích dịch chuyển có hướng.",
+      "suggestion": "VI: Dòng điện là dòng các điện tích dịch chuyển có hướng. Trong dây kim loại, các điện tích này là electron tự do. EN: Electric current is a directed flow of electric charges. In a metal wire, these charges are free electrons."
+    },
+    {
+      "lessonSlug": "dong-dien-va-dien-tro",
+      "severity": "error",
+      "field": "sections[0].paras[1].vi",
+      "claim": "Đèn sáng gần như ngay lập tức vì mọi electron trong dây cùng bắt đầu dịch chuyển một lúc.",
+      "problem": "Cả hai ngôn ngữ đều mô tả sai sự lan truyền tín hiệu điện. Điện trường thay đổi lan truyền với tốc độ hữu hạn rất lớn, không tức thời. Electron tự do đã chuyển động nhiệt trước khi đóng mạch. Lỗi lặp lại tại confusions[1] và facts[2].statement.",
+      "suggestion": "VI: Khi đóng mạch, sự thay đổi điện trường lan truyền rất nhanh dọc theo mạch, khiến các electron tự do bắt đầu trôi có hướng. Vì vậy, đèn sáng gần như ngay lập tức dù electron trôi rất chậm. EN: When the circuit is closed, the change in the electric field propagates very rapidly along the circuit, causing free electrons to start drifting. This is why the lamp lights almost at once despite the slow electron drift."
+    },
+    {
+      "lessonSlug": "dong-dien-va-dien-tro",
+      "severity": "warning",
+      "field": "sections[0].bullets[0].vi",
+      "claim": "Theo quy ước, dòng điện đi từ cực dương sang cực âm của nguồn.",
+      "problem": "Thiếu phạm vi mạch ngoài ở cả hai ngôn ngữ. Khi nguồn phát điện, dòng điện quy ước bên trong nguồn đi từ cực âm sang cực dương. Lỗi lặp lại tại confusions[0] và facts[1].statement.",
+      "suggestion": "VI: Trong mạch ngoài, dòng điện quy ước đi từ cực dương sang cực âm của nguồn; trong dây kim loại, electron trôi theo chiều ngược lại. EN: In the external circuit, conventional current flows from the positive terminal to the negative terminal of the source; in metal wires, electrons drift in the opposite direction."
+    },
+    {
+      "lessonSlug": "dong-dien-va-dien-tro",
+      "severity": "warning",
+      "field": "sections[2].paras[0].vi",
+      "claim": "Hiệu điện thế càng lớn thì dòng điện càng mạnh; điện trở càng lớn thì dòng điện càng yếu.",
+      "problem": "Cả hai ngôn ngữ đều thiếu điều kiện giữ đại lượng còn lại không đổi. Định luật Ôm cho dây dẫn có điện trở không đổi áp dụng khi các điều kiện vật lí, đặc biệt là nhiệt độ, không đổi.",
+      "suggestion": "VI: Khi điện trở không đổi, hiệu điện thế càng lớn thì cường độ dòng điện càng lớn. Khi hiệu điện thế không đổi, điện trở càng lớn thì cường độ dòng điện càng nhỏ. EN: At constant resistance, higher voltage produces greater current. At constant voltage, higher resistance produces less current."
+    },
+    {
+      "lessonSlug": "dong-dien-va-dien-tro",
+      "severity": "note",
+      "field": "sections[3].paras[1].vi",
+      "claim": "Điện trở suất của đồng ở 20 °C là 1,68 × 10⁻⁸ Ω·m, của sắt là 9,7 × 10⁻⁸ Ω·m.",
+      "problem": "Các giá trị ở cả hai ngôn ngữ phù hợp với dữ liệu khoa học thông dụng nhưng khác bảng điện trở suất ở 20 °C trong SGK Vật lí 9, Bài 9: đồng 1,7 × 10⁻⁸ Ω·m, sắt 12,0 × 10⁻⁸ Ω·m. Khác biệt có thể ảnh hưởng kết quả bài tập đối chiếu SGK.",
+      "suggestion": "Nếu cần thống nhất với SGK Vật lí 9, dùng 1,7 × 10⁻⁸ Ω·m cho đồng và 12,0 × 10⁻⁸ Ω·m cho sắt trong cả hai ngôn ngữ; nếu giữ số liệu hiện tại, ghi rõ nguồn dữ liệu và độ tinh khiết của vật liệu."
+    }
+  ],
+  "reviewedAt": "2026-12-16T07:04:56.299Z"
+}

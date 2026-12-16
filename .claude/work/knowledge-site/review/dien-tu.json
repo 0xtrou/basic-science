@@ -1,0 +1,56 @@
+{
+  "lessonSlug": "dien-tu",
+  "model": "auto/best-reasoning",
+  "status": "ok",
+  "findings": [
+    {
+      "lessonSlug": "dien-tu",
+      "severity": "error",
+      "field": "core[3].vi",
+      "claim": "Khi số đường sức từ qua một cuộn dây thay đổi, trong cuộn dây xuất hiện dòng điện cảm ứng.",
+      "problem": "Thiếu điều kiện mạch kín trong cả hai ngôn ngữ. Theo Vật lí 9, dòng điện cảm ứng xuất hiện trong cuộn dây dẫn kín khi số đường sức từ xuyên qua tiết diện S của cuộn dây biến thiên. Mạch hở vẫn có thể có suất điện động cảm ứng nhưng không có dòng điện cảm ứng. Lỗi lặp lại ở sections[2].paras[0] và facts[4].statement.",
+      "suggestion": "VI: Khi số đường sức từ xuyên qua tiết diện của một cuộn dây dẫn kín thay đổi, trong cuộn dây xuất hiện dòng điện cảm ứng. EN: When the number of magnetic field lines passing through a coil changes, an induced current flows if the circuit is closed."
+    },
+    {
+      "lessonSlug": "dien-tu",
+      "severity": "warning",
+      "field": "sections[0].paras[0].vi",
+      "claim": "Nam châm hút được một số kim loại như sắt, niken, coban, nhưng không hút vàng, đồng hay nhôm.",
+      "problem": "Cả hai ngôn ngữ đều phủ nhận tuyệt đối lực hút đối với nhôm. Nhôm là chất thuận từ, bị nam châm hút rất yếu, thường không nhận thấy trong thí nghiệm thông thường. Lỗi lặp lại ở confusions[1] và facts[3].statement.",
+      "suggestion": "VI: Nam châm hút mạnh một số kim loại như sắt, niken, côban, nhưng không hút rõ rệt vàng, đồng hay nhôm trong điều kiện thông thường. EN: A magnet strongly attracts some metals, such as iron, nickel and cobalt, but does not noticeably attract gold, copper or aluminium under ordinary conditions."
+    },
+    {
+      "lessonSlug": "dien-tu",
+      "severity": "warning",
+      "field": "confusions[0].vi",
+      "claim": "Phải có chuyển động hoặc sự thay đổi thì mới có dòng điện cảm ứng.",
+      "problem": "Cả hai ngôn ngữ dễ khiến người đọc hiểu rằng chuyển động tự nó đủ để tạo dòng điện cảm ứng. Chuyển động không làm thay đổi từ thông qua cuộn dây thì không tạo dòng điện cảm ứng. Ngược lại, từ trường biến thiên có thể gây cảm ứng dù cuộn dây đứng yên.",
+      "suggestion": "VI: Muốn có dòng điện cảm ứng trong cuộn dây dẫn kín, số đường sức từ xuyên qua tiết diện của cuộn dây phải thay đổi. EN: For an induced current to flow in a closed coil, the magnetic flux through the coil must change."
+    },
+    {
+      "lessonSlug": "dien-tu",
+      "severity": "warning",
+      "field": "sections[3].paras[0].vi",
+      "claim": "Quay nam châm hoặc cuộn dây để tạo ra dòng điện.",
+      "problem": "Cả hai ngôn ngữ bỏ qua điều kiện quay phải làm biến thiên từ thông qua cuộn dây. Không phải mọi chuyển động quay đều tạo ra suất điện động cảm ứng. Lỗi lặp lại ở facts[7].statement.",
+      "suggestion": "VI: Máy phát điện hoạt động dựa trên cảm ứng điện từ: quay nam châm hoặc cuộn dây sao cho từ thông qua cuộn dây biến thiên, tạo ra dòng điện khi mạch kín. EN: A generator uses electromagnetic induction: rotating a magnet or coil changes the magnetic flux through the coil and produces current when the circuit is closed."
+    },
+    {
+      "lessonSlug": "dien-tu",
+      "severity": "note",
+      "field": "sections[3].paras[0].en",
+      "claim": "To see how the current it makes is measured, read Lesson 7.",
+      "problem": "Bản Việt viết “được tính” (calculated), bản Anh viết “is measured” (được đo). Tính và đo là hai thao tác khác nhau.",
+      "suggestion": "Nếu Bài 7 hướng dẫn tính cường độ dòng điện, sửa thành: “To see how the current it generates is calculated, read Lesson 7.” Nếu Bài 7 hướng dẫn đo, sửa bản Việt thành “được đo”."
+    },
+    {
+      "lessonSlug": "dien-tu",
+      "severity": "note",
+      "field": "caption.en",
+      "claim": "Swing the magnet or keep it still, then watch the lamp.",
+      "problem": "“Swing” chỉ chuyển động đung đưa, không diễn đạt chính xác thao tác đưa nam châm qua lại vào và ra khỏi cuộn dây như phần bài học mô tả.",
+      "suggestion": "Move the magnet in and out of the coil or keep it still, then watch the lamp."
+    }
+  ],
+  "reviewedAt": "2026-12-16T07:05:51.505Z"
+}

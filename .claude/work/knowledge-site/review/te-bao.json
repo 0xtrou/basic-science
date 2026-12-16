@@ -1,0 +1,48 @@
+{
+  "lessonSlug": "te-bao",
+  "model": "auto/best-reasoning",
+  "status": "ok",
+  "findings": [
+    {
+      "lessonSlug": "te-bao",
+      "severity": "warning",
+      "field": "core[0]",
+      "claim": "Tế bào là đơn vị cơ bản của sự sống, gồm màng sinh chất, chất tế bào và nhân. / The cell is the basic unit of life: it has a cell membrane, cytoplasm and a nucleus.",
+      "problem": "Không phải mọi tế bào đều có nhân. Tế bào nhân sơ có vùng nhân, không có nhân được màng bao bọc.",
+      "suggestion": "Tế bào là đơn vị cơ bản của sự sống, thường gồm màng sinh chất, tế bào chất và nhân hoặc vùng nhân. / The cell is the basic unit of life. It typically has a cell membrane, cytoplasm and a nucleus or nucleoid."
+    },
+    {
+      "lessonSlug": "te-bao",
+      "severity": "warning",
+      "field": "core[2]",
+      "claim": "Ti thể biến thức ăn thành năng lượng ATP. / Mitochondria turn food into ATP energy.",
+      "problem": "Cách diễn đạt dễ gây hiểu nhầm rằng vật chất biến thành năng lượng. ATP là phân tử mang năng lượng, không phải bản thân năng lượng. Lỗi tương tự ở sections[3].table.rows[1][1], confusions[0] và facts[6].statement.",
+      "suggestion": "Ti thể sử dụng năng lượng giải phóng từ quá trình phân giải chất dinh dưỡng để tổng hợp ATP. / Mitochondria use energy released by breaking down nutrients to make ATP."
+    },
+    {
+      "lessonSlug": "te-bao",
+      "severity": "warning",
+      "field": "core[3]",
+      "claim": "Tế bào thực vật có thêm thành tế bào, lục lạp và không bào lớn. / A plant cell also has a cell wall, chloroplasts and a large vacuole.",
+      "problem": "Không phải mọi tế bào thực vật đều có lục lạp và không bào lớn. Ví dụ, tế bào rễ thường không có lục lạp; tế bào non thường có nhiều không bào nhỏ. Khái quát tương tự ở sections[4].paras[0], selfCheck[0] và facts[4].statement.",
+      "suggestion": "Tế bào thực vật thường có thành tế bào; tế bào trưởng thành thường có không bào trung tâm lớn, còn tế bào quang hợp có lục lạp. / Plant cells typically have a cell wall. Mature cells usually have a large central vacuole, and photosynthetic cells have chloroplasts."
+    },
+    {
+      "lessonSlug": "te-bao",
+      "severity": "note",
+      "field": "sections[1].paras[0].en",
+      "claim": "A prokaryotic cell has only a nuclear region.",
+      "problem": "“Nuclear region” diễn đạt được ý nhưng thuật ngữ sinh học chuẩn tương ứng với “vùng nhân” là “nucleoid”. Cũng xuất hiện ở sections[2].paras[0].en, confusions[1].en, facts[2].statement.en và facts[3].statement.en.",
+      "suggestion": "A prokaryotic cell has a nucleoid rather than a membrane-bound nucleus."
+    },
+    {
+      "lessonSlug": "te-bao",
+      "severity": "warning",
+      "field": "selfCheck[1].a",
+      "claim": "Trong nhân. / In the nucleus.",
+      "problem": "Câu trả lời thiếu ADN ti thể. Phần lớn ADN trong tế bào người có nhân nằm trong nhân, nhưng ti thể cũng chứa ADN riêng.",
+      "suggestion": "Phần lớn ADN nằm trong nhân; một lượng nhỏ nằm trong ti thể. / Most DNA is in the nucleus; a small amount is in mitochondria."
+    }
+  ],
+  "reviewedAt": "2026-12-16T07:05:55.323Z"
+}
