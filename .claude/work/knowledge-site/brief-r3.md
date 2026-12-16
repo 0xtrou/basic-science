@@ -96,3 +96,15 @@ Expected: `lake build` without errors; `# fail 0` for your tests and for `npm te
 - **Audience:** adults and curious people of every age, not children. Plain, respectful tone; no childish wording or imagery.
 - **No textbook mention in reader-facing text:** no "SGK", "sách giáo khoa", "textbook", grade (lớp) or bài numbers in any Text that reaches a page (titles, body, captions, scene labels, meta). `Source` records stay in Lean as internal provenance and are never rendered. `scripts/check.mjs` fails a page that mentions a textbook.
 - **Images:** `scripts/gen-images.mjs` uses a refined editorial 3D style (no toys, mascots or faces).
+
+## Guided steps and formulas (amendment, added with sow-r3-00c)
+Every wave lesson SOW also delivers, for each lesson it creates:
+- **`scene.state`**: the declared keys of the scene state (sliders and button groups use `key`, or `ctx.expose(key)` for internal values), as in `sow-r3-00c-learning-core.md` section F.
+- **`guide`**: 3 to 5 steps (vi and en): instruction, an optional prediction (2 to 4 choices, exactly one correct, answered before trying), a machine-checkable `goal` on the scene state, and a success explanation with numbers. Where the scene computes a quantity, numbers in the explanation use the `{r:formulaId}` marker or `{q:fact-id}`; no typed physical constants (rule L-MAGIC).
+- **`formulas`**: 1 to 3 per lesson wherever the scene computes a quantity (symbolic form, substituted values with units, result), built from the Lean `Expr` AST, with `leanDefault`/`leanExamples` for the Lean-JS agreement test.
+- Follow the authoring rules of 00c section J and the pattern of the K-section retrofits. Lean checks L-STATE, L-GUIDE, L-MARK, L-FORM, L-UNIT, L-MAGIC, L-EVAL and L-TXT apply from the first wave lesson.
+- Tests: `tests/sim/guide.test.mjs` and `tests/sim/formula-agreement.test.mjs` run through `npm test`. Acceptance for each lesson adds: `node --test tests/sim/guide.test.mjs tests/sim/formula-agreement.test.mjs`.
+- A scene with no numeric controls still gets guided steps; goals then use the buttons or toggles.
+- Wording: adult tone, no textbook, grade or SGK words (see the owner rules above); the guidelines are `docs/lesson-guidelines.md` (delivered by 00e; until then use `docs-lesson-guidelines.draft.md` in this folder).
+- The coordinator may append a "Guided steps" table per wave SOW. Until a lesson has `scene.state`, `guide` and `formulas` it stays valid during the waves, but the release check (`lake exe export --release`) requires them.
+- Order: 00c is merged before wave 1; 00d (playground) and 00e (UX polish and docs) run in parallel after 00c and do not block the waves.
