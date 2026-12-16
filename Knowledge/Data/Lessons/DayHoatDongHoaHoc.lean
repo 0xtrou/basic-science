@@ -22,8 +22,8 @@ def facts : List Fact := [
                   "K and Na react with water at room temperature (2Na + 2H₂O → 2NaOH + H₂↑), so they cannot be used to displace metals from salt solutions."⟩,
     sources := [{ subject := .hoa, lop := 9 }] },
   { id := "hd-vang", concept := "day-hoat-dong",
-    statement := ⟨"Vàng đứng cuối dãy nên rất khó phản ứng hóa học: có thể gặp ở dạng đơn chất trong tự nhiên, không gỉ, không xỉn. Vàng chỉ tan trong nước cường toan (hỗn hợp axit nitric đặc và axit clohiđric đặc).",
-                  "Gold is last in the series, so it hardly reacts: it can occur as the pure metal in nature, and it neither rusts nor tarnishes. Gold dissolves only in aqua regia (a mix of concentrated nitric and hydrochloric acid)."⟩,
+    statement := ⟨"Vàng đứng cuối dãy nên rất khó phản ứng hóa học: có thể gặp ở dạng đơn chất trong tự nhiên, không gỉ, không xỉn. Vàng không tan trong HCl hoặc HNO₃ riêng rẽ nhưng tan trong nước cường toan (hỗn hợp axit nitric đặc và axit clohiđric đặc).",
+                  "Gold is last in the series, so it hardly reacts: it can occur as the pure metal in nature, and it neither rusts nor tarnishes. Gold does not dissolve in HCl or HNO₃ alone but dissolves in aqua regia (a mix of concentrated nitric and hydrochloric acid)."⟩,
     sources := [{ subject := .hoa, lop := 9 }] },
   { id := "hd-nghia-hoat-dong", concept := "day-hoat-dong",
     statement := ⟨"\"Hoạt động\" ở đây nghĩa là dễ phản ứng hóa học, không liên quan tới khả năng dẫn điện: vàng đứng cuối dãy nhưng dẫn điện tốt.",
@@ -46,10 +46,10 @@ def lesson : Option Lesson := some {
   core := [
     ⟨"Dãy hoạt động xếp kim loại từ mạnh đến yếu về phản ứng hóa học. H là mốc so sánh với axit.",
      "The series ranks metals from strong to weak in chemical reactivity. H is a reference point for acids."⟩,
-    ⟨"Kim loại đứng trước H đẩy được hiđro ra khỏi axit loãng; kim loại đứng sau H thì không.",
-     "A metal above H pushes hydrogen out of dilute acid; a metal below H does not."⟩,
-    ⟨"Kim loại đứng trước đẩy được kim loại đứng sau ra khỏi dung dịch muối của nó.",
-     "A metal above another pushes it out of that metal's salt solution."⟩,
+    ⟨"Kim loại đứng trước H đẩy được hiđro ra khỏi axit loãng như HCl, H₂SO₄ loãng; kim loại đứng sau H thì không. HNO₃ loãng là ngoại lệ vì có tính oxi hóa.",
+     "A metal above H pushes hydrogen out of dilute acids such as HCl or dilute H₂SO₄; a metal below H does not. Dilute HNO₃ is an exception."⟩,
+    ⟨"Kim loại đứng trước đẩy được kim loại đứng sau ra khỏi dung dịch muối của nó, trừ K, Na, Ca và các kim loại khác phản ứng mạnh với nước.",
+     "A metal above another pushes it out of that metal's salt solution, except K, Na, Ca and other metals that react strongly with water."⟩,
     ⟨"K và Na phản ứng với nước trước, nên không dùng để đẩy kim loại khỏi muối.",
      "K and Na react with water first, so they are not used to displace metals from salts."⟩
   ]
@@ -87,8 +87,8 @@ def lesson : Option Lesson := some {
       table := none },
     { heading := ⟨"Vàng đứng cuối nghĩa là gì?", "What does it mean that gold comes last?"⟩
       paras := [
-        ⟨"Vàng đứng cuối dãy nên rất khó phản ứng hóa học: có thể gặp ở dạng đơn chất trong tự nhiên, không gỉ, không xỉn. Vàng chỉ tan trong nước cường toan, hỗn hợp axit nitric đặc và axit clohiđric đặc. Vàng vẫn dẫn điện tốt, xem [Bài 4](lesson:kim-loai-dan-dien-va-chat-tro): “hoạt động” ở đây chỉ nói về phản ứng hóa học.",
-         "Gold is last in the series, so it hardly reacts: it can occur as the pure metal in nature, and it neither rusts nor tarnishes. Gold dissolves only in aqua regia, a mix of concentrated nitric and hydrochloric acid. Gold still conducts well, see [Lesson 4](lesson:kim-loai-dan-dien-va-chat-tro): “reactive” here only describes chemical reactions."⟩
+        ⟨"Vàng đứng cuối dãy nên rất khó phản ứng hóa học: có thể gặp ở dạng đơn chất trong tự nhiên, không gỉ, không xỉn. Vàng không tan trong HCl hoặc HNO₃ riêng rẽ nhưng tan trong nước cường toan, hỗn hợp axit nitric đặc và axit clohiđric đặc. Vàng vẫn dẫn điện tốt, xem [Bài 4](lesson:kim-loai-dan-dien-va-chat-tro): “hoạt động” ở đây chỉ nói về phản ứng hóa học.",
+         "Gold is last in the series, so it hardly reacts: it can occur as the pure metal in nature, and it neither rusts nor tarnishes. Gold does not dissolve in HCl or HNO₃ alone but dissolves in aqua regia, a mix of concentrated nitric and hydrochloric acid. Gold still conducts well, see [Lesson 4](lesson:kim-loai-dan-dien-va-chat-tro): “reactive” here only describes chemical reactions."⟩
       ]
       bullets := []
       table := none },
@@ -117,10 +117,10 @@ def lesson : Option Lesson := some {
             "Does copper react with dilute HCl? Why?"⟩,
       a := ⟨"Không. Cu đứng sau H trong dãy nên không đẩy được hiđro ra khỏi axit.",
             "No. Cu is below H in the series, so it cannot push hydrogen out of the acid."⟩ },
-    { q := ⟨"Vì sao vàng có thể nằm trong tự nhiên ở dạng đơn chất và đồ vàng không xỉn?",
-            "Why can gold occur as the pure metal in nature, and why does gold jewellery not tarnish?"⟩,
-      a := ⟨"Vì vàng đứng cuối dãy, rất khó phản ứng hóa học, nên không bị gỉ hay xỉn.",
-            "Because gold is last in the series and hardly reacts chemically, so it does not rust or tarnish."⟩ }
+    { q := ⟨"Vì sao vàng có thể nằm trong tự nhiên ở dạng đơn chất, và vì sao vàng nguyên chất không xỉn?",
+            "Why can gold occur as the pure metal in nature, and why does pure gold not tarnish?"⟩,
+      a := ⟨"Vì vàng đứng cuối dãy, rất khó phản ứng hóa học, nên vàng nguyên chất không bị gỉ hay xỉn. Đồ trang sức thường là hợp kim nên vẫn có thể xỉn.",
+            "Because gold is last in the series and hardly reacts chemically, so pure gold does not rust or tarnish. Jewellery is often an alloy, so it can still tarnish."⟩ }
   ]
   mnemonic := some Knowledge.Data.activityMnemonic
   scene := {

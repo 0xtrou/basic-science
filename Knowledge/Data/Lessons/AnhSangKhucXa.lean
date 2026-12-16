@@ -13,16 +13,16 @@ def facts : List Fact := [
                   "Law of reflection: the angle of reflection equals the angle of incidence; the incident ray, reflected ray and normal lie in one plane."⟩,
     sources := [{ subject := .ly, lop := 7 }] },
   { id := "kx-khuc-xa", concept := "khuc-xa",
-    statement := ⟨"Khúc xạ: tia sáng bị gãy khúc tại mặt phân cách giữa hai môi trường trong suốt khác nhau. Các góc được đo từ pháp tuyến, tức đường vuông góc với mặt phân cách.",
-                  "Refraction: a light ray bends at the boundary between two different transparent media. Angles are measured from the normal, the line perpendicular to the boundary."⟩,
+    statement := ⟨"Khúc xạ: tia sáng bị gãy khúc tại mặt phân cách giữa hai môi trường trong suốt khác nhau (trừ khi tia tới vuông góc với mặt phân cách). Các góc được đo từ pháp tuyến, tức đường vuông góc với mặt phân cách.",
+                  "Refraction: a light ray bends at the boundary between two different transparent media, unless it hits the boundary at a right angle. Angles are measured from the normal, the line perpendicular to the boundary."⟩,
     sources := [{ subject := .ly, lop := 9 }] },
   { id := "kx-lai-gan", concept := "khuc-xa",
-    statement := ⟨"Khi đi từ không khí sang nước hay thủy tinh, tia khúc xạ lệch lại gần pháp tuyến: góc khúc xạ nhỏ hơn góc tới.",
-                  "Going from air into water or glass, the refracted ray bends toward the normal: the refraction angle is smaller than the incidence angle."⟩,
+    statement := ⟨"Khi đi từ không khí sang nước hay thủy tinh, tia khúc xạ lệch lại gần pháp tuyến (khi tia tới không vuông góc): góc khúc xạ nhỏ hơn góc tới.",
+                  "Going from air into water or glass, the refracted ray bends toward the normal (when the ray is not perpendicular to the surface): the refraction angle is smaller than the incidence angle."⟩,
     sources := [{ subject := .ly, lop := 9 }] },
   { id := "kx-chiet-suat", concept := "khuc-xa",
-    statement := ⟨"Chiết suất n cho biết ánh sáng truyền trong môi trường đó chậm hơn trong chân không bao nhiêu lần; chiết suất càng lớn thì tia sáng càng bị bẻ nhiều.",
-                  "The refractive index n says how many times slower light travels in that medium than in a vacuum; the larger n is, the more a ray is bent."⟩,
+    statement := ⟨"Chiết suất n cho biết ánh sáng truyền trong môi trường đó chậm hơn trong chân không bao nhiêu lần. Với cùng góc tới khác 0° và cùng môi trường tới, nếu n₂ > n₁ thì n₂ càng lớn, tia khúc xạ càng lệch về phía pháp tuyến.",
+                  "The refractive index n says how many times slower light travels in that medium than in a vacuum. For the same nonzero angle of incidence and the same incident medium, if n₂ > n₁, a larger n₂ bends the refracted ray further toward the normal."⟩,
     sources := [{ subject := .ly, lop := 11 }] },
   { id := "kx-snell", concept := "khuc-xa",
     statement := ⟨"Định luật khúc xạ: n₁·sin i = n₂·sin r.",
@@ -65,8 +65,8 @@ def lesson : Option Lesson := some {
      "In a transparent, uniform medium, light travels in straight lines."⟩,
     ⟨"Phản xạ: góc phản xạ bằng góc tới. Các góc đo từ pháp tuyến, tức đường vuông góc với mặt phân cách.",
      "Reflection: the angle of reflection equals the angle of incidence. Angles are measured from the normal, the line perpendicular to the boundary."⟩,
-    ⟨"Khúc xạ: khi sang môi trường khác qua mặt phân cách, tia sáng bị gãy khúc. Từ không khí vào nước hay thủy tinh, tia lệch lại gần pháp tuyến.",
-     "Refraction: at a boundary into another medium, a ray bends. From air into water or glass, it bends toward the normal."⟩,
+    ⟨"Khúc xạ: khi sang môi trường khác qua mặt phân cách, tia sáng bị gãy khúc (trừ khi tia tới vuông góc với mặt phân cách). Từ không khí vào nước hay thủy tinh, tia lệch lại gần pháp tuyến.",
+     "Refraction: at a boundary into another medium, a ray bends (unless it hits the boundary at a right angle). From air into water or glass, it bends toward the normal."⟩,
     ⟨"Phản xạ toàn phần: đi từ môi trường chiết quang hơn (ánh sáng truyền chậm hơn trong đó) ra môi trường kém hơn với góc tới đủ lớn thì toàn bộ ánh sáng bị phản xạ.",
      "Total internal reflection: going from a denser medium (where light travels more slowly) into a rarer one at a large enough angle, all the light is reflected."⟩
   ]
@@ -80,10 +80,10 @@ def lesson : Option Lesson := some {
       table := none },
     { heading := ⟨"Khúc xạ", "Refraction"⟩
       paras := [
-        ⟨"Khi tia sáng đi qua mặt phân cách giữa hai môi trường trong suốt khác nhau, nó bị **khúc xạ** (gãy khúc). Góc tới và góc khúc xạ đều đo từ **pháp tuyến**, đường thẳng vuông góc với mặt phân cách, không đo từ chính mặt phân cách.",
-         "When a light ray crosses the boundary between two different transparent media, it is **refracted** (bent). The angle of incidence and the refraction angle are both measured from the **normal**, the line perpendicular to the boundary, not from the boundary itself."⟩,
-        ⟨"Đi từ không khí vào nước hoặc thủy tinh, tia khúc xạ lệch lại gần pháp tuyến: góc khúc xạ nhỏ hơn góc tới.",
-         "Going from air into water or glass, the refracted ray bends toward the normal: the refraction angle is smaller than the angle of incidence."⟩,
+        ⟨"Khi tia sáng đi qua mặt phân cách giữa hai môi trường trong suốt khác nhau, nó bị **khúc xạ** (gãy khúc). Nếu tia tới vuông góc với mặt phân cách thì nó đi thẳng, không gãy khúc. Góc tới và góc khúc xạ đều đo từ **pháp tuyến**, đường thẳng vuông góc với mặt phân cách, không đo từ chính mặt phân cách.",
+         "When a light ray crosses the boundary between two different transparent media, it is **refracted** (bent). If the ray hits the boundary at a right angle, it goes straight on without bending. The angle of incidence and the refraction angle are both measured from the **normal**, the line perpendicular to the boundary, not from the boundary itself."⟩,
+        ⟨"Đi từ không khí vào nước hoặc thủy tinh, tia khúc xạ lệch lại gần pháp tuyến (khi tia tới không vuông góc): góc khúc xạ nhỏ hơn góc tới.",
+         "Going from air into water or glass, the refracted ray bends toward the normal (when the ray is not perpendicular to the boundary): the refraction angle is smaller than the angle of incidence."⟩,
         ⟨"Đó là lý do chiếc đũa trong nước trông như bị gãy: ánh sáng từ phần đũa dưới nước bị khúc xạ khi đi ra không khí.",
          "That is why a chopstick in water looks broken: light from its underwater part is refracted as it leaves the water."⟩
       ]
@@ -91,8 +91,8 @@ def lesson : Option Lesson := some {
       table := none },
     { heading := ⟨"Chiết suất", "Refractive index"⟩
       paras := [
-        ⟨"**Chiết suất** n cho biết ánh sáng truyền trong môi trường đó chậm hơn trong chân không bao nhiêu lần. Chiết suất càng lớn thì tia sáng càng bị bẻ nhiều. Định luật khúc xạ: n₁·sin i = n₂·sin r, với i là góc tới và r là góc khúc xạ.",
-         "The **refractive index** n tells how many times slower light travels in a medium than in a vacuum. The larger n is, the more a ray is bent. Law of refraction: n₁·sin i = n₂·sin r, where i is the angle of incidence and r is the refraction angle."⟩,
+        ⟨"**Chiết suất** n cho biết ánh sáng truyền trong môi trường đó chậm hơn trong chân không bao nhiêu lần. Với cùng góc tới khác 0° và cùng môi trường tới, nếu n₂ > n₁ thì n₂ càng lớn, tia khúc xạ càng lệch về phía pháp tuyến. Định luật khúc xạ: n₁·sin i = n₂·sin r, với i là góc tới và r là góc khúc xạ.",
+         "The **refractive index** n tells how many times slower light travels in a medium than in a vacuum. For a fixed nonzero angle of incidence and a fixed incident medium, if n₂ > n₁, increasing n₂ bends the refracted ray further toward the normal. Law of refraction: n₁·sin i = n₂·sin r, where i is the angle of incidence and r is the refraction angle."⟩,
         ⟨"Ví dụ: tia sáng từ không khí tới mặt nước với góc tới 30° có góc khúc xạ khoảng {q:kx-vi-du}.",
          "Example: a ray from air hitting water at 30° is refracted at about {q:kx-vi-du}."⟩
       ]
@@ -109,8 +109,8 @@ def lesson : Option Lesson := some {
       } },
     { heading := ⟨"Phản xạ toàn phần", "Total internal reflection"⟩
       paras := [
-        ⟨"Khi ánh sáng đi từ môi trường chiết quang hơn sang môi trường kém hơn (ví dụ từ nước ra không khí) và góc tới đủ lớn, sẽ không còn tia khúc xạ: toàn bộ ánh sáng bị phản xạ lại. Góc tới tối thiểu để xảy ra điều này gọi là **góc giới hạn**. Từ nước ra không khí, góc giới hạn khoảng {q:pxtp-goc-gioi-han}.",
-         "When light goes from a denser medium into a rarer one (for example from water into air) and the angle is large enough, there is no refracted ray: all the light is reflected back. The smallest angle at which this happens is called the **critical angle**. From water into air, the critical angle is about {q:pxtp-goc-gioi-han}."⟩,
+        ⟨"Khi ánh sáng đi từ môi trường chiết quang hơn sang môi trường kém hơn (ví dụ từ nước ra không khí) và góc tới đủ lớn, sẽ không còn tia khúc xạ: toàn bộ ánh sáng bị phản xạ lại. **Góc giới hạn** là góc tới ứng với góc khúc xạ 90°. Từ nước ra không khí, góc giới hạn khoảng {q:pxtp-goc-gioi-han}.",
+         "When light goes from a denser medium into a rarer one (for example from water into air) and the angle is large enough, there is no refracted ray: all the light is reflected back. The **critical angle** is the angle of incidence at which the refraction angle is 90°. From water into air, the critical angle is about {q:pxtp-goc-gioi-han}."⟩,
         ⟨"Ứng dụng: **cáp quang** truyền tín hiệu ánh sáng nhờ phản xạ toàn phần nhiều lần bên trong sợi thủy tinh.",
          "Application: **optical fibres** carry light signals by total internal reflection again and again inside a glass strand."⟩
       ]
@@ -120,8 +120,8 @@ def lesson : Option Lesson := some {
   confusions := [
     ⟨"Các góc luôn đo từ pháp tuyến, không đo từ mặt phân cách, nên đừng lấy góc so với mặt nước.",
      "Angles are always measured from the normal, not from the surface, so do not measure them against the water surface."⟩,
-    ⟨"Khúc xạ không làm ánh sáng “yếu đi”; nó chỉ đổi hướng. Một phần ánh sáng vẫn phản xạ ở mặt phân cách.",
-     "Refraction does not make light “weaker”; it only changes its direction. Some light is still reflected at the boundary."⟩,
+    ⟨"Tia khúc xạ không mang toàn bộ năng lượng của tia tới. Một phần ánh sáng vẫn phản xạ ở mặt phân cách, nên công suất truyền sang môi trường mới nhỏ hơn công suất tia tới. Khúc xạ làm đổi hướng và tốc độ ánh sáng.",
+     "The refracted ray does not carry all the energy of the incident ray. Some light is still reflected at the boundary, so less power passes into the new medium. Refraction changes the direction and speed of light."⟩,
     ⟨"Phản xạ toàn phần chỉ xảy ra khi đi từ môi trường chiết quang hơn ra môi trường kém hơn. Từ không khí vào nước thì không xảy ra.",
      "Total internal reflection happens only when going from a denser to a rarer medium. It does not happen going from air into water."⟩
   ]

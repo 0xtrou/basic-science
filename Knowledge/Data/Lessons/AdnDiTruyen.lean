@@ -5,8 +5,8 @@ open Knowledge
 /-- Facts of lesson `adn-di-truyen`. Each fact belongs to a concept id from `Knowledge.Data.Concepts`. -/
 def facts : List Fact := [
   { id := "adn-xoan-kep", concept := "adn",
-    statement := ⟨"ADN có cấu trúc xoắn kép gồm hai mạch song song; cấu trúc này được Oát-xơn và Crích mô tả năm 1953.",
-                  "DNA is a double helix of two parallel strands; Watson and Crick described its structure in 1953."⟩,
+    statement := ⟨"ADN có cấu trúc xoắn kép gồm hai mạch chạy ngược chiều nhau; cấu trúc này được Oát-xơn và Crích mô tả năm 1953.",
+                  "DNA is a double helix of two antiparallel strands; Watson and Crick described its structure in 1953."⟩,
     sources := [{ subject := .sinh, lop := 9 }] },
   { id := "adn-nuclêôtit", concept := "adn",
     statement := ⟨"ADN được xây từ bốn loại nuclêôtit, kí hiệu A, T, G, X (X là xitôzin).",
@@ -21,21 +21,21 @@ def facts : List Fact := [
                   "When DNA copies itself, the strands separate and each serves as a template for a new partner strand. The result is two identical DNAs, each keeping one old strand."⟩,
     sources := [{ subject := .sinh, lop := 9 }] },
   { id := "adn-gen", concept := "adn",
-    statement := ⟨"Gen là một đoạn ADN mang thông tin quy định một loại prôtêin.",
-                  "A gene is a stretch of DNA carrying the information for one protein."⟩,
+    statement := ⟨"Gen là một đoạn ADN mang thông tin mã hóa một chuỗi pôlipeptit hoặc một phân tử ARN.",
+                  "A gene is a stretch of DNA that encodes a polypeptide chain or an RNA molecule."⟩,
     sources := [{ subject := .sinh, lop := 9 }] },
   { id := "adn-nst", concept := "adn",
-    statement := ⟨"ADN cuộn gói cùng prôtêin thành nhiễm sắc thể (NST) trong nhân; tế bào người có 46 NST (23 cặp).",
-                  "DNA is wound with proteins into chromosomes inside the nucleus; a human cell has 46 chromosomes (23 pairs)."⟩,
+    statement := ⟨"ADN cuộn gói cùng prôtêin thành nhiễm sắc thể (NST) trong nhân; tế bào lưỡng bội của người có 46 NST (23 cặp).",
+                  "DNA is wound with proteins into chromosomes inside the nucleus; a typical human body cell (diploid) has 46 chromosomes (23 pairs)."⟩,
     quantity := some ⟨46, 0, ""⟩,
     sources := [{ subject := .sinh, lop := 9 }] },
   { id := "mdl-lai", concept := "di-truyen-mendel",
-    statement := ⟨"Menđen lai các giống đậu Hà Lan khác nhau về một tính trạng: đời con F₁ đều mang tính trạng trội, đời F₂ phân li theo tỉ lệ 3 trội : 1 lặn.",
-                  "Mendel crossed pea varieties that differ in one trait: all F₁ offspring show the dominant trait, and F₂ splits 3 dominant : 1 recessive."⟩,
+    statement := ⟨"Menđen lai các giống đậu Hà Lan thuần chủng khác nhau về một cặp tính trạng tương phản: đời con F₁ đều mang tính trạng trội; khi F₁ tự thụ phấn, đời F₂ có tỉ lệ xấp xỉ 3 trội : 1 lặn.",
+                  "Mendel crossed true-breeding pea varieties that differ in one contrasting trait: all F₁ offspring show the dominant trait, and when F₁ self-pollinates, F₂ shows roughly 3 dominant : 1 recessive."⟩,
     sources := [{ subject := .sinh, lop := 9 }] },
   { id := "mdl-gen", concept := "di-truyen-mendel",
-    statement := ⟨"Mỗi tính trạng do một cặp gen quy định. Gen trội (viết hoa, A) lấn át gen lặn (viết thường, a): kiểu gen AA và Aa biểu hiện tính trạng trội, chỉ aa biểu hiện tính trạng lặn.",
-                  "Each trait is set by a pair of genes. A dominant gene (capital, A) overrides a recessive one (small, a): genotypes AA and Aa show the dominant trait, only aa shows the recessive one."⟩,
+    statement := ⟨"Trong ví dụ này, một gen có hai alen A và a quy định tính trạng. Alen A trội hoàn toàn so với alen a, nên AA và Aa biểu hiện tính trạng trội, còn aa biểu hiện tính trạng lặn.",
+                  "In this example, one gene with two alleles, A and a, controls the trait. A is completely dominant over a, so AA and Aa show the dominant phenotype, while aa shows the recessive phenotype."⟩,
     sources := [{ subject := .sinh, lop := 9 }] },
   { id := "mdl-aa-aa", concept := "di-truyen-mendel",
     statement := ⟨"Phép lai Aa × Aa cho đời con 1 AA : 2 Aa : 1 aa, tức 3 trội : 1 lặn.",
@@ -48,8 +48,8 @@ def lesson : Option Lesson := some {
   slug := "adn-di-truyen"
   description := ⟨"ADN là phân tử mang thông tin di truyền, xoắn kép. Xem hai mạch tách ra và tự sao chép, cùng quy luật trội lặn.",
                   "DNA is the double-helix molecule that carries heredity. Watch its strands unzip and copy, and meet dominant and recessive genes."⟩
-  lead := ⟨"Trong nhân mỗi tế bào có một phân tử dài mang thông tin để xây dựng nên bạn. Nó có tên là ADN.",
-           "Inside the nucleus of each cell is a long molecule that carries the information used to build you. It is called DNA."⟩
+  lead := ⟨"Trong nhân của phần lớn tế bào có các phân tử dài mang thông tin để xây dựng nên bạn. Những phân tử này là ADN.",
+           "Inside the nucleus of most cells are long molecules that carry the information used to build you. These molecules are called DNA."⟩
   concepts := ["adn", "di-truyen-mendel"]
   core := [
     ⟨"ADN là hai mạch xoắn kép, xây từ bốn loại nuclêôtit (đơn vị nhỏ) kí hiệu A, T, G, X.",
@@ -58,16 +58,16 @@ def lesson : Option Lesson := some {
      "A pairs with T and G pairs with C: this is the complementary pairing rule."⟩,
     ⟨"Khi ADN nhân đôi, hai mạch tách ra và mỗi mạch làm khuôn cho một mạch mới, nên hai ADN con giống hệt ADN mẹ.",
      "When DNA copies itself, the strands separate and each one serves as a template for a new partner, so the two copies match the parent."⟩,
-    ⟨"Gen là đoạn ADN mang thông tin cho một prôtêin. ADN cuộn với prôtêin thì thành nhiễm sắc thể.",
-     "A gene is a stretch of DNA that carries the information for one protein. DNA wound up with proteins forms chromosomes."⟩,
-    ⟨"Menđen cho thấy mỗi tính trạng do một cặp gen quy định, và tỉ lệ đời con là 3 trội : 1 lặn.",
-     "Mendel showed that each trait is set by a pair of genes, and that the offspring ratio is 3 dominant : 1 recessive."⟩
+    ⟨"Gen là đoạn ADN mang thông tin mã hóa một chuỗi pôlipeptit hoặc một phân tử ARN. ADN cuộn với prôtêin thì thành nhiễm sắc thể.",
+     "A gene is a stretch of DNA that encodes a polypeptide chain or an RNA molecule. DNA wound up with proteins forms chromosomes."⟩,
+    ⟨"Menđen cho thấy: với tính trạng do một cặp gen quy định và trội hoàn toàn, phép lai Aa × Aa cho tỉ lệ kiểu hình dự kiến 3 trội : 1 lặn.",
+     "Mendel showed that, for a trait set by one pair of genes with complete dominance, the cross Aa × Aa gives an expected ratio of 3 dominant : 1 recessive."⟩
   ]
   sections := [
     { heading := ⟨"ADN là gì?", "What is DNA?"⟩
       paras := [
-        ⟨"ADN có cấu trúc **xoắn kép**: hai mạch chạy song song và xoắn quanh nhau. Cấu trúc này được Oát-xơn (Watson) và Crích (Crick) mô tả năm 1953.",
-         "DNA has a **double helix** shape: two strands run side by side and twist around each other. Watson and Crick described this structure in 1953."⟩,
+        ⟨"ADN có cấu trúc **xoắn kép**: hai mạch chạy ngược chiều nhau và xoắn quanh nhau. Cấu trúc này được Oát-xơn (Watson) và Crích (Crick) mô tả năm 1953.",
+         "DNA has a **double helix** shape: two strands run in opposite directions (antiparallel) and twist around each other. Watson and Crick described this structure in 1953."⟩,
         ⟨"Mỗi mạch được xây từ bốn loại **nuclêôtit** (đơn vị nhỏ), kí hiệu A, T, G và X (X là xitôzin).",
          "Each strand is built from four kinds of **nucleotide** (small building blocks), written A, T, G and C (C is cytosine)."⟩,
         ⟨"Hai mạch ghép đôi theo **nguyên tắc bổ sung**: A với T (2 liên kết hiđro), G với X (3 liên kết hiđro).",
@@ -84,19 +84,19 @@ def lesson : Option Lesson := some {
       table := none },
     { heading := ⟨"Gen, ADN và nhiễm sắc thể", "Genes, DNA and chromosomes"⟩
       paras := [
-        ⟨"**Gen** là một đoạn ADN mang thông tin quy định một loại prôtêin.",
-         "A **gene** is a stretch of DNA that carries the information for one kind of protein."⟩,
-        ⟨"ADN cuộn gói cùng prôtêin thành **nhiễm sắc thể** (NST) trong nhân. Tế bào người có {q:adn-nst} NST, tức 23 cặp.",
-         "DNA is wound together with proteins into **chromosomes** (NST) inside the nucleus. A human cell has {q:adn-nst} chromosomes, which is 23 pairs."⟩
+        ⟨"**Gen** là một đoạn ADN mang thông tin mã hóa một chuỗi pôlipeptit hoặc một phân tử ARN.",
+         "A **gene** is a stretch of DNA that encodes a polypeptide chain or an RNA molecule."⟩,
+        ⟨"ADN cuộn gói cùng prôtêin thành **nhiễm sắc thể** (NST) trong nhân. Tế bào lưỡng bội (thường gặp trong cơ thể) của người có {q:adn-nst} NST, tức 23 cặp. Giao tử như trứng và tinh trùng chỉ có 23 NST.",
+         "DNA is wound together with proteins into **chromosomes** (NST) inside the nucleus. A typical human body cell (diploid) has {q:adn-nst} chromosomes, which is 23 pairs. Gametes such as eggs and sperm carry only 23."⟩
       ]
       bullets := []
       table := none },
     { heading := ⟨"Menđen và đậu Hà Lan", "Mendel and garden peas"⟩
       paras := [
-        ⟨"Menđen lai các giống đậu Hà Lan khác nhau về một tính trạng. Đời con **F₁** đều mang tính trạng trội; đời **F₂** phân li theo tỉ lệ 3 trội : 1 lặn.",
-         "Mendel crossed pea varieties that differ in one trait. All offspring in **F₁** show the dominant trait; in **F₂** the traits split 3 dominant : 1 recessive."⟩,
-        ⟨"Mỗi tính trạng do một cặp gen quy định. **Gen trội** (viết hoa, A) lấn át **gen lặn** (viết thường, a): kiểu gen AA và Aa cho tính trạng trội, chỉ aa cho tính trạng lặn.",
-         "Each trait is set by a pair of genes. A **dominant gene** (capital, A) overrides a **recessive gene** (small, a): genotypes AA and Aa show the dominant trait, and only aa shows the recessive one."⟩,
+        ⟨"Menđen lai các giống đậu Hà Lan thuần chủng khác nhau về một cặp tính trạng tương phản. Đời con **F₁** đều mang tính trạng trội; khi F₁ tự thụ phấn, đời **F₂** có tỉ lệ xấp xỉ 3 trội : 1 lặn.",
+         "Mendel crossed true-breeding pea varieties that differ in one contrasting trait. All offspring in **F₁** show the dominant trait; when F₁ self-pollinates, **F₂** shows roughly 3 dominant : 1 recessive."⟩,
+        ⟨"Trong ví dụ này, một gen có hai **alen** A và a quy định tính trạng. Alen A trội hoàn toàn so với alen a, nên AA và Aa biểu hiện tính trạng trội, còn aa biểu hiện tính trạng lặn.",
+         "In this example, one gene with two **alleles**, A and a, controls the trait. A is completely dominant over a, so AA and Aa show the dominant phenotype, while aa shows the recessive phenotype."⟩,
         ⟨"Phép lai Aa × Aa cho đời con 1 AA : 2 Aa : 1 aa, tức 3 trội : 1 lặn.",
          "The cross Aa × Aa gives 1 AA : 2 Aa : 1 aa, which is 3 dominant : 1 recessive."⟩
       ]
@@ -113,8 +113,8 @@ def lesson : Option Lesson := some {
   confusions := [
     ⟨"Gen, ADN và nhiễm sắc thể là ba cấp độ khác nhau: gen là một đoạn của ADN, còn ADN cuộn với prôtêin thì thành nhiễm sắc thể.",
      "Gene, DNA and chromosome are three different levels: a gene is a piece of DNA, and DNA wound together with proteins makes a chromosome."⟩,
-    ⟨"\"Trội\" không có nghĩa là phổ biến hơn hay tốt hơn. Gen trội chỉ là gen lấn át khi có mặt; nó không nói về số người mang gen hay giá trị của gen.",
-     "\"Dominant\" does not mean more common or better. A dominant gene simply shows itself when it is present; it says nothing about how many people carry it or whether it is good."⟩,
+    ⟨"\"Trội\" không có nghĩa là phổ biến hơn hay tốt hơn. Trội là quan hệ giữa hai alen của cùng một gen: alen trội lấn át alen lặn khi cả hai cùng có mặt trong kiểu gen dị hợp. Nó không nói về số người mang gen hay giá trị của gen.",
+     "\"Dominant\" does not mean more common or better. Dominance is a relation between two alleles of the same gene: the dominant allele overrides the recessive one when both are present in a heterozygote. It says nothing about how many people carry it or whether it is good."⟩,
     ⟨"A không ghép với G, và A cũng không ghép với X. Quy tắc đúng là A–T và G–X.",
      "A does not pair with G, and A does not pair with C either. The correct rule is A–T and G–C."⟩
   ]
@@ -123,12 +123,12 @@ def lesson : Option Lesson := some {
             "One DNA strand reads A-T-G-C. What is the complementary strand?"⟩,
       a := ⟨"T A X G (A với T, T với A, G với X, X với G).",
             "T-A-C-G (A pairs with T, T with A, G with C, C with G)."⟩ },
-    { q := ⟨"Lai Aa × Aa, tỉ lệ kiểu hình ở đời con là bao nhiêu?",
-            "In the cross Aa × Aa, what is the ratio of phenotypes (visible traits) in the offspring?"⟩,
+    { q := ⟨"Lai Aa × Aa (trội hoàn toàn), tỉ lệ kiểu hình ở đời con là bao nhiêu?",
+            "In the cross Aa × Aa (complete dominance), what is the ratio of phenotypes (visible traits) in the offspring?"⟩,
       a := ⟨"3 trội : 1 lặn.", "3 dominant : 1 recessive."⟩ },
     { q := ⟨"Gen khác ADN thế nào?", "How does a gene differ from DNA?"⟩,
-      a := ⟨"Gen là một đoạn của ADN, mang thông tin cho một prôtêin.",
-            "A gene is a stretch of DNA that carries the information for one protein."⟩ }
+      a := ⟨"Gen là một đoạn của ADN, mang thông tin mã hóa một chuỗi pôlipeptit hoặc một phân tử ARN.",
+            "A gene is a stretch of DNA that encodes a polypeptide chain or an RNA molecule."⟩ }
   ]
   scene := {
     alt := ⟨"Chuỗi xoắn kép ADN; hai mạch tách ra và mỗi mạch được ghép mạch mới theo cặp A–T, G–X.",

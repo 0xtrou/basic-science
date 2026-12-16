@@ -33,24 +33,24 @@ def facts : List Fact := [
                   "Silicon has electron shells 2, 8, 4: four outer electrons, group IVA, period 3."⟩,
     sources := [{ subject := .ly, lop := 11 }, { subject := .hoa, lop := 10 }] },
   { id := "cbd-nhiet", concept := "chat-ban-dan",
-    statement := ⟨"Khi nóng lên, chất bán dẫn dẫn điện tốt hơn (kim loại thì ngược lại, dẫn điện kém đi).",
-                  "When warmed, a semiconductor conducts better (a metal does the opposite and conducts worse)."⟩,
+    statement := ⟨"Khi nóng lên, bán dẫn tinh khiết dẫn điện tốt hơn (kim loại thì ngược lại, dẫn điện kém đi).",
+                  "When warmed, a pure semiconductor conducts better (a metal does the opposite and conducts worse)."⟩,
     sources := [{ subject := .ly, lop := 11 }] },
   { id := "cbd-pha-tap", concept := "chat-ban-dan",
     statement := ⟨"Pha tạp là trộn rất ít nguyên tử khác vào silic. Pha phôtpho (5 electron ngoài cùng) cho loại n: dư một electron tự do. Pha bo (3 electron ngoài cùng) cho loại p: thiếu một electron, tạo ra một “lỗ trống”.",
                   "Doping means mixing a tiny amount of another atom into silicon. Phosphorus (5 outer electrons) gives n-type: one extra free electron. Boron (3 outer electrons) gives p-type: one electron short, which leaves a “hole”."⟩,
     sources := [{ subject := .ly, lop := 11 }] },
   { id := "chip-diot", concept := "chip",
-    statement := ⟨"Ghép loại p với loại n tạo thành mối nối p-n, chỉ cho dòng điện đi một chiều (đi-ốt).",
-                  "Joining p-type to n-type makes a p-n junction that lets current pass one way only (a diode)."⟩,
+    statement := ⟨"Ghép loại p với loại n tạo thành mối nối p-n, chủ yếu chỉ cho dòng điện đi một chiều (đi-ốt); dòng ngược rất nhỏ trước khi đánh thủng.",
+                  "Joining p-type to n-type makes a p-n junction that mainly lets current pass one way (a diode); the reverse current is very small until breakdown."⟩,
     sources := [{ subject := .ly, lop := 11 }] },
   { id := "chip-tran", concept := "chip",
     statement := ⟨"Tranzito là một công tắc cực nhỏ, dùng điện để đóng hoặc ngắt dòng điện.",
                   "A transistor is a tiny switch that uses electricity to turn current on or off."⟩,
     sources := [{ subject := .ly, lop := 11 }] },
   { id := "chip-ty", concept := "chip",
-    statement := ⟨"Một con chip hiện đại chứa hàng tỉ tranzito.",
-                  "A modern chip holds billions of transistors."⟩,
+    statement := ⟨"Nhiều con chip hiện đại chứa hàng tỉ tranzito.",
+                  "Many modern chips hold billions of transistors."⟩,
     sources := [{ subject := .ly, lop := 11 }] },
   { id := "chip-vang", concept := "chip",
     statement := ⟨"Vàng dẫn điện tốt (đứng thứ 3 trong bảng điện trở suất {q:rho-au}) và gần như không bị gỉ, nên được dùng làm dây nối cực mảnh (cỡ vài chục micrômét) và mạ chân tiếp xúc trong chip. Nhiều chip ngày nay dùng dây đồng hoặc nhôm cho rẻ hơn.",
@@ -67,8 +67,8 @@ def lesson : Option Lesson := some {
            "You already know metals conduct electricity well and rubber does not. There is a group in between, and the whole electronics world is built on it."⟩
   concepts := ["chat-ban-dan", "chip"]
   core := [
-    ⟨"Chất bán dẫn dẫn điện kém kim loại nhiều nhưng tốt hơn chất cách điện nhiều, và dẫn tốt hơn khi nóng lên.",
-     "A semiconductor conducts far worse than a metal but far better than an insulator, and it conducts better when warmed."⟩,
+    ⟨"Chất bán dẫn dẫn điện kém kim loại nhiều nhưng tốt hơn chất cách điện nhiều. Bán dẫn tinh khiết dẫn tốt hơn khi nóng lên; bán dẫn pha tạp phụ thuộc nhiệt độ phức tạp hơn.",
+     "A semiconductor conducts far worse than a metal but far better than an insulator. A pure semiconductor conducts better when warmed; doped semiconductors depend on temperature in a more complex way."⟩,
     ⟨"Pha tạp một lượng rất nhỏ nguyên tử khác vào silic tạo ra loại n (dư electron) và loại p (thiếu electron, có lỗ trống).",
      "Adding a tiny amount of another atom to silicon makes n-type (extra electrons) or p-type (short of electrons, with holes)."⟩,
     ⟨"Ghép loại n với loại p tạo ra đi-ốt. Từ đó có tranzito, một công tắc cực nhỏ, và con chip chứa hàng tỉ tranzito.",
@@ -84,7 +84,7 @@ def lesson : Option Lesson := some {
       ]
       bullets := []
       table := some {
-        caption := ⟨"Điện trở suất, từ nhỏ đến lớn", "Resistivity, from smallest to largest"⟩
+        caption := ⟨"Điện trở suất (bậc độ lớn, ở nhiệt độ thường), từ nhỏ đến lớn", "Resistivity (order of magnitude, at room temperature), from smallest to largest"⟩
         header := [⟨"Vật liệu", "Material"⟩, ⟨"Điện trở suất ρ", "Resistivity ρ"⟩, ⟨"Nhận xét", "Note"⟩]
         rows := [
           [⟨"Kim loại", "Metal"⟩, Text.both "{q:cbd-rho-kl}", ⟨"Dẫn điện tốt", "Conducts well"⟩],
@@ -96,8 +96,8 @@ def lesson : Option Lesson := some {
       paras := [
         ⟨"Silic có số hiệu nguyên tử Z = {q:cbd-si-z}. Các lớp electron của nó xếp 2, 8, 4: có 4 electron ở lớp ngoài cùng, nằm ở nhóm IVA, chu kì 3 trong bảng tuần hoàn. Mỗi nguyên tử silic dùng 4 electron để liên kết với 4 nguyên tử bên cạnh.",
          "Silicon has atomic number Z = {q:cbd-si-z}. Its electron shells are arranged 2, 8, 4: four electrons in the outer shell, in group IVA, period 3 of the periodic table. Each silicon atom uses its 4 electrons to bond with its 4 neighbours."⟩,
-        ⟨"Khi nóng lên, chất bán dẫn dẫn điện tốt hơn. Kim loại thì ngược lại: nóng lên thì dẫn điện kém đi.",
-         "When warmed, a semiconductor conducts better. A metal does the opposite: it conducts worse when hot."⟩
+        ⟨"Khi nóng lên, bán dẫn tinh khiết dẫn điện tốt hơn. Kim loại thì ngược lại: nóng lên thì dẫn điện kém đi.",
+         "When warmed, a pure semiconductor conducts better. A metal does the opposite: it conducts worse when hot."⟩
       ]
       bullets := []
       table := none },
@@ -110,8 +110,8 @@ def lesson : Option Lesson := some {
       table := none },
     { heading := ⟨"Từ đi-ốt đến con chip", "From diodes to chips"⟩
       paras := [
-        ⟨"Ghép loại p với loại n tạo thành **mối nối p-n**, cho dòng điện đi qua theo một chiều: đó là **đi-ốt**. Từ đó, **tranzito** là một công tắc cực nhỏ, dùng điện để đóng hoặc ngắt dòng điện. Một con chip hiện đại chứa hàng tỉ tranzito.",
-         "Joining p-type to n-type makes a **p-n junction** that lets current pass one way only: this is a **diode**. From there, a **transistor** is a tiny switch that uses electricity to turn current on or off. A modern chip holds billions of transistors."⟩
+        ⟨"Ghép loại p với loại n tạo thành **mối nối p-n**, chủ yếu cho dòng điện đi qua theo một chiều (dòng ngược rất nhỏ trước khi đánh thủng): đó là **đi-ốt**. Từ đó, **tranzito** là một công tắc cực nhỏ, dùng điện để đóng hoặc ngắt dòng điện. Nhiều con chip hiện đại chứa hàng tỉ tranzito.",
+         "Joining p-type to n-type makes a **p-n junction** that mainly lets current pass one way (the reverse current is very small until breakdown): this is a **diode**. From there, a **transistor** is a tiny switch that uses electricity to turn current on or off. Many modern chips hold billions of transistors."⟩
       ]
       bullets := []
       table := none },
@@ -119,8 +119,8 @@ def lesson : Option Lesson := some {
       paras := [
         ⟨"Vàng dẫn điện tốt, đứng thứ 3 trong bảng điện trở suất với ρ = {q:rho-au}, và gần như không bị gỉ. Nhờ vậy, vàng được kéo thành **dây nối** cực mảnh, cỡ vài chục micrômét, và được **mạ** lên các chân tiếp xúc.",
          "Gold conducts well, third in the resistivity table with ρ = {q:rho-au}, and hardly corrodes. So it is drawn into very fine **connecting wires**, tens of micrometres thick, and **plated** onto contacts."⟩,
-        ⟨"Nhiều chip ngày nay dùng dây đồng hoặc nhôm cho rẻ hơn. Vàng không được lọt vào lõi silic, vì nó làm hỏng tính chất bán dẫn; các đường dẫn bên trong chip vì thế là đồng hoặc nhôm.",
-         "Many chips now use copper or aluminium wires, which are cheaper. Gold must never get into the silicon itself, because it ruins the semiconductor, so the wiring inside a chip is copper or aluminium."⟩
+        ⟨"Nhiều chip ngày nay dùng dây đồng hoặc nhôm cho rẻ hơn. Vàng trong lõi silic làm giảm thời gian sống của hạt tải điện thiểu số, dù không làm silic mất tính bán dẫn; người ta từng chủ động pha vàng để chế tạo linh kiện chuyển mạch nhanh. Đường dẫn bên trong chip thường là đồng hoặc nhôm, nhưng việc chọn vật liệu còn phụ thuộc điện trở suất, chi phí và công nghệ chế tạo.",
+         "Many chips now use copper or aluminium wires, which are cheaper. Gold in the silicon itself lowers the lifetime of minority charge carriers, though it does not stop silicon being a semiconductor; people have deliberately added gold to make fast-switching devices. Wiring inside a chip is often copper or aluminium, but the choice also depends on resistivity, cost and manufacturing."⟩
       ]
       bullets := []
       table := none }
@@ -130,8 +130,8 @@ def lesson : Option Lesson := some {
      "Gold is not a semiconductor. It is a metal that conducts well and is inert, so it is used for wires."⟩,
     ⟨"“Bán dẫn” không có nghĩa là “dẫn một nửa”. Nó nghĩa là dẫn điện ở mức giữa kim loại và cách điện, và mức đó điều chỉnh được bằng pha tạp và nhiệt độ.",
      "“Semiconductor” does not mean “half a conductor”. It means conduction at a level between metal and insulator, and that level can be tuned by doping and temperature."⟩,
-    ⟨"Loại p không mang điện dương cả khối. Loại n và loại p đều trung hòa về điện; chúng chỉ khác nhau ở hạt tải điện: electron ở loại n, lỗ trống ở loại p.",
-     "A p-type piece is not positively charged as a whole. Both n-type and p-type are electrically neutral; they differ only in their charge carriers: electrons in n-type, holes in p-type."⟩
+    ⟨"Loại p không mang điện dương cả khối. Loại n và loại p đều trung hòa về điện; khác nhau ở hạt tải điện đa số: electron ở loại n, lỗ trống ở loại p. Cả hai loại đều có cả electron và lỗ trống tham gia dẫn điện.",
+     "A p-type piece is not positively charged as a whole. Both n-type and p-type are electrically neutral; they differ mainly in their majority carriers: electrons in n-type, holes in p-type. Both types contain some of each carrier."⟩
   ]
   selfCheck := [
     { q := ⟨"Vì sao nhiều người nhớ nhầm “vàng không dẫn điện”?",

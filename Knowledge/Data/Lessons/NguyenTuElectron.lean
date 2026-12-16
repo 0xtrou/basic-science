@@ -5,8 +5,8 @@ open Knowledge
 /-- Facts of lesson `nguyen-tu-electron`. Each fact belongs to a concept id from `Knowledge.Data.Concepts`. -/
 def facts : List Fact := [
   { id := "nt-cau-tao", concept := "nguyen-tu",
-    statement := ⟨"Nguyên tử gồm hạt nhân (proton mang điện dương, nơtron không mang điện) và các electron mang điện âm ở lớp vỏ.",
-                  "An atom has a nucleus (protons are positive, neutrons have no charge) and negatively charged electrons around it."⟩,
+    statement := ⟨"Nguyên tử gồm hạt nhân (proton mang điện dương; phần lớn hạt nhân còn có nơtron không mang điện) và các electron mang điện âm ở lớp vỏ.",
+                  "An atom has a nucleus (protons are positive; most nuclei also contain neutrons, which have no charge) and negatively charged electrons around it."⟩,
     sources := [{ subject := .hoa, lop := 8 }] },
   { id := "nt-trung-hoa", concept := "nguyen-tu",
     statement := ⟨"Nguyên tử trung hòa về điện: số proton bằng số electron.",
@@ -53,20 +53,20 @@ def lesson : Option Lesson := some {
            "Everything around us is made of atoms. Each atom has a tiny nucleus in the middle with electrons moving around it."⟩
   concepts := ["nguyen-tu", "electron-lop", "ion"]
   core := [
-    ⟨"Nguyên tử gồm hạt nhân (proton và nơtron) và các electron mang điện âm.",
-     "An atom is a nucleus (protons and neutrons) plus electrons, which carry negative charge."⟩,
+    ⟨"Nguyên tử gồm hạt nhân (proton, và thường có nơtron) và các electron mang điện âm.",
+     "An atom is a nucleus (protons, and usually neutrons) plus electrons, which carry negative charge."⟩,
     ⟨"Nguyên tử trung hòa về điện vì số proton bằng số electron.",
      "An atom is electrically neutral because it has as many protons as electrons."⟩,
     ⟨"Số proton Z quyết định nguyên tố: Z = 11 là natri, Z = 17 là clo.",
      "The number of protons, Z, decides the element: Z = 11 is sodium, Z = 17 is chlorine."⟩,
-    ⟨"Electron xếp thành lớp 2, 8, 8; số electron ở lớp ngoài cùng quyết định tính chất hóa học.",
-     "Electrons sit in shells of 2, 8 and 8; the number in the outer shell decides chemical behaviour."⟩
+    ⟨"Với 18 nguyên tố đầu, electron xếp thành lớp 2, 8, 8; số electron ở lớp ngoài cùng quyết định tính chất hóa học.",
+     "For the first 18 elements, electrons sit in shells of 2, 8 and 8; the number in the outer shell decides chemical behaviour."⟩
   ]
   sections := [
     { heading := ⟨"Ba loại hạt", "Three kinds of particles"⟩
       paras := [
-        ⟨"Nguyên tử được làm từ ba loại hạt. **Proton** (hạt mang điện dương) và **nơtron** (hạt không mang điện) nằm trong hạt nhân ở giữa. **Electron** (hạt mang điện âm) nằm ở các lớp vỏ bên ngoài.",
-         "An atom is made of three kinds of particle. **Protons** (positively charged) and **neutrons** (no charge) sit in the nucleus in the middle. **Electrons** (negatively charged) sit in shells outside it."⟩,
+        ⟨"Nguyên tử được làm từ ba loại hạt. **Proton** (hạt mang điện dương) và **nơtron** (hạt không mang điện, phần lớn nguyên tử có, riêng hiđro thường thì không) nằm trong hạt nhân ở giữa. **Electron** (hạt mang điện âm) nằm ở các lớp vỏ bên ngoài.",
+         "An atom is made of three kinds of particle. **Protons** (positively charged) and **neutrons** (no charge; most atoms have some, but ordinary hydrogen has none) sit in the nucleus in the middle. **Electrons** (negatively charged) sit in shells outside it."⟩,
         ⟨"Một proton hoặc nơtron nặng gấp khoảng {q:nt-ti-so-khoi-luong} lần electron, nên gần như toàn bộ khối lượng nguyên tử nằm ở hạt nhân.",
          "A proton or neutron is about {q:nt-ti-so-khoi-luong} times heavier than an electron, so nearly all of an atom's mass is in its nucleus."⟩,
         ⟨"Đường kính nguyên tử cỡ {q:nt-duong-kinh}. Hạt nhân nhỏ hơn nguyên tử rất nhiều, nên phần lớn nguyên tử là khoảng trống.",
@@ -84,8 +84,8 @@ def lesson : Option Lesson := some {
       } },
     { heading := ⟨"Electron xếp thành lớp", "Electrons sit in shells"⟩
       paras := [
-        ⟨"Electron không nằm lung tung. Chúng xếp thành từng **lớp**, tức là các vùng hình vòng bao quanh hạt nhân, giống các vòng đồng tâm. Với 18 nguyên tố đầu tiên: lớp 1 chứa tối đa 2 electron, lớp 2 tối đa 8, lớp 3 tối đa 8. Nguyên tử lớn hơn có nhiều lớp hơn; ở đây ta chỉ xét ba lớp đầu.",
-         "Electrons do not wander at random. They sit in **shells**: ring-shaped layers around the nucleus, like nested rings. For the first 18 elements, shell 1 holds at most 2 electrons, shell 2 at most 8 and shell 3 at most 8. Bigger atoms have more shells; here we look at the first three."⟩
+        ⟨"Electron không nằm lung tung. Chúng xếp thành từng **lớp**, tức là các nhóm electron có mức năng lượng gần nhau; hình vòng đồng tâm chỉ là cách vẽ minh họa. Với 18 nguyên tố đầu tiên: lớp 1 chứa tối đa 2 electron, lớp 2 tối đa 8, lớp 3 tối đa 8. Nguyên tử lớn hơn có nhiều lớp hơn; ở đây ta chỉ xét ba lớp đầu.",
+         "Electrons do not wander at random. They sit in **shells**: groups of electrons with similar energies. Nested rings are only a way to draw them. For the first 18 elements, shell 1 holds at most 2 electrons, shell 2 at most 8 and shell 3 at most 8. Bigger atoms have more shells; here we look at the first three."⟩
       ]
       bullets := [
         ⟨"Natri (Na, Z = 11): 11 electron xếp 2, 8, 1.", "Sodium (Na, Z = 11): 11 electrons arranged 2, 8, 1."⟩,
@@ -95,8 +95,8 @@ def lesson : Option Lesson := some {
       table := none },
     { heading := ⟨"Ion: khi nguyên tử mất hoặc nhận electron", "Ions: when an atom loses or gains electrons"⟩
       paras := [
-        ⟨"Ion là nguyên tử đã mất hoặc nhận thêm electron, nên mang điện tích. **Số proton không đổi**, nên nó vẫn là nguyên tố cũ. Nguyên tử mất electron thành **ion dương**; nguyên tử nhận electron thành **ion âm**.",
-         "An ion is an atom that has lost or gained electrons, so it carries a charge. The **number of protons does not change**, so it is still the same element. An atom that loses electrons becomes a **positive ion**; one that gains electrons becomes a **negative ion**."⟩
+        ⟨"Ion là nguyên tử (hoặc nhóm nguyên tử) đã mất hoặc nhận thêm electron, nên mang điện tích. **Số proton không đổi**, nên nó vẫn là nguyên tố cũ. Nguyên tử mất electron thành **ion dương**; nguyên tử nhận electron thành **ion âm**.",
+         "An ion is an atom (or group of atoms) that has lost or gained electrons, so it carries a charge. The **number of protons does not change**, so it is still the same element. An atom that loses electrons becomes a **positive ion**; one that gains electrons becomes a **negative ion**."⟩
       ]
       bullets := [
         ⟨"Natri mất 1 electron: Na → Na⁺ (ion dương, còn 10 electron).",

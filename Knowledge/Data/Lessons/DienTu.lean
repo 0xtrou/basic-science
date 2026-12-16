@@ -17,12 +17,12 @@ def facts : List Fact := [
                   "An electric current also makes a magnetic field (Oersted found this in 1820)."⟩,
     sources := [{ subject := .ly, lop := 9 }] },
   { id := "tt-kim-loai", concept := "tu-truong",
-    statement := ⟨"Nam châm chỉ hút một số kim loại như sắt, niken, coban; nó không hút vàng, đồng hay nhôm.",
-                  "A magnet attracts only some metals such as iron, nickel and cobalt; it does not attract gold, copper or aluminium."⟩,
+    statement := ⟨"Nam châm chỉ hút một số kim loại như sắt, niken, coban; nó không hút vàng hay đồng, và chỉ hút nhôm rất yếu.",
+                  "A magnet attracts only some metals such as iron, nickel and cobalt; it does not attract gold or copper, and pulls aluminium only very weakly."⟩,
     sources := [{ subject := .ly, lop := 9 }] },
   { id := "cu-hien-tuong", concept := "cam-ung-dien-tu",
-    statement := ⟨"Khi số đường sức từ xuyên qua một cuộn dây thay đổi, trong cuộn dây xuất hiện dòng điện cảm ứng.",
-                  "When the number of field lines through a coil changes, an induced current appears in the coil."⟩,
+    statement := ⟨"Khi số đường sức từ xuyên qua một cuộn dây dẫn kín thay đổi, trong cuộn dây xuất hiện dòng điện cảm ứng.",
+                  "When the number of field lines through a closed coil changes, an induced current appears in it."⟩,
     sources := [{ subject := .ly, lop := 9 }] },
   { id := "cu-dung-yen", concept := "cam-ung-dien-tu",
     statement := ⟨"Nam châm đứng yên trong cuộn dây (số đường sức không đổi) thì không tạo ra dòng điện cảm ứng.",
@@ -33,8 +33,8 @@ def facts : List Fact := [
                   "Faraday discovered electromagnetic induction in 1831."⟩,
     sources := [{ subject := .ly, lop := 11 }] },
   { id := "cu-may-phat", concept := "cam-ung-dien-tu",
-    statement := ⟨"Máy phát điện dựa trên cảm ứng điện từ: quay nam châm hoặc cuộn dây để tạo ra dòng điện.",
-                  "Generators rely on induction: turning a magnet or a coil produces current."⟩,
+    statement := ⟨"Máy phát điện dựa trên cảm ứng điện từ: quay nam châm hoặc cuộn dây làm số đường sức từ qua cuộn dây biến thiên, nhờ đó tạo ra dòng điện.",
+                  "Generators rely on induction: turning a magnet or a coil changes the field lines through the coil, which produces current."⟩,
     sources := [{ subject := .ly, lop := 9 }] }
 ]
 
@@ -53,14 +53,14 @@ def lesson : Option Lesson := some {
      "A magnet is surrounded by a magnetic field (a region where magnetic force acts), drawn as field lines."⟩,
     ⟨"Dòng điện cũng tạo ra từ trường.",
      "An electric current also makes a magnetic field."⟩,
-    ⟨"Khi số đường sức từ qua một cuộn dây thay đổi, trong cuộn dây xuất hiện dòng điện cảm ứng.",
-     "When the number of field lines through a coil changes, an induced current appears in the coil."⟩
+    ⟨"Khi số đường sức từ xuyên qua tiết diện của một cuộn dây dẫn kín thay đổi, trong cuộn dây xuất hiện dòng điện cảm ứng.",
+     "When the number of field lines through a closed coil changes, an induced current flows in it."⟩
   ]
   sections := [
     { heading := ⟨"Nam châm và từ trường", "Magnets and magnetic fields"⟩
       paras := [
-        ⟨"Nam châm có hai cực là **cực Bắc (N)** và **cực Nam (S)**. Cùng tên thì đẩy nhau, khác tên thì hút nhau. Nam châm hút được một số kim loại như **sắt, niken, coban**, nhưng không hút **vàng, đồng hay nhôm**.",
-         "A magnet has two poles, **north (N)** and **south (S)**. Like poles push apart and unlike poles pull together. A magnet attracts some metals, such as **iron, nickel and cobalt**, but not **gold, copper or aluminium**."⟩,
+        ⟨"Nam châm có hai cực là **cực Bắc (N)** và **cực Nam (S)**. Cùng tên thì đẩy nhau, khác tên thì hút nhau. Nam châm hút được một số kim loại như **sắt, niken, coban**, nhưng không hút **vàng hay đồng**; nhôm chỉ bị hút rất yếu, thường không nhận thấy.",
+         "A magnet has two poles, **north (N)** and **south (S)**. Like poles push apart and unlike poles pull together. A magnet attracts some metals, such as **iron, nickel and cobalt**, but not **gold or copper**; aluminium is pulled only very weakly, usually not noticeable."⟩,
         ⟨"Vùng xung quanh nam châm có **từ trường**, tức là vùng có lực từ tác dụng. Ta vẽ từ trường bằng **đường sức từ**: bên ngoài nam châm, đường sức đi ra từ cực Bắc và đi vào cực Nam.",
          "The space around a magnet holds a **magnetic field**, a region where magnetic force acts. We draw it as **field lines**: outside the magnet, the lines leave the north pole and enter the south pole."⟩
       ]
@@ -75,8 +75,8 @@ def lesson : Option Lesson := some {
       table := none },
     { heading := ⟨"Cảm ứng điện từ: từ nam châm ra điện", "Electromagnetic induction: from magnets to electricity"⟩
       paras := [
-        ⟨"**Cảm ứng điện từ** là hiện tượng: khi số đường sức từ xuyên qua một cuộn dây thay đổi, trong cuộn dây xuất hiện **dòng điện cảm ứng**. Fa-ra-đây phát hiện hiện tượng này năm 1831.",
-         "**Electromagnetic induction** is the effect where, when the number of field lines passing through a coil changes, an **induced current** appears in the coil. Faraday discovered it in 1831."⟩,
+        ⟨"**Cảm ứng điện từ** là hiện tượng: khi số đường sức từ xuyên qua một cuộn dây dẫn kín thay đổi, trong cuộn dây xuất hiện **dòng điện cảm ứng**. Fa-ra-đây phát hiện hiện tượng này năm 1831.",
+         "**Electromagnetic induction** is the effect where, when the number of field lines passing through a closed coil changes, an **induced current** appears in it. Faraday discovered it in 1831."⟩,
         ⟨"Điều quan trọng là **sự thay đổi**. Nam châm đứng yên trong cuộn dây thì số đường sức không đổi, nên không có dòng điện cảm ứng. Đưa nam châm qua lại thì số đường sức thay đổi, và đèn nối với cuộn dây sáng lên.",
          "What matters is **change**. A magnet resting inside the coil leaves the number of field lines unchanged, so no induced current flows. Moving the magnet in and out changes that number, and the lamp connected to the coil lights up."⟩
       ]
@@ -84,17 +84,17 @@ def lesson : Option Lesson := some {
       table := none },
     { heading := ⟨"Máy phát điện", "Generators"⟩
       paras := [
-        ⟨"**Máy phát điện** dựa trên cảm ứng điện từ: quay nam châm hoặc cuộn dây để tạo ra dòng điện. Muốn xem năng lượng đổi dạng trong quá trình này như thế nào, đọc [Bài 6](lesson:nang-luong); còn dòng điện mà máy tạo ra được tính như trong [Bài 7](lesson:dong-dien-va-dien-tro).",
-         "A **generator** works by electromagnetic induction: turning a magnet or a coil produces current. To see how energy changes form in this process, read [Lesson 6](lesson:nang-luong); to see how the current it makes is measured, read [Lesson 7](lesson:dong-dien-va-dien-tro)."⟩
+        ⟨"**Máy phát điện** dựa trên cảm ứng điện từ: quay nam châm hoặc cuộn dây làm số đường sức từ qua cuộn dây biến thiên, nhờ đó tạo ra dòng điện. Muốn xem năng lượng đổi dạng trong quá trình này như thế nào, đọc [Bài 6](lesson:nang-luong); còn dòng điện mà máy tạo ra được tính như trong [Bài 7](lesson:dong-dien-va-dien-tro).",
+         "A **generator** works by electromagnetic induction: turning a magnet or a coil changes the field lines through the coil, which produces current. To see how energy changes form in this process, read [Lesson 6](lesson:nang-luong); to see how the current it makes is measured, read [Lesson 7](lesson:dong-dien-va-dien-tro)."⟩
       ]
       bullets := []
       table := none }
   ]
   confusions := [
-    ⟨"Nam châm đứng yên trong cuộn dây không sinh dòng điện. Phải có chuyển động hoặc sự thay đổi thì mới có dòng điện cảm ứng.",
-     "A magnet at rest inside a coil produces no current. There must be motion or change for an induced current to appear."⟩,
-    ⟨"Nam châm không hút mọi kim loại. Nó không hút vàng, đồng hay nhôm; chỉ hút một số kim loại như sắt, niken, coban.",
-     "A magnet does not attract every metal. It does not attract gold, copper or aluminium; it attracts only some metals such as iron, nickel and cobalt."⟩,
+    ⟨"Nam châm đứng yên trong cuộn dây không sinh dòng điện. Chuyển động tự nó chưa đủ: phải làm số đường sức từ qua cuộn dây thay đổi thì mới có dòng điện cảm ứng.",
+     "A magnet at rest inside a coil produces no current. Motion alone is not enough: the field lines through the coil must change for an induced current to appear."⟩,
+    ⟨"Nam châm không hút mọi kim loại. Nó không hút vàng hay đồng, nhôm chỉ bị hút rất yếu; nam châm hút mạnh các kim loại như sắt, niken, coban.",
+     "A magnet does not attract every metal. It does not attract gold or copper, and aluminium is pulled only very weakly; it strongly attracts metals such as iron, nickel and cobalt."⟩,
     ⟨"Đường sức từ chỉ là cách vẽ để hình dung từ trường, không phải sợi dây thật nối giữa hai cực.",
      "Field lines are a drawing that helps us picture a magnetic field; they are not real strings joining the two poles."⟩
   ]

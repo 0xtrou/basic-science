@@ -34,8 +34,8 @@ def facts : List Fact := [
                   "Gold both conducts well and is inert: it does not rust or tarnish, so its contacts stay clean; that is why it plates connectors and contacts and forms bonding wires in chips."⟩,
     sources := [{ subject := .hoa, lop := 9 }] },
   { id := "ct-dinh-nghia", concept := "chat-tro",
-    statement := ⟨"Trơ nghĩa là khó phản ứng hóa học (khó bị oxi hóa, không gỉ). Từ này không nói gì về chuyện dẫn điện.",
-                  "\"Inert\" means hard to react chemically (hard to oxidise, no rust). It says nothing about conducting electricity."⟩,
+    statement := ⟨"Trơ nghĩa là khó phản ứng hóa học (khó bị ăn mòn, không gỉ). Từ này không nói gì về chuyện dẫn điện.",
+                  "\"Inert\" means hard to react chemically (hard to corrode, no rust). It says nothing about conducting electricity."⟩,
     sources := [{ subject := .hoa, lop := 9 }, { subject := .hoa, lop := 10 }] },
   { id := "ct-khi-hiem", concept := "chat-tro",
     statement := ⟨"Khí hiếm (He, Ne, Ar...) gồm các nguyên tử đứng riêng lẻ, lớp ngoài cùng đã đầy, không có electron tự do; ở điều kiện thường chúng vừa trơ về hóa học vừa cách điện, nhưng đó là hai chuyện khác nhau.",
@@ -64,8 +64,8 @@ def lesson : Option Lesson := some {
   sections := [
     { heading := ⟨"Vì sao kim loại dẫn điện?", "Why do metals conduct electricity?"⟩
       paras := [
-        ⟨"Trong kim loại, các ion dương xếp đều đặn thành mạng tinh thể. Giữa chúng là các electron tự do, có thể chuyển động khắp mạng. Đó gọi là liên kết kim loại. Khi nối kim loại vào nguồn điện, các electron này trôi có hướng và tạo thành dòng điện.",
-         "Inside a metal, positive ions form a regular lattice. Between them, free electrons can move through the whole lattice; this is called the metallic bond. Connect the metal to a power source and these electrons drift in one direction, forming a current."⟩
+        ⟨"Trong kim loại, các ion dương xếp đều đặn thành mạng tinh thể. Giữa chúng là các electron tự do, có thể chuyển động khắp mạng. Đó gọi là liên kết kim loại: lực hút tĩnh điện giữa các electron tự do và các ion dương giữ mạng lại với nhau. Khi nối kim loại vào nguồn điện, các electron này trôi có hướng và tạo thành dòng điện.",
+         "Inside a metal, positive ions form a regular lattice. Between them, free electrons can move through the whole lattice; this is called the metallic bond: electrostatic attraction between the free electrons and the positive ions holds the lattice together. Connect the metal to a power source and these electrons drift in one direction, forming a current."⟩
       ]
       bullets := []
       table := none },
@@ -82,14 +82,14 @@ def lesson : Option Lesson := some {
           [⟨"Bạc (Ag)", "Silver (Ag)"⟩, .both "{q:rho-ag}", ⟨"Tốt nhất, nhưng đắt và dễ xỉn đen", "Best, but costly and tarnishes black"⟩],
           [⟨"Đồng (Cu)", "Copper (Cu)"⟩, .both "{q:rho-cu}", ⟨"Đứng thứ 2, rẻ hơn bạc nên dùng làm dây điện", "2nd, cheaper than silver, so it makes wires"⟩],
           [⟨"Vàng (Au)", "Gold (Au)"⟩, .both "{q:rho-au}", ⟨"Đứng thứ 3, vừa dẫn điện tốt vừa không gỉ", "3rd, conducts well and never rusts"⟩],
-          [⟨"Nhôm (Al)", "Aluminium (Al)"⟩, .both "{q:rho-al}", ⟨"Nhẹ, dẫn điện kém đồng một chút", "Light, conducts a little worse than copper"⟩],
+          [⟨"Nhôm (Al)", "Aluminium (Al)"⟩, .both "{q:rho-al}", ⟨"Nhẹ, dẫn điện kém đồng khoảng 37%", "Light, conducts about 37% less well than copper"⟩],
           [⟨"Sắt (Fe)", "Iron (Fe)"⟩, .both "{q:rho-fe}", ⟨"Kém hơn nhiều: ρ gấp khoảng {q:kl-sat-gap-dong} lần đồng", "Much worse: ρ is about {q:kl-sat-gap-dong} times copper's"⟩]
         ]
       } },
     { heading := ⟨"“Trơ” là gì?", "What does “inert” mean?"⟩
       paras := [
-        ⟨"“Trơ” nghĩa là khó phản ứng hóa học: khó bị oxi hóa (khó kết hợp với oxi, như gỉ sắt). Từ này không nói gì về chuyện dẫn điện.",
-         "“Inert” means hard to react chemically: hard to oxidise (hard to combine with oxygen, as rust does). The word says nothing about conducting electricity."⟩,
+        ⟨"“Trơ” nghĩa là khó phản ứng hóa học, ví dụ khó bị ăn mòn hay gỉ. Oxi hóa là quá trình nhường electron, không nhất thiết có oxi tham gia. Từ “trơ” không nói gì về chuyện dẫn điện.",
+         "“Inert” means hard to react chemically, for example hard to corrode or rust. Oxidation is the loss of electrons and does not always involve oxygen. The word says nothing about conducting electricity."⟩,
         ⟨"Khí hiếm như agon (Ar) là chất trơ, và ở điều kiện thường chúng cũng cách điện. Hai tính chất này khác nhau: khí cách điện vì không có electron tự do, không phải vì chúng trơ.",
          "Noble gases such as argon (Ar) are inert, and at ordinary conditions they also insulate. These are two different properties: the gas insulates because it has no free electrons, not because it is inert."⟩
       ]
@@ -129,8 +129,8 @@ def lesson : Option Lesson := some {
            "A metal ion lattice with blue electrons drifting through it; choose argon and no free electrons remain."⟩
     altLong := ⟨"Các quả cầu màu là ion kim loại đứng yên thành mạng. Chấm xanh là electron tự do, trôi từ cực âm sang cực dương; hiệu điện thế và vật liệu quyết định chúng trôi nhanh hay chậm. Chọn khí agon để thấy các nguyên tử đứng riêng lẻ, không có electron trôi.",
                "The coloured spheres are metal ions fixed in a lattice. Blue dots are free electrons drifting from the negative to the positive end; the voltage and the material decide how fast they move. Choose argon to see lone atoms with no electrons drifting."⟩
-    caption := ⟨"Chọn vật liệu và kéo thanh hiệu điện thế. Electron xanh trôi nhanh hơn nghĩa là kim loại đó dẫn điện tốt hơn. Chọn khí agon để thấy cảnh không có electron tự do. Hình chỉ minh họa, không phải tốc độ đo được.",
-               "Choose a material and drag the voltage bar. Blue electrons drifting faster means that metal conducts better. Choose argon to see the case with no free electrons. The picture is illustrative; the speeds are not measured."⟩
+    caption := ⟨"Chọn vật liệu và kéo thanh hiệu điện thế. Mô hình này giả định mật độ electron dẫn như nhau và các mẫu có cùng kích thước; khi đó electron xanh trôi nhanh hơn nghĩa là kim loại dẫn điện tốt hơn. Chọn khí agon để thấy cảnh không có electron tự do. Hình chỉ minh họa, không phải tốc độ đo được.",
+               "Choose a material and drag the voltage bar. The model assumes equal conduction-electron densities and identical sample sizes, so faster blue-electron drift means higher conductivity. Choose argon to see the case with no free electrons. The picture is illustrative; the speeds are not measured."⟩
     data := ["resistivity"]
     labels := [
       { key := "mat-label", text := ⟨"Vật liệu", "Material"⟩ },
@@ -148,7 +148,7 @@ def lesson : Option Lesson := some {
       { key := "note-ag", text := ⟨"Bạc dẫn điện tốt nhất, nhưng đắt và dễ xỉn đen.", "Silver conducts best, but it is costly and tarnishes."⟩ },
       { key := "note-cu", text := ⟨"Đồng đứng thứ 2, rẻ hơn bạc nên làm dây điện.", "Copper is 2nd and cheaper than silver, so it makes the wires."⟩ },
       { key := "note-au", text := ⟨"Vàng đứng thứ 3 về dẫn điện, sau bạc và đồng. Vàng còn rất trơ nên không gỉ.", "Gold is 3rd for conduction, after silver and copper. It is also very inert, so it never rusts."⟩ },
-      { key := "note-al", text := ⟨"Nhôm nhẹ, dẫn điện kém đồng một chút.", "Aluminium is light and conducts a little worse than copper."⟩ },
+      { key := "note-al", text := ⟨"Nhôm nhẹ, dẫn điện kém đồng khoảng 37%.", "Aluminium is light and conducts about 37% less well than copper."⟩ },
       { key := "note-fe", text := ⟨"Sắt có ρ gấp khoảng 6 lần đồng, dẫn điện kém hơn nhiều.", "Iron's ρ is about 6 times copper's, so it conducts much worse."⟩ },
       { key := "note-ar", text := ⟨"Agon là khí trơ: khó phản ứng hóa học. Và ở điều kiện thường nó cách điện vì không có electron tự do.", "Argon is a noble gas: hard to react chemically. And at ordinary conditions it insulates because it has no free electrons."⟩ }
     ]

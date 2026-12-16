@@ -14,8 +14,8 @@ def facts : List Fact := [
     quantity := some ⟨118, 0, ""⟩,
     sources := [{ subject := .hoa, lop := 9 }, { subject := .hoa, lop := 10 }] },
   { id := "bth-mendeleev", concept := "bang-tuan-hoan",
-    statement := ⟨"Năm 1869, Menđêlêép xếp các nguyên tố theo nguyên tử khối tăng dần và chừa chỗ trống cho nguyên tố chưa được tìm ra.",
-                  "In 1869 Mendeleev arranged the elements by increasing atomic mass and left gaps for elements not yet discovered."⟩,
+    statement := ⟨"Năm 1869, Menđêlêép xếp các nguyên tố theo nguyên tử khối tăng dần, đôi khi ưu tiên tính chất hóa học, và chừa chỗ trống cho nguyên tố chưa được tìm ra.",
+                  "In 1869 Mendeleev arranged the elements by increasing atomic mass, sometimes giving priority to chemical properties, and left gaps for elements not yet discovered."⟩,
     sources := [{ subject := .hoa, lop := 9 }, { subject := .hoa, lop := 10 }] },
   { id := "bth-o-nguyen-to", concept := "bang-tuan-hoan",
     statement := ⟨"Mỗi ô nguyên tố cho biết số hiệu nguyên tử, kí hiệu hóa học, tên nguyên tố và nguyên tử khối.",
@@ -30,12 +30,12 @@ def facts : List Fact := [
                   "A group is a column; for the A groups the group number equals the outer-shell electrons (helium is the exception: 2 electrons, yet group VIIIA)."⟩,
     sources := [{ subject := .hoa, lop := 9 }, { subject := .hoa, lop := 10 }] },
   { id := "bth-cung-nhom", concept := "bang-tuan-hoan",
-    statement := ⟨"Các nguyên tố cùng nhóm có tính chất hóa học tương tự vì có cùng số electron lớp ngoài cùng.",
-                  "Elements in the same group behave alike because they have the same number of outer electrons."⟩,
+    statement := ⟨"Các nguyên tố cùng nhóm A thường có tính chất hóa học tương tự vì có cấu hình electron lớp ngoài cùng tương tự nhau.",
+                  "Elements in the same A group generally behave alike because their outer-shell electron configurations are similar."⟩,
     sources := [{ subject := .hoa, lop := 9 }, { subject := .hoa, lop := 10 }] },
   { id := "bth-xu-huong", concept := "bang-tuan-hoan",
-    statement := ⟨"Đi từ trái sang phải trong một chu kì, tính kim loại giảm dần và tính phi kim tăng dần.",
-                  "Moving left to right along a period, metallic character falls and non-metallic character rises."⟩,
+    statement := ⟨"Từ đầu đến gần cuối một chu kì, đi từ trái sang phải, tính kim loại giảm dần và tính phi kim tăng dần. Khí hiếm ở cuối chu kì là ngoại lệ, không theo xu hướng này.",
+                  "From the start to near the end of a period, moving left to right, metallic character falls and non-metallic character rises. The noble gas at the end of each period does not follow this trend."⟩,
     sources := [{ subject := .hoa, lop := 9 }, { subject := .hoa, lop := 10 }] },
   { id := "bth-nhom-dac-biet", concept := "bang-tuan-hoan",
     statement := ⟨"Nhóm IA (trừ hiđro) là kim loại kiềm (Li, Na, K...); nhóm VIIA là halogen (F, Cl, Br, I); nhóm VIIIA là khí hiếm (He, Ne, Ar...).",
@@ -60,10 +60,10 @@ def lesson : Option Lesson := some {
      "Elements are arranged by increasing atomic number Z."⟩,
     ⟨"Chu kì là hàng ngang: số thứ tự chu kì bằng số lớp electron của nguyên tử.",
      "A period is a row: the period number equals the number of electron shells of the atom."⟩,
-    ⟨"Nhóm là cột dọc: với nhóm A, số thứ tự nhóm bằng số electron ở lớp ngoài cùng.",
-     "A group is a column: for the A groups, the group number equals the number of outer-shell electrons."⟩,
-    ⟨"Các nguyên tố cùng nhóm có tính chất hóa học giống nhau, vì có cùng số electron lớp ngoài cùng.",
-     "Elements in the same group have similar chemical properties because they have the same number of outer electrons."⟩
+    ⟨"Nhóm là cột dọc: với các nhóm A, trừ heli, số thứ tự nhóm bằng số electron ở lớp ngoài cùng.",
+     "A group is a column: for the A groups, except helium, the group number equals the number of outer-shell electrons."⟩,
+    ⟨"Các nguyên tố cùng nhóm A thường có tính chất hóa học tương tự nhau, vì có cấu hình electron lớp ngoài cùng tương tự nhau.",
+     "Elements in the same A group generally have similar chemical properties because their outer-shell electron configurations are similar."⟩
   ]
   sections := [
     { heading := ⟨"Đọc một ô nguyên tố", "Reading one element cell"⟩
@@ -77,8 +77,8 @@ def lesson : Option Lesson := some {
       paras := [
         ⟨"Chu kì là một hàng ngang trong bảng. Số thứ tự chu kì bằng số lớp electron: chu kì 1 có 1 lớp, chu kì 2 có 2 lớp, chu kì 3 có 3 lớp. Chu kì 1 chỉ có 2 nguyên tố, còn chu kì 2 và 3 mỗi chu kì có 8 nguyên tố.",
          "A period is a row in the table. The period number equals the number of electron shells: period 1 has 1 shell, period 2 has 2 shells, period 3 has 3 shells. Period 1 has only 2 elements; periods 2 and 3 have 8 elements each."⟩,
-        ⟨"Đi từ trái sang phải trong một chu kì, tính kim loại giảm dần và tính phi kim tăng dần.",
-         "Moving from left to right along a period, metallic character falls and non-metallic character rises."⟩,
+        ⟨"Từ đầu đến gần cuối một chu kì, đi từ trái sang phải, tính kim loại giảm dần và tính phi kim tăng dần. Khí hiếm ở cuối chu kì là ngoại lệ, không theo xu hướng này.",
+         "From the start to near the end of a period, moving left to right, metallic character falls and non-metallic character rises. The noble gas at the end of each period does not follow this trend."⟩,
         ⟨"Ví dụ, **magie** (Mg) có Z = 12, electron xếp 2, 8, 2. Nó có 3 lớp nên ở chu kì 3, và có 2 electron ngoài cùng nên ở nhóm IIA.",
          "For example, **magnesium** (Mg) has Z = 12, with electrons arranged 2, 8, 2. It has 3 shells, so it is in period 3, and 2 outer electrons, so it is in group IIA."⟩
       ]
@@ -86,8 +86,8 @@ def lesson : Option Lesson := some {
       table := none },
     { heading := ⟨"Nhóm: cột dọc", "Groups: the columns"⟩
       paras := [
-        ⟨"Nhóm là một cột dọc. Các nguyên tố cùng nhóm có cùng số electron ở lớp ngoài cùng, nên có tính chất hóa học tương tự nhau.",
-         "A group is a column. Elements in the same group have the same number of outer-shell electrons, so their chemical properties are alike."⟩,
+        ⟨"Nhóm là một cột dọc. Các nguyên tố cùng nhóm A thường có cấu hình electron lớp ngoài cùng tương tự nhau, nên tính chất hóa học thường tương tự nhau.",
+         "A group is a column. Elements in the same A group usually have similar outer-shell electron configurations, so their chemical properties are generally alike."⟩,
         ⟨"Có ba nhóm dễ nhớ nhất: nhóm IA (trừ hiđro) gồm kim loại kiềm, nhóm VIIA gồm halogen, nhóm VIIIA gồm khí hiếm. Hiđro đứng đầu nhóm IA nhưng là chất khí.",
          "Three groups are easy to remember: group IA (except hydrogen) holds the alkali metals, group VIIA the halogens and group VIIIA the noble gases. Hydrogen sits at the top of group IA but is a gas."⟩
       ]
@@ -104,15 +104,15 @@ def lesson : Option Lesson := some {
       } },
     { heading := ⟨"Một chút lịch sử", "A little history"⟩
       paras := [
-        ⟨"Năm 1869, Menđêlêép xếp các nguyên tố theo nguyên tử khối tăng dần và chừa chỗ trống cho những nguyên tố chưa được tìm ra. Bảng ngày nay xếp theo số hiệu nguyên tử Z.",
-         "In 1869 Mendeleev arranged the elements by increasing atomic mass and left gaps for elements not yet discovered. Today's table arranges them by atomic number Z."⟩
+        ⟨"Năm 1869, Menđêlêép xếp các nguyên tố theo nguyên tử khối tăng dần, nhưng đôi khi ưu tiên tính chất hóa học (ví dụ xếp Te trước I dù Te có nguyên tử khối lớn hơn). Ông cũng chừa chỗ trống cho những nguyên tố chưa được tìm ra. Bảng ngày nay xếp theo số hiệu nguyên tử Z.",
+         "In 1869 Mendeleev arranged the elements by increasing atomic mass, sometimes giving priority to chemical properties (for example placing Te before I although Te is heavier), and left gaps for elements not yet discovered. Today's table arranges them by atomic number Z."⟩
       ]
       bullets := []
       table := none }
   ]
   confusions := [
-    ⟨"Chu kì là hàng ngang, nhóm là cột dọc. Mẹo nhớ: chu kì là số lớp electron; nhóm là số electron ở lớp ngoài cùng.",
-     "A period is a row and a group is a column. A memory aid: the period is the number of shells; the group is the number of outer electrons."⟩,
+    ⟨"Chu kì là hàng ngang, nhóm là cột dọc. Mẹo nhớ: chu kì là số lớp electron; với nhóm A (trừ heli), nhóm là số electron ở lớp ngoài cùng.",
+     "A period is a row and a group is a column. A memory aid: the period is the number of shells; for the A groups (except helium), the group is the number of outer electrons."⟩,
     ⟨"Hiđro ở nhóm IA nhưng là chất khí, không phải kim loại kiềm. Đây là ngoại lệ của nhóm IA.",
      "Hydrogen sits in group IA but is a gas, not an alkali metal. It is the exception in that group."⟩,
     ⟨"Khí hiếm được gọi là 'trơ' vì khó phản ứng hóa học, không phải vì chúng không dẫn điện. Xem [Bài 4](lesson:kim-loai-dan-dien-va-chat-tro).",
