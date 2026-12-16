@@ -60,6 +60,7 @@ export async function runScene(canvas, sceneUrl, page) {
     }
   };
   const staticFrame = () => {
+    if (!api) return; // requestRender during mount: the post-mount staticFrame draws it
     api.update?.(0, STATIC_T);
     renderFrame();
   };
