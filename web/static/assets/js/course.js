@@ -103,14 +103,98 @@ if (tocLinks.length && 'IntersectionObserver' in window) {
 }
 render();
 
-// Resolve saved slugs against this language's lesson links.
-if (state.last && !state.done.includes(state.last)) {
-  const last = $$('.finder a').find(link => link.pathname.split('/').at(-2) === state.last);
-  if (last) {
-    const resume = document.createElement('a');
-    resume.className = 'gz-button gz-button--outline gz-button--lg';
-    resume.href = last.pathname;
-    resume.textContent = (document.documentElement.lang === 'vi' ? 'Học tiếp · ' : 'Resume · ') + last.textContent;
-    $('#hero-cta').after(resume);
+const vi = document.documentElement.lang === 'vi';
+const tr = (en, vn) => vi ? vn : en;
+function studyTime() {
+  try { return Number(localStorage.getItem('kn-study-ms')) || 0; } catch { return 0; }
+}
+if (slug) {
+  let since = document.hidden ? null : performance.now();
+  function record() {
+    const now = performance.now();
+    if (since !== null) {
+      try { localStorage.setItem('kn-study-ms', studyTime() + now - since); } catch {}
+    }
+    since = document.hidden ? null : now;
   }
+  document.addEventListener('visibilitychange', record);
+  window.addEventListener('pagehide', () => { record(); since = null; });
+  window.addEventListener('pageshow', () => { if (!document.hidden) since = performance.now(); });
+}
+const results = {};
+try { Object.assign(results, JSON.parse(localStorage.getItem('kn-quiz'))); } catch {}
+const library = $$('.experiments a');
+if (library.length) {
+  const done = library.filter(a => state.done.includes(a.dataset.id)).length;
+  const correct = library.filter(a => results[a.dataset.id] === true).length;
+  $('#completed').textContent = done + ' / ' + library.length + tr(' lessons',' bài');
+  $('.overview progress').value = done;
+  $('#study-time').textContent = Math.floor(studyTime()/60000) + tr(' min in lessons',' phút trong bài học');
+  $('#score').textContent = correct + tr(' correct predictions',' dự đoán đúng');
+  const pending = library.filter(a => !state.done.includes(a.dataset.id));
+  const last = library.find(a => a.dataset.id === state.last);
+  const next = pending.find(a => a === last) || pending.find(a => a.dataset.courseKey === last?.dataset.courseKey) || pending[0] || library[0];
+  const card = $('.next-up');
+  card.hidden = false;
+  card.append(...next.cloneNode(true).childNodes);
+  const start = document.createElement('a');
+  start.className = 'gz-button gz-button--primary gz-button--lg';
+  start.href = next.pathname;
+  start.textContent = !pending.length ? tr('Review','Ôn tập') : last ? tr('Continue learning','Học tiếp') : tr('Start learning','Bắt đầu học');
+  $('#hero-cta').before(start);
+  const review = library.filter(a => results[a.dataset.id] === false);
+  const fresh = library.filter(a => results[a.dataset.id] == null);
+  for (const item of review.length ? review : (fresh.length ? fresh : library).slice(0,3)) {
+    const a = item.cloneNode(true);
+    a.hash = 'tu-kiem-tra';
+    a.querySelector('small').textContent = review.length ? tr('Try again','Thử lại') : 'Quiz';
+    $('.review').append(a);
+  }
+}
+for (const prediction of $$('.prediction')) {
+  const chapter = prediction.closest('.stage-quiz');
+  if (chapter) chapter.hidden = false;
+  prediction.hidden = false;
+  for (const button of prediction.querySelectorAll('button')) button.onclick = () => {
+    const right = button.value === prediction.dataset.answer;
+    results[prediction.dataset.quiz] = right;
+    prediction.dataset.correct = right;
+    if (chapter) chapter.querySelector('summary span').textContent = chapter.querySelectorAll('[data-correct=true]').length + ' / ' + chapter.querySelectorAll('.prediction').length;
+    try { localStorage.setItem('kn-quiz', JSON.stringify(results)); } catch {}
+    prediction.querySelector('output').textContent = right ? tr('Correct · 1/1','Đúng · 1/1') :
+      tr('0/1 · Review the key ideas and try again.','0/1 · Xem lại ý chính rồi thử lại.');
+    for (const b of prediction.querySelectorAll('button')) b.setAttribute('aria-pressed',String(b === button));
+  };
+}
+const modes = $('.modes');
+if (modes) {
+  const lesson = $('.lesson');
+  const focus = $('.focus-mode');
+  modes.hidden = false;
+  focus.onclick = () => {
+    const active = $('.course-layout').classList.toggle('focused');
+    focus.textContent = active ? tr('Contents','Mục lục') : tr('Focus','Ẩn mục lục');
+    focus.setAttribute('aria-pressed', String(active));
+  };
+  function select(mode) {
+    lesson.dataset.mode = mode;
+    for (const b of $$('.modes [data-mode]')) b.setAttribute('aria-pressed',String(b.dataset.mode === mode));
+  }
+  for (const b of $$('.modes [data-mode]')) b.onclick = () => {
+    select(b.dataset.mode);
+    const hash = { learn: '#y-chinh', experiment: '#stage', quiz: '#tu-kiem-tra' }[b.dataset.mode];
+    history.replaceState(null, '', hash);
+    const target = $(hash);
+    target.scrollIntoView({block:'start'});
+  };
+  function followHash() {
+    const hash = location.hash;
+    select(hash === '#stage' ? 'experiment' : hash === '#tu-kiem-tra' ? 'quiz' : 'learn');
+    if (hash) document.getElementById(hash.slice(1))?.scrollIntoView();
+  }
+  window.addEventListener('hashchange',followHash);
+  for (const a of tocLinks) a.addEventListener('click', () => {
+    if (a.hash === location.hash) followHash();
+  });
+  followHash();
 }

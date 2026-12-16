@@ -353,6 +353,10 @@ async function visit(context, prof, pg, base, root, full, summaries, requireMode
         if (info.ids.join() !== entry.vi.ids.join()) reasons.push('section ids differ from the Vietnamese page');
       }
 
+      await page.locator('.modes [data-mode=quiz]').click();
+      await page.locator('.prediction button').first().click();
+      if (!await page.locator('.prediction output').textContent()) reasons.push('quiz feedback missing');
+      await page.locator('.modes [data-mode=experiment]').click();
       const sceneProblem = await waitScene(page);
       if (sceneProblem) reasons.push(sceneProblem);
       else {

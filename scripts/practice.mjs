@@ -1,0 +1,21 @@
+// One prediction per lesson. The explanation and existing self-checks follow it.
+export const practice = {
+  'phan-so': [true, '3/6 = 1/2', '3/6 = 1/2'],
+  'phan-tram': [false, '25% của 80 là 25.', '25% of 80 is 25.'],
+  'hinh-chu-nhat': [false, 'Hai hình chữ nhật cùng chu vi luôn có cùng diện tích.', 'Rectangles with the same perimeter always have the same area.'],
+  'do-luong-va-don-vi': [true, 'Từ vạch 2 cm tới vạch 8 cm là 60 mm.', 'The distance from 2 cm to 8 cm is 60 mm.'],
+  'chuyen-dong-va-luc': [false, 'Khi hợp lực bằng 0, vật đang chuyển động sẽ dừng lại ngay.', 'A moving object stops immediately when the net force becomes zero.'],
+  'nang-luong': [true, 'Khi vật rơi tự do, thế năng giảm và động năng tăng.', 'During free fall, gravitational potential energy decreases as kinetic energy increases.'],
+  'dong-dien-va-dien-tro': [false, 'Giữ nguyên hiệu điện thế và tăng gấp đôi điện trở thì dòng điện tăng gấp đôi.', 'At fixed voltage, doubling resistance doubles the current.'],
+  'anh-sang-khuc-xa': [true, 'Tia sáng đi xiên từ không khí vào nước lệch về phía pháp tuyến.', 'Light entering water from air at an oblique angle bends toward the normal.'],
+  'dien-tu': [false, 'Giữ nam châm đứng yên cạnh cuộn dây đứng yên tạo dòng cảm ứng liên tục.', 'A stationary magnet beside a stationary coil produces a continuous induced current.'],
+  'chat-ban-dan-va-chip': [true, 'Lỗ trống là hạt tải điện đa số trong bán dẫn loại p.', 'Holes are the majority carriers in a p-type semiconductor.'],
+  'nguyen-tu-electron': [true, 'Nguyên tử trung hòa có số proton bằng số electron.', 'A neutral atom has as many electrons as protons.'],
+  'bang-tuan-hoan': [false, 'Bảng tuần hoàn hiện đại sắp xếp theo khối lượng nguyên tử tăng dần.', 'The modern periodic table is ordered by increasing atomic mass.'],
+  'lien-ket-hoa-hoc': [true, 'Liên kết cộng hóa trị có cặp electron dùng chung.', 'A covalent bond involves a shared electron pair.'],
+  'kim-loai-dan-dien-va-chat-tro': [false, 'Ở nhiệt độ phòng, vàng dẫn điện tốt hơn bạc.', 'At room temperature, gold conducts electricity better than silver.'],
+  'axit-bazo-muoi': [false, 'Ở 25 °C, dung dịch nước có pH 5 là bazơ.', 'At 25 °C an aqueous solution at pH 5 is basic.'],
+  'day-hoat-dong-hoa-hoc': [true, 'Sắt có thể đẩy đồng ra khỏi dung dịch đồng sunfat.', 'Iron can displace copper from copper sulfate solution.'],
+  'te-bao': [false, 'Tế bào vi khuẩn có nhân được bao bởi màng.', 'Bacterial cells have a membrane-bound nucleus.'],
+  'adn-di-truyen': [true, 'Trong ADN mạch kép, A thường bắt cặp với T.', 'In double-stranded DNA, A normally pairs with T.'],
+};

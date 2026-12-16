@@ -11,8 +11,8 @@
   <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#F3E7C9" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#1B1828" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#F5F6FB" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#101629" media="(prefers-color-scheme: dark)">
   <link rel="preload" href="/vendor/goozz/fonts/GoozzSansText-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/vendor/goozz/fonts.css">
   <link rel="stylesheet" href="/vendor/goozz/goozz.css">
@@ -29,7 +29,7 @@
   <header class="site-header">
     <div class="site-header__in">
       <a class="site-header__brand" href="{{HOME_HREF}}"><img src="/assets/img/logo.svg" alt="" width="32" height="32"><span class="site-header__name">{{ui.siteName}}</span></a>
-      <nav class="site-nav" aria-label="{{ui.mainNav}}"><a class="gz-button gz-button--ghost gz-button--sm" href="{{HOME_HREF}}">{{ui.courses}}</a>{{NAV_COURSE}}</nav>
+      <nav class="site-nav" aria-label="{{ui.mainNav}}"><a class="gz-button gz-button--ghost gz-button--sm" href="{{HOME_HREF}}#khoa-hoc">{{ui.courses}}</a><a class="nav-extra" href="{{HOME_HREF}}#practice">{{ui.practice}}</a><a class="nav-extra" href="{{HOME_HREF}}#playground">Playground</a>{{NAV_COURSE}}</nav>
       <div class="site-header__tools">{{PILL}}{{SOUND_TOGGLE}}{{LANG_SWITCH}}</div>
     </div>
   </header>
@@ -54,6 +54,7 @@
         <p class="lead">{{LEAD}}</p>
         <p class="tags">{{TAGS}}</p>
       </header>
+      {{MODES}}
       <figure class="stage" id="stage">
         <div class="stage__frame">
           <canvas data-scene="{{SLUG}}" role="img" aria-label="{{ALT_SHORT}}" aria-describedby="cap"></canvas>
@@ -67,13 +68,15 @@
         </section>
         <figcaption id="cap">{{CAPTION}}</figcaption>
       </figure>
+      <div class="reading">
       <section id="y-chinh" aria-labelledby="h-y-chinh"><h2 id="h-y-chinh">{{ui.core}}</h2><ul>{{CORE}}</ul></section>
       <section id="giai-thich" aria-labelledby="h-giai-thich"><h2 id="h-giai-thich">{{ui.explain}}</h2>{{SECTIONS}}</section>
       <section id="de-nham" class="callout gz-card" aria-labelledby="h-de-nham"><h2 id="h-de-nham">{{ui.confusions}}</h2><ul>{{CONFUSIONS}}</ul></section>
-      <section id="tu-kiem-tra" aria-labelledby="h-tu-kiem-tra"><h2 id="h-tu-kiem-tra">{{ui.check}}</h2><ol class="qa">{{SELFCHECK}}</ol></section>
+      <section id="tu-kiem-tra" aria-labelledby="h-tu-kiem-tra"><h2 id="h-tu-kiem-tra">{{ui.check}}</h2>{{PRACTICE}}<ol class="qa">{{SELFCHECK}}</ol></section>
       <div class="lesson-end">
         <button type="button" id="mark-done" class="gz-toggle" aria-pressed="false" data-state="off" data-on="{{ui.markedDone}}" data-off="{{ui.markDone}}">{{ui.markDone}}</button>
         <nav class="lesson-nav" aria-label="{{ui.navLabel}}">{{NAV}}</nav>
+      </div>
       </div>
     </article>
     </div>

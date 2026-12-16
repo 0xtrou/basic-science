@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Renders the static site from build/knowledge.json (Lean export) with web/templates and copies web/static into dist/.
 // Usage: node scripts/render.mjs [--in build/knowledge.json] [--out dist] [--selftest]
+import { practice } from './practice.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import os from 'node:os';
@@ -36,7 +37,7 @@ const LANGS = ['vi', 'en'];
 // Interface strings only (not knowledge). Keys with dots are nested objects.
 const UI = {
   vi: {
-    siteName: 'Kiến thức cơ bản', skip: 'Bỏ qua, tới nội dung', home: 'Trang chủ', stage: 'Giai đoạn',
+    practice: 'Luyện tập', siteName: 'Learn Academy', skip: 'Bỏ qua, tới nội dung', home: 'Trang chủ', stage: 'Giai đoạn',
     lesson: 'Bài', core: 'Ý chính', explain: 'Giải thích', mnemonicTitle: 'Câu nhớ', confusions: 'Dễ nhầm',
     check: 'Tự kiểm tra', showAnswer: 'Xem đáp án', navLabel: 'Chuyển bài',
     fallback: 'Thiết bị của bạn không hiển thị được mô hình. Mô tả hình:',
@@ -57,7 +58,7 @@ const UI = {
     progress: 'Tiến độ học', close: 'Đóng', lessons: 'bài', stages: 'giai đoạn', min: 'phút', learn: 'Bạn sẽ học được gì', courseNav: 'Nội dung khoá học',
   },
   en: {
-    siteName: 'Basic Science', skip: 'Skip to content', home: 'Home', stage: 'Stage',
+    practice: 'Practice', siteName: 'Learn Academy', skip: 'Skip to content', home: 'Home', stage: 'Stage',
     lesson: 'Lesson', core: 'Key ideas', explain: 'Explanation', mnemonicTitle: '(vi only, unused in en)',
     confusions: 'Common mix-ups', check: 'Check yourself', showAnswer: 'Show answer', navLabel: 'Lesson navigation',
     fallback: 'Your device cannot show the model. Description:',
@@ -202,7 +203,9 @@ function curriculumHtml(k, lang, current, staticDir, lessons) {
     if (home) {
       const mins = items.reduce((n, l) => n + minutes(l, lang), 0);
       return `<section class="stage-block" aria-labelledby="h-stage-${g}"><header class="stage-block__head"><h3 id="h-stage-${g}" class="stage-block__title">${esc(U.stageTitle[g])}</h3>` +
-        `<span class="stage-block__meta">${items.length} ${esc(U.lessons)} · ${mins} ${esc(U.min)}</span></header><ol class="curriculum curriculum--grid">${items.map(card).join('')}</ol></section>`;
+        `<span class="stage-block__meta">${items.length} ${esc(U.lessons)} · ${mins} ${esc(U.min)}</span></header><ol class="curriculum curriculum--grid">${items.map(card).join('')}</ol>
+        <details class="stage-quiz" hidden><summary>${lang==='vi'?'Kiểm tra cuối chương':'Stage quiz'} · <span aria-live="polite">0 / ${items.length}</span></summary>
+        ${items.map(item=>quiz(item.slug,lang)).join('')}</details></section>`;
     }
     return `<details class="gz-accordion__item"${g === curStage ? ' open' : ''}><summary class="gz-accordion__trigger"><span class="curriculum__stage">${esc(U.stageTitle[g])}</span>${CHEVRON}</summary>` +
       `<div class="gz-accordion__inner"><ol class="curriculum">${items.map(row).join('')}</ol></div></details>`;
@@ -259,6 +262,13 @@ function fill(tpl, slots, lang) {
 
 const readTemplate = (name) => fs.readFileSync(path.join(ROOT, 'web/templates', name), 'utf8');
 
+function quiz(slug,lang) {
+  const question = practice[slug];
+  const vi = lang === 'vi';
+  return question ? `<div class="prediction gz-card" hidden data-quiz="${slug}" data-answer="${question[0]}"><strong>${esc(question[vi?1:2])}</strong>
+      <div class="hero-actions"><button class="gz-button gz-button--outline" value="true">${vi?'Đúng':'True'}</button><button class="gz-button gz-button--outline" value="false">${vi?'Sai':'False'}</button></div><output aria-live="polite"></output></div>` : '';
+}
+
 function renderLesson(k, lesson, lang, staticDir = STATIC) {
   const U = UI[lang];
   const t = (x) => txt(x, lang);
@@ -285,7 +295,10 @@ function renderLesson(k, lesson, lang, staticDir = STATIC) {
     badge('secondary', `${esc(U.stage)} ${lesson.stage}`),
     badge('outline', `${esc(U.lesson)} ${lesson.order}`),
   ].join('');
+  const vi = lang === 'vi';
   const slots = {
+    MODES: `<nav class="modes" hidden><button class="gz-button gz-button--ghost" data-mode="learn">${vi?'Học':'Learn'}</button><button class="gz-button gz-button--ghost" data-mode="experiment">${vi?'Thực hành':'Experiment'}</button><button class="gz-button gz-button--ghost" data-mode="quiz">Quiz</button><button class="focus-mode gz-button gz-button--ghost">${vi?'Ẩn mục lục':'Focus'}</button></nav>`,
+    PRACTICE: quiz(lesson.slug, lang),
     LANG: lang,
     TITLE: esc(t(lesson.title)),
     DESCRIPTION: esc(t(lesson.description)),
@@ -361,12 +374,10 @@ function renderHome(k, lang, staticDir = STATIC) {
       `<div class="course-card__progress">${progressBar(U, list.length, ' gz-progress--sm')}${progressText(U, list.length)}</div>` +
       `<a class="course-card__cta gz-button gz-button--primary" href="${courseUrl(s, lang)}" data-continue="${esc(U.continueTag)}">${esc(U.openCourse)}</a></article></li>`;
   }).join('');
-  return landing(k, lang, {
-    TITLE: esc(U.homeTitle), DESCRIPTION: esc(U.homeIntro), H1: lang === 'vi' ? 'Học khoa học qua mô phỏng' : 'Learn science by experimenting', INTRO: esc(U.homeIntro),
-    CANONICAL: SITE + homeUrl(lang), ALT_LINKS: altLinks(homeUrl('vi'), homeUrl('en')),
-    LANG_SWITCH: langSwitch(lang, homeUrl(otherLang(lang))),
-    EYEBROW: 'Solo Engineer / Science',
-    PREVIEW: `<section class="scope" hidden>
+  const vi = lang === 'vi';
+  const library = subjects.flatMap(s => courseList(k,s)).map(l =>
+    `<a data-id="${l.slug}" data-course-key="${l.subject}" href="${lessonUrl(l.slug,lang)}#stage">${artImg(l.slug,staticDir,'thumb',true)}<span><small>${esc(U.subject[l.subject])} · ${minutes(l,lang)} min</small>${esc(txt(l.title,lang))}</span></a>`).join('');
+  const wave = `<section class="scope" hidden>
       <header><span aria-hidden="true">● ● ●</span> ${lang === 'vi' ? 'Phòng thực hành' : 'Playground'} / 01</header>
       <svg viewBox="0 0 400 180" role="img" aria-label="${lang === 'vi' ? 'Sóng hình sin trong một giây' : 'One second of a sine wave'}">
         <path d="M0 90H400" stroke="var(--gz-outline-soft)"/><polyline fill="none" stroke="var(--gz-primary)" stroke-width="4"/>
@@ -374,13 +385,21 @@ function renderHome(k, lang, staticDir = STATIC) {
       <div><label for="frequency">${lang === 'vi' ? 'Tần số' : 'Frequency'}</label><output for="frequency"></output>
       <input id="frequency" class="kn-range" type="range" min="1" max="8" value="3">
       <small>${lang === 'vi' ? 'Kéo để đổi số chu kỳ trong một giây.' : 'Drag to change the number of cycles in one second.'}</small></div>
-    </section>`,
-    STATS: statsHtml(U, k.lessons.length, new Set(k.lessons.map((l) => l.stage)).size, k.lessons.reduce((n, l) => n + minutes(l, lang), 0)),
+    </section>`;
+  return landing(k, lang, {
+    TITLE: esc(U.homeTitle), DESCRIPTION: esc(U.homeIntro), H1: vi?'Góc học tập':'My learning', INTRO: '',
+    CANONICAL: SITE + homeUrl(lang), ALT_LINKS: altLinks(homeUrl('vi'), homeUrl('en')),
+    LANG_SWITCH: langSwitch(lang, homeUrl(otherLang(lang))),
+    EYEBROW: 'Solo Engineer / Academy',
+    PREVIEW: `<aside class="overview gz-card"><strong>${vi?'Tiến độ':'Your progress'}</strong><b id="completed">0 / ${k.lessons.length}</b><progress max="${k.lessons.length}" value="0"></progress><span id="score"></span><span id="study-time"></span><a href="#practice">${vi?'Ôn tập':'Review'} →</a></aside>`,
+    STATS: '',
     HERO_CTA: `<div class="finder" hidden>
       <input class="gz-input" type="search" aria-label="${lang === 'vi' ? 'Tìm bài học' : 'Find a lesson'}" placeholder="${lang === 'vi' ? 'Tìm bài học, ví dụ ánh sáng…' : 'Find a lesson, e.g. light…'}">
       <p role="status"></p><div hidden>${k.lessons.map(l => `<a href="${lessonUrl(l.slug, lang)}#stage">${esc(txt(l.title, lang))}</a>`).join('')}</div>
-    </div><div class="hero-actions"><a id="hero-cta" class="gz-button gz-button--primary gz-button--lg" href="#khoa-hoc">${esc(U.chooseCourse)}</a></div>`,
-    BODY: `<section id="khoa-hoc" class="course-curriculum" aria-labelledby="h-khoa-hoc"><h2 class="mon__title" id="h-khoa-hoc">${esc(U.coursesHeading)}</h2><ul class="course-cards">${cards}</ul></section>`,
+    </div><div class="next-up" hidden></div><div class="hero-actions"><a id="hero-cta" class="gz-button gz-button--outline gz-button--lg" href="#khoa-hoc">${esc(U.chooseCourse)}</a></div>`,
+    BODY: `<section id="khoa-hoc" class="course-curriculum" aria-labelledby="h-khoa-hoc"><h2 class="mon__title" id="h-khoa-hoc">${esc(U.coursesHeading)}</h2><ul class="course-cards">${cards}</ul></section>
+    <section id="practice"><h2>${vi?'Luyện tập & ôn bài':'Practice & review'}</h2><div class="library review"></div></section>
+    <section id="playground"><h2>${vi?'Phòng thực hành':'Playground'}</h2><div class="library experiments">${library}</div>${wave}</section>`,
   });
 }
 
