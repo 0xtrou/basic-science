@@ -108,7 +108,7 @@ if (state.last && !state.done.includes(state.last)) {
   const last = $$('.finder a').find(link => link.pathname.split('/').at(-2) === state.last);
   if (last) {
     const resume = document.createElement('a');
-    resume.className = 'gz-button gz-button--outline';
+    resume.className = 'gz-button gz-button--outline gz-button--lg';
     resume.href = last.pathname;
     resume.textContent = (document.documentElement.lang === 'vi' ? 'Học tiếp · ' : 'Resume · ') + last.textContent;
     $('#hero-cta').after(resume);

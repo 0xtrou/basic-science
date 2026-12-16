@@ -377,7 +377,7 @@ function renderHome(k, lang, staticDir = STATIC) {
     HERO_CTA: `<div class="finder" hidden>
       <input type="search" aria-label="${lang === 'vi' ? 'Tìm bài học' : 'Find a lesson'}" placeholder="${lang === 'vi' ? 'Tìm bài học, ví dụ ánh sáng…' : 'Find a lesson, e.g. light…'}">
       <p role="status"></p><div hidden>${k.lessons.map(l => `<a href="${lessonUrl(l.slug, lang)}#stage">${esc(txt(l.title, lang))}</a>`).join('')}</div>
-    </div><a id="hero-cta" class="gz-button gz-button--primary gz-button--lg" href="#khoa-hoc">${esc(U.chooseCourse)}</a>`,
+    </div><div class="hero-actions"><a id="hero-cta" class="gz-button gz-button--primary gz-button--lg" href="#khoa-hoc">${esc(U.chooseCourse)}</a></div>`,
     BODY: `<section id="khoa-hoc" class="course-curriculum" aria-labelledby="h-khoa-hoc"><h2 class="mon__title" id="h-khoa-hoc">${esc(U.coursesHeading)}</h2><ul class="course-cards">${cards}</ul></section>`,
   });
 }
