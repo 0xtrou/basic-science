@@ -32,7 +32,7 @@ knowledge-solo-engineer/
   Knowledge/Check.lean            every consistency check
   Knowledge/Verify.lean           runs the checks at build time
   Knowledge/All.lean              registry: imports every data module (complete, with stubs)
-  Knowledge/Data/Concepts.lean    27 concepts, prerequisite graph, sources          (SOW-01)
+  Knowledge/Data/Concepts.lean    29 concepts, prerequisite graph, sources          (SOW-01)
   Knowledge/Data/Plan.lean        the 14 lessons: order, slug, title, subject, stage (SOW-01)
   Knowledge/Data/Datasets.lean    elements, activity series, resistivity, media, solutions, reactions (SOW-01)
   Knowledge/Data/Lessons/<Module>.lean   one per lesson: `facts` and `lesson`        (lesson SOWs)

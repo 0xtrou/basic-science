@@ -38,7 +38,7 @@ print(len(d['plan']), len(d['concepts']), len(d['facts']), sorted(d['datasets'])
 r={x['key']:x['resistivity']['value'] for x in d['datasets']['resistivity']}
 print(r['au'])
 PY
-# expect: 14 27 9 ['activitySeries', 'elements', 'media', 'reactions', 'resistivity', 'solutions']
+# expect: 14 29 9 ['activitySeries', 'elements', 'media', 'reactions', 'resistivity', 'solutions']
 #         2.44e-08
 lake exe export --release; echo "exit=$?"
 # expect: KIỂM TRA THẤT BẠI: ... "thiếu bài: nguyen-tu-electron" ... and exit=1
