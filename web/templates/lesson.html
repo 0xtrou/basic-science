@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="{{LANG}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{TITLE}} · {{ui.siteName}}</title>
+  <meta name="description" content="{{DESCRIPTION}}">
+  <link rel="canonical" href="{{CANONICAL}}">
+  {{ALT_LINKS}}
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script type="importmap">
+  { "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }
+  </script>
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js">
+</head>
+<body>
+  <a class="skip-link" href="#main">{{ui.skip}}</a>
+  <header class="site-header">
+    <a class="site-header__brand" href="{{HOME_HREF}}">{{ui.siteName}}</a>
+    {{LANG_SWITCH}}
+  </header>
+  <main id="main">
+    <article class="lesson">
+      <header class="lesson__head">
+        <p class="crumbs"><a href="{{HOME_HREF}}">{{ui.home}}</a> › {{MON}} › {{ui.stage}} {{GD}}</p>
+        <h1>{{TITLE}}</h1>
+        <p class="lead">{{LEAD}}</p>
+        <p class="tags">
+          <span class="tag tag--{{MON_KEY}}">{{MON}}</span>
+          <span class="tag">{{ui.stage}} {{GD}}</span>
+          <span class="tag">{{ui.lesson}} {{ORDER}}</span>
+          <span class="tag" title="{{ui.sources}}">{{SOURCES}}</span>
+        </p>
+      </header>
+      <figure class="stage" id="stage">
+        <div class="stage__frame">
+          <canvas data-scene="{{SLUG}}" role="img" aria-label="{{ALT_SHORT}}" aria-describedby="cap"></canvas>
+          <div class="stage__labels" aria-hidden="true"></div>
+        </div>
+        <p class="stage__fallback" hidden>{{ui.fallback}} {{ALT_LONG}}</p>
+        <div class="stage__controls"></div>
+        <figcaption id="cap">{{CAPTION}}</figcaption>
+      </figure>
+      <section id="y-chinh" aria-labelledby="h-y-chinh"><h2 id="h-y-chinh">{{ui.core}}</h2><ul>{{CORE}}</ul></section>
+      <section id="giai-thich" aria-labelledby="h-giai-thich"><h2 id="h-giai-thich">{{ui.explain}}</h2>{{SECTIONS}}</section>
+      <section id="de-nham" class="callout" aria-labelledby="h-de-nham"><h2 id="h-de-nham">{{ui.confusions}}</h2><ul>{{CONFUSIONS}}</ul></section>
+      <section id="tu-kiem-tra" aria-labelledby="h-tu-kiem-tra"><h2 id="h-tu-kiem-tra">{{ui.check}}</h2><ol class="qa">{{SELFCHECK}}</ol></section>
+      <nav class="lesson-nav" aria-label="{{ui.navLabel}}">{{NAV}}</nav>
+    </article>
+  </main>
+  <footer class="site-footer"><p>{{ui.footer}}</p><p class="site-footer__credit">{{ui.coauthor}}</p></footer>
+  <script type="application/json" id="lesson-data">{{DATA_JSON}}</script>
+  <script type="module" src="/assets/js/lesson.js"></script>
+</body>
+</html>

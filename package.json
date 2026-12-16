@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "lake build && lake exe export && node scripts/render.mjs",
+    "check": "node scripts/check.mjs",
+    "release": "lake build && lake exe export --release && node scripts/render.mjs && node scripts/check.mjs"
+  }
+}

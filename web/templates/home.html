@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="{{LANG}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ui.homeTitle}} · {{ui.siteName}}</title>
+  <meta name="description" content="{{ui.homeIntro}}">
+  <link rel="canonical" href="{{CANONICAL}}">
+  {{ALT_LINKS}}
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">{{ui.skip}}</a>
+  <header class="site-header">
+    <a class="site-header__brand" href="{{HOME_HREF}}">{{ui.siteName}}</a>
+    {{LANG_SWITCH}}
+  </header>
+  <main id="main">
+    <section class="home-hero">
+      <h1>{{ui.homeTitle}}</h1>
+      <p>{{ui.homeIntro}}</p>
+    </section>
+    {{MON_SECTIONS}}
+  </main>
+  <footer class="site-footer"><p>{{ui.footer}}</p><p class="site-footer__credit">{{ui.coauthor}}</p></footer>
+</body>
+</html>
