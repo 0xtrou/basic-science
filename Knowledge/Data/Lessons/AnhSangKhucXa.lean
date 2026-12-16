@@ -49,7 +49,12 @@ def facts : List Fact := [
   { id := "pxtp-ung-dung", concept := "phan-xa-toan-phan",
     statement := ⟨"Cáp quang truyền tín hiệu ánh sáng nhờ phản xạ toàn phần nhiều lần bên trong sợi thủy tinh.",
                   "Optical fibres carry light signals by total internal reflection again and again inside a glass strand."⟩,
-    sources := [{ subject := .ly, lop := 11 }] }
+    sources := [{ subject := .ly, lop := 11 }] },
+  { id := "kx-van-toc-as", concept := "khuc-xa",
+    statement := ⟨"Tốc độ ánh sáng trong chân không là khoảng 3 × 10⁸ m/s.",
+                  "The speed of light in vacuum is about 3 × 10⁸ m/s."⟩,
+    quantity := some ⟨3, 8, "m/s"⟩,
+    sources := [] }
 ]
 
 /-- Lesson `anh-sang-khuc-xa` (Bài 10, môn Vật lý, giai đoạn 2). -/
@@ -142,9 +147,10 @@ def lesson : Option Lesson := some {
            "A light ray hits the boundary between air and a medium: the incident, reflected and refracted rays meet at one point."⟩
     altLong := ⟨"Mặt phân cách nằm ngang. Phía trên là không khí, phía dưới là môi trường bạn chọn (nước, thủy tinh hoặc kim cương). Tia xanh lá là tia tới, tia vàng là tia phản xạ, tia đỏ là tia khúc xạ. Đường chấm là pháp tuyến. Thanh trượt đổi góc tới.",
                "The boundary is horizontal. Air is above and the medium you choose (water, glass or diamond) is below. The green ray is the incident ray, the yellow ray is the reflected ray and the red ray is the refracted ray. The dotted line is the normal. A slider changes the angle of incidence."⟩
-    caption := ⟨"Minh họa đơn giản, không đúng tỉ lệ thật. Chọn môi trường và hướng đi của tia sáng, rồi đổi góc tới để xem khúc xạ và phản xạ toàn phần.",
-               "A simple illustration, not to scale. Choose the medium and the direction of the light, then change the angle of incidence to see refraction and total internal reflection."⟩
+    caption := ⟨"Chọn môi trường và hướng đi của tia sáng, rồi đổi góc tới. Các góc tính đúng theo định luật khúc xạ n₁·sin i = n₂·sin r với chiết suất thật; độ sáng tia phản xạ tính theo công thức Fresnel (kiến thức ngoài sách giáo khoa, chỉ để hình sát thực tế).",
+               "Choose the medium and the direction of the light, then change the angle of incidence. The angles follow the law of refraction n₁·sin i = n₂·sin r with real refractive indices; the brightness of the reflected ray follows the Fresnel formula (beyond the textbook, only to keep the picture close to reality)."⟩
     data := ["media"]
+    facts := ["kx-van-toc-as"]
     labels := [
       { key := "med-label", text := ⟨"Môi trường", "Medium"⟩ },
       { key := "dir-label", text := ⟨"Hướng đi của tia sáng", "Light direction"⟩ },
@@ -162,7 +168,13 @@ def lesson : Option Lesson := some {
       { key := "lbl-incident", text := ⟨"tia tới", "incident ray"⟩ },
       { key := "lbl-reflected", text := ⟨"tia phản xạ", "reflected ray"⟩ },
       { key := "lbl-refracted", text := ⟨"tia khúc xạ", "refracted ray"⟩ },
-      { key := "lbl-normal", text := ⟨"pháp tuyến", "normal"⟩ }
+      { key := "lbl-normal", text := ⟨"pháp tuyến", "normal"⟩ },
+      { key := "ro-crit", text := ⟨"Góc giới hạn", "Critical angle"⟩ },
+      { key := "ro-nocrit", text := ⟨"không có: ánh sáng đi vào môi trường chiết quang hơn", "none: light enters a denser medium"⟩ },
+      { key := "ro-v", text := ⟨"Tốc độ ánh sáng trong môi trường đã chọn", "Speed of light in the chosen medium"⟩ },
+      { key := "ro-refl", text := ⟨"Phần ánh sáng bị phản xạ", "Share of light reflected"⟩ },
+      { key := "fmt-pct", text := ⟨"{v} %", "{v} %"⟩ },
+      { key := "fmt-ms", text := ⟨"{v} m/s", "{v} m/s"⟩ }
     ]
   }
 }
