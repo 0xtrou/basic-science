@@ -40,7 +40,16 @@ Accounts, comments, search backend, quizzes with scoring, CMS.
 - Repo public or private? Assumed private.
 - Full curriculum is grown over later releases; first release = 12 lessons spanning the roadmap.
 
+## Release 2 (owner request 2026-12-16)
+Owner: "check env vars, và tripo 3d, dùng mô phỏng và llm chính xác hơn em nhé. https://plop.toys/ em tham khảo trang này." + "LLM solo engineer là openai, em sử dụng image gen api, gpt-image-2 nhé." Approved plan ("oke em"):
+1. **Soft-toy look** inspired by plop.toys (warm off-white, rounded, glossy jelly-like materials, chunky round buttons, gentle tap sounds). Style inspiration only: no copying of plop's art, names, characters or code.
+2. **Tripo 3D** GLB models (Smart Mesh, ~5k faces, textured) for 6–10 real objects; procedural Three.js stays where code is more exact (atoms, lattices, series, rays).
+3. **Accurate simulation**: scenes compute real physics/chemistry from the Lean numbers (pendulum by numerical integration with energy bookkeeping, Snell's law + critical angle, Ohm's law with real resistivity, etc.). Captions stop saying "không phải mô phỏng chính xác" where the scene is now exact.
+4. **LLM review** via the solo.engineer gateway (OpenAI-compatible, `SOLO_ENGINEER_API_URL` / `SOLO_ENGINEER_API_KEY`, never committed): a script asks a strong model to cross-check each lesson against textbook knowledge and writes a report; Opus reviews and edits Lean. Lean stays the source of truth.
+5. **gpt-image-2** (`codex/gpt-image-2` on the gateway) for lesson illustrations/icons in the soft-toy style. Was rate-limited on 2026-12-16; build the pipeline, generate when quota returns.
+
 ## Decisions
+- 2026-12-16: Owner approved release 2 plan above; start with look, simulation and Tripo while image quota is limited.
 - 2026-12-16: Owner: credit Claude as co-author (commit trailers + site footer).
 - 2026-12-16: Owner: audience is the general public; drop the Vietnamese mnemonic from the English page.
 - 2026-12-16: Owner: make the knowledge bilingual (vi + en).
