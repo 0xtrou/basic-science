@@ -129,14 +129,17 @@ def lesson : Option Lesson := some {
            "A metal ion lattice with blue electrons drifting through it; choose argon and no free electrons remain."⟩
     altLong := ⟨"Các quả cầu màu là ion kim loại đứng yên thành mạng. Chấm xanh là electron tự do, trôi từ cực âm sang cực dương; hiệu điện thế và vật liệu quyết định chúng trôi nhanh hay chậm. Chọn khí agon để thấy các nguyên tử đứng riêng lẻ, không có electron trôi.",
                "The coloured spheres are metal ions fixed in a lattice. Blue dots are free electrons drifting from the negative to the positive end; the voltage and the material decide how fast they move. Choose argon to see lone atoms with no electrons drifting."⟩
-    caption := ⟨"Chọn vật liệu và kéo thanh hiệu điện thế. Mô hình này giả định mật độ electron dẫn như nhau và các mẫu có cùng kích thước; khi đó electron xanh trôi nhanh hơn nghĩa là kim loại dẫn điện tốt hơn. Chọn khí agon để thấy cảnh không có electron tự do. Hình chỉ minh họa, không phải tốc độ đo được.",
-               "Choose a material and drag the voltage bar. The model assumes equal conduction-electron densities and identical sample sizes, so faster blue-electron drift means higher conductivity. Choose argon to see the case with no free electrons. The picture is illustrative; the speeds are not measured."⟩
+    caption := ⟨"Chọn vật liệu và kéo thanh hiệu điện thế. Electron xanh trôi nhanh hơn nghĩa là điện trở suất nhỏ hơn; khí agon không có electron tự do. Tốc độ trôi trong hình là tương đối, tỉ lệ nghịch với điện trở suất (coi như mọi kim loại có cùng số electron tự do); tốc độ thật còn phụ thuộc số electron tự do của từng kim loại và nhỏ hơn nhiều so với hình vẽ.",
+               "Choose a material and drag the voltage. Blue electrons drifting faster means a lower resistivity; argon has no free electrons. The drift speed shown is relative, inversely proportional to resistivity (as if every metal had the same number of free electrons); the real speed also depends on each metal's free-electron density and is far smaller than drawn."⟩
     data := ["resistivity"]
     labels := [
       { key := "mat-label", text := ⟨"Vật liệu", "Material"⟩ },
       { key := "mat-ar", text := ⟨"Khí agon (Ar)", "Argon gas (Ar)"⟩ },
       { key := "volt-label", text := ⟨"Hiệu điện thế", "Voltage"⟩ },
       { key := "ro-rho", text := ⟨"Điện trở suất ρ", "Resistivity ρ"⟩ },
+      { key := "ro-drift", text := ⟨"Tốc độ trôi tương đối so với đồng", "Drift speed relative to copper"⟩ },
+      { key := "fmt-pct", text := ⟨"{v} %", "{v} %"⟩ },
+      { key := "lbl-sample", text := ⟨"mẫu kim loại", "metal sample"⟩ },
       { key := "ro-free", text := ⟨"Electron tự do", "Free electrons"⟩ },
       { key := "ro-note", text := ⟨"Nhận xét", "Note"⟩ },
       { key := "rho-huge", text := ⟨"rất lớn (cách điện)", "very large (insulator)"⟩ },
