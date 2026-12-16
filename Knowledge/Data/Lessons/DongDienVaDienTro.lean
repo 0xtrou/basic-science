@@ -9,12 +9,12 @@ def facts : List Fact := [
                   "An electric current is a directed flow of charges; in a metal wire it is the free electrons."⟩,
     sources := [{ subject := .ly, lop := 7 }] },
   { id := "dd-chieu", concept := "dong-dien",
-    statement := ⟨"Chiều dòng điện được quy ước là chiều từ cực dương sang cực âm của nguồn; electron thực tế chuyển động ngược chiều đó.",
-                  "By convention current flows from the positive to the negative terminal; the electrons actually move the opposite way."⟩,
+    statement := ⟨"Ở mạch ngoài, chiều dòng điện được quy ước là chiều từ cực dương sang cực âm của nguồn; electron thực tế chuyển động ngược chiều đó.",
+                  "In the external circuit, by convention current flows from the positive to the negative terminal; the electrons actually move the opposite way."⟩,
     sources := [{ subject := .ly, lop := 7 }] },
   { id := "dd-troi-cham", concept := "dong-dien",
-    statement := ⟨"Các electron trôi rất chậm, thường dưới 1 mm mỗi giây, nhưng đèn sáng gần như ngay lập tức vì mọi electron trong dây cùng bắt đầu dịch chuyển một lúc.",
-                  "Electrons drift very slowly, usually under 1 mm per second, yet a lamp lights almost at once because all the electrons in the wire start moving together."⟩ },
+    statement := ⟨"Các electron trôi rất chậm, thường dưới 1 mm mỗi giây, nhưng đèn sáng gần như ngay lập tức vì khi đóng mạch, điện trường lan truyền rất nhanh dọc theo dây và làm các electron cùng bắt đầu trôi.",
+                  "Electrons drift very slowly, usually under 1 mm per second, yet a lamp lights almost at once because, when the circuit closes, the electric field spreads along the wire very quickly and all the electrons start drifting."⟩ },
   { id := "dd-don-vi", concept := "dong-dien",
     statement := ⟨"Cường độ dòng điện I đo bằng ampe (A), hiệu điện thế U đo bằng vôn (V), điện trở R đo bằng ôm (Ω).",
                   "Current I is measured in amperes (A), voltage U in volts (V), resistance R in ohms (Ω)."⟩,
@@ -51,8 +51,8 @@ def lesson : Option Lesson := some {
            "Flip the switch and the lamp lights at once. Behind it, a stream of tiny electrons is moving through the wire."⟩
   concepts := ["dong-dien", "dien-tro"]
   core := [
-    ⟨"Dòng điện là dòng các electron chuyển dời có hướng trong dây dẫn.",
-     "A current is a directed flow of electrons moving through the wire."⟩,
+    ⟨"Dòng điện là dòng các điện tích chuyển dời có hướng (trong dây kim loại, đó là các electron).",
+     "A current is a directed flow of charge (in a metal wire, the flow of electrons)."⟩,
     ⟨"Ba đại lượng liên hệ với nhau: cường độ dòng điện I, hiệu điện thế U và điện trở R, với I = U / R.",
      "Three quantities are linked: current I, voltage U and resistance R, with I = U / R."⟩,
     ⟨"Dây càng dài hoặc càng mảnh thì điện trở càng lớn, vì R = ρ·l / S.",
@@ -65,12 +65,12 @@ def lesson : Option Lesson := some {
       paras := [
         ⟨"Trong dây kim loại có sẵn nhiều **electron tự do**, tức là electron không gắn chặt với một nguyên tử nào nên có thể di chuyển. Khi nối hai đầu dây với nguồn điện, các electron này bị đẩy đi theo một hướng. Dòng các điện tích chuyển dời có hướng đó chính là **dòng điện**.",
          "A metal wire contains many **free electrons**: electrons not tied to one atom, so they can move. When the two ends of the wire are connected to a power source, these electrons are pushed in one direction. That directed flow of charge is an **electric current**."⟩,
-        ⟨"Các electron trôi rất chậm, thường dưới 1 mm mỗi giây, nhưng đèn sáng gần như ngay lập tức vì mọi electron trong dây cùng bắt đầu dịch chuyển một lúc.",
-         "Electrons drift very slowly, usually under 1 mm per second, yet a lamp lights almost at once because all the electrons in the wire start moving together."⟩
+        ⟨"Các electron trôi rất chậm, thường dưới 1 mm mỗi giây. Khi đóng mạch, sự thay đổi điện trường lan truyền rất nhanh dọc theo mạch, khiến các electron tự do bắt đầu trôi có hướng. Vì vậy, đèn sáng gần như ngay lập tức dù electron trôi rất chậm.",
+         "Electrons drift very slowly, usually under 1 mm per second. When the circuit is closed, the change in the electric field spreads very rapidly along the circuit and makes the free electrons start drifting, so the lamp lights almost at once even though the electrons drift slowly."⟩
       ]
       bullets := [
-        ⟨"Theo quy ước, dòng điện đi từ cực dương sang cực âm của nguồn. Electron thực tế chuyển động ngược chiều đó.",
-         "By convention, current flows from the positive terminal to the negative terminal. Electrons actually move the opposite way."⟩
+        ⟨"Theo quy ước, ở mạch ngoài dòng điện đi từ cực dương sang cực âm của nguồn; bên trong nguồn, dòng điện đi từ cực âm sang cực dương. Electron thực tế chuyển động ngược chiều đó.",
+         "By convention, in the external circuit current flows from the positive terminal to the negative terminal, and inside the source from negative to positive. Electrons actually move the opposite way."⟩
       ]
       table := none },
     { heading := ⟨"Ba đại lượng: I, U, R", "Three quantities: I, U, R"⟩
@@ -90,8 +90,8 @@ def lesson : Option Lesson := some {
       } },
     { heading := ⟨"Định luật Ôm", "Ohm's law"⟩
       paras := [
-        ⟨"Định luật Ôm nói rằng: **I = U / R**. Hiệu điện thế càng lớn thì dòng điện càng mạnh; điện trở càng lớn thì dòng điện càng yếu. Ví dụ, với U = 6 V và R = 12 Ω thì cường độ dòng điện là {q:dt-vi-du}.",
-         "Ohm's law says: **I = U / R**. A higher voltage drives a stronger current; a higher resistance lets less current through. For example, with U = 6 V and R = 12 Ω, the current is {q:dt-vi-du}."⟩
+        ⟨"Với dây dẫn có điện trở không đổi (nhiệt độ không đổi), định luật Ôm nói rằng: **I = U / R**. Hiệu điện thế càng lớn thì dòng điện càng mạnh; điện trở càng lớn thì dòng điện càng yếu. Ví dụ, với U = 6 V và R = 12 Ω thì cường độ dòng điện là {q:dt-vi-du}.",
+         "For a conductor whose resistance stays constant (temperature unchanged), Ohm's law says: **I = U / R**. A higher voltage drives a stronger current; a higher resistance lets less current through. For example, with U = 6 V and R = 12 Ω, the current is {q:dt-vi-du}."⟩
       ]
       bullets := []
       table := none },
@@ -113,10 +113,10 @@ def lesson : Option Lesson := some {
       table := none }
   ]
   confusions := [
-    ⟨"Electron đi ngược chiều dòng điện quy ước. Dòng điện được vẽ đi từ cực dương sang cực âm, nhưng electron thật sự chạy theo chiều ngược lại.",
-     "Electrons move opposite to the conventional current. Current is drawn from the positive terminal to the negative one, but the electrons really travel the other way."⟩,
-    ⟨"Electron trôi rất chậm nhưng đèn sáng gần như ngay lập tức, vì mọi electron trong dây cùng bắt đầu dịch chuyển một lúc.",
-     "Electrons drift very slowly, yet the lamp lights almost at once, because all the electrons in the wire start moving together."⟩,
+    ⟨"Electron đi ngược chiều dòng điện quy ước. Dòng điện ở mạch ngoài được vẽ đi từ cực dương sang cực âm, nhưng electron thật sự chạy theo chiều ngược lại.",
+     "Electrons move opposite to the conventional current. In the external circuit, current is drawn from the positive terminal to the negative one, but the electrons really travel the other way."⟩,
+    ⟨"Electron trôi rất chậm nhưng đèn sáng gần như ngay lập tức, vì khi đóng mạch điện trường lan truyền rất nhanh dọc theo dây.",
+     "Electrons drift very slowly, yet the lamp lights almost at once, because the electric field spreads along the wire very quickly when the circuit closes."⟩,
     ⟨"Dòng điện không bị “dùng hết” khi đi qua đèn. Trong mạch nối tiếp, cường độ dòng điện bằng nhau ở mọi điểm; thứ được chuyển hóa là năng lượng của nó.",
      "Current is not “used up” when it passes through a lamp. In a series circuit the current is equal at every point; what gets converted is its energy."⟩
   ]

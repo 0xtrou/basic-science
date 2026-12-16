@@ -34,8 +34,8 @@ def facts : List Fact := [
     quantity := some ⟨100, 0, "J"⟩,
     sources := [{ subject := .ly, lop := 10 }] },
   { id := "nl-dien-nang", concept := "bao-toan-nang-luong",
-    statement := ⟨"Điện năng dùng = công suất × thời gian; 1 kWh là điện năng của thiết bị công suất 1 kW chạy trong 1 giờ.",
-                  "Electrical energy used = power × time; 1 kWh is what a 1 kW device uses in one hour."⟩,
+    statement := ⟨"Điện năng dùng = công suất (không đổi) × thời gian; 1 kWh là điện năng của thiết bị công suất 1 kW chạy trong 1 giờ.",
+                  "Electrical energy used = constant power × time; 1 kWh is what a 1 kW device uses in one hour."⟩,
     sources := [{ subject := .ly, lop := 9 }] },
   { id := "nl-kwh-jun", concept := "bao-toan-nang-luong",
     statement := ⟨"1 kWh bằng 3,6 triệu jun.",
@@ -53,22 +53,22 @@ def lesson : Option Lesson := some {
            "A falling ball, a swinging pendulum, a glowing bulb: energy changes from one form to another everywhere. The remarkable part is that the total stays the same."⟩
   concepts := ["nang-luong", "bao-toan-nang-luong"]
   core := [
-    ⟨"Động năng là năng lượng của vật đang chuyển động; thế năng là năng lượng của vật ở trên cao.",
-     "Kinetic energy belongs to a moving object; potential energy belongs to an object held up high."⟩,
+    ⟨"Động năng là năng lượng của vật đang chuyển động; thế năng trọng trường là năng lượng của vật ở trên cao, phụ thuộc vào mốc đã chọn. Vật bị biến dạng đàn hồi cũng có thế năng đàn hồi.",
+     "Kinetic energy belongs to a moving object; gravitational potential energy belongs to an object held up high and depends on the chosen reference level. An elastically deformed object also has elastic potential energy."⟩,
     ⟨"Cơ năng là tổng động năng và thế năng.",
      "Mechanical energy is kinetic plus potential energy."⟩,
     ⟨"Năng lượng không tự sinh ra cũng không tự mất đi; nó chỉ đổi dạng hoặc chuyển từ vật này sang vật khác.",
      "Energy is neither created nor destroyed on its own; it only changes form or moves from one object to another."⟩,
-    ⟨"Ma sát và sức cản biến một phần cơ năng thành nhiệt, nên cơ năng giảm đi.",
-     "Friction and drag turn part of the mechanical energy into heat, so the mechanical energy drops."⟩
+    ⟨"Ma sát và sức cản thường biến một phần cơ năng thành nhiệt năng, nên cơ năng giảm đi. Ma sát nghỉ không nhất thiết làm giảm cơ năng.",
+     "Friction and drag usually convert part of the mechanical energy into internal (thermal) energy, so the mechanical energy drops; static friction does not necessarily reduce it."⟩
   ]
   sections := [
     { heading := ⟨"Động năng và thế năng", "Kinetic and potential energy"⟩
       paras := [
         ⟨"**Động năng** là năng lượng của vật đang chuyển động, tính bằng Wđ = ½·m·v². Vật càng nặng hoặc càng nhanh thì động năng càng lớn.",
          "**Kinetic energy** is the energy of a moving object: K = ½·m·v². The heavier or faster the object, the more kinetic energy it has."⟩,
-        ⟨"**Thế năng** là năng lượng của vật ở trên cao, tính bằng Wt = m·g·h, với h là độ cao so với mốc đã chọn.",
-         "**Potential energy** is the energy of an object up high: U = m·g·h, where h is its height above a chosen level."⟩
+        ⟨"**Thế năng trọng trường** là năng lượng của vật ở trên cao. Trong trọng trường đều, Wt = m·g·h, với h là độ cao so với mốc đã chọn.",
+         "**Gravitational potential energy** is the energy of an object up high. In a uniform gravitational field, U = m·g·h, where h is its height above a chosen level."⟩
       ]
       bullets := [
         ⟨"Cơ năng là tổng của động năng và thế năng.",
@@ -97,8 +97,8 @@ def lesson : Option Lesson := some {
       table := none },
     { heading := ⟨"Năng lượng trong hóa đơn tiền điện", "Energy on your electricity bill"⟩
       paras := [
-        ⟨"Điện năng dùng bằng công suất nhân với thời gian. Một thiết bị 1 kW chạy trong 1 giờ dùng hết **1 kWh**, đơn vị thường thấy trên hóa đơn điện.",
-         "Electrical energy used equals power times time. A 1 kW device running for 1 hour uses **1 kWh**, the unit you see on an electricity bill."⟩,
+        ⟨"Điện năng dùng bằng công suất nhân với thời gian (khi công suất không đổi; nếu công suất thay đổi thì dùng công suất trung bình). Một thiết bị 1 kW chạy trong 1 giờ dùng hết **1 kWh**, đơn vị thường thấy trên hóa đơn điện.",
+         "Electrical energy used equals power times time (if power is constant; otherwise use the average power). A 1 kW device running for 1 hour uses **1 kWh**, the unit you see on an electricity bill."⟩,
         ⟨"Một kWh bằng {q:nl-kwh-jun}.",
          "One kWh equals {q:nl-kwh-jun}."⟩
       ]
@@ -106,8 +106,8 @@ def lesson : Option Lesson := some {
       table := none }
   ]
   confusions := [
-    ⟨"Năng lượng 'bị mất' thật ra đã biến thành nhiệt. Nó vẫn còn, chỉ không còn ở dạng ta cần.",
-     "Energy that seems 'lost' has actually turned into heat. It still exists, just not in the form we wanted."⟩,
+    ⟨"Năng lượng 'bị mất' thường đã chuyển thành nhiệt, truyền sang vật khác, hoặc đổi sang dạng khác như âm thanh. Nó vẫn còn, chỉ không còn ở dạng ta cần.",
+     "Energy that seems 'lost' has usually turned into heat, passed to other objects, or changed into another form such as sound. It still exists, just not in the form we wanted."⟩,
     ⟨"Năng lượng không phải là lực. Lực đo bằng N, còn năng lượng đo bằng J; xem thêm [Bài 5](lesson:chuyen-dong-va-luc).",
      "Energy is not force. Force is measured in N and energy in J; see also [Lesson 5](lesson:chuyen-dong-va-luc)."⟩,
     ⟨"kWh là đơn vị năng lượng, không phải công suất. Công suất cho biết năng lượng được dùng nhanh hay chậm.",
@@ -118,10 +118,10 @@ def lesson : Option Lesson := some {
             "An object of 2 kg is 5 m up, taking g = 10 m/s². How much potential energy does it have?"⟩,
       a := ⟨"Wt = m·g·h = 2 × 10 × 5 = 100 J.",
             "U = m·g·h = 2 × 10 × 5 = 100 J."⟩ },
-    { q := ⟨"Khi vật đó chạm đất, nếu không có ma sát thì vận tốc bằng bao nhiêu?",
-            "When that object hits the ground with no friction, what is its speed?"⟩,
-      a := ⟨"Động năng bằng thế năng: ½·2·v² = 100, nên v = 10 m/s.",
-            "Kinetic energy equals potential energy: ½·2·v² = 100, so v = 10 m/s."⟩ },
+    { q := ⟨"Thả vật đó từ trạng thái nghỉ, khi chạm đất nếu không có ma sát thì vận tốc bằng bao nhiêu?",
+            "Released from rest, when that object hits the ground with no friction, what is its speed?"⟩,
+      a := ⟨"Động năng ngay trước khi chạm đất bằng thế năng ban đầu: ½·2·v² = 100, nên v = 10 m/s.",
+            "Kinetic energy just before impact equals the initial gravitational potential energy: ½·2·v² = 100, so v = 10 m/s."⟩ },
     { q := ⟨"Bóng đèn 100 W bật liên tục trong 10 giờ dùng bao nhiêu kWh?",
             "A 100 W bulb is on for 10 hours. How many kWh does it use?"⟩,
       a := ⟨"100 W = 0,1 kW; 0,1 kW × 10 giờ = 1 kWh.",

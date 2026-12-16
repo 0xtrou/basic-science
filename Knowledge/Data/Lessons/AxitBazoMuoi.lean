@@ -29,8 +29,8 @@ def facts : List Fact := [
                   "The pH scale runs from 0 to 14: below 7 is acidic, 7 is neutral, above 7 is basic."⟩,
     sources := [{ subject := .hoa, lop := 9 }, { subject := .hoa, lop := 11 }] },
   { id := "ab-ph-trung-tinh", concept := "thang-ph",
-    statement := ⟨"Nước tinh khiết ở 25 °C có pH bằng 7.",
-                  "Pure water at 25 °C has a pH of 7."⟩,
+    statement := ⟨"Nước tinh khiết ở 25 °C có pH bằng 7; mốc trung tính này phụ thuộc nhiệt độ.",
+                  "Pure water at 25 °C has a pH of 7; this neutral point depends on temperature."⟩,
     quantity := some ⟨7, 0, ""⟩,
     sources := [{ subject := .hoa, lop := 11 }] },
   { id := "ab-ph-log", concept := "thang-ph",
@@ -52,14 +52,14 @@ def lesson : Option Lesson := some {
            "Lemons taste sour, soap feels slippery, salt water is salty: behind these are three familiar groups of substances, acids, bases and salts."⟩
   concepts := ["axit-bazo", "muoi", "thang-ph"]
   core := [
-    ⟨"Axit là chất cho ion H⁺ (hạt hiđro mang điện dương) khi tan trong nước; bazơ (kiềm) cho ion OH⁻ (mang điện âm).",
-     "An acid gives H⁺ ions (positively charged hydrogen particles) when dissolved in water; a base (alkali) gives OH⁻ ions (negatively charged)."⟩,
+    ⟨"Axit là chất cho ion H⁺ (hạt hiđro mang điện dương) khi tan trong nước; bazơ cho ion OH⁻ (mang điện âm). Bazơ tan trong nước thì gọi là kiềm.",
+     "An acid gives H⁺ ions (positively charged hydrogen particles) when dissolved in water; a base gives OH⁻ ions (negatively charged); a base that dissolves in water is called an alkali."⟩,
     ⟨"H⁺ gặp OH⁻ thì kết hợp thành nước: H⁺ + OH⁻ → H₂O. Đó là phản ứng trung hòa.",
      "When H⁺ meets OH⁻ they join into water: H⁺ + OH⁻ → H₂O. This is neutralisation."⟩,
     ⟨"Muối gồm ion kim loại (hoặc NH₄⁺) kết hợp với gốc axit; ví dụ NaCl là muối ăn.",
      "A salt is a metal ion (or NH₄⁺) joined to an acid radical (the leftover part of an acid); for example NaCl is table salt."⟩,
-    ⟨"Thang pH chạy từ 0 đến 14: nhỏ hơn 7 là axit, bằng 7 là trung tính, lớn hơn 7 là bazơ.",
-     "The pH scale runs from 0 to 14: below 7 is acidic, 7 is neutral, above 7 is basic."⟩
+    ⟨"Thang pH thường gặp chạy từ 0 đến 14: nhỏ hơn 7 là axit, bằng 7 là trung tính (ở 25 °C), lớn hơn 7 là bazơ.",
+     "The usual pH scale runs from 0 to 14: below 7 is acidic, 7 is neutral (at 25 °C), above 7 is basic."⟩
   ]
   sections := [
     { heading := ⟨"Axit và quỳ tím", "Acids and litmus paper"⟩
@@ -87,8 +87,8 @@ def lesson : Option Lesson := some {
       table := none },
     { heading := ⟨"Muối là gì?", "What is a salt?"⟩
       paras := [
-        ⟨"Muối gồm ion kim loại (hoặc ion amoni NH₄⁺) kết hợp với **gốc axit**, tức phần còn lại của axit sau khi bỏ đi hiđro. Ví dụ: NaCl (muối ăn) và CuSO₄ (đồng sunfat). Liên kết trong muối ăn được nói rõ ở [Bài 3](lesson:lien-ket-hoa-hoc) (liên kết hóa học).",
-         "A salt is a metal ion (or the ammonium ion NH₄⁺) joined to an **acid radical**, the part of an acid left after its hydrogen is removed. Examples: NaCl (table salt) and CuSO₄ (copper sulfate). How the bond in table salt works is explained in [Lesson 3](lesson:lien-ket-hoa-hoc) (chemical bonds)."⟩,
+        ⟨"Muối gồm ion kim loại (hoặc ion amoni NH₄⁺) kết hợp với **gốc axit**, tức phần còn lại của axit sau khi các hiđro đã được thay bằng kim loại. (Muối axit còn giữ lại hiđro, ví dụ NaHCO₃.) Ví dụ: NaCl (muối ăn) và CuSO₄ (đồng sunfat). Liên kết trong muối ăn được nói rõ ở [Bài 3](lesson:lien-ket-hoa-hoc) (liên kết hóa học).",
+         "A salt is a metal ion (or the ammonium ion NH₄⁺) joined to an **acid radical**, the part of an acid left after its hydrogen has been replaced by metal. (Acid salts keep some hydrogen, for example NaHCO₃.) Examples: NaCl (table salt) and CuSO₄ (copper sulfate). How the bond in table salt works is explained in [Lesson 3](lesson:lien-ket-hoa-hoc) (chemical bonds)."⟩,
         ⟨"Dung dịch muối ăn gần trung tính nên không làm đổi màu quỳ tím.",
          "A table-salt solution is nearly neutral, so it does not change the colour of litmus paper."⟩
       ]
@@ -96,10 +96,10 @@ def lesson : Option Lesson := some {
       table := none },
     { heading := ⟨"Thang pH", "The pH scale"⟩
       paras := [
-        ⟨"**pH** là thang đo độ axit hay bazơ của dung dịch, chạy từ 0 đến 14. Nhỏ hơn 7 là axit, bằng 7 là trung tính, lớn hơn 7 là bazơ. Nước tinh khiết ở 25 °C có pH bằng {q:ab-ph-trung-tinh}.",
-         "**pH** is a scale that measures how acidic or basic a solution is, from 0 to 14. Below 7 is acidic, 7 is neutral, above 7 is basic. Pure water at 25 °C has a pH of {q:ab-ph-trung-tinh}."⟩,
-        ⟨"Thang pH không đều từng bậc: mỗi bậc chênh nhau 10 lần lượng H⁺. Dung dịch pH 3 có nhiều H⁺ gấp 10 lần dung dịch pH 4.",
-         "The pH scale is not even: each step is a tenfold change in the amount of H⁺. A pH 3 solution has ten times more H⁺ than a pH 4 solution."⟩,
+        ⟨"**pH** là thang đo độ axit hay bazơ của dung dịch, chạy từ 0 đến 14 (khoảng thường gặp). Nhỏ hơn 7 là axit, bằng 7 là trung tính (ở 25 °C), lớn hơn 7 là bazơ. Nước tinh khiết ở 25 °C có pH bằng {q:ab-ph-trung-tinh}.",
+         "**pH** is a scale that measures how acidic or basic a solution is, over the usual range 0 to 14. Below 7 is acidic, 7 is neutral (at 25 °C), above 7 is basic. Pure water at 25 °C has a pH of {q:ab-ph-trung-tinh}."⟩,
+        ⟨"Thang pH không đều từng bậc: mỗi bậc chênh nhau 10 lần nồng độ H⁺ trong dung dịch loãng. Dung dịch pH 3 có nồng độ H⁺ gấp 10 lần dung dịch pH 4. Đây là nồng độ, không phải tổng lượng H⁺, nên hai dung dịch khác thể tích không nhất thiết có lượng H⁺ chênh nhau 10 lần.",
+         "The pH scale is not even: each step is a tenfold change in H⁺ concentration in a dilute solution. A pH 3 solution has ten times the H⁺ concentration of a pH 4 solution. This is concentration, not total amount, so two solutions of different volumes do not necessarily differ tenfold in H⁺ amount."⟩,
         ⟨"Vì sao nước trung tính? Trong nước tinh khiết, H⁺ và OH⁻ có lượng bằng nhau nên không bên nào trội hơn.",
          "Why is water neutral? Pure water has equal amounts of H⁺ and OH⁻, so neither one dominates."⟩
       ]
@@ -109,8 +109,8 @@ def lesson : Option Lesson := some {
   confusions := [
     ⟨"pH bằng 7 không có nghĩa là “không có ion”. Nước tinh khiết vẫn có H⁺ và OH⁻, chỉ là hai loại bằng nhau.",
      "pH 7 does not mean “no ions”. Pure water still has H⁺ and OH⁻, just in equal amounts."⟩,
-    ⟨"Axit không phải lúc nào cũng nguy hiểm: chanh và giấm là axit yếu. Nhưng axit đậm đặc cần hết sức cẩn thận khi tiếp xúc.",
-     "Acids are not always dangerous: lemon juice and vinegar are weak acids. Concentrated acids, though, need great care when handled."⟩,
+    ⟨"Axit không phải lúc nào cũng nguy hiểm: chanh và giấm là hỗn hợp có chứa axit yếu. Nhưng axit đậm đặc cần hết sức cẩn thận khi tiếp xúc.",
+     "Acids are not always dangerous: lemon juice and vinegar are mixtures that contain weak acids. Concentrated acids, though, need great care when handled."⟩,
     ⟨"Trung hòa không làm các chất “biến mất”: chúng tạo thành nước và muối. Nước muối vẫn còn ion Na⁺ và Cl⁻.",
      "Neutralisation does not make the substances “disappear”: they turn into water and salt. Salt water still contains Na⁺ and Cl⁻ ions."⟩
   ]
@@ -130,8 +130,8 @@ def lesson : Option Lesson := some {
            "Acid (H⁺) and base (OH⁻) drops go into a beaker: they join into water, and the litmus strip changes colour with pH."⟩
     altLong := ⟨"Một cốc nước hình trụ. Hai thanh trượt thêm giọt axit HCl và giọt bazơ NaOH. Hạt đỏ là H⁺, hạt xanh là OH⁻; khi gặp nhau chúng thành hạt nước xám. Hạt cam và tím là Na⁺ và Cl⁻. Giấy quỳ bên cạnh đổi màu theo pH minh họa.",
                "A cylindrical beaker of water. Two sliders add HCl acid drops and NaOH base drops. Red dots are H⁺, blue dots are OH⁻; when they meet they become grey water molecules. Orange and purple dots are Na⁺ and Cl⁻. A litmus strip beside the beaker changes colour with the illustrative pH."⟩
-    caption := ⟨"Minh họa, không phải phép đo thật: pH trong hình tăng giảm đều theo số giọt, còn pH thật thay đổi theo logarit. Kéo thanh trượt để thêm giọt axit hoặc bazơ và xem chúng trung hòa nhau.",
-               "An illustration, not a real measurement: the pH shown rises and falls evenly with the drops, while real pH changes logarithmically. Move the sliders to add acid or base drops and watch them neutralise."⟩
+    caption := ⟨"Minh họa, không phải phép đo thật: pH trong hình tăng giảm đều theo số giọt. Trong thật, pH phụ thuộc theo logarit vào nồng độ H⁺, không phải vào số giọt. Kéo thanh trượt để thêm giọt axit hoặc bazơ và xem chúng trung hòa nhau.",
+               "An illustration, not a real measurement: the pH shown rises and falls evenly with the drops, while in reality pH depends logarithmically on H⁺ concentration, not directly on the number of drops. Move the sliders to add acid or base drops and watch them neutralise."⟩
     data := []
     labels := [
       { key := "acid-label", text := ⟨"Giọt axit HCl cho vào", "Drops of HCl (acid) added"⟩ },

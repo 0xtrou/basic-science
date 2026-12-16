@@ -21,16 +21,16 @@ def facts : List Fact := [
                   "A prokaryotic cell (bacteria) has no nuclear membrane, its DNA lies in a nuclear region; a eukaryotic cell (animals, plants, fungi) has a nucleus wrapped in a membrane, many organelles, and is usually much larger."⟩,
     sources := [{ subject := .sinh, lop := 10 }] },
   { id := "tb-thuc-vat", concept := "te-bao",
-    statement := ⟨"Tế bào thực vật có thêm thành tế bào (xenlulôzơ), lục lạp và không bào lớn; tế bào động vật không có những thứ này.",
-                  "A plant cell also has a cell wall (cellulose), chloroplasts and a large vacuole; an animal cell has none of these."⟩,
+    statement := ⟨"Tế bào thực vật thường có thêm thành tế bào (xenlulôzơ), lục lạp và không bào lớn; tế bào động vật thường không có những thứ này.",
+                  "A plant cell usually also has a cell wall (cellulose), chloroplasts and a large vacuole; an animal cell usually has none of these."⟩,
     sources := [{ subject := .sinh, lop := 6 }] },
   { id := "bq-nhan", concept := "bao-quan",
     statement := ⟨"Nhân chứa ADN và điều khiển hoạt động của tế bào.",
                   "The nucleus holds the DNA and directs the cell's activities."⟩,
     sources := [{ subject := .sinh, lop := 10 }] },
   { id := "bq-ti-the", concept := "bao-quan",
-    statement := ⟨"Ti thể là nơi hô hấp tế bào: biến chất dinh dưỡng thành năng lượng dạng ATP mà tế bào dùng được.",
-                  "Mitochondria carry out cellular respiration: they turn nutrients into ATP, the form of energy the cell can use."⟩,
+    statement := ⟨"Ti thể là nơi hô hấp tế bào: giải phóng năng lượng từ chất dinh dưỡng và tích trữ vào ATP, phân tử mang năng lượng mà tế bào dùng được.",
+                  "Mitochondria carry out cellular respiration: they release energy from nutrients and store it in ATP, a molecule that carries energy the cell can use."⟩,
     sources := [{ subject := .sinh, lop := 10 }] },
   { id := "bq-luc-lap", concept := "bao-quan",
     statement := ⟨"Lục lạp chỉ có ở tế bào thực vật (và tảo), chứa diệp lục và là nơi quang hợp.",
@@ -51,14 +51,14 @@ def lesson : Option Lesson := some {
            "You, a cat and a flower are all built from tiny \"bricks\" called cells."⟩
   concepts := ["te-bao", "bao-quan"]
   core := [
-    ⟨"Tế bào là đơn vị cơ bản của sự sống, gồm màng sinh chất, chất tế bào và nhân.",
-     "The cell is the basic unit of life: it has a cell membrane, cytoplasm and a nucleus."⟩,
+    ⟨"Tế bào là đơn vị cơ bản của sự sống, gồm màng sinh chất, chất tế bào và vùng chứa ADN (ở tế bào nhân thực, vùng này là nhân có màng bao).",
+     "The cell is the basic unit of life: it has a cell membrane, cytoplasm and a region holding DNA (in eukaryotes this region is a nucleus with a membrane)."⟩,
     ⟨"Tế bào nhân sơ (như vi khuẩn) chưa có màng nhân; tế bào nhân thực (động vật, thực vật, nấm) có nhân riêng.",
      "A prokaryotic cell (such as bacteria) has no nuclear membrane; a eukaryotic cell (animals, plants, fungi) has a nucleus of its own."⟩,
-    ⟨"Mỗi bào quan có việc riêng: nhân giữ ADN, ti thể biến thức ăn thành năng lượng ATP, ribôxôm tạo prôtêin.",
-     "Each organelle has its own job: the nucleus holds the DNA, mitochondria turn food into ATP energy, ribosomes make proteins."⟩,
-    ⟨"Tế bào thực vật có thêm thành tế bào, lục lạp và không bào lớn; tế bào động vật thì không có.",
-     "A plant cell also has a cell wall, chloroplasts and a large vacuole; an animal cell does not."⟩
+    ⟨"Mỗi bào quan có việc riêng: nhân giữ ADN, ti thể giải phóng năng lượng từ thức ăn và tích trữ vào ATP, ribôxôm tạo prôtêin.",
+     "Each organelle has its own job: the nucleus holds the DNA, mitochondria release energy from food and store it in ATP, ribosomes make proteins."⟩,
+    ⟨"Tế bào thực vật thường có thêm thành tế bào, lục lạp và không bào lớn; tế bào động vật thường không có.",
+     "A plant cell usually also has a cell wall, chloroplasts and a large vacuole; an animal cell usually does not."⟩
   ]
   sections := [
     { heading := ⟨"Tế bào là gì?", "What is a cell?"⟩
@@ -95,22 +95,22 @@ def lesson : Option Lesson := some {
         header := [⟨"Bào quan", "Organelle"⟩, ⟨"Việc làm", "Job"⟩]
         rows := [
           [⟨"Nhân", "Nucleus"⟩, ⟨"Chứa ADN và điều khiển hoạt động của tế bào.", "Holds the DNA and directs the cell."⟩],
-          [⟨"Ti thể", "Mitochondrion"⟩, ⟨"Hô hấp tế bào: biến chất dinh dưỡng thành năng lượng ATP.", "Cellular respiration: turns nutrients into ATP energy."⟩],
+          [⟨"Ti thể", "Mitochondrion"⟩, ⟨"Hô hấp tế bào: giải phóng năng lượng từ chất dinh dưỡng và tích trữ trong ATP.", "Cellular respiration: releases energy from nutrients and stores it in ATP."⟩],
           [⟨"Lục lạp", "Chloroplast"⟩, ⟨"Chứa diệp lục, nơi quang hợp (chỉ có ở thực vật và tảo).", "Contains chlorophyll, where photosynthesis happens (only in plants and algae)."⟩],
           [⟨"Ribôxôm", "Ribosome"⟩, ⟨"Nơi tổng hợp prôtêin.", "Where proteins are made."⟩]
         ]
       } },
     { heading := ⟨"Động vật và thực vật khác nhau thế nào?", "How do animal and plant cells differ?"⟩
       paras := [
-        ⟨"Tế bào thực vật có thêm **thành tế bào** (làm bằng xenlulôzơ), **lục lạp** và **không bào lớn** (một túi lớn trong tế bào). Tế bào động vật không có những thứ này.",
-         "A plant cell also has a **cell wall** (made of cellulose), **chloroplasts** and a **large vacuole** (one big sac inside the cell). An animal cell has none of these."⟩
+        ⟨"Tế bào thực vật thường có thêm **thành tế bào** (làm bằng xenlulôzơ), **lục lạp** và **không bào lớn** (một túi lớn trong tế bào). Tế bào động vật thường không có những thứ này.",
+         "A plant cell usually also has a **cell wall** (made of cellulose), **chloroplasts** and a **large vacuole** (one big sac inside the cell). An animal cell usually has none of these."⟩
       ]
       bullets := []
       table := none }
   ]
   confusions := [
-    ⟨"Ti thể không tự \"tạo\" năng lượng từ hư không. Nó chuyển năng lượng có sẵn trong thức ăn thành dạng ATP mà tế bào dùng được. Xem thêm [Bài 6](lesson:nang-luong) về năng lượng.",
-     "Mitochondria do not make energy out of nothing. They convert the energy stored in food into ATP, the form the cell can use. See [Lesson 6](lesson:nang-luong) on energy."⟩,
+    ⟨"Ti thể không tự \"tạo\" năng lượng từ hư không. Nó giải phóng năng lượng có sẵn trong thức ăn và tích trữ vào phân tử ATP, thứ mà tế bào dùng được. Xem thêm [Bài 6](lesson:nang-luong) về năng lượng.",
+     "Mitochondria do not make energy out of nothing. They release the energy stored in food and store it in ATP molecules, which the cell can use. See [Lesson 6](lesson:nang-luong) on energy."⟩,
     ⟨"Vi khuẩn vẫn có ADN. Chúng không có màng nhân, nhưng ADN vẫn nằm trong vùng nhân.",
      "Bacteria still have DNA. They have no nuclear membrane, but their DNA still lies in a nuclear region."⟩,
     ⟨"Lục lạp không có ở tế bào động vật. Đừng nhầm với ti thể: cả hai đều là bào quan, nhưng lục lạp là nơi quang hợp.",
@@ -119,9 +119,9 @@ def lesson : Option Lesson := some {
   selfCheck := [
     { q := ⟨"Bộ phận nào có ở tế bào thực vật mà không có ở tế bào động vật?",
             "Which parts does a plant cell have that an animal cell does not?"⟩,
-      a := ⟨"Thành tế bào, lục lạp và không bào lớn.", "The cell wall, chloroplasts and a large vacuole."⟩ },
+      a := ⟨"Thường là thành tế bào, lục lạp (ở các phần xanh) và không bào lớn.", "Usually the cell wall, chloroplasts (in green parts) and a large vacuole."⟩ },
     { q := ⟨"ADN nằm ở đâu trong tế bào người?", "Where is the DNA in a human cell?"⟩,
-      a := ⟨"Trong nhân.", "In the nucleus."⟩ },
+      a := ⟨"Phần lớn nằm trong nhân; ti thể cũng có ADN riêng.", "Most of it is in the nucleus; mitochondria also carry their own DNA."⟩ },
     { q := ⟨"Vi khuẩn là tế bào nhân sơ hay nhân thực?", "Is a bacterium a prokaryotic or a eukaryotic cell?"⟩,
       a := ⟨"Nhân sơ.", "Prokaryotic."⟩ }
   ]
@@ -150,7 +150,7 @@ def lesson : Option Lesson := some {
       { key := "desc-none", text := ⟨"Kéo để xoay tế bào, rồi chọn một bộ phận.", "Drag to turn the cell, then pick a part."⟩ },
       { key := "desc-membrane", text := ⟨"Màng mỏng bao quanh, kiểm soát chất đi vào và đi ra.", "A thin skin around the cell that controls what goes in and out."⟩ },
       { key := "desc-nucleus", text := ⟨"Chứa ADN và điều khiển hoạt động của tế bào.", "Holds the DNA and directs the cell."⟩ },
-      { key := "desc-mito", text := ⟨"Nơi hô hấp tế bào: biến chất dinh dưỡng thành năng lượng ATP.", "Where cellular respiration turns nutrients into ATP energy."⟩ },
+      { key := "desc-mito", text := ⟨"Nơi hô hấp tế bào: giải phóng năng lượng từ chất dinh dưỡng và tích trữ trong ATP.", "Where cellular respiration releases energy from nutrients and stores it in ATP."⟩ },
       { key := "desc-chloro", text := ⟨"Chứa diệp lục, nơi quang hợp (chỉ có ở thực vật).", "Contain chlorophyll, where photosynthesis happens (plants only)."⟩ },
       { key := "desc-ribo", text := ⟨"Những hạt nhỏ tổng hợp prôtêin.", "Tiny grains that make proteins."⟩ },
       { key := "desc-wall", text := ⟨"Lớp vỏ cứng ngoài màng, giữ hình dạng tế bào (chỉ có ở thực vật).", "A tough layer outside the membrane that keeps the cell's shape (plants only)."⟩ },

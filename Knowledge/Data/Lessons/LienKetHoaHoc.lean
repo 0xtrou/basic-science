@@ -9,16 +9,16 @@ def facts : List Fact := [
                   "Atoms bond so that the outer shell holds 8 electrons (2 for H and He) like a noble gas: the octet rule, a tendency rather than a strict law."⟩,
     sources := [{ subject := .hoa, lop := 10 }] },
   { id := "lk-ion-dinh-nghia", concept := "lien-ket-ion",
-    statement := ⟨"Liên kết ion tạo giữa kim loại và phi kim: kim loại nhường electron thành ion dương, phi kim nhận electron thành ion âm, hai ion trái dấu hút nhau bằng lực hút tĩnh điện.",
-                  "An ionic bond forms between a metal and a non-metal: the metal gives away electrons and becomes a positive ion, the non-metal takes them and becomes a negative ion, and the opposite charges attract."⟩,
+    statement := ⟨"Liên kết ion thường tạo giữa kim loại và phi kim: kim loại nhường electron thành ion dương, phi kim nhận electron thành ion âm, hai ion trái dấu hút nhau bằng lực hút tĩnh điện.",
+                  "An ionic bond often forms between a metal and a non-metal: the metal gives away electrons and becomes a positive ion, the non-metal takes them and becomes a negative ion, and the opposite charges attract."⟩,
     sources := [{ subject := .hoa, lop := 10 }] },
   { id := "lk-nacl-vi-du", concept := "lien-ket-ion",
     statement := ⟨"Na (2, 8, 1) nhường 1 electron thành Na⁺ (2, 8); Cl (2, 8, 7) nhận 1 electron thành Cl⁻ (2, 8, 8).",
                   "Na (2, 8, 1) gives one electron and becomes Na⁺ (2, 8); Cl (2, 8, 7) takes it and becomes Cl⁻ (2, 8, 8)."⟩,
     sources := [{ subject := .hoa, lop := 10 }] },
   { id := "lk-nacl-tinh-the", concept := "lien-ket-ion",
-    statement := ⟨"NaCl là tinh thể gồm rất nhiều ion Na⁺ và Cl⁻ xen kẽ, không có phân tử NaCl riêng lẻ.",
-                  "NaCl is a crystal of countless Na⁺ and Cl⁻ ions side by side; there is no separate NaCl molecule."⟩,
+    statement := ⟨"NaCl rắn là tinh thể gồm rất nhiều ion Na⁺ và Cl⁻ xen kẽ, không có phân tử NaCl riêng lẻ.",
+                  "Solid NaCl is a crystal of countless Na⁺ and Cl⁻ ions side by side; there is no separate NaCl molecule."⟩,
     sources := [{ subject := .hoa, lop := 10 }] },
   { id := "lk-nacl-nong-chay", concept := "lien-ket-ion",
     statement := ⟨"NaCl nóng chảy ở khoảng 801 °C.",
@@ -59,12 +59,12 @@ def lesson : Option Lesson := some {
   core := [
     ⟨"Nguyên tử thường liên kết để lớp electron ngoài cùng đầy, giống khí hiếm.",
      "Atoms usually bond so that their outer shell fills up, like a noble gas."⟩,
-    ⟨"Liên kết ion: kim loại cho electron, phi kim nhận electron, hai ion trái dấu hút nhau.",
-     "Ionic bond: a metal gives electrons, a non-metal takes them, and the opposite ions attract."⟩,
+    ⟨"Liên kết ion: thường gặp giữa kim loại (cho electron) và phi kim (nhận electron). Bản chất là lực hút tĩnh điện giữa hai ion trái dấu; ví dụ NH₄Cl có ion amoni NH₄⁺ không chứa kim loại.",
+     "Ionic bond: often formed between a metal (gives electrons) and a non-metal (takes them). At heart it is electrostatic attraction between oppositely charged ions; for example NH₄Cl contains the ammonium ion NH₄⁺, which has no metal."⟩,
     ⟨"Liên kết cộng hóa trị: các nguyên tử phi kim dùng chung cặp electron.",
      "Covalent bond: non-metal atoms share pairs of electrons."⟩,
-    ⟨"Kim loại với phi kim thường tạo liên kết ion; phi kim với phi kim tạo liên kết cộng hóa trị.",
-     "A metal with a non-metal usually forms an ionic bond; two non-metals form a covalent bond."⟩
+    ⟨"Kim loại với phi kim thường tạo liên kết ion; phi kim với phi kim thường tạo liên kết cộng hóa trị.",
+     "A metal with a non-metal usually forms an ionic bond; two non-metals usually form a covalent bond."⟩
   ]
   sections := [
     { heading := ⟨"Vì sao nguyên tử liên kết?", "Why do atoms bond?"⟩
@@ -78,8 +78,8 @@ def lesson : Option Lesson := some {
       paras := [
         ⟨"Trong **muối ăn** (natri clorua, NaCl), natri (Na) có 1 electron ở lớp ngoài cùng, còn clo (Cl) có 7. Na nhường 1 electron cho Cl. Khi đó hai nguyên tử trở thành hai ion trái dấu và hút nhau.",
          "In **table salt** (sodium chloride, NaCl), sodium (Na) has 1 outer electron and chlorine (Cl) has 7. Na gives one electron to Cl. The two atoms then become oppositely charged ions that attract each other."⟩,
-        ⟨"NaCl không tồn tại thành từng phân tử riêng lẻ. Nó là tinh thể gồm rất nhiều ion Na⁺ và Cl⁻ xếp xen kẽ, và nóng chảy ở khoảng {q:lk-nacl-nong-chay}.",
-         "NaCl does not exist as separate molecules. It is a crystal of countless Na⁺ and Cl⁻ ions packed side by side, and it melts at about {q:lk-nacl-nong-chay}."⟩
+        ⟨"Ở thể rắn, NaCl không tồn tại thành từng phân tử riêng lẻ. Nó là tinh thể gồm rất nhiều ion Na⁺ và Cl⁻ xếp xen kẽ, và nóng chảy ở khoảng {q:lk-nacl-nong-chay}.",
+         "In the solid state NaCl does not exist as separate molecules. It is a crystal of countless Na⁺ and Cl⁻ ions packed side by side, and it melts at about {q:lk-nacl-nong-chay}."⟩
       ]
       bullets := [
         ⟨"Na (2, 8, 1) nhường 1 electron thành Na⁺ (2, 8).", "Na (2, 8, 1) gives 1 electron and becomes Na⁺ (2, 8)."⟩,
@@ -109,8 +109,8 @@ def lesson : Option Lesson := some {
       } }
   ]
   confusions := [
-    ⟨"NaCl không phải là một phân tử riêng lẻ mà là một tinh thể gồm vô số ion Na⁺ và Cl⁻.",
-     "NaCl is not a single molecule; it is a crystal made of countless Na⁺ and Cl⁻ ions."⟩,
+    ⟨"Ở thể rắn, NaCl không phải là một phân tử riêng lẻ mà là một tinh thể gồm vô số ion Na⁺ và Cl⁻. (Trong hơi, NaCl có thể tồn tại dưới dạng phân tử riêng lẻ.)",
+     "In the solid, NaCl is not a single molecule; it is a crystal made of countless Na⁺ and Cl⁻ ions. (In vapour, NaCl can exist as separate molecules.)"⟩,
     ⟨"Muối ăn rắn có ion nhưng không dẫn điện, vì các ion bị giữ cố định. Khi nóng chảy hoặc tan trong nước, các ion mới di chuyển tự do và dẫn điện. Kim loại dẫn điện theo cách khác, xem [Bài 4](lesson:kim-loai-dan-dien-va-chat-tro).",
      "Solid table salt contains ions but does not conduct, because its ions are held in place. Melted or dissolved in water, the ions move freely and conduct. Metals conduct in a different way; see [Lesson 4](lesson:kim-loai-dan-dien-va-chat-tro)."⟩,
     ⟨"Ion không phải nguyên tử 'hỏng'. Na⁺ và Cl⁻ bền vì lớp ngoài cùng của chúng đã đủ 8 electron.",
@@ -121,8 +121,8 @@ def lesson : Option Lesson := some {
             "What kind of bond is in NaCl, and where do the electrons go?"⟩,
       a := ⟨"Liên kết ion. Na nhường 1 electron cho Cl.",
             "An ionic bond. Na gives one electron to Cl."⟩ },
-    { q := ⟨"Vì sao H₂O là liên kết cộng hóa trị?",
-            "Why is H₂O a covalent bond?"⟩,
+    { q := ⟨"Vì sao các liên kết O–H trong phân tử H₂O là liên kết cộng hóa trị?",
+            "Why are the O–H bonds in a water molecule covalent?"⟩,
       a := ⟨"Vì O và H đều là phi kim, và chúng dùng chung các cặp electron.",
             "Because O and H are both non-metals, and they share pairs of electrons."⟩ },
     { q := ⟨"Vì sao NaCl rắn không dẫn điện, còn nước muối thì dẫn điện?",
