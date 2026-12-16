@@ -200,7 +200,7 @@ async function visit(context, prof, pg, base, root, full, summaries, requireMode
         fontsCss: !!document.querySelector('link[href^="/vendor/goozz/fonts.css"]'),
         material: document.body.dataset.material,
         gzPage: getComputedStyle(document.documentElement).getPropertyValue('--gz-page').trim(),
-        fontLoaded: document.fonts.check('16px "Goozz Sans Text"'),
+        fontLoaded: document.fonts.check('16px "Space Grotesk"'),
         bodyFont: getComputedStyle(document.body).fontFamily,
         plainButtons: [...document.querySelectorAll('button')].filter((b) => !gzClass.test(b.className)).map((b) => b.outerHTML.slice(0, 120)),
         plainRanges: [...document.querySelectorAll('input[type=range]')].filter((r) => !r.classList.contains('kn-range')).map((r) => r.outerHTML.slice(0, 120)),
@@ -216,8 +216,8 @@ async function visit(context, prof, pg, base, root, full, summaries, requireMode
     if (!gz.fontsCss) reasons.push('missing link /vendor/goozz/fonts.css');
     if (!gz.gzPage) reasons.push('--gz-page is empty: Goozz CSS not loaded');
     if (gz.material !== "business") reasons.push("missing Goozz Business material");
-    if (!gz.fontLoaded) reasons.push('font "Goozz Sans Text" not loaded');
-    if (!gz.bodyFont.startsWith('"Goozz Sans Text"')) reasons.push(`body font-family is ${gz.bodyFont}`);
+    if (!gz.fontLoaded) reasons.push('font "Space Grotesk" not loaded');
+    if (!gz.bodyFont.startsWith('"Space Grotesk"')) reasons.push(`body font-family is ${gz.bodyFont}`);
     for (const h of gz.plainButtons) reasons.push(`button without gz class: ${h}`);
     for (const h of gz.plainRanges) reasons.push(`range without kn-range class: ${h}`);
     if (gz.toggleOutside) reasons.push(`${gz.toggleOutside} gz-toggle outside a .gz-toggle-group`);

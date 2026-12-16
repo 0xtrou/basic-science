@@ -380,7 +380,7 @@ function renderHome(k, lang, staticDir = STATIC) {
   const wave = `<section class="scope" hidden>
       <header><span aria-hidden="true">● ● ●</span> ${lang === 'vi' ? 'Phòng thực hành' : 'Playground'} / 01</header>
       <svg viewBox="0 0 400 180" role="img" aria-label="${lang === 'vi' ? 'Sóng hình sin trong một giây' : 'One second of a sine wave'}">
-        <path d="M0 90H400" stroke="var(--gz-outline-soft)"/><polyline fill="none" stroke="var(--gz-primary)" stroke-width="4"/>
+        <path d="M0 90H400" stroke="var(--gz-outline-soft)"/><polyline pathLength="1" fill="none" stroke="var(--gz-primary)" stroke-width="4"/>
       </svg>
       <div><label for="frequency">${lang === 'vi' ? 'Tần số' : 'Frequency'}</label><output for="frequency"></output>
       <input id="frequency" class="kn-range" type="range" min="1" max="8" value="3">
@@ -390,8 +390,8 @@ function renderHome(k, lang, staticDir = STATIC) {
     TITLE: esc(U.homeTitle), DESCRIPTION: esc(U.homeIntro), H1: vi?'Góc học tập':'My learning', INTRO: '',
     CANONICAL: SITE + homeUrl(lang), ALT_LINKS: altLinks(homeUrl('vi'), homeUrl('en')),
     LANG_SWITCH: langSwitch(lang, homeUrl(otherLang(lang))),
-    EYEBROW: 'Solo Engineer / Academy',
-    PREVIEW: `<aside class="overview gz-card"><strong>${vi?'Tiến độ':'Your progress'}</strong><b id="completed">0 / ${k.lessons.length}</b><progress max="${k.lessons.length}" value="0"></progress><span id="score"></span><span id="study-time"></span><a href="#practice">${vi?'Ôn tập':'Review'} →</a></aside>`,
+    EYEBROW: 'Solo Engineer &nbsp; / &nbsp; Science Academy',
+    PREVIEW: `<div class="orbit" aria-hidden="true"></div><a class="credit" href="https://images.nasa.gov/details/as08-14-2383">Earthrise · Apollo 8 / NASA ↗</a><aside class="overview gz-card"><strong>${vi?'Tiến độ':'Your progress'}</strong><b id="completed">0 / ${k.lessons.length}</b><progress max="${k.lessons.length}" value="0"></progress><span id="score"></span><span id="study-time"></span><a href="#practice">${vi?'Ôn tập':'Review'} →</a></aside>`,
     STATS: '',
     HERO_CTA: `<div class="finder" hidden>
       <input class="gz-input" type="search" aria-label="${lang === 'vi' ? 'Tìm bài học' : 'Find a lesson'}" placeholder="${lang === 'vi' ? 'Tìm bài học, ví dụ ánh sáng…' : 'Find a lesson, e.g. light…'}">
@@ -661,7 +661,7 @@ function selftest() {
     need(n === 18, `page count 18, got ${n}`);
     const vi = read('bai/bai-a/index.html');
     const en = read('en/lesson/bai-a/index.html');
-    need(vi.includes('<html lang="vi">') && en.includes('<html lang="en">'), 'html lang');
+    need(vi.includes('<html lang="vi" data-theme="dark">') && en.includes('<html lang="en" data-theme="dark">'), 'html lang');
     for (const [html, lang] of [[vi, 'vi'], [en, 'en']]) {
       need(html.includes(`<link rel="canonical" href="${SITE}${lessonUrl('bai-a', lang)}">`), `canonical ${lang}`);
       need(html.includes(`hreflang="vi" href="${SITE}/bai/bai-a/"`), `hreflang vi ${lang}`);
@@ -699,7 +699,7 @@ function selftest() {
     need(bLesson.includes('gz-badge--reward'), 'hoa badge colour');
     const pageB = read('bai/bai-b/index.html');
     need(!pageB.includes('rel="prev"') && pageB.includes('rel="next" href="/hoa-hoc/"') && pageB.includes('Hoàn thành khoá học'), 'no prev across courses, finish link to the course page');
-    need(read('index.html').includes('<html lang="en">'), 'default homepage is English');
+    need(read('index.html').includes('<html lang="en" data-theme="dark">'), 'default homepage is English');
     const home = read('vi.html');
     const sitemap = read('sitemap.xml');
     need(sitemap.includes('<loc>' + SITE + '/vi</loc>') && !sitemap.includes('/en/quantum/'), 'sitemap excludes empty courses');

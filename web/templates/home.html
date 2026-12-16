@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="{{LANG}}">
+<html lang="{{LANG}}" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -11,9 +11,9 @@
   <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#F5F6FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#101629" media="(prefers-color-scheme: dark)">
-  <link rel="preload" href="/vendor/goozz/fonts/GoozzSansText-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <meta name="theme-color" content="#080e14" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#080e14" media="(prefers-color-scheme: dark)">
+  <link rel="preload" href="/assets/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/vendor/goozz/fonts.css">
   <link rel="stylesheet" href="/vendor/goozz/goozz.css">
   <link rel="stylesheet" href="/assets/css/style.css">
@@ -23,7 +23,7 @@
   <a class="skip-link" href="#main">{{ui.skip}}</a>
   <header class="site-header">
     <div class="site-header__in">
-      <a class="site-header__brand" href="{{HOME_HREF}}"><img src="/assets/img/logo.svg" alt="" width="32" height="32"><span class="site-header__name">{{ui.siteName}}</span></a>
+      <a class="site-header__brand" aria-label="{{ui.siteName}}" href="{{HOME_HREF}}"><img src="/assets/img/academy.webp" width="42" height="42" alt=""><span class="site-header__name">{{ui.siteName}}</span></a>
       <nav class="site-nav" aria-label="{{ui.mainNav}}"><a class="gz-button gz-button--ghost gz-button--sm" href="{{HOME_HREF}}#khoa-hoc">{{ui.courses}}</a><a class="nav-extra" href="{{HOME_HREF}}#practice">{{ui.practice}}</a><a class="nav-extra" href="{{HOME_HREF}}#playground">Playground</a>{{NAV_COURSE}}</nav>
       <div class="site-header__tools">{{SOUND_TOGGLE}}{{LANG_SWITCH}}</div>
     </div>
