@@ -46,13 +46,16 @@ def lesson : Option Lesson := some {
     ⟨"$\\Delta_rG=\\Delta_rG^\\circ+RT\\ln Q=-nFE$", "$\\Delta_rG=\\Delta_rG^\\circ+RT\\ln Q=-nFE$"⟩,
     ⟨"$E=E^\\circ-\\frac{RT}{nF}\\ln Q$", "$E=E^\\circ-\\frac{RT}{nF}\\ln Q$"⟩]
   sections := [
+    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Phản ứng oxi hóa khử và năng lượng Gibbs", "**Prerequisites** · Redox reactions and Gibbs energy"⟩, ⟨"Điện áp cân bằng dự báo chiều thuận lợi nhưng không cho biết tốc độ trao đổi electron.", "Equilibrium voltage predicts favorable direction while electron transfer rates require kinetics."⟩] },
     { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
       ⟨"$F$ là hằng số Faraday. $n$ là số electron trao đổi theo phương trình.", "$F$ denotes Faraday constant. $n$ denotes electrons transferred per reaction as written."⟩,
       ⟨"$\\ln Q=(\\ln10)\\log_{10}Q$", "$\\ln Q=(\\ln10)\\log_{10}Q$"⟩,
       ⟨"Số electron trao đổi phải ứng với phương trình đã cân bằng. Suất điện động dương biểu thị thuận lợi nhiệt động theo chiều đã chọn. Hàng rào hoạt hóa vẫn có thể làm phản ứng chậm.", "Electron count must match the balanced equation. Positive cell potential indicates thermodynamic favorability as written. Activation barriers may still make the reaction slow."⟩] },
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$T=298\\,\\mathrm K,\\ n=2,\\ Q=100$", "$T=298\\,\\mathrm K,\\ n=2,\\ Q=100$"⟩,
-      ⟨"$E-E^\\circ=-\\frac{RT}{2F}\\ln100\\approx-0.0591\\,\\mathrm V$", "$E-E^\\circ=-\\frac{RT}{2F}\\ln100\\approx-0.0591\\,\\mathrm V$"⟩] }]
+      ⟨"$E-E^\\circ=-\\frac{RT}{2F}\\ln100\\approx-0.0591\\,\\mathrm V$", "$E-E^\\circ=-\\frac{RT}{2F}\\ln100\\approx-0.0591\\,\\mathrm V$"⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Đối chiếu điện áp hở mạch của pin ở hai hoạt độ ion.", "Compare open-circuit cell voltages at two ionic activities."⟩] },
+    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Marcus xây dựng lý thuyết chuyển electron có xét tái tổ chức môi trường.", "Marcus models electron transfer with environmental reorganization."⟩] }]
   confusions := [⟨"Dãy hoạt động chỉ là quy tắc định tính. Hoạt độ có thể thay đổi chiều tự diễn biến.", "The activity series is qualitative. Activities can reverse the spontaneous direction."⟩]
   selfCheck := [
     { q := ⟨"Tại cân bằng, suy ra hằng số cân bằng từ thế chuẩn.", "At equilibrium derive the equilibrium constant from standard cell potential."⟩, a := ⟨"$E=0,\\ Q=K\\Rightarrow K=\\exp\\left(\\frac{nFE^\\circ}{RT}\\right)$", "$E=0,\\ Q=K\\Rightarrow K=\\exp\\left(\\frac{nFE^\\circ}{RT}\\right)$"⟩ },

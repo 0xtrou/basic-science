@@ -67,13 +67,16 @@ def lesson : Option Lesson := some {
     ⟨"$mL^2\\ddot\\theta=-mgL\\sin\\theta$", "$mL^2\\ddot\\theta=-mgL\\sin\\theta$"⟩,
     ⟨"$\\sin\\theta\\approx\\theta\\Rightarrow T_0=2\\pi\\sqrt{L/g}$", "$\\sin\\theta\\approx\\theta\\Rightarrow T_0=2\\pi\\sqrt{L/g}$"⟩]
   sections := [
+    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Mômen lực và góc radian", "**Prerequisites** · Torque and radians"⟩, ⟨"Đồng hồ con lắc cần chu kỳ ổn định khi biên độ giảm dần do ma sát.", "Pendulum clocks need stable periods as friction reduces amplitude."⟩] },
     { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
       ⟨"$L$ là chiều dài dây. $\\theta_0$ là biên độ góc theo radian.", "$L$ denotes pendulum length. $\\theta_0$ denotes amplitude in radians."⟩,
       ⟨"$\\ddot\\theta+(g/L)\\theta\\approx0,\\quad\\omega_0=\\sqrt{g/L}$", "$\\ddot\\theta+(g/L)\\theta\\approx0,\\quad\\omega_0=\\sqrt{g/L}$"⟩,
       ⟨"Tuyến tính hóa quanh cân bằng bền đòi hỏi góc nhỏ tính bằng radian. Khi biên độ tăng, chu kỳ thực dài hơn dự đoán tuyến tính.", "Linearization about stable equilibrium requires a small angle in radians. Larger amplitudes lengthen the period beyond the linear prediction."⟩] },
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$L=0.25\\,\\mathrm m,\\ g=9.81\\,\\mathrm{m/s^2}$", "$L=0.25\\,\\mathrm m,\\ g=9.81\\,\\mathrm{m/s^2}$"⟩,
-      ⟨"$T_0=2\\pi\\sqrt{0.25/9.81}\\,\\mathrm s\\approx1.00\\,\\mathrm s$", "$T_0=2\\pi\\sqrt{0.25/9.81}\\,\\mathrm s\\approx1.00\\,\\mathrm s$"⟩] }]
+      ⟨"$T_0=2\\pi\\sqrt{0.25/9.81}\\,\\mathrm s\\approx1.00\\,\\mathrm s$", "$T_0=2\\pi\\sqrt{0.25/9.81}\\,\\mathrm s\\approx1.00\\,\\mathrm s$"⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Đo thời gian mười chu kỳ ở hai biên độ để kiểm tra sai số góc nhỏ.", "Time ten swings at two amplitudes to test small-angle error."⟩] },
+    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Xét sự phụ thuộc của chu kỳ vào biên độ lớn.", "Examines the period beyond small oscillations."⟩] }]
   confusions := [⟨"Tăng gấp đôi độ dài chỉ làm chu kỳ góc nhỏ tăng theo căn bậc hai của hai.", "Doubling the length increases the small-angle period by a factor of the square root of two."⟩]
   selfCheck := [
     { q := ⟨"Ước lượng hiệu chỉnh tương đối bậc thấp nhất ở biên độ 0,2 radian.", "Estimate the leading relative correction at 0.2 radians."⟩, a := ⟨"$\\frac{T-T_0}{T_0}\\approx\\frac{\\theta_0^2}{16}=0.0025$", "$\\frac{T-T_0}{T_0}\\approx\\frac{\\theta_0^2}{16}=0.0025$"⟩ },

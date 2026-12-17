@@ -59,13 +59,16 @@ def lesson : Option Lesson := some {
     ⟨"$\\psi_\\pm=\\frac{\\phi_A\\pm\\phi_B}{\\sqrt{2(1\\pm S)}}$", "$\\psi_\\pm=\\frac{\\phi_A\\pm\\phi_B}{\\sqrt{2(1\\pm S)}}$"⟩,
     ⟨"$\\mathrm{BO}=\\frac{N_{\\rm b}-N_{\\rm a}}2$", "$\\mathrm{BO}=\\frac{N_{\\rm b}-N_{\\rm a}}2$"⟩]
   sections := [
+    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Hàm sóng và nguyên lý chồng chập", "**Prerequisites** · Wavefunctions and superposition"⟩, ⟨"Một cặp electron không giải thích được mọi liên kết. Cần đếm mức chiếm của cả obitan phản liên kết.", "Electron pairs alone cannot explain every bond. Antibonding occupations also matter."⟩] },
     { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
       ⟨"$S$ là tích phân xen phủ của hai obitan thực đã chuẩn hóa. $N_{\\rm b},N_{\\rm a}$ là số electron liên kết và phản liên kết.", "$S$ denotes overlap of the normalized real orbitals. $N_{\\rm b},N_{\\rm a}$ denotes bonding and antibonding populations."⟩,
       ⟨"$S=\\int\\phi_A(\\mathbf r)\\phi_B(\\mathbf r)\\,d^3r$", "$S=\\int\\phi_A(\\mathbf r)\\phi_B(\\mathbf r)\\,d^3r$"⟩,
       ⟨"Với hai obitan nguyên tử 1s, tổ hợp cùng pha tăng mật độ giữa hai hạt nhân. Lấy số electron liên kết trừ số phản liên kết để ước lượng bậc liên kết, không suy ra trực tiếp năng lượng phân ly.", "For two atomic 1s orbitals the in-phase combination builds density between nuclei. Bonding minus antibonding occupancy estimates bond order but does not directly give dissociation energy."⟩] },
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$N_{\\rm b}=8,\\ N_{\\rm a}=4$", "$N_{\\rm b}=8,\\ N_{\\rm a}=4$"⟩,
-      ⟨"$\\mathrm{BO}=(8-4)/2=2$", "$\\mathrm{BO}=(8-4)/2=2$"⟩] }]
+      ⟨"$\\mathrm{BO}=(8-4)/2=2$", "$\\mathrm{BO}=(8-4)/2=2$"⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"So sánh phân tử hydro với ion của nó để dự đoán xu hướng độ dài liên kết.", "Compare hydrogen and its molecular ion to predict bond length trends."⟩] },
+    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Phân tích liên kết một và ba electron, những trường hợp vượt ngoài mô hình cặp đơn giản.", "Examines one- and three-electron bonds beyond simple pairing."⟩] }]
   confusions := [⟨"Không coi mọi cặp electron trong phân tử là cặp liên kết.", "Not every electron pair in a molecule contributes to bonding."⟩]
   selfCheck := [
     { q := ⟨"Ion hóa phân tử hydro từ trạng thái cơ bản làm đổi bậc liên kết ra sao?", "How does ionizing ground-state molecular hydrogen affect bond order?"⟩, a := ⟨"$\\mathrm{BO}(\\mathrm H_2)=1,\\quad\\mathrm{BO}(\\mathrm H_2^+)=1/2$", "$\\mathrm{BO}(\\mathrm H_2)=1,\\quad\\mathrm{BO}(\\mathrm H_2^+)=1/2$"⟩ },

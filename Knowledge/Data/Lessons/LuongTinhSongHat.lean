@@ -15,13 +15,16 @@ def lesson : Option Lesson := some {
     ⟨"$\\frac{p^2}{2m_e}=eU,\\quad\\lambda=\\frac hp$", "$\\frac{p^2}{2m_e}=eU,\\quad\\lambda=\\frac hp$"⟩,
     ⟨"$\\lambda=\\frac h{\\sqrt{2m_e eU}}$", "$\\lambda=\\frac h{\\sqrt{2m_e eU}}$"⟩]
   sections := [
+    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Động lượng và động năng", "**Prerequisites** · Momentum and kinetic energy"⟩, ⟨"Chùm electron cũng tạo cực đại nhiễu xạ khi đi qua cấu trúc tuần hoàn.", "Electron beams form diffraction peaks from periodic structures."⟩] },
     { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
       ⟨"$e$ là độ lớn điện tích electron. $p$ là độ lớn động lượng.", "$e$ denotes elementary charge. $p$ denotes momentum magnitude."⟩,
       ⟨"$p=\\sqrt{2m_e eU},\\quad eU\\ll m_e c^2$", "$p=\\sqrt{2m_e eU},\\quad eU\\ll m_e c^2$"⟩,
       ⟨"Đồ thị dùng hệ số gần đúng khi điện áp tính bằng volt và bước sóng tính bằng nanomét. Động năng phải nhỏ so với năng lượng nghỉ.", "The plot uses a rounded coefficient for volts and nanometres. Kinetic energy must be small compared with rest energy."⟩] },
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$U=100\\,\\mathrm V$", "$U=100\\,\\mathrm V$"⟩,
-      ⟨"$\\lambda\\approx\\frac{1.226}{\\sqrt{100}}\\,\\mathrm{nm}=0.1226\\,\\mathrm{nm}$", "$\\lambda\\approx\\frac{1.226}{\\sqrt{100}}\\,\\mathrm{nm}=0.1226\\,\\mathrm{nm}$"⟩] }]
+      ⟨"$\\lambda\\approx\\frac{1.226}{\\sqrt{100}}\\,\\mathrm{nm}=0.1226\\,\\mathrm{nm}$", "$\\lambda\\approx\\frac{1.226}{\\sqrt{100}}\\,\\mathrm{nm}=0.1226\\,\\mathrm{nm}$"⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Ước lượng bước sóng chùm electron năng lượng thấp trước khi phân tích nhiễu xạ.", "Estimate low-energy electron wavelengths before interpreting diffraction."⟩] },
+    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Ghi nhận tán xạ electron trên đơn tinh thể nickel, bằng chứng về tính sóng.", "Reports electron scattering by a nickel crystal as evidence of wave behavior."⟩] }]
   confusions := [⟨"Ở điện áp rất cao cần dùng quan hệ năng lượng và động lượng tương đối tính.", "At high voltage use the relativistic energy–momentum relation."⟩]
   selfCheck := [
     { q := ⟨"Muốn giảm bước sóng còn một phần ba phải tăng điện áp bao nhiêu lần?", "By what factor must voltage increase to cut wavelength to one third?"⟩, a := ⟨"$U'/U=(\\lambda/\\lambda')^2=9$", "$U'/U=(\\lambda/\\lambda')^2=9$"⟩ },

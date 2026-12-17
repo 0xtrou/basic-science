@@ -69,13 +69,16 @@ def lesson : Option Lesson := some {
     ⟨"$\\mathbf v_n=-\\mu_n\\mathbf E,\\quad\\mathbf v_p=\\mu_p\\mathbf E$", "$\\mathbf v_n=-\\mu_n\\mathbf E,\\quad\\mathbf v_p=\\mu_p\\mathbf E$"⟩,
     ⟨"$\\sigma=q(n\\mu_n+p\\mu_p)$", "$\\sigma=q(n\\mu_n+p\\mu_p)$"⟩]
   sections := [
+    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Điện tích và vận tốc trôi", "**Prerequisites** · Charge and drift velocity"⟩, ⟨"Dòng điện trong bán dẫn có hai loại hạt tải. Hướng trôi trái nhau vẫn tạo dòng quy ước cùng chiều.", "Two carrier types drift oppositely in semiconductors yet contribute current in the same direction."⟩] },
     { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
       ⟨"$n,p$ là mật độ electron và lỗ trống. $\\mu_n,\\mu_p$ là độ linh động của từng loại hạt tải.", "$n,p$ denotes electron and hole densities. $\\mu_n,\\mu_p$ denotes respective carrier mobilities."⟩,
       ⟨"$\\mathbf J=q(p\\mathbf v_p-n\\mathbf v_n)$", "$\\mathbf J=q(p\\mathbf v_p-n\\mathbf v_n)$"⟩,
       ⟨"Dùng độ lớn điện tích nguyên tố. Mật độ hạt tải tự do có thể khác mật độ pha tạp. Tán xạ do tạp chất làm thay đổi độ linh động.", "Use the positive elementary charge. Free carrier density can differ from dopant density. Impurity scattering affects mobility."⟩] },
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$n=10^{21}\\,\\mathrm{m^{-3}},\\ \\mu_n=0.1\\,\\mathrm{m^2/(V\\,s)}$", "$n=10^{21}\\,\\mathrm{m^{-3}},\\ \\mu_n=0.1\\,\\mathrm{m^2/(V\\,s)}$"⟩,
-      ⟨"$\\sigma_n=qn\\mu_n\\approx16\\,\\mathrm{S/m}$", "$\\sigma_n=qn\\mu_n\\approx16\\,\\mathrm{S/m}$"⟩] }]
+      ⟨"$\\sigma_n=qn\\mu_n\\approx16\\,\\mathrm{S/m}$", "$\\sigma_n=qn\\mu_n\\approx16\\,\\mathrm{S/m}$"⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Ước lượng độ dẫn màng bán dẫn từ mật độ và độ linh động đo được.", "Estimate film conductivity from carrier density and mobility measurements."⟩] },
+    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Giới thiệu transistor tiếp xúc điểm, ứng dụng điều khiển dòng trong bán dẫn.", "Introduces the point-contact transistor as a device for controlling semiconductor current."⟩] }]
   confusions := [⟨"Gradient mật độ còn có thể tạo dòng khuếch tán khi không có điện trường.", "Density gradients can drive diffusion current even without a field."⟩]
   selfCheck := [
     { q := ⟨"Nếu mật độ electron gấp đôi nhưng độ linh động giảm một phần tư thì độ dẫn riêng do electron thay đổi thế nào?", "If electron density doubles but mobility falls by one quarter, how does electron conductivity change?"⟩, a := ⟨"$\\sigma'_n/\\sigma_n=2(1-0.25)=1.5$", "$\\sigma'_n/\\sigma_n=2(1-0.25)=1.5$"⟩ },

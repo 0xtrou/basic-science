@@ -16,13 +16,16 @@ def lesson : Option Lesson := some {
     ⟨"$\\frac{dp}{dz}=-\\rho g,\\quad \\rho=\\frac{p}{R_sT}$", "$\\frac{dp}{dz}=-\\rho g,\\quad \\rho=\\frac{p}{R_sT}$"⟩,
     ⟨"$H=\\frac{R_sT}g,\\quad p=p_0e^{-z/H}$", "$H=\\frac{R_sT}g,\\quad p=p_0e^{-z/H}$"⟩]
   sections := [
+    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Khí lý tưởng và phương trình vi phân", "**Prerequisites** · Ideal gases and differential equations"⟩, ⟨"Cột khí phía trên càng ngắn thì trọng lượng mà mặt dưới phải đỡ càng nhỏ.", "Less overlying air means less weight supported below."⟩] },
     { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
       ⟨"$R_s$ là hằng số khí riêng. $H$ là độ cao đặc trưng của áp suất.", "$R_s$ denotes specific gas constant. $H$ denotes pressure scale height."⟩,
       ⟨"$\\int_{p_0}^p\\frac{dp'}{p'}=-\\int_0^z\\frac{dz'}H$", "$\\int_{p_0}^p\\frac{dp'}{p'}=-\\int_0^z\\frac{dz'}H$"⟩,
       ⟨"Hằng số khí riêng xác định độ cao đặc trưng. Đồ thị dùng áp suất mặt đất 1013 hPa và độ cao đặc trưng 8 km. Phân tầng nhiệt thực tế làm độ cao này thay đổi.", "The specific gas constant sets the scale height. The plot uses 1013 hPa at the surface and an 8 km scale height. Real temperature stratification changes this scale."⟩] },
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$z=8\\,\\mathrm{km}$", "$z=8\\,\\mathrm{km}$"⟩,
-      ⟨"$p=1013e^{-1}\\,\\mathrm{hPa}\\approx372.66\\,\\mathrm{hPa}$", "$p=1013e^{-1}\\,\\mathrm{hPa}\\approx372.66\\,\\mathrm{hPa}$"⟩] }]
+      ⟨"$p=1013e^{-1}\\,\\mathrm{hPa}\\approx372.66\\,\\mathrm{hPa}$", "$p=1013e^{-1}\\,\\mathrm{hPa}\\approx372.66\\,\\mathrm{hPa}$"⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Hiệu chuẩn cao kế khí áp bằng áp suất mốc và nhiệt độ lớp khí.", "Calibrate a barometric altimeter using reference pressure and layer temperature."⟩] },
+    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Đánh giá lại phương trình dự báo áp suất ở độ cao lớn.", "Revisits a predictive equation for pressure at high altitude."⟩] }]
   confusions := [⟨"Ở độ cao đặc trưng, áp suất còn khoảng 37 phần trăm giá trị ban đầu.", "One scale height leaves about 37 percent of surface pressure."⟩]
   selfCheck := [
     { q := ⟨"Ở độ cao nào áp suất giảm một nửa?", "At what altitude does pressure halve?"⟩, a := ⟨"$z=H\\ln2\\approx5.55\\,\\mathrm{km}$", "$z=H\\ln2\\approx5.55\\,\\mathrm{km}$"⟩ },

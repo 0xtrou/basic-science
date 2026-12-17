@@ -16,13 +16,16 @@ def lesson : Option Lesson := some {
     ⟨"$A_\\perp=A\\max(0,\\cos\\theta)$", "$A_\\perp=A\\max(0,\\cos\\theta)$"⟩,
     ⟨"$F=S_0\\frac{A_\\perp}A,\\quad S_0=1361\\,\\mathrm{W/m^2}$", "$F=S_0\\frac{A_\\perp}A,\\quad S_0=1361\\,\\mathrm{W/m^2}$"⟩]
   sections := [
+    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Phép chiếu và hàm cosin", "**Prerequisites** · Projection and cosine"⟩, ⟨"Cùng chùm sáng trải trên diện tích lớn hơn khi góc tới xiên.", "Oblique incidence spreads a given beam over more area."⟩] },
     { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
       ⟨"$S_0$ là bức xạ tới trên mặt vuông góc với tia sáng. $\\theta$ là góc thiên đỉnh.", "$S_0$ denotes irradiance normal to the beam. $\\theta$ denotes solar zenith angle."⟩,
       ⟨"$P_{\\rm in}=S_0A_\\perp=FA$", "$P_{\\rm in}=S_0A_\\perp=FA$"⟩,
       ⟨"Góc được đo từ thiên đỉnh. Giá trị trên đỉnh khí quyển ở khoảng cách trung bình chưa kể hấp thụ và tán xạ. Năng lượng ngày cần tích phân theo thời gian.", "Angle is measured from zenith. This top-of-atmosphere value at mean distance excludes absorption and scattering. Daily energy requires time integration."⟩] },
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$\\theta=60^\\circ$", "$\\theta=60^\\circ$"⟩,
-      ⟨"$F=1361(0.5)\\,\\mathrm{W/m^2}=680.5\\,\\mathrm{W/m^2}$", "$F=1361(0.5)\\,\\mathrm{W/m^2}=680.5\\,\\mathrm{W/m^2}$"⟩] }]
+      ⟨"$F=1361(0.5)\\,\\mathrm{W/m^2}=680.5\\,\\mathrm{W/m^2}$", "$F=1361(0.5)\\,\\mathrm{W/m^2}=680.5\\,\\mathrm{W/m^2}$"⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"So sánh công suất bức xạ trực tiếp lên các tấm thu có độ nghiêng khác nhau.", "Compare direct irradiance for different collector tilts."⟩] },
+    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Xem xét cách nối chuỗi số liệu bức xạ Mặt Trời qua khoảng trống quan trắc.", "Examines how gaps in the solar irradiance record affect trend estimates."⟩] }]
   confusions := [⟨"Khi Mặt Trời dưới chân trời, không kéo dài hàm cosin sang thông lượng âm.", "Below the horizon direct sunlight vanishes instead of becoming negative."⟩]
   selfCheck := [
     { q := ⟨"Tính năng lượng trên mỗi mét vuông nếu giữ góc sáu mươi độ trong một giờ.", "Find energy per square metre for one hour at a fixed sixty-degree angle."⟩, a := ⟨"$F\\Delta t=680.5(3600)\\,\\mathrm{J/m^2}\\approx2.45\\,\\mathrm{MJ/m^2}$", "$F\\Delta t=680.5(3600)\\,\\mathrm{J/m^2}\\approx2.45\\,\\mathrm{MJ/m^2}$"⟩ },

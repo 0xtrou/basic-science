@@ -16,13 +16,16 @@ def lesson : Option Lesson := some {
     ⟨"$\\eta=A\\cos(\\omega t),\\quad\\omega=\\frac{2\\pi}T$", "$\\eta=A\\cos(\\omega t),\\quad\\omega=\\frac{2\\pi}T$"⟩,
     ⟨"$A=1.5\\,\\mathrm m,\\quad T=12.42\\,\\mathrm h$", "$A=1.5\\,\\mathrm m,\\quad T=12.42\\,\\mathrm h$"⟩]
   sections := [
+    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Pha và chu kỳ dao động", "**Prerequisites** · Phase and oscillation period"⟩, ⟨"Mực nước quan trắc chồng nhiều dao động có tần số thiên văn khác nhau.", "Observed sea level combines oscillations at several astronomical frequencies."⟩] },
     { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
       ⟨"$\\eta$ là mực nước so với trung bình. $\\omega$ là tần số góc.", "$\\eta$ denotes elevation relative to mean level. $\\omega$ denotes angular frequency."⟩,
       ⟨"$\\dot\\eta=-A\\omega\\sin(\\omega t)$", "$\\dot\\eta=-A\\omega\\sin(\\omega t)$"⟩,
       ⟨"Mực nước tính từ mức trung bình. Vận tốc dòng triều có pha riêng. Dự báo thực cần thêm thành phần triều, địa hình đáy và thời tiết.", "Elevation is measured from the mean. Tidal currents have their own phase. Forecasts require more constituents, bathymetry and weather."⟩] },
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$t=6.21\\,\\mathrm h$", "$t=6.21\\,\\mathrm h$"⟩,
-      ⟨"$\\eta=1.5\\cos\\pi\\,\\mathrm m=-1.5\\,\\mathrm m$", "$\\eta=1.5\\cos\\pi\\,\\mathrm m=-1.5\\,\\mathrm m$"⟩] }]
+      ⟨"$\\eta=1.5\\cos\\pi\\,\\mathrm m=-1.5\\,\\mathrm m$", "$\\eta=1.5\\cos\\pi\\,\\mathrm m=-1.5\\,\\mathrm m$"⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Khớp biên độ và pha với chuỗi trạm triều để dự báo mực nước.", "Fit amplitudes and phases to gauge records to predict water levels."⟩] },
+    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Cải tiến phương pháp phân tích điều hòa số liệu thủy triều.", "Refines harmonic analysis of tidal observations."⟩] }]
   confusions := [⟨"Đỉnh triều không nhất thiết trùng lúc dòng chảy đảo chiều.", "High water need not coincide with current reversal."⟩]
   selfCheck := [
     { q := ⟨"Tốc độ biến thiên mực nước lớn nhất về độ lớn là bao nhiêu?", "Find the maximum absolute rate of sea-level change."⟩, a := ⟨"$\\max\\lvert\\dot\\eta\\rvert=\\frac{2\\pi A}T\\approx0.759\\,\\mathrm{m/h}$", "$\\max\\lvert\\dot\\eta\\rvert=\\frac{2\\pi A}T\\approx0.759\\,\\mathrm{m/h}$"⟩ },

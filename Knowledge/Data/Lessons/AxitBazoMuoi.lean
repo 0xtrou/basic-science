@@ -74,13 +74,16 @@ def lesson : Option Lesson := some {
     ⟨"$K_a=\\frac{a_{\\mathrm H^+}a_{\\mathrm A^-}}{a_{\\mathrm{HA}}}\\approx\\frac{x^2}{c^\\circ(C-x)}$", "$K_a=\\frac{a_{\\mathrm H^+}a_{\\mathrm A^-}}{a_{\\mathrm{HA}}}\\approx\\frac{x^2}{c^\\circ(C-x)}$"⟩,
     ⟨"$\\mathrm{pH}=-\\log_{10}a_{\\mathrm H^+},\\quad x\\approx\\sqrt{K_a c^\\circ C}$", "$\\mathrm{pH}=-\\log_{10}a_{\\mathrm H^+},\\quad x\\approx\\sqrt{K_a c^\\circ C}$"⟩]
   sections := [
+    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Cân bằng hóa học và logarit", "**Prerequisites** · Chemical equilibrium and logarithms"⟩, ⟨"Độ phân ly của axit yếu phụ thuộc nồng độ. Muốn liên hệ với pH cần phân biệt hoạt độ và nồng độ.", "Weak acid dissociation depends on concentration. Connecting it to pH requires distinguishing activity from concentration."⟩] },
     { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
       ⟨"$C$ là nồng độ axit ban đầu. $x$ là nồng độ proton cân bằng.", "$C$ denotes initial acid concentration. $x$ denotes equilibrium proton concentration."⟩,
       ⟨"$x^2+K_a c^\\circ x-K_a c^\\circ C=0$", "$x^2+K_a c^\\circ x-K_a c^\\circ C=0$"⟩,
       ⟨"Nồng độ proton phải nhỏ so với nồng độ axit ban đầu để dùng căn gần đúng. Nếu không, giữ mẫu số đầy đủ. Ở độ pha loãng rất cao phải xét cân bằng nước.", "Proton concentration must be small relative to initial acid concentration for the square-root approximation. Otherwise retain the full denominator. At extreme dilution include water equilibrium."⟩] },
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$K_a=10^{-6},\\ C=0.01\\,\\mathrm{mol/L}$", "$K_a=10^{-6},\\ C=0.01\\,\\mathrm{mol/L}$"⟩,
-      ⟨"$a_{\\mathrm H^+}\\approx\\sqrt{10^{-6}(0.01)}=10^{-4}$", "$a_{\\mathrm H^+}\\approx\\sqrt{10^{-6}(0.01)}=10^{-4}$"⟩] }]
+      ⟨"$a_{\\mathrm H^+}\\approx\\sqrt{10^{-6}(0.01)}=10^{-4}$", "$a_{\\mathrm H^+}\\approx\\sqrt{10^{-6}(0.01)}=10^{-4}$"⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Đối chiếu pH dự đoán và pH đo khi pha loãng cùng một dung dịch.", "Compare predicted and measured pH across a dilution series."⟩] },
+    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Thảo luận mối liên hệ giữa pH và phương trình Henderson–Hasselbalch cho hệ đệm.", "Discusses pH and the Henderson–Hasselbalch relation for buffers."⟩] }]
   confusions := [⟨"Mô phỏng trung hòa axit mạnh không dùng gần đúng phân ly yếu của ví dụ.", "The strong-acid neutralization simulation does not use this weak-acid approximation."⟩]
   selfCheck := [
     { q := ⟨"Kiểm tra tỉ lệ phân ly với nồng độ ban đầu một phần mười mol trên lít và hằng số axit mười mũ âm năm.", "Check the dissociated fraction for an initial tenth of a mole per litre and acid constant ten to the negative fifth."⟩, a := ⟨"$x/C\\approx\\sqrt{10^{-5}/0.1}=0.01$", "$x/C\\approx\\sqrt{10^{-5}/0.1}=0.01$"⟩ },

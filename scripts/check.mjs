@@ -335,6 +335,7 @@ async function visit(context, prof, pg, base, root, full, summaries, requireMode
         reasons.push('missing LaTeX or accessible MathML');
       }
       if (await page.locator('.reading-source a').count() !== 1) reasons.push('missing lesson reference');
+      if (await page.locator('.paper a[href^="https://doi.org/10."]').count() !== 1) reasons.push('missing research DOI');
       if (info.scenes !== 1) reasons.push(`expected exactly one canvas[data-scene], found ${info.scenes}`);
       if (!info.canvasLabel) reasons.push('canvas aria-label is empty');
       const missing = SECTION_IDS.filter((id) => !info.ids.includes(id));

@@ -61,13 +61,16 @@ def lesson : Option Lesson := some {
     ⟨"$\\mathbf J=\\sigma\\mathbf E,\\quad I=JA,\\quad U=EL$", "$\\mathbf J=\\sigma\\mathbf E,\\quad I=JA,\\quad U=EL$"⟩,
     ⟨"$R=\\frac{L}{\\sigma A},\\quad P=I^2R=\\frac{U^2}R$", "$R=\\frac{L}{\\sigma A},\\quad P=I^2R=\\frac{U^2}R$"⟩]
   sections := [
+    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Định luật Ohm và công suất", "**Prerequisites** · Ohm’s law and power"⟩, ⟨"Điện trở biến năng lượng điện thành nhiệt. Cách cấp nguồn quyết định hệ quả khi thay đổi tiết diện.", "Resistance converts electrical energy to heat. The supply mode determines how cross-section changes affect heating."⟩] },
     { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
       ⟨"$\\sigma$ là độ dẫn điện. $A$ là diện tích tiết diện.", "$\\sigma$ denotes electrical conductivity. $A$ denotes cross-sectional area."⟩,
       ⟨"$P=\\int_V\\mathbf J\\cdot\\mathbf E\\,dV$", "$P=\\int_V\\mathbf J\\cdot\\mathbf E\\,dV$"⟩,
       ⟨"Tích vô hướng của mật độ dòng và điện trường cho công suất trên thể tích. Khi giảm tiết diện, công suất tổng thay đổi ngược chiều tùy giữ dòng hay giữ áp.", "The dot product of current density and field gives power per volume. Reducing area has opposite effects on total power at fixed current and at fixed voltage."⟩] },
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$R=8\\,\\Omega,\\ U=12\\,\\mathrm V$", "$R=8\\,\\Omega,\\ U=12\\,\\mathrm V$"⟩,
-      ⟨"$P=\\frac{12^2}{8}\\,\\mathrm W=18\\,\\mathrm W$", "$P=\\frac{12^2}{8}\\,\\mathrm W=18\\,\\mathrm W$"⟩] }]
+      ⟨"$P=\\frac{12^2}{8}\\,\\mathrm W=18\\,\\mathrm W$", "$P=\\frac{12^2}{8}\\,\\mathrm W=18\\,\\mathrm W$"⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"So sánh công suất khi giữ dòng với khi giữ áp trên cùng đoạn dây.", "Compare constant-current and constant-voltage heating in the same wire."⟩] },
+    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Khảo sát thực nghiệm nhiệt sinh ra trong vật dẫn điện.", "Investigates heat released in metallic conductors experimentally."⟩] }]
   confusions := [⟨"Công suất trên thể tích khác tổng công suất của dây.", "Volumetric heating differs from total wire power."⟩]
   selfCheck := [
     { q := ⟨"Dây dài 2 m, tiết diện một milimét vuông, độ dẫn năm mươi triệu siemens trên mét. Tìm điện trở.", "A two-metre wire has area one square millimetre and conductivity fifty million siemens per metre. Find its resistance."⟩, a := ⟨"$R=\\frac{2}{(5\\times10^7)(10^{-6})}\\,\\Omega=0.04\\,\\Omega$", "$R=\\frac{2}{(5\\times10^7)(10^{-6})}\\,\\Omega=0.04\\,\\Omega$"⟩ },

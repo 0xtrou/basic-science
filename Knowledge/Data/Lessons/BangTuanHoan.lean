@@ -58,13 +58,16 @@ def lesson : Option Lesson := some {
     ⟨"$Z_{\\rm eff}=Z-S$", "$Z_{\\rm eff}=Z-S$"⟩,
     ⟨"$r_{\\rm char}\\sim a_0\\frac{n^2}{Z_{\\rm eff}}$", "$r_{\\rm char}\\sim a_0\\frac{n^2}{Z_{\\rm eff}}$"⟩]
   sections := [
+    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Cấu hình electron", "**Prerequisites** · Electron configurations"⟩, ⟨"Trong nguyên tử nhiều electron, lực hút lên electron ngoài thay đổi theo phân bố điện tích bên trong.", "In many-electron atoms the attraction on an outer electron depends on the inner charge distribution."⟩] },
     { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
       ⟨"$S$ là hệ số che chắn. $a_0$ là bán kính Bohr.", "$S$ denotes screening constant. $a_0$ denotes Bohr radius."⟩,
       ⟨"$\\frac{r_2}{r_1}\\sim\\frac{Z_{\\rm eff,1}}{Z_{\\rm eff,2}}\\quad(n=\\mathrm{const})$", "$\\frac{r_2}{r_1}\\sim\\frac{Z_{\\rm eff,1}}{Z_{\\rm eff,2}}\\quad(n=\\mathrm{const})$"⟩,
       ⟨"Đây là thang bán kính gần đúng kiểu hydro. Ở cùng lớp, obitan s có mật độ gần hạt nhân lớn hơn obitan p, nên thường chịu che chắn yếu hơn.", "This is a hydrogenic radius scale. Within a shell, s orbitals have greater density near the nucleus than p orbitals and tend to be less screened."⟩] },
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$Z=11,\\ S=8.8$", "$Z=11,\\ S=8.8$"⟩,
-      ⟨"$Z_{\\rm eff}=11-8.8=2.2$", "$Z_{\\rm eff}=11-8.8=2.2$"⟩] }]
+      ⟨"$Z_{\\rm eff}=11-8.8=2.2$", "$Z_{\\rm eff}=11-8.8=2.2$"⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"So sánh bán kính nguyên tử cùng chu kỳ bằng cách ước lượng mức che chắn.", "Estimate screening to compare atomic radii across a period."⟩] },
+    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Đề xuất quy tắc ước lượng hằng số che chắn từ cấu hình electron.", "Proposes rules for estimating screening constants from electron configurations."⟩] }]
   confusions := [⟨"Hệ số che chắn không phải lúc nào cũng bằng số electron lớp trong.", "Screening need not equal the count of inner electrons."⟩]
   selfCheck := [
     { q := ⟨"Nếu điện tích hiệu dụng tăng gấp đôi ở cùng lớp, thang bán kính thay đổi thế nào?", "If effective charge doubles within a shell, how does the radius scale change?"⟩, a := ⟨"$r'_{\\rm char}/r_{\\rm char}\\approx1/2$", "$r'_{\\rm char}/r_{\\rm char}\\approx1/2$"⟩ },

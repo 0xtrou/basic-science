@@ -68,13 +68,16 @@ def lesson : Option Lesson := some {
     ⟨"$k_\\parallel=\\frac{n\\omega}c\\sin\\theta$", "$k_\\parallel=\\frac{n\\omega}c\\sin\\theta$"⟩,
     ⟨"$n_1\\sin\\theta_1=n_2\\sin\\theta_2$", "$n_1\\sin\\theta_1=n_2\\sin\\theta_2$"⟩]
   sections := [
+    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Sóng phẳng và lượng giác", "**Prerequisites** · Plane waves and trigonometry"⟩, ⟨"Khi mặt sóng đi qua biên, pha dọc biên phải liên tục dù bước sóng thay đổi.", "Wavefronts crossing an interface must match phase along it even as wavelength changes."⟩] },
     { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
       ⟨"$k_\\parallel$ là thành phần tiếp tuyến của vectơ sóng. $n$ là chiết suất.", "$k_\\parallel$ denotes tangential wave vector component. $n$ denotes refractive index."⟩,
       ⟨"$\\sin\\theta_c=n_2/n_1\\quad(n_1>n_2)$", "$\\sin\\theta_c=n_2/n_1\\quad(n_1>n_2)$"⟩,
       ⟨"Đo góc từ pháp tuyến. Khi ánh sáng đi sang môi trường chiết suất thấp hơn và vượt góc tới hạn, trường suy giảm vẫn tồn tại trong môi trường thứ hai.", "Measure angles from the normal. Above the critical angle into a lower-index medium, an evanescent field remains in the second medium."⟩] },
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$n_1=1.5,\\ n_2=1$", "$n_1=1.5,\\ n_2=1$"⟩,
-      ⟨"$\\theta_c=\\arcsin(1/1.5)\\approx41.81^\\circ$", "$\\theta_c=\\arcsin(1/1.5)\\approx41.81^\\circ$"⟩] }]
+      ⟨"$\\theta_c=\\arcsin(1/1.5)\\approx41.81^\\circ$", "$\\theta_c=\\arcsin(1/1.5)\\approx41.81^\\circ$"⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Tính góc giới hạn cho ánh sáng truyền trong lõi sợi quang.", "Compute the critical angle for light in a fibre core."⟩] },
+    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Thử nghiệm khúc xạ âm mở rộng trực giác hình học của môi trường chiết suất dương.", "Experimental negative refraction extends intuition from positive-index media."⟩] }]
   confusions := [⟨"Phản xạ toàn phần không đồng nghĩa với trường bằng không phía bên kia biên.", "Total internal reflection does not imply zero field beyond the interface."⟩]
   selfCheck := [
     { q := ⟨"Từ nước chiết suất bốn phần ba sang không khí chiết suất một, tìm góc tới hạn.", "From water of index four thirds to air of unit index, find the critical angle."⟩, a := ⟨"$\\theta_c=\\arcsin(3/4)\\approx48.59^\\circ$", "$\\theta_c=\\arcsin(3/4)\\approx48.59^\\circ$"⟩ },

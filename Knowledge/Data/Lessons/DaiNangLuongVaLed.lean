@@ -16,13 +16,16 @@ def lesson : Option Lesson := some {
     ⟨"$E_\\gamma=h\\nu\\approx E_g$", "$E_\\gamma=h\\nu\\approx E_g$"⟩,
     ⟨"$\\lambda_0\\approx\\frac{1240\\,\\mathrm{eV\\,nm}}{E_g}$", "$\\lambda_0\\approx\\frac{1240\\,\\mathrm{eV\\,nm}}{E_g}$"⟩]
   sections := [
+    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Vùng năng lượng và photon", "**Prerequisites** · Energy bands and photons"⟩, ⟨"Năng lượng photon phát ra phụ thuộc cấu trúc vùng năng lượng vật liệu.", "Emitted photon energy depends on the material’s band structure."⟩] },
     { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
       ⟨"$E_g$ là độ rộng vùng cấm. $\\lambda_0$ là bước sóng trong chân không.", "$E_g$ denotes band gap. $\\lambda_0$ denotes vacuum wavelength."⟩,
       ⟨"$E_g=E_{\\rm c,min}-E_{\\rm v,max}$", "$E_g=E_{\\rm c,min}-E_{\\rm v,max}$"⟩,
       ⟨"Bước sóng tính trong chân không. Phân bố năng lượng hạt tải làm rộng phổ. Chuyển mức gián tiếp thường cần phonon trao đổi động lượng tinh thể.", "The wavelength is in vacuum. Carrier energy distributions broaden the spectrum. Indirect transitions usually require phonon exchange for crystal momentum balance."⟩] },
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$E_g=2\\,\\mathrm{eV}$", "$E_g=2\\,\\mathrm{eV}$"⟩,
-      ⟨"$\\lambda_0\\approx\\frac{1240}2\\,\\mathrm{nm}=620\\,\\mathrm{nm}$", "$\\lambda_0\\approx\\frac{1240}2\\,\\mathrm{nm}=620\\,\\mathrm{nm}$"⟩] }]
+      ⟨"$\\lambda_0\\approx\\frac{1240}2\\,\\mathrm{nm}=620\\,\\mathrm{nm}$", "$\\lambda_0\\approx\\frac{1240}2\\,\\mathrm{nm}=620\\,\\mathrm{nm}$"⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Ước lượng vùng cấm cần cho đèn phát ánh sáng xanh lam.", "Estimate the band gap needed for blue emission."⟩] },
+    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Báo cáo LED xanh độ sáng cao dựa trên dị cấu trúc nitride.", "Reports high-brightness blue LEDs based on nitride heterostructures."⟩] }]
   confusions := [⟨"Cực đại phổ thực có thể lệch khỏi năng lượng vùng cấm.", "The observed spectral peak can depart from the band gap."⟩]
   selfCheck := [
     { q := ⟨"Ước tính năng lượng vùng cấm cho LED phát ở 450 nm.", "Estimate the gap for an LED emitting at 450 nm."⟩, a := ⟨"$E_g\\approx(1240/450)\\,\\mathrm{eV}\\approx2.76\\,\\mathrm{eV}$", "$E_g\\approx(1240/450)\\,\\mathrm{eV}\\approx2.76\\,\\mathrm{eV}$"⟩ },

@@ -15,13 +15,16 @@ def lesson : Option Lesson := some {
     ⟨"$S_n=\\frac1n\\sum_{k=1}^n\\left(\\frac kn\\right)^2$", "$S_n=\\frac1n\\sum_{k=1}^n\\left(\\frac kn\\right)^2$"⟩,
     ⟨"$S_n=\\frac{(n+1)(2n+1)}{6n^2}=\\frac13+\\frac1{2n}+\\frac1{6n^2}$", "$S_n=\\frac{(n+1)(2n+1)}{6n^2}=\\frac13+\\frac1{2n}+\\frac1{6n^2}$"⟩]
   sections := [
+    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Tổng hữu hạn và diện tích", "**Prerequisites** · Finite sums and area"⟩, ⟨"Khi chỉ biết công suất tại từng thời điểm, tích phân phải được xấp xỉ từ tổng diện tích.", "Power samples leave gaps between readings. Area sums approximate the missing integral."⟩] },
     { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
       ⟨"$n$ là số khoảng con. $k/n$ là đầu phải của khoảng thứ k.", "$n$ denotes number of subintervals. $k/n$ denotes right endpoint of interval k."⟩,
       ⟨"$\\sum_{k=1}^n k^2=\\frac{n(n+1)(2n+1)}6$", "$\\sum_{k=1}^n k^2=\\frac{n(n+1)(2n+1)}6$"⟩,
       ⟨"Dùng tổng bình phương các số nguyên. Hai số hạng dương cuối tiến về không nên tổng hội tụ từ phía trên.", "Use the sum of integer squares. The two positive error terms vanish, giving convergence from above."⟩] },
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$n=4$", "$n=4$"⟩,
-      ⟨"$S_4=\\frac{1+4+9+16}{64}=0.46875$", "$S_4=\\frac{1+4+9+16}{64}=0.46875$"⟩] }]
+      ⟨"$S_4=\\frac{1+4+9+16}{64}=0.46875$", "$S_4=\\frac{1+4+9+16}{64}=0.46875$"⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Ước lượng điện năng rồi chia nhỏ khoảng có tải biến thiên nhanh.", "Estimate energy consumption and refine intervals where loads change rapidly."⟩] },
+    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Phân tích cách chia khoảng thích nghi trong quy tắc Simpson.", "Studies adaptive interval selection for Simpson quadrature."⟩] }]
   confusions := [⟨"Tổng hữu hạn phụ thuộc điểm lấy mẫu. Với hàm tăng, đầu trái cho cận dưới.", "Finite sums depend on the sample point. Left endpoints give a lower bound here."⟩]
   selfCheck := [
     { q := ⟨"Tổng bên phải và bên trái chênh nhau bao nhiêu?", "How far apart are the right and left sums?"⟩, a := ⟨"$S_n-L_n=\\frac{1^2-0^2}n=\\frac1n$", "$S_n-L_n=\\frac{1^2-0^2}n=\\frac1n$"⟩ },

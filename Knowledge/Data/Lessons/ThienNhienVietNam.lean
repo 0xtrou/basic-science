@@ -16,13 +16,16 @@ def lesson : Option Lesson := some {
     ⟨"$Q_A=C_VH\\Delta T,\\quad C_V=4.1\\,\\mathrm{MJ/(m^3\\,K)}$", "$Q_A=C_VH\\Delta T,\\quad C_V=4.1\\,\\mathrm{MJ/(m^3\\,K)}$"⟩,
     ⟨"$\\Delta T=\\frac{100\\,\\mathrm{MJ/m^2}}{C_VH}$", "$\\Delta T=\\frac{100\\,\\mathrm{MJ/m^2}}{C_VH}$"⟩]
   sections := [
+    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Nhiệt dung và cân bằng nhiệt", "**Prerequisites** · Heat capacity and thermal balance"⟩, ⟨"Biển có thể tích nhiệt trong lớp nước sâu hơn lớp đất được làm nóng theo mùa.", "The ocean stores seasonal heat over a deeper layer than land."⟩] },
     { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
       ⟨"$C_V$ là nhiệt dung thể tích. $H$ là độ sâu lớp trộn.", "$C_V$ denotes volumetric heat capacity. $H$ denotes mixed-layer depth."⟩,
       ⟨"$C_A=C_VH,\\quad\\Delta T=Q_A/C_A$", "$C_A=C_VH,\\quad\\Delta T=Q_A/C_A$"⟩,
       ⟨"Tương phản nhiệt đất và biển góp phần tạo gradient áp suất theo mùa. Phương trình nhiệt này chưa mô tả chuyển động quay, đối lưu ẩm hay hướng gió.", "Land–sea thermal contrast contributes to seasonal pressure gradients. This heat budget omits rotation, moist convection and wind direction."⟩] },
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$H=10\\,\\mathrm m$", "$H=10\\,\\mathrm m$"⟩,
-      ⟨"$\\Delta T=\\frac{100}{4.1(10)}\\,\\mathrm K\\approx2.44\\,\\mathrm K$", "$\\Delta T=\\frac{100}{4.1(10)}\\,\\mathrm K\\approx2.44\\,\\mathrm K$"⟩] }]
+      ⟨"$\\Delta T=\\frac{100}{4.1(10)}\\,\\mathrm K\\approx2.44\\,\\mathrm K$", "$\\Delta T=\\frac{100}{4.1(10)}\\,\\mathrm K\\approx2.44\\,\\mathrm K$"⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"So sánh đáp ứng nhiệt của vùng nước nông và sâu khi cùng nhận một xung nhiệt.", "Compare shallow and deep water responses to equal heat pulses."⟩] },
+    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Khảo sát quan hệ giữa tương phản nhiệt đất biển và gió mùa hè châu Á.", "Investigates the link between land–sea thermal contrast and the Asian summer monsoon."⟩] }]
   confusions := [⟨"Sử dụng phần năng lượng thực sự được giữ lại sau khi trừ tổn thất nhiệt.", "Use net stored energy after thermal losses."⟩]
   selfCheck := [
     { q := ⟨"Độ sâu nào giới hạn độ tăng nhiệt ở một kelvin với cùng nhiệt lượng?", "Which depth limits warming to one kelvin at the same heat input?"⟩, a := ⟨"$H=\\frac{100}{4.1}\\,\\mathrm m\\approx24.39\\,\\mathrm m$", "$H=\\frac{100}{4.1}\\,\\mathrm m\\approx24.39\\,\\mathrm m$"⟩ },

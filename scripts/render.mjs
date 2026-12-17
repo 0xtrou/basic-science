@@ -12,6 +12,7 @@ import { fileURLToPath } from 'node:url';
 import { formatQuantity } from '../web/static/assets/js/format.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const papers = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/papers.json'), 'utf8'));
 const STATIC = path.join(ROOT, 'web/static');
 const SITE = 'https://learn.solo.engineer';
 // The one table of courses (order = display order). A new course is one more row here; nothing else enumerates subjects.
@@ -227,9 +228,9 @@ function curriculumHtml(k, lang, current, staticDir, lessons) {
 const progressBar = (U, total, cls = '') => `<div class="gz-progress gz-progress--success${cls}" role="progressbar" aria-label="${esc(U.progress)}" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="0"><div class="gz-progress__fill" style="width:0%"></div></div>`;
 const progressText = (U, total) => `<span data-progress-text data-tpl="${esc(U.progressText)}">${esc(U.progressText.replace('{n}', '0').replace('{total}', total))}</span>`;
 
-function sectionsHtml(k, lesson, lang) {
+function sectionsHtml(k, lesson, lang, sections = lesson.sections) {
   const t = (x) => inline(txt(x, lang), lang, k);
-  let out = lesson.sections.map((s) => {
+  let out = sections.map((s) => {
     let h = `<h3>${t(s.heading)}</h3>`;
     h += (s.paras ?? []).map((p) => `<p>${t(p)}</p>`).join('');
     if (s.bullets?.length) h += `<ul>${s.bullets.map((b) => `<li>${t(b)}</li>`).join('')}</ul>`;
@@ -237,6 +238,12 @@ function sectionsHtml(k, lesson, lang) {
     return h;
   }).join('');
   if (lesson.mnemonic && lang === 'vi') out += mnemonicHtml(lesson.mnemonic);
+  const paper = papers[lesson.slug];
+  if (paper) {
+    out += `<article class="paper gz-card"><cite>${esc(paper.title)}</cite>
+      <p>${esc(paper.authors)} · ${paper.year}</p>
+      <a href="https://doi.org/${esc(paper.doi)}">DOI ${esc(paper.doi)} ↗</a></article>`;
+  }
   const reading = readings[lesson.slug];
   if (reading) out += `<p class="reading-source">${lang === 'vi' ? 'Đọc thêm' : 'Further reading'} · <a href="${esc(reading[1])}">${esc(reading[0])}</a></p>`;
   return out;
@@ -335,7 +342,9 @@ function renderLesson(k, lesson, lang, staticDir = STATIC) {
     CAPTION: inline(t(scene.caption), lang, k),
     LEAD: inline(t(lesson.lead), lang, k),
     CORE: lesson.core.map((x) => `<li>${inline(t(x), lang, k)}</li>`).join(''),
-    SECTIONS: sectionsHtml(k, lesson, lang),
+    CONTEXT: lesson.sections[0]?.heading.en === 'Context'
+      ? lesson.sections[0].paras.map(p => `<p>${inline(t(p), lang, k)}</p>`).join('') : '',
+    SECTIONS: sectionsHtml(k, lesson, lang, lesson.sections.filter(s => s.heading.en !== 'Context')),
     CONFUSIONS: lesson.confusions.map((x) => `<li>${inline(t(x), lang, k)}</li>`).join(''),
     SELFCHECK: lesson.selfCheck.map((qa) => `<li><p>${inline(t(qa.q), lang, k)}</p><details class="gz-accordion__item"><summary class="gz-accordion__trigger">${esc(U.showAnswer)}${CHEVRON}</summary><div class="gz-accordion__inner"><p>${inline(t(qa.a), lang, k)}</p></div></details></li>`).join(''),
     NAV: nav,
@@ -564,6 +573,7 @@ function discovery(k, staticDir) {
         hasPart: lessons.map(ref),
       });
       for (const l of lessons) add(ref(l), txt(l.description, lang), l.slug, {
+        citation: papers[l.slug] && 'https://doi.org/' + papers[l.slug].doi,
         isPartOf: course(s), learningResourceType: 'Interactive lesson', timeRequired: 'PT' + minutes(l, lang) + 'M',
       });
     }

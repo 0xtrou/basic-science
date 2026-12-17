@@ -16,13 +16,16 @@ def lesson : Option Lesson := some {
     ⟨"$d=\\int_0^t v_{\\rm rel}(s)\\,ds$", "$d=\\int_0^t v_{\\rm rel}(s)\\,ds$"⟩,
     ⟨"$v_{\\rm rel}=3\\,\\mathrm{cm/yr}=30\\,\\mathrm{km/Myr}$", "$v_{\\rm rel}=3\\,\\mathrm{cm/yr}=30\\,\\mathrm{km/Myr}$"⟩]
   sections := [
+    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Vận tốc tương đối và đổi đơn vị", "**Prerequisites** · Relative speed and unit conversion"⟩, ⟨"Tuổi đá tăng khi đi xa sống núi giữa đại dương, lưu lại lịch sử mở rộng đáy biển.", "Crust ages away from ocean ridges, recording seafloor spreading."⟩] },
     { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
       ⟨"$v_{\\rm rel}$ là tốc độ tách toàn phần. $t$ là thời gian từ lúc hình thành vỏ.", "$v_{\\rm rel}$ denotes full spreading rate. $t$ denotes elapsed time since crust formation."⟩,
       ⟨"$d=v_{\\rm rel}t\\quad(v_{\\rm rel}=\\mathrm{const})$", "$d=v_{\\rm rel}t\\quad(v_{\\rm rel}=\\mathrm{const})$"⟩,
       ⟨"Một triệu năm nhân với một xentimét mỗi năm cho mười kilômét. Chỉ chia đôi tốc độ khi hai mảng tách đối xứng so với sống núi.", "One centimetre per year accumulates ten kilometres in a million years. Halve the rate only for symmetric spreading about the ridge."⟩] },
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$t=20\\,\\mathrm{Myr}$", "$t=20\\,\\mathrm{Myr}$"⟩,
-      ⟨"$d=(30\\times20)\\,\\mathrm{km}=600\\,\\mathrm{km}$", "$d=(30\\times20)\\,\\mathrm{km}=600\\,\\mathrm{km}$"⟩] }]
+      ⟨"$d=(30\\times20)\\,\\mathrm{km}=600\\,\\mathrm{km}$", "$d=(30\\times20)\\,\\mathrm{km}=600\\,\\mathrm{km}$"⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Đo khoảng cách giữa hai dải từ cùng tuổi để ước lượng tốc độ mở rộng.", "Estimate spreading rate from the spacing of matching magnetic stripes."⟩] },
+    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Tổng hợp dữ liệu địa vật lý để ước lượng chuyển động tương đối của các mảng.", "Combines geophysical constraints to estimate relative plate motions."⟩] }]
   confusions := [⟨"Khoảng cách giữa hai mảng khác khoảng cách từ một mảng tới trục sống núi.", "Total opening differs from the distance travelled by one flank relative to the ridge."⟩]
   selfCheck := [
     { q := ⟨"Với sự tách đối xứng, đá mười triệu năm tuổi ở cách trục bao xa?", "Under symmetric spreading, how far from the axis is ten-million-year-old crust?"⟩, a := ⟨"$d_{\\rm side}=\\tfrac12(30)(10)\\,\\mathrm{km}=150\\,\\mathrm{km}$", "$d_{\\rm side}=\\tfrac12(30)(10)\\,\\mathrm{km}=150\\,\\mathrm{km}$"⟩ },

@@ -16,13 +16,16 @@ def lesson : Option Lesson := some {
     ⟨"$\\Delta t=d\\left(\\frac1{v_S}-\\frac1{v_P}\\right)$", "$\\Delta t=d\\left(\\frac1{v_S}-\\frac1{v_P}\\right)$"⟩,
     ⟨"$d=\\frac{v_Pv_S}{v_P-v_S}\\Delta t$", "$d=\\frac{v_Pv_S}{v_P-v_S}\\Delta t$"⟩]
   sections := [
+    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Tốc độ truyền sóng", "**Prerequisites** · Wave propagation speed"⟩, ⟨"Một trận động đất tạo nhiều loại sóng đến trạm vào những thời điểm khác nhau.", "An earthquake produces several wave types arriving at different times."⟩] },
     { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
       ⟨"$v_P$ là tốc độ sóng dọc. $v_S$ là tốc độ sóng ngang.", "$v_P$ denotes compressional speed. $v_S$ denotes shear speed."⟩,
       ⟨"$t_P=t_0+d/v_P,\\quad t_S=t_0+d/v_S$", "$t_P=t_0+d/v_P,\\quad t_S=t_0+d/v_S$"⟩,
       ⟨"Với vận tốc sóng dọc và ngang lần lượt là sáu và ba phẩy năm kilômét mỗi giây, một trạm chỉ xác định khoảng cách tới chấn tiêu. Phân lớp làm tia sóng đổi hướng.", "At P and S speeds of six and three and a half kilometres per second, one station constrains only distance to the focus. Layering bends ray paths."⟩] },
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$\\Delta t=10\\,\\mathrm s$", "$\\Delta t=10\\,\\mathrm s$"⟩,
-      ⟨"$d=\\frac{6(3.5)}{6-3.5}(10)\\,\\mathrm{km}=84\\,\\mathrm{km}$", "$d=\\frac{6(3.5)}{6-3.5}(10)\\,\\mathrm{km}=84\\,\\mathrm{km}$"⟩] }]
+      ⟨"$d=\\frac{6(3.5)}{6-3.5}(10)\\,\\mathrm{km}=84\\,\\mathrm{km}$", "$d=\\frac{6(3.5)}{6-3.5}(10)\\,\\mathrm{km}=84\\,\\mathrm{km}$"⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Kết hợp khoảng cách từ nhiều trạm để thu hẹp vùng chấn tiêu.", "Combine ranges from multiple stations to constrain the hypocentre."⟩] },
+    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"PREM mô tả cấu trúc Trái Đất theo bán kính, giải thích giới hạn của giả thiết vận tốc đều.", "PREM describes radial Earth structure and exposes the limits of uniform wave speeds."⟩] }]
   confusions := [⟨"Khoảng cách đến chấn tiêu là khoảng cách xiên. Chấn tâm là hình chiếu lên mặt đất.", "Hypocentral distance is a slant distance. The epicentre is the surface projection."⟩]
   selfCheck := [
     { q := ⟨"Nếu độ trễ có độ không đảm bảo chuẩn nửa giây và vận tốc đã biết thì độ không đảm bảo khoảng cách là bao nhiêu?", "For known speeds and half a second of standard delay uncertainty, find distance uncertainty."⟩, a := ⟨"$u_d=(8.4\\,\\mathrm{km/s})(0.5\\,\\mathrm s)=4.2\\,\\mathrm{km}$", "$u_d=(8.4\\,\\mathrm{km/s})(0.5\\,\\mathrm s)=4.2\\,\\mathrm{km}$"⟩ },

@@ -16,13 +16,16 @@ def lesson : Option Lesson := some {
     ⟨"$\\Delta S=P-ET-Q$", "$\\Delta S=P-ET-Q$"⟩,
     ⟨"$ET=60\\,\\mathrm{mm},\\quad Q=35\\,\\mathrm{mm}$", "$ET=60\\,\\mathrm{mm},\\quad Q=35\\,\\mathrm{mm}$"⟩]
   sections := [
+    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Bảo toàn khối lượng", "**Prerequisites** · Mass conservation"⟩, ⟨"Nước rời lưu vực qua cả dòng chảy lẫn bốc thoát hơi.", "Water leaves a basin through runoff and evapotranspiration."⟩] },
     { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
       ⟨"$ET$ là tổng bốc hơi và thoát hơi. $Q$ là lớp dòng chảy ra.", "$ET$ denotes evapotranspiration depth. $Q$ denotes equivalent outflow depth."⟩,
       ⟨"$S_{\\rm end}=S_{\\rm start}+P-ET-Q$", "$S_{\\rm end}=S_{\\rm start}+P-ET-Q$"⟩,
       ⟨"Trừ bốc thoát hơi và dòng chảy ra khỏi lượng mưa. Mô hình bỏ qua trao đổi nước ngầm qua ranh giới. Biến thiên âm nghĩa là nước dự trữ đang bị rút đi.", "Subtract evapotranspiration and outflow from precipitation. The model neglects groundwater exchange across the boundary. Negative change draws down stored water."⟩] },
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$P=120\\,\\mathrm{mm}$", "$P=120\\,\\mathrm{mm}$"⟩,
-      ⟨"$\\Delta S=(120-60-35)\\,\\mathrm{mm}=25\\,\\mathrm{mm}$", "$\\Delta S=(120-60-35)\\,\\mathrm{mm}=25\\,\\mathrm{mm}$"⟩] }]
+      ⟨"$\\Delta S=(120-60-35)\\,\\mathrm{mm}=25\\,\\mathrm{mm}$", "$\\Delta S=(120-60-35)\\,\\mathrm{mm}=25\\,\\mathrm{mm}$"⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Ước lượng lượng nước dự trữ bị rút trong một tháng khô.", "Estimate storage depletion during a dry month."⟩] },
+    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Khảo sát thay đổi cân bằng nước năm ở lưu vực có bốc thoát hơi phụ thuộc nước ngầm.", "Studies annual water balance shifts in catchments with groundwater-dependent evapotranspiration."⟩] }]
   confusions := [⟨"Lượng mưa và lưu lượng ở cửa ra phải quy về cùng diện tích và khoảng thời gian.", "Convert outlet discharge and rainfall to the same area and time interval."⟩]
   selfCheck := [
     { q := ⟨"Trên lưu vực hai kilômét vuông, mức tăng hai mươi lăm milimét tương ứng bao nhiêu nước?", "What volume does a 25 mm gain represent over two square kilometres?"⟩, a := ⟨"$\\Delta V=0.025(2\\times10^6)\\,\\mathrm{m^3}=50000\\,\\mathrm{m^3}$", "$\\Delta V=0.025(2\\times10^6)\\,\\mathrm{m^3}=50000\\,\\mathrm{m^3}$"⟩ },

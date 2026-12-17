@@ -15,13 +15,16 @@ def lesson : Option Lesson := some {
     ⟨"$\\frac{dI}{dz}=gI,\\quad\\frac{I_{\\rm out}}{I_{\\rm in}}=e^{gL}$", "$\\frac{dI}{dz}=gI,\\quad\\frac{I_{\\rm out}}{I_{\\rm in}}=e^{gL}$"⟩,
     ⟨"$R_1R_2e^{2(g_{\\rm th}-\\alpha)L}=1$", "$R_1R_2e^{2(g_{\\rm th}-\\alpha)L}=1$"⟩]
   sections := [
+    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Hàm mũ và phản xạ", "**Prerequisites** · Exponentials and reflection"⟩, ⟨"Môi trường khuếch đại chỉ duy trì dao động khi bù đủ tổn thất khứ hồi.", "An amplifying medium sustains oscillation only when round-trip losses are covered."⟩] },
     { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
       ⟨"$g$ là hệ số khuếch đại cường độ. $\\alpha$ là hệ số suy hao cường độ phân bố.", "$g$ denotes intensity gain coefficient. $\\alpha$ denotes distributed intensity loss coefficient."⟩,
       ⟨"$\\int_{I_{\\rm in}}^{I_{\\rm out}}\\frac{dI}{I}=gL$", "$\\int_{I_{\\rm in}}^{I_{\\rm out}}\\frac{dI}{I}=gL$"⟩,
       ⟨"Đồ thị là khuếch đại một lượt chưa bão hòa. Tại ngưỡng của một mode cộng hưởng, hai hệ số phản xạ công suất và suy hao phân bố cân bằng khuếch đại khứ hồi.", "The plot is unsaturated single-pass gain. At threshold for a resonant mode, two power reflectivities and distributed loss balance round-trip amplification."⟩] },
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$gL=1$", "$gL=1$"⟩,
-      ⟨"$I_{\\rm out}/I_{\\rm in}=e^1\\approx2.718$", "$I_{\\rm out}/I_{\\rm in}=e^1\\approx2.718$"⟩] }]
+      ⟨"$I_{\\rm out}/I_{\\rm in}=e^1\\approx2.718$", "$I_{\\rm out}/I_{\\rm in}=e^1\\approx2.718$"⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"So sánh ngưỡng khuếch đại của hai buồng cộng hưởng có độ phản xạ khác nhau.", "Compare threshold gain for cavities with different reflectivities."⟩] },
+    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Maiman báo cáo phát xạ quang kích thích trong ruby.", "Maiman reports stimulated optical radiation in ruby."⟩] }]
   confusions := [⟨"Khuếch đại một lượt lớn hơn một chưa bảo đảm đạt ngưỡng dao động.", "Single-pass amplification above unity does not guarantee oscillation."⟩]
   selfCheck := [
     { q := ⟨"Giải phương trình ngưỡng để tìm hệ số khuếch đại cần thiết.", "Solve the threshold condition for the required gain coefficient."⟩, a := ⟨"$g_{\\rm th}=\\alpha+\\frac1{2L}\\ln\\frac1{R_1R_2}$", "$g_{\\rm th}=\\alpha+\\frac1{2L}\\ln\\frac1{R_1R_2}$"⟩ },

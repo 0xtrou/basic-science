@@ -67,13 +67,16 @@ def lesson : Option Lesson := some {
     ⟨"$\\mathbf F_{\\rm ext}=\\frac{d\\mathbf p}{dt}$", "$\\mathbf F_{\\rm ext}=\\frac{d\\mathbf p}{dt}$"⟩,
     ⟨"$\\mathbf J=\\int_{t_1}^{t_2}\\mathbf F_{\\rm ext}\\,dt=\\Delta\\mathbf p$", "$\\mathbf J=\\int_{t_1}^{t_2}\\mathbf F_{\\rm ext}\\,dt=\\Delta\\mathbf p$"⟩]
   sections := [
+    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Vectơ vận tốc và tích phân", "**Prerequisites** · Velocity vectors and integration"⟩, ⟨"Va chạm ngắn khiến lực cực đại khó đo nhưng vận tốc trước và sau có thể lấy từ video.", "Peak collision forces are hard to capture, while video resolves speeds before and after impact."⟩] },
     { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
       ⟨"$\\mathbf J$ là xung lực tổng cộng. $\\mathbf p$ là động lượng.", "$\\mathbf J$ denotes net impulse. $\\mathbf p$ denotes momentum."⟩,
       ⟨"$\\Delta\\mathbf p=m(\\mathbf v_f-\\mathbf v_i)\\quad(m=\\mathrm{const})$", "$\\Delta\\mathbf p=m(\\mathbf v_f-\\mathbf v_i)\\quad(m=\\mathrm{const})$"⟩,
       ⟨"Diện tích có dấu dưới đồ thị lực theo thời gian cho xung lực theo từng trục. Với khối lượng không đổi, chia xung lực cho khối lượng để tìm biến thiên vận tốc.", "Signed area under each force component gives the corresponding impulse. Divide by constant mass to find the velocity change."⟩] },
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$m=2\\,\\mathrm{kg},\\ v_i=3\\,\\mathrm{m/s},\\ v_f=-1\\,\\mathrm{m/s}$", "$m=2\\,\\mathrm{kg},\\ v_i=3\\,\\mathrm{m/s},\\ v_f=-1\\,\\mathrm{m/s}$"⟩,
-      ⟨"$J=2(-1-3)\\,\\mathrm{N\\,s}=-8\\,\\mathrm{N\\,s}$", "$J=2(-1-3)\\,\\mathrm{N\\,s}=-8\\,\\mathrm{N\\,s}$"⟩] }]
+      ⟨"$J=2(-1-3)\\,\\mathrm{N\\,s}=-8\\,\\mathrm{N\\,s}$", "$J=2(-1-3)\\,\\mathrm{N\\,s}=-8\\,\\mathrm{N\\,s}$"⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Theo dõi xe trên ray để so sánh biến thiên động lượng với tích phân lực.", "Track carts to compare momentum change with the force integral."⟩] },
+    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Dùng video khảo sát động lượng, xung lực và năng lượng trong va chạm nhiều vật.", "Uses video to examine momentum, impulse and energy in multibody collisions."⟩] }]
   confusions := [⟨"Cùng xung lực có thể do các xung có lực cực đại khác nhau tạo ra.", "Different peak forces can produce the same impulse."⟩]
   selfCheck := [
     { q := ⟨"Lực tăng đều từ không tới 12 N trong hai giây. Xe 3 kg thay đổi vận tốc bao nhiêu?", "A net force ramps from zero to 12 N over two seconds. Find the velocity change for a 3 kg cart."⟩, a := ⟨"$\\Delta v=\\frac{12\\times2}{2\\times3}\\,\\mathrm{m/s}=4\\,\\mathrm{m/s}$", "$\\Delta v=\\frac{12\\times2}{2\\times3}\\,\\mathrm{m/s}=4\\,\\mathrm{m/s}$"⟩ },

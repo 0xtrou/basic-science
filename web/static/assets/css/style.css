@@ -546,3 +546,12 @@ html[data-theme=light] {
 @media (max-width: 40rem) {
   .reading .katex, .prediction .katex { font-size: .96em; }
 }
+
+.reading .paper {
+  padding: 1rem;
+  border-left: 3px solid var(--gz-primary);
+  overflow-wrap: anywhere;
+}
+.paper cite { font-style: normal; font-weight: 700; }
+.paper p { margin: .45rem 0; }
+.paper a { font-size: .9em; }

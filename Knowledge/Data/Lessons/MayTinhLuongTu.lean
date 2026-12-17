@@ -16,13 +16,16 @@ def lesson : Option Lesson := some {
     ⟨"$\\lvert\\psi\\rangle=\\cos\\frac\\theta2\\lvert0\\rangle+e^{i\\phi}\\sin\\frac\\theta2\\lvert1\\rangle$", "$\\lvert\\psi\\rangle=\\cos\\frac\\theta2\\lvert0\\rangle+e^{i\\phi}\\sin\\frac\\theta2\\lvert1\\rangle$"⟩,
     ⟨"$P(1)=\\sin^2\\frac\\theta2,\\quad P(0)+P(1)=1$", "$P(1)=\\sin^2\\frac\\theta2,\\quad P(0)+P(1)=1$"⟩]
   sections := [
+    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Vectơ phức và xác suất", "**Prerequisites** · Complex vectors and probability"⟩, ⟨"Cùng xác suất đo trong một cơ sở có thể ứng với nhiều trạng thái thuần.", "Different pure states can give identical probabilities in one basis."⟩] },
     { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
       ⟨"$\\theta$ là góc cực trên cầu Bloch. $\\phi$ là pha tương đối.", "$\\theta$ denotes Bloch sphere polar angle. $\\phi$ denotes relative phase."⟩,
       ⟨"$\\lvert+\\rangle=\\frac{\\lvert0\\rangle+\\lvert1\\rangle}{\\sqrt2}$", "$\\lvert+\\rangle=\\frac{\\lvert0\\rangle+\\lvert1\\rangle}{\\sqrt2}$"⟩,
       ⟨"Đo trong cơ sở tính toán không xác định pha tương đối. Để thấy giao thoa, đo trong cơ sở tổng và hiệu đã chuẩn hóa.", "Computational-basis measurements alone do not determine relative phase. Measure in the normalized sum and difference basis to reveal interference."⟩] },
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$\\theta=90^\\circ$", "$\\theta=90^\\circ$"⟩,
-      ⟨"$P(1)=\\sin^2(45^\\circ)=1/2$", "$P(1)=\\sin^2(45^\\circ)=1/2$"⟩] }]
+      ⟨"$P(1)=\\sin^2(45^\\circ)=1/2$", "$P(1)=\\sin^2(45^\\circ)=1/2$"⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Đổi cơ sở đo để phân biệt các trạng thái có pha tương đối khác nhau.", "Change measurement basis to distinguish relative phases."⟩] },
+    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Đề xuất truyền trạng thái lượng tử bằng rối chia sẻ và thông tin cổ điển, mở rộng bài toán một qubit.", "Proposes teleportation using shared entanglement and classical communication beyond the single-qubit model."⟩] }]
   confusions := [⟨"Pha toàn cục không ảnh hưởng xác suất đo trong bất kỳ cơ sở nào.", "A global phase cannot alter measurement probabilities in any basis."⟩]
   selfCheck := [
     { q := ⟨"Ở góc cực vuông, xác suất đo được trạng thái tổng thay đổi thế nào theo pha?", "At a right polar angle, how does the probability of the plus outcome depend on phase?"⟩, a := ⟨"$P(+)=\\left\\lvert\\frac{1+e^{i\\phi}}2\\right\\rvert^2=\\frac{1+\\cos\\phi}2$", "$P(+)=\\left\\lvert\\frac{1+e^{i\\phi}}2\\right\\rvert^2=\\frac{1+\\cos\\phi}2$"⟩ },

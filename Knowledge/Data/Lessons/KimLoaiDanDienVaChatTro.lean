@@ -54,13 +54,16 @@ def lesson : Option Lesson := some {
     ⟨"$0=-e\\mathbf E-\\frac{m\\mathbf v_d}{\\tau}$", "$0=-e\\mathbf E-\\frac{m\\mathbf v_d}{\\tau}$"⟩,
     ⟨"$\\mathbf J=-ne\\mathbf v_d,\\quad\\sigma=\\frac{ne^2\\tau}m$", "$\\mathbf J=-ne\\mathbf v_d,\\quad\\sigma=\\frac{ne^2\\tau}m$"⟩]
   sections := [
+    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Mật độ dòng điện và điện trường", "**Prerequisites** · Current density and electric fields"⟩, ⟨"Cùng điện trường nhưng các kim loại cho dòng khác nhau do mật độ hạt tải và tán xạ.", "At equal field, carrier density and scattering produce different currents in metals."⟩] },
     { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
       ⟨"$\\tau$ là thời gian hồi phục động lượng. $n$ là mật độ electron dẫn.", "$\\tau$ denotes momentum relaxation time. $n$ denotes conduction electron density."⟩,
       ⟨"$\\mathbf v_d=-\\frac{e\\tau}m\\mathbf E$", "$\\mathbf v_d=-\\frac{e\\tau}m\\mathbf E$"⟩,
       ⟨"Thời gian hồi phục mô tả mất động lượng có hướng. Độ dẫn cao không quyết định tính trơ hóa học hoặc năng lượng tự do phản ứng.", "Relaxation time describes loss of directed momentum. High conductivity does not determine chemical inertness or reaction free energy."⟩] },
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$\\sigma=5\\times10^7\\,\\mathrm{S/m}$", "$\\sigma=5\\times10^7\\,\\mathrm{S/m}$"⟩,
-      ⟨"$\\rho=1/\\sigma=2\\times10^{-8}\\,\\Omega\\,\\mathrm m$", "$\\rho=1/\\sigma=2\\times10^{-8}\\,\\Omega\\,\\mathrm m$"⟩] }]
+      ⟨"$\\rho=1/\\sigma=2\\times10^{-8}\\,\\Omega\\,\\mathrm m$", "$\\rho=1/\\sigma=2\\times10^{-8}\\,\\Omega\\,\\mathrm m$"⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"So sánh tổn hao dây dẫn ở cùng dòng và nhiệt độ bằng điện trở suất đo được.", "Compare wire losses at fixed current and temperature using measured resistivity."⟩] },
+    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Tổng hợp dữ liệu điện trở suất của bốn kim loại để kiểm tra mô hình vận chuyển.", "Compiles resistivity data for four metals against which transport models can be tested."⟩] }]
   confusions := [⟨"Vận tốc trôi khác vận tốc chuyển động nhiệt vi mô.", "Drift velocity differs from microscopic thermal velocity."⟩]
   selfCheck := [
     { q := ⟨"Giữ nguyên mật độ và khối lượng. Nếu thời gian hồi phục giảm từ 20 xuống 10 femtôgiây thì điện trở suất đổi thế nào?", "At fixed density and mass, how does resistivity change when relaxation time falls from 20 to 10 femtoseconds?"⟩, a := ⟨"$\\rho'/\\rho=\\tau/\\tau'=2$", "$\\rho'/\\rho=\\tau/\\tau'=2$"⟩ },

@@ -16,13 +16,16 @@ def lesson : Option Lesson := some {
     ⟨"$z=\\lvert\\varphi-\\delta\\rvert,\\quad\\varphi=40^\\circ$", "$z=\\lvert\\varphi-\\delta\\rvert,\\quad\\varphi=40^\\circ$"⟩,
     ⟨"$\\alpha=90^\\circ-z$", "$\\alpha=90^\\circ-z$"⟩]
   sections := [
+    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Vĩ độ và góc thiên đỉnh", "**Prerequisites** · Latitude and zenith angle"⟩, ⟨"Độ nghiêng trục làm thay đổi cả góc chiếu và thời lượng ban ngày.", "Axial tilt changes both incidence angle and daylight duration."⟩] },
     { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
       ⟨"$\\varphi$ là vĩ độ người quan sát. $\\delta$ là xích vĩ Mặt Trời.", "$\\varphi$ denotes observer latitude. $\\delta$ denotes solar declination."⟩,
       ⟨"$\\sin\\alpha=\\sin\\varphi\\sin\\delta+\\cos\\varphi\\cos\\delta$", "$\\sin\\alpha=\\sin\\varphi\\sin\\delta+\\cos\\varphi\\cos\\delta$"⟩,
       ⟨"Độ nghiêng trục làm xích vĩ biến thiên theo mùa. Tổng bức xạ ngày còn phụ thuộc độ dài ngày và khí quyển.", "Axial tilt makes declination vary seasonally. Daily irradiation also depends on daylight duration and the atmosphere."⟩] },
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$\\delta=10^\\circ$", "$\\delta=10^\\circ$"⟩,
-      ⟨"$\\alpha=90^\\circ-30^\\circ=60^\\circ$", "$\\alpha=90^\\circ-30^\\circ=60^\\circ$"⟩] }]
+      ⟨"$\\alpha=90^\\circ-30^\\circ=60^\\circ$", "$\\alpha=90^\\circ-30^\\circ=60^\\circ$"⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"So sánh độ cao Mặt Trời giữa hai chí điểm để thiết kế mái che.", "Compare solstice elevations to size a shade canopy."⟩] },
+    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Tính bức xạ tới trong mười triệu năm qua từ biến đổi quỹ đạo.", "Computes past insolation over ten million years from orbital changes."⟩] }]
   confusions := [⟨"Xích vĩ là tọa độ của Mặt Trời trên thiên cầu. Vĩ độ mô tả vị trí người quan sát.", "Declination locates the Sun on the celestial sphere. Latitude locates the observer."⟩]
   selfCheck := [
     { q := ⟨"Tính độ cao Mặt Trời vào điểm chí mùa đông ở Bắc bán cầu, bỏ qua khúc xạ.", "Find the northern winter solstice noon elevation, neglecting refraction."⟩, a := ⟨"$\\alpha=90^\\circ-\\lvert40^\\circ+23.44^\\circ\\rvert=26.56^\\circ$", "$\\alpha=90^\\circ-\\lvert40^\\circ+23.44^\\circ\\rvert=26.56^\\circ$"⟩ },

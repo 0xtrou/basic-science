@@ -16,13 +16,16 @@ def lesson : Option Lesson := some {
     ⟨"$\\theta=\\frac{V_w}{V_{\\rm bulk}},\\quad W=\\int_0^L\\theta(z)\\,dz$", "$\\theta=\\frac{V_w}{V_{\\rm bulk}},\\quad W=\\int_0^L\\theta(z)\\,dz$"⟩,
     ⟨"$W=L\\theta,\\quad L=500\\,\\mathrm{mm}$", "$W=L\\theta,\\quad L=500\\,\\mathrm{mm}$"⟩]
   sections := [
+    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Tỉ số thể tích và tích phân", "**Prerequisites** · Volume fractions and integration"⟩, ⟨"Hai loại đất chứa cùng lượng nước có thể giữ nước với lực khác nhau.", "Soils at equal moisture can retain water at different tensions."⟩] },
     { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
       ⟨"$V_w$ là thể tích nước. $V_{\\rm bulk}$ là thể tích đất kể cả lỗ rỗng.", "$V_w$ denotes water volume. $V_{\\rm bulk}$ denotes soil volume including pores."⟩,
       ⟨"$W=\\sum_i\\theta_i\\Delta z_i$", "$W=\\sum_i\\theta_i\\Delta z_i$"⟩,
       ⟨"Chỉ đưa độ ẩm ra ngoài tích phân khi lớp đồng nhất. Lực giữ nước của đất làm một phần nước không sẵn có cho rễ.", "Only take moisture outside the integral for a uniform profile. Soil retention makes some water unavailable to roots."⟩] },
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$\\theta=0.30$", "$\\theta=0.30$"⟩,
-      ⟨"$W=500(0.30)\\,\\mathrm{mm}=150\\,\\mathrm{mm}$", "$W=500(0.30)\\,\\mathrm{mm}=150\\,\\mathrm{mm}$"⟩] }]
+      ⟨"$W=500(0.30)\\,\\mathrm{mm}=150\\,\\mathrm{mm}$", "$W=500(0.30)\\,\\mathrm{mm}=150\\,\\mathrm{mm}$"⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Tích phân độ ẩm từ cảm biến nhiều độ sâu để ước lượng nước vùng rễ.", "Integrate depth-resolved sensor readings to estimate root-zone storage."⟩] },
+    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Liên hệ đường giữ nước với độ dẫn thủy lực trong đất chưa bão hòa.", "Links water retention to hydraulic conductivity in unsaturated soil."⟩] }]
   confusions := [⟨"Độ ẩm khối lượng cần mật độ khối khô để đổi sang độ ẩm thể tích.", "Converting gravimetric to volumetric moisture requires dry bulk density."⟩]
   selfCheck := [
     { q := ⟨"Tính trữ lượng khi hai lớp dày 200 và 300 mm có độ ẩm lần lượt 20 và 40 phần trăm.", "Find storage for 200 and 300 mm layers at 20 and 40 percent moisture respectively."⟩, a := ⟨"$W=(200\\times0.2+300\\times0.4)\\,\\mathrm{mm}=160\\,\\mathrm{mm}$", "$W=(200\\times0.2+300\\times0.4)\\,\\mathrm{mm}=160\\,\\mathrm{mm}$"⟩ },

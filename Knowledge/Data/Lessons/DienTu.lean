@@ -53,13 +53,16 @@ def lesson : Option Lesson := some {
     ⟨"$\\Phi_B=\\int_S\\mathbf B\\cdot d\\mathbf A$", "$\\Phi_B=\\int_S\\mathbf B\\cdot d\\mathbf A$"⟩,
     ⟨"$\\mathcal E=-N\\frac{d\\Phi_B}{dt}$", "$\\mathcal E=-N\\frac{d\\Phi_B}{dt}$"⟩]
   sections := [
+    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Tích vô hướng và đạo hàm", "**Prerequisites** · Dot products and derivatives"⟩, ⟨"Nam châm đứng yên cạnh cuộn dây không duy trì dòng cảm ứng. Đại lượng cần theo dõi là từ thông theo thời gian.", "A stationary magnet beside a fixed coil does not sustain induction. Track flux over time."⟩] },
     { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
       ⟨"$N$ là số vòng dây. $\\Phi_B$ là từ thông qua mỗi vòng.", "$N$ denotes number of turns. $\\Phi_B$ denotes magnetic flux per turn."⟩,
       ⟨"$\\Phi_B=BA\\cos\\theta\\quad(\\mathbf B=\\mathrm{const})$", "$\\Phi_B=BA\\cos\\theta\\quad(\\mathbf B=\\mathrm{const})$"⟩,
       ⟨"Các vòng được giả sử móc vòng cùng từ thông. Dấu âm biểu thị định luật Lenz. Ngay cả trong từ trường không đổi, quay vòng dây có thể làm thay đổi từ thông.", "Each turn is assumed to link the same flux. The minus sign expresses Lenz’s law. Even in a steady field, turning the loop can change flux."⟩] },
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$N=50,\\ \\Delta\\Phi_B=2\\,\\mathrm{mWb},\\ \\Delta t=0.1\\,\\mathrm s$", "$N=50,\\ \\Delta\\Phi_B=2\\,\\mathrm{mWb},\\ \\Delta t=0.1\\,\\mathrm s$"⟩,
-      ⟨"$\\overline{\\mathcal E}=-50\\frac{0.002}{0.1}\\,\\mathrm V=-1\\,\\mathrm V$", "$\\overline{\\mathcal E}=-50\\frac{0.002}{0.1}\\,\\mathrm V=-1\\,\\mathrm V$"⟩] }]
+      ⟨"$\\overline{\\mathcal E}=-50\\frac{0.002}{0.1}\\,\\mathrm V=-1\\,\\mathrm V$", "$\\overline{\\mathcal E}=-50\\frac{0.002}{0.1}\\,\\mathrm V=-1\\,\\mathrm V$"⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Dự đoán dấu điện áp máy phát khi đảo chiều quay tại cùng vị trí.", "Predict generator voltage polarity when rotation reverses at a fixed position."⟩] },
+    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Các thí nghiệm của Faraday ghi nhận cảm ứng do điều kiện từ thay đổi.", "Faraday documents induction under changing magnetic conditions."⟩] }]
   confusions := [⟨"Đảo hướng pháp tuyến cũng đảo quy ước chiều dương của suất điện động.", "Reversing the normal also reverses the positive reference direction for emf."⟩]
   selfCheck := [
     { q := ⟨"Từ thông mỗi vòng tăng ba miliweber trong một phần mười giây qua 200 vòng. Tìm suất điện động trung bình.", "Flux per turn increases by three milliwebers in a tenth of a second across 200 turns. Find mean emf."⟩, a := ⟨"$\\overline{\\mathcal E}=-200\\frac{0.003}{0.1}\\,\\mathrm V=-6\\,\\mathrm V$", "$\\overline{\\mathcal E}=-200\\frac{0.003}{0.1}\\,\\mathrm V=-6\\,\\mathrm V$"⟩ },

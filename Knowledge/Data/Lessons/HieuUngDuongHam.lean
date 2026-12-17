@@ -15,13 +15,16 @@ def lesson : Option Lesson := some {
     ⟨"$\\kappa=\\frac{\\sqrt{2m(V-E)}}{\\hbar},\\quad\\psi_-=Ae^{-\\kappa x}$", "$\\kappa=\\frac{\\sqrt{2m(V-E)}}{\\hbar},\\quad\\psi_-=Ae^{-\\kappa x}$"⟩,
     ⟨"$\\frac{\\lvert\\psi_-(L)\\rvert^2}{\\lvert\\psi_-(0)\\rvert^2}=e^{-2\\kappa L}$", "$\\frac{\\lvert\\psi_-(L)\\rvert^2}{\\lvert\\psi_-(0)\\rvert^2}=e^{-2\\kappa L}$"⟩]
   sections := [
+    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Phương trình Schrödinger một chiều", "**Prerequisites** · One-dimensional Schrödinger equation"⟩, ⟨"Trong vùng cấm cổ điển, hàm sóng có thể khác không.", "A wavefunction can extend into a classically forbidden region."⟩] },
     { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
       ⟨"$\\kappa$ là hệ số suy giảm biên độ. $L$ là bề rộng rào.", "$\\kappa$ denotes amplitude decay constant. $L$ denotes barrier width."⟩,
       ⟨"$\\psi''=\\kappa^2\\psi,\\quad\\rho_-=\\lvert\\psi_-\\rvert^2$", "$\\psi''=\\kappa^2\\psi,\\quad\\rho_-=\\lvert\\psi_-\\rvert^2$"⟩,
       ⟨"Tỉ số mật độ này không phải hệ số truyền chính xác. Với rào hữu hạn cần cả hai nghiệm trong rào và ghép hàm sóng cùng đạo hàm tại hai biên khi khối lượng không đổi.", "This density ratio is not the exact transmission coefficient. A finite barrier requires both solutions inside and matching the wavefunction and derivative at both boundaries for constant mass."⟩] },
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$\\kappa L=1$", "$\\kappa L=1$"⟩,
-      ⟨"$\\rho_-(L)/\\rho_-(0)=e^{-2}\\approx0.1353$", "$\\rho_-(L)/\\rho_-(0)=e^{-2}\\approx0.1353$"⟩] }]
+      ⟨"$\\rho_-(L)/\\rho_-(0)=e^{-2}\\approx0.1353$", "$\\rho_-(L)/\\rho_-(0)=e^{-2}\\approx0.1353$"⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Giải thích độ nhạy của dòng xuyên hầm với khoảng cách đầu dò và bề mặt.", "Explain why tunneling current is sensitive to tip–surface separation."⟩] },
+    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Trình bày cách tạo ảnh bề mặt bằng kính hiển vi quét xuyên hầm.", "Demonstrates surface imaging with scanning tunneling microscopy."⟩] }]
   confusions := [⟨"Dòng xác suất của riêng nghiệm mũ suy giảm bằng không. Truyền qua cần nghiệm ghép đầy đủ.", "The decaying exponential alone carries zero probability current. Transmission needs the matched solution."⟩]
   selfCheck := [
     { q := ⟨"Độ dày nào làm mật độ thành phần này còn một nửa?", "What thickness halves this component's density?"⟩, a := ⟨"$L=\\frac{\\ln2}{2\\kappa}$", "$L=\\frac{\\ln2}{2\\kappa}$"⟩ },

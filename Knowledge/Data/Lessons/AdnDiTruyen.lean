@@ -74,13 +74,16 @@ def lesson : Option Lesson := some {
     ⟨"$p+q=1,\\quad(p+q)^2=p^2+2pq+q^2$", "$p+q=1,\\quad(p+q)^2=p^2+2pq+q^2$"⟩,
     ⟨"$H=2p(1-p),\\quad H'=2-4p$", "$H=2p(1-p),\\quad H'=2-4p$"⟩]
   sections := [
+    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Xác suất độc lập và alen", "**Prerequisites** · Independent probabilities and alleles"⟩, ⟨"Từ tần số alen, ghép giao tử ngẫu nhiên cho phân bố kiểu gen kỳ vọng của hợp tử.", "Given allele frequencies, random gamete pairing predicts zygote genotype frequencies."⟩] },
     { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
       ⟨"$p,q$ là tần số hai alen. $H$ là tần số dị hợp tử kỳ vọng.", "$p,q$ denotes allele frequencies. $H$ denotes expected heterozygosity."⟩,
       ⟨"$P(Aa)=pq+qp=2pq$", "$P(Aa)=pq+qp=2pq$"⟩,
       ⟨"Có hai thứ tự tạo kiểu dị hợp. Duy trì tần số alen qua các thế hệ còn đòi hỏi không có chọn lọc, di nhập gen, đột biến hay trôi dạt đáng kể.", "Two gamete orders produce heterozygotes. Stable allele frequencies across generations additionally require negligible selection, gene flow, mutation and drift."⟩] },
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$q^2=0.09$", "$q^2=0.09$"⟩,
-      ⟨"$q=0.3,\\quad H=2(0.7)(0.3)=0.42$", "$q=0.3,\\quad H=2(0.7)(0.3)=0.42$"⟩] }]
+      ⟨"$q=0.3,\\quad H=2(0.7)(0.3)=0.42$", "$q=0.3,\\quad H=2(0.7)(0.3)=0.42$"⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"So sánh số dị hợp tử quan sát với kỳ vọng trước khi kiểm tra cấu trúc quần thể.", "Compare observed and expected heterozygote counts before investigating population structure."⟩] },
+    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Hardy giải thích vì sao tính trội không tự làm alen phổ biến hơn.", "Hardy shows why dominance alone need not increase allele frequency."⟩] }]
   confusions := [⟨"Tần số kỳ vọng trong mô hình khác tần số quan sát được trong mẫu hữu hạn.", "Model expectations and finite-sample observations need not coincide."⟩]
   selfCheck := [
     { q := ⟨"Ở tần số alen nào tỉ lệ dị hợp cực đại và cực đại bằng bao nhiêu?", "Which allele frequency maximizes heterozygosity and what is the maximum?"⟩, a := ⟨"$H'=0\\Rightarrow p=1/2,\\quad H_{\\max}=1/2$", "$H'=0\\Rightarrow p=1/2,\\quad H_{\\max}=1/2$"⟩ },

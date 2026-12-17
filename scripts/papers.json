@@ -1,0 +1,260 @@
+{
+  "dao-ham": {
+    "title": "Smoothing and Differentiation of Data by Simplified Least Squares Procedures.",
+    "authors": "Abraham Savitzky, M. J. E. Golay",
+    "year": 1964,
+    "doi": "10.1021/ac60214a047"
+  },
+  "tich-phan": {
+    "title": "Automatic integration using asymptotically optimal adaptive Simpson quadrature",
+    "authors": "Leszek Plaskota",
+    "year": 2014,
+    "doi": "10.1007/s00211-014-0684-3"
+  },
+  "dai-so-tuyen-tinh": {
+    "title": "The Restricted Singular Value Decomposition: Properties and Applications",
+    "authors": "Bart L. R. De Moor, Gene H. Golub",
+    "year": 1991,
+    "doi": "10.1137/0612029"
+  },
+  "nguyen-tu-electron": {
+    "title": "On the Constitution of Atoms and Molecules",
+    "authors": "Niels Bohr",
+    "year": 1913,
+    "doi": "10.1080/14786441308634955"
+  },
+  "bang-tuan-hoan": {
+    "title": "Atomic Shielding Constants",
+    "authors": "J. C. Slater",
+    "year": 1930,
+    "doi": "10.1103/physrev.36.57"
+  },
+  "lien-ket-hoa-hoc": {
+    "title": "THE NATURE OF THE CHEMICAL BOND. II. THE ONE-ELECTRON BOND AND THE THREE-ELECTRON BOND",
+    "authors": "Linus Pauling",
+    "year": 1931,
+    "doi": "10.1021/ja01360a004"
+  },
+  "kim-loai-dan-dien-va-chat-tro": {
+    "title": "Electrical resistivity of copper, gold, palladium, and silver",
+    "authors": "R. A. Matula",
+    "year": 1979,
+    "doi": "10.1063/1.555614"
+  },
+  "chuyen-dong-va-luc": {
+    "title": "Video analysis of one-dimensional multi-body collisions: linear momentum, impulse and energy",
+    "authors": "David Yamil Risk Mora, Sebastián Durango Idárraga, Paulo César Cárdenas Montoya",
+    "year": 2020,
+    "doi": "10.1088/1361-6552/abb06b"
+  },
+  "nang-luong": {
+    "title": "The Large-Angle Pendulum Period",
+    "authors": "L. Edward Millet",
+    "year": 2003,
+    "doi": "10.1119/1.1557505"
+  },
+  "dong-dien-va-dien-tro": {
+    "title": "XXXVIII. On the heat evolved by metallic conductors of electricity, and in the cells of a battery during electrolysis",
+    "authors": "James Prescott Joule",
+    "year": 1841,
+    "doi": "10.1080/14786444108650416"
+  },
+  "axit-bazo-muoi": {
+    "title": "pH and the Henderson-Hasselbalch equation",
+    "authors": "A. Gorman Hills",
+    "year": 1973,
+    "doi": "10.1016/0002-9343(73)90160-5"
+  },
+  "day-hoat-dong-hoa-hoc": {
+    "title": "On the Theory of Oxidation-Reduction Reactions Involving Electron Transfer. I",
+    "authors": "R. A. Marcus",
+    "year": 1956,
+    "doi": "10.1063/1.1742723"
+  },
+  "anh-sang-khuc-xa": {
+    "title": "Experimental Verification of a Negative Index of Refraction",
+    "authors": "R. A. Shelby, D. R. Smith, S. Schultz",
+    "year": 2001,
+    "doi": "10.1126/science.1058847"
+  },
+  "dien-tu": {
+    "title": "Experimental Researches in Electricity",
+    "authors": "Michael Faraday",
+    "year": 1832,
+    "doi": "10.1098/rstl.1832.0006"
+  },
+  "te-bao": {
+    "title": "Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen",
+    "authors": "A. Einstein",
+    "year": 1905,
+    "doi": "10.1002/andp.19053220806"
+  },
+  "adn-di-truyen": {
+    "title": "Mendelian Proportions in a Mixed Population",
+    "authors": "G. H. Hardy",
+    "year": 1908,
+    "doi": "10.1126/science.28.706.49"
+  },
+  "chat-ban-dan-va-chip": {
+    "title": "The Transistor, A Semi-Conductor Triode",
+    "authors": "J. Bardeen, W. H. Brattain",
+    "year": 1948,
+    "doi": "10.1103/physrev.74.230"
+  },
+  "bat-dinh-do": {
+    "title": "Assessment of measurement uncertainty via observation equations",
+    "authors": "Antonio Possolo, Blaza Toman",
+    "year": 2007,
+    "doi": "10.1088/0026-1394/44/6/005"
+  },
+  "he-mat-troi": {
+    "title": "A Jupiter-mass companion to a solar-type star",
+    "authors": "Michel Mayor, Didier Queloz",
+    "year": 1995,
+    "doi": "10.1038/378355a0"
+  },
+  "ban-do-va-toa-do": {
+    "title": "Algorithms for geodesics",
+    "authors": "Charles F. F. Karney",
+    "year": 2012,
+    "doi": "10.1007/s00190-012-0578-z"
+  },
+  "trai-dat-tu-quay": {
+    "title": "A Standard-Time Sundial",
+    "authors": "R. d'E. Atkinson",
+    "year": 1978,
+    "doi": "10.1017/s0373463300042028"
+  },
+  "trai-dat-quay-mat-troi-mua": {
+    "title": "Insolation values for the climate of the last 10 million years",
+    "authors": "A. Berger, M.F. Loutre",
+    "year": 1991,
+    "doi": "10.1016/0277-3791(91)90033-q"
+  },
+  "kien-tao-mang": {
+    "title": "Geologically current plate motions",
+    "authors": "Charles DeMets, Richard G. Gordon, Donald F. Argus",
+    "year": 2010,
+    "doi": "10.1111/j.1365-246x.2009.04491.x"
+  },
+  "dong-dat-va-nui-lua": {
+    "title": "Preliminary reference Earth model",
+    "authors": "Adam M. Dziewonski, Don L. Anderson",
+    "year": 1981,
+    "doi": "10.1016/0031-9201(81)90046-7"
+  },
+  "khi-quyen": {
+    "title": "Barometric Pressure at High Altitude: Revisiting West's Prediction Equation, and More",
+    "authors": "Chandrashekhar V. Apte",
+    "year": 2023,
+    "doi": "10.1089/ham.2022.0049"
+  },
+  "khi-hau-va-dai-khi-hau": {
+    "title": "ACRIM‐gap and total solar irradiance revisited: Is there a secular trend between 1986 and 1996?",
+    "authors": "N. A. Krivova, S. K. Solanki, T. Wenzler",
+    "year": 2009,
+    "doi": "10.1029/2009gl040707"
+  },
+  "vong-tuan-hoan-nuoc": {
+    "title": "Shift of annual water balance in the Budyko space for catchments with groundwater-dependent evapotranspiration",
+    "authors": "Xu-Sheng Wang, Yangxiao Zhou",
+    "year": 2016,
+    "doi": "10.5194/hess-20-3673-2016"
+  },
+  "thuy-trieu-va-dong-bien": {
+    "title": "Versatile Harmonic Tidal Analysis: Improvements and Applications",
+    "authors": "M. G. G. Foreman, J. Y. Cherniawsky, V. A. Ballantyne",
+    "year": 2009,
+    "doi": "10.1175/2008jtecho615.1"
+  },
+  "dat-va-sinh-quyen": {
+    "title": "A Closed‐form Equation for Predicting the Hydraulic Conductivity of Unsaturated Soils",
+    "authors": "M. Th. van Genuchten",
+    "year": 1980,
+    "doi": "10.2136/sssaj1980.03615995004400050002x"
+  },
+  "dan-so-va-do-thi": {
+    "title": "Simple mathematical models with very complicated dynamics",
+    "authors": "Robert M. May",
+    "year": 1976,
+    "doi": "10.1038/261459a0"
+  },
+  "bien-doi-khi-hau": {
+    "title": "Earth's Global Energy Budget",
+    "authors": "Kevin E. Trenberth, John T. Fasullo, Jeffrey Kiehl",
+    "year": 2009,
+    "doi": "10.1175/2008bams2634.1"
+  },
+  "gio-mua": {
+    "title": "Link between the Land–Sea Thermal Contrast and the Asian Summer Monsoon",
+    "authors": "Zhiyan Zuo, Kaiwen Zhang",
+    "year": 2023,
+    "doi": "10.1175/jcli-d-21-0944.1"
+  },
+  "giao-thoa-anh-sang": {
+    "title": "The Bakerian Lecture. On the Theory of Light and Colours",
+    "authors": "Thomas Young",
+    "year": 1802,
+    "doi": "10.1098/rstl.1802.0004"
+  },
+  "quang-dien-va-photon": {
+    "title": "A Direct Photoelectric Determination of Planck's \"h\"",
+    "authors": "R. A. Millikan",
+    "year": 1916,
+    "doi": "10.1103/physrev.7.355"
+  },
+  "nguyen-tu-bo-quang-pho": {
+    "title": "Afterglow of the Balmer Spectrum of Hydrogen",
+    "authors": "RENÉE HERMAN, LOUIS HERMAN",
+    "year": 1948,
+    "doi": "10.1038/162261a0"
+  },
+  "luong-tinh-song-hat": {
+    "title": "The Scattering of Electrons by a Single Crystal of Nickel",
+    "authors": "C. Davisson, L. H. Germer",
+    "year": 1927,
+    "doi": "10.1038/119558a0"
+  },
+  "nguyen-ly-bat-dinh": {
+    "title": "The Uncertainty Principle",
+    "authors": "H. P. Robertson",
+    "year": 1929,
+    "doi": "10.1103/physrev.34.163"
+  },
+  "hat-trong-hop": {
+    "title": "Quantum confinement effect in silicon quantum-well layers",
+    "authors": "Jian-Bai Xia, K. W. Cheah",
+    "year": 1997,
+    "doi": "10.1103/physrevb.56.14925"
+  },
+  "obitan-va-bang-tuan-hoan": {
+    "title": "Über den Zusammenhang des Abschlusses der Elektronengruppen im Atom mit der Komplexstruktur der Spektren",
+    "authors": "W. Pauli",
+    "year": 1925,
+    "doi": "10.1007/bf02980631"
+  },
+  "hieu-ung-duong-ham": {
+    "title": "Surface imaging by scanning tunneling microscopy",
+    "authors": "G. Binnig, H. Rohrer",
+    "year": 1983,
+    "doi": "10.1016/0304-3991(83)90231-0"
+  },
+  "dai-nang-luong-va-led": {
+    "title": "Candela-class high-brightness InGaN/AlGaN double-heterostructure blue-light-emitting diodes",
+    "authors": "Shuji Nakamura, Takashi Mukai, Masayuki Senoh",
+    "year": 1994,
+    "doi": "10.1063/1.111832"
+  },
+  "laze": {
+    "title": "Stimulated Optical Radiation in Ruby",
+    "authors": "T. H. MAIMAN",
+    "year": 1960,
+    "doi": "10.1038/187493a0"
+  },
+  "may-tinh-luong-tu": {
+    "title": "Teleporting an unknown quantum state via dual classical and Einstein-Podolsky-Rosen channels",
+    "authors": "Charles H. Bennett, Gilles Brassard, Claude Crépeau et al.",
+    "year": 1993,
+    "doi": "10.1103/physrevlett.70.1895"
+  }
+}

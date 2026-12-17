@@ -16,13 +16,16 @@ def lesson : Option Lesson := some {
     ⟨"$\\omega=\\frac{360^\\circ}{24\\,\\mathrm h}=15^\\circ/\\mathrm h$", "$\\omega=\\frac{360^\\circ}{24\\,\\mathrm h}=15^\\circ/\\mathrm h$"⟩,
     ⟨"$\\Delta t=\\frac{\\Delta\\lambda}{\\omega}$", "$\\Delta t=\\frac{\\Delta\\lambda}{\\omega}$"⟩]
   sections := [
+    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Vận tốc góc và kinh độ", "**Prerequisites** · Angular speed and longitude"⟩, ⟨"Đồng hồ Mặt Trời theo vị trí biểu kiến của Mặt Trời, đồng hồ chuẩn dùng thời gian đều.", "Sundials follow apparent solar motion while standard clocks keep uniform time."⟩] },
     { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
       ⟨"$\\Delta\\lambda$ là độ chênh kinh độ có dấu. $\\omega$ là tốc độ góc Mặt Trời trung bình.", "$\\Delta\\lambda$ denotes signed difference in longitude. $\\omega$ denotes mean solar angular rate."⟩,
       ⟨"$1^\\circ\\longleftrightarrow 4\\,\\mathrm{min}$", "$1^\\circ\\longleftrightarrow 4\\,\\mathrm{min}$"⟩,
       ⟨"Địa điểm ở phía đông có giờ Mặt Trời trung bình đi trước. So sánh theo chu kỳ một ngày. Ngày sao ngắn hơn vì Trái Đất còn chuyển động trên quỹ đạo.", "Mean solar time is ahead to the east. Compare times modulo one day. A sidereal day is shorter because Earth also moves in its orbit."⟩] },
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$\\Delta\\lambda=45^\\circ$", "$\\Delta\\lambda=45^\\circ$"⟩,
-      ⟨"$\\Delta t=\\frac{45}{15}\\,\\mathrm h=3\\,\\mathrm h$", "$\\Delta t=\\frac{45}{15}\\,\\mathrm h=3\\,\\mathrm h$"⟩] }]
+      ⟨"$\\Delta t=\\frac{45}{15}\\,\\mathrm h=3\\,\\mathrm h$", "$\\Delta t=\\frac{45}{15}\\,\\mathrm h=3\\,\\mathrm h$"⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Tách hiệu chỉnh kinh độ khỏi hiệu chỉnh do chuyển động biểu kiến không đều.", "Separate longitude correction from nonuniform apparent solar motion."⟩] },
+    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Khảo sát cách đọc giờ chuẩn bằng đồng hồ Mặt Trời.", "Examines a sundial designed to indicate standard time."⟩] }]
   confusions := [⟨"Giờ Mặt Trời trung bình không nhất thiết trùng giờ đồng hồ địa phương.", "Local civil time need not match mean solar time."⟩]
   selfCheck := [
     { q := ⟨"Đi về phía tây ba mươi độ làm giờ thay đổi thế nào?", "What is the shift thirty degrees west?"⟩, a := ⟨"$\\Delta t=\\frac{-30^\\circ}{15^\\circ/\\mathrm h}=-2\\,\\mathrm h$", "$\\Delta t=\\frac{-30^\\circ}{15^\\circ/\\mathrm h}=-2\\,\\mathrm h$"⟩ },

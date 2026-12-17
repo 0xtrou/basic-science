@@ -16,13 +16,16 @@ def lesson : Option Lesson := some {
     ⟨"$E=h\\nu=\\frac{hc}{\\lambda},\\quad hc\\approx1240\\,\\mathrm{eV\\,nm}$", "$E=h\\nu=\\frac{hc}{\\lambda},\\quad hc\\approx1240\\,\\mathrm{eV\\,nm}$"⟩,
     ⟨"$K_{\\max}=E-\\Phi\\quad(E\\ge\\Phi)$", "$K_{\\max}=E-\\Phi\\quad(E\\ge\\Phi)$"⟩]
   sections := [
+    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Năng lượng photon và công", "**Prerequisites** · Photon energy and work"⟩, ⟨"Cường độ sáng và tần số tác động khác nhau lên dòng quang điện.", "Intensity and frequency affect photoelectric current differently."⟩] },
     { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
       ⟨"$h$ là hằng số Planck. $\\Phi$ là công thoát.", "$h$ denotes Planck constant. $\\Phi$ denotes work function."⟩,
       ⟨"$\\nu_0=\\Phi/h,\\quad\\lambda_0=c/\\nu_0$", "$\\nu_0=\\Phi/h,\\quad\\lambda_0=c/\\nu_0$"⟩,
       ⟨"Đồ thị biểu diễn năng lượng photon. Dưới ngưỡng không có electron phát ra theo cơ chế này. Tăng thông lượng photon không thay đổi năng lượng từng photon.", "The plot gives photon energy. Below threshold this process ejects no electrons. Increasing photon flux does not change individual photon energies."⟩] },
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$\\lambda=400\\,\\mathrm{nm}$", "$\\lambda=400\\,\\mathrm{nm}$"⟩,
-      ⟨"$E\\approx\\frac{1240}{400}\\,\\mathrm{eV}=3.10\\,\\mathrm{eV}$", "$E\\approx\\frac{1240}{400}\\,\\mathrm{eV}=3.10\\,\\mathrm{eV}$"⟩] }]
+      ⟨"$E\\approx\\frac{1240}{400}\\,\\mathrm{eV}=3.10\\,\\mathrm{eV}$", "$E\\approx\\frac{1240}{400}\\,\\mathrm{eV}=3.10\\,\\mathrm{eV}$"⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Dùng độ dốc điện thế hãm theo tần số để ước lượng hằng số Planck.", "Estimate Planck’s constant from stopping voltage versus frequency."⟩] },
+    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Millikan dùng phép đo quang điện để xác định hằng số Planck.", "Millikan determines Planck’s constant through photoelectric measurements."⟩] }]
   confusions := [⟨"Công thoát phụ thuộc vật liệu và trạng thái bề mặt.", "Work function depends on the material and surface condition."⟩]
   selfCheck := [
     { q := ⟨"Tìm bước sóng ngưỡng khi công thoát bằng bốn electronvolt.", "Find the threshold wavelength for a four-electronvolt work function."⟩, a := ⟨"$\\lambda_0=hc/\\Phi\\approx310\\,\\mathrm{nm}$", "$\\lambda_0=hc/\\Phi\\approx310\\,\\mathrm{nm}$"⟩ },

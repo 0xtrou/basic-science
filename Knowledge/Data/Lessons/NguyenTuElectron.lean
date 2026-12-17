@@ -55,13 +55,16 @@ def lesson : Option Lesson := some {
     ⟨"$V(r)=-\\frac{Ze^2}{4\\pi\\epsilon_0r}$", "$V(r)=-\\frac{Ze^2}{4\\pi\\epsilon_0r}$"⟩,
     ⟨"$E_n\\approx-13.6\\frac{Z^2}{n^2}\\,\\mathrm{eV}$", "$E_n\\approx-13.6\\frac{Z^2}{n^2}\\,\\mathrm{eV}$"⟩]
   sections := [
+    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Thế năng điện và mức năng lượng", "**Prerequisites** · Electric potential energy and energy levels"⟩, ⟨"Các vạch phổ rời rạc đặt ra câu hỏi vì sao nguyên tử chỉ trao đổi một số mức năng lượng.", "Discrete spectral lines raised the question of why atoms exchange only certain energies."⟩] },
     { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
       ⟨"$Z$ là số proton. $n$ là số lượng tử chính.", "$Z$ denotes proton number. $n$ denotes principal quantum number."⟩,
       ⟨"$E_{\\rm bind}=0-E_n$", "$E_{\\rm bind}=0-E_n$"⟩,
       ⟨"Điện tích hạt nhân lớn hơn làm bán kính đặc trưng giảm và độ lớn năng lượng liên kết tăng. Nguyên tử trung hòa nhiều electron còn có tương tác đẩy giữa các electron.", "Increasing nuclear charge shrinks the characteristic radius and increases binding energy. Neutral many-electron atoms also have electron repulsion."⟩] },
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$\\mathrm{He}^+,\\quad Z=2,\\ n=2$", "$\\mathrm{He}^+,\\quad Z=2,\\ n=2$"⟩,
-      ⟨"$E_2=-13.6\\frac{2^2}{2^2}\\,\\mathrm{eV}=-13.6\\,\\mathrm{eV}$", "$E_2=-13.6\\frac{2^2}{2^2}\\,\\mathrm{eV}=-13.6\\,\\mathrm{eV}$"⟩] }]
+      ⟨"$E_2=-13.6\\frac{2^2}{2^2}\\,\\mathrm{eV}=-13.6\\,\\mathrm{eV}$", "$E_2=-13.6\\frac{2^2}{2^2}\\,\\mathrm{eV}=-13.6\\,\\mathrm{eV}$"⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Dùng hiệu mức để nhận diện ion một electron trong phổ sao.", "Use energy differences to identify one-electron ions in stellar spectra."⟩] },
+    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Bohr gắn trạng thái dừng với chuyển mức phát xạ trong mô hình nguyên tử sơ khai.", "Bohr connected stationary states with radiative transitions in an early atomic model."⟩] }]
   confusions := [⟨"Mô hình lớp electron trung hòa trong hình không phải phổ của ion một electron.", "The neutral shell illustration is distinct from the single-electron ion spectrum."⟩]
   selfCheck := [
     { q := ⟨"Tìm năng lượng photon khi ion heli một electron chuyển từ mức hai xuống mức một.", "Find the photon energy when singly ionized helium drops from level two to level one."⟩, a := ⟨"$E_\\gamma=13.6(2^2)(1-1/4)\\,\\mathrm{eV}=40.8\\,\\mathrm{eV}$", "$E_\\gamma=13.6(2^2)(1-1/4)\\,\\mathrm{eV}=40.8\\,\\mathrm{eV}$"⟩ },

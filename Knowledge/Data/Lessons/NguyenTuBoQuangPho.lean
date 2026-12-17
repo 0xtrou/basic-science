@@ -16,13 +16,16 @@ def lesson : Option Lesson := some {
     ⟨"$E_n=-\\frac{13.6\\,\\mathrm{eV}}{n^2}$", "$E_n=-\\frac{13.6\\,\\mathrm{eV}}{n^2}$"⟩,
     ⟨"$\\frac{hc}{\\lambda}=13.6\\,\\mathrm{eV}\\left(\\frac14-\\frac1{n^2}\\right),\\quad n\\ge3$", "$\\frac{hc}{\\lambda}=13.6\\,\\mathrm{eV}\\left(\\frac14-\\frac1{n^2}\\right),\\quad n\\ge3$"⟩]
   sections := [
+    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Mức năng lượng nguyên tử", "**Prerequisites** · Atomic energy levels"⟩, ⟨"Các vạch khả kiến của hydro tạo thành một dãy hội tụ.", "Visible hydrogen lines form a converging series."⟩] },
     { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
       ⟨"$n$ là số lượng tử chính ban đầu. $E_n$ là năng lượng mức đầu.", "$n$ denotes initial principal quantum number. $E_n$ denotes initial level energy."⟩,
       ⟨"$E_\\gamma=E_n-E_2>0$", "$E_\\gamma=E_n-E_2>0$"⟩,
       ⟨"Lấy năng lượng đầu trừ năng lượng cuối. Các vạch hội tụ khi số lượng tử chính tăng. Mô hình bỏ qua cấu trúc tinh tế và hiệu chỉnh khối lượng rút gọn.", "Subtract final energy from initial energy. Lines converge as the principal quantum number increases. Fine structure and reduced mass corrections are omitted."⟩] },
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$n=3$", "$n=3$"⟩,
-      ⟨"$\\lambda\\approx\\frac{1240}{13.6(1/4-1/9)}\\,\\mathrm{nm}\\approx656.47\\,\\mathrm{nm}$", "$\\lambda\\approx\\frac{1240}{13.6(1/4-1/9)}\\,\\mathrm{nm}\\approx656.47\\,\\mathrm{nm}$"⟩] }]
+      ⟨"$\\lambda\\approx\\frac{1240}{13.6(1/4-1/9)}\\,\\mathrm{nm}\\approx656.47\\,\\mathrm{nm}$", "$\\lambda\\approx\\frac{1240}{13.6(1/4-1/9)}\\,\\mathrm{nm}\\approx656.47\\,\\mathrm{nm}$"⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"So khớp vạch phổ đèn phóng điện với bước sóng chuyển mức.", "Match discharge lamp lines to transition wavelengths."⟩] },
+    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Khảo sát ánh sáng dư trong phổ Balmer sau kích thích.", "Examines afterglow in the Balmer spectrum following excitation."⟩] }]
   confusions := [⟨"Hệ số năng lượng làm tròn chỉ cho bước sóng xấp xỉ, không dùng để hiệu chuẩn quang phổ.", "Rounded energy constants give approximate lines unsuitable for spectrometer calibration."⟩]
   selfCheck := [
     { q := ⟨"Tìm giới hạn bước sóng khi mức đầu tiến tới ngưỡng ion hóa.", "Find the limiting wavelength as the initial level approaches ionization."⟩, a := ⟨"$\\lambda_\\infty\\approx\\frac{1240}{3.4}\\,\\mathrm{nm}\\approx365\\,\\mathrm{nm}$", "$\\lambda_\\infty\\approx\\frac{1240}{3.4}\\,\\mathrm{nm}\\approx365\\,\\mathrm{nm}$"⟩ },

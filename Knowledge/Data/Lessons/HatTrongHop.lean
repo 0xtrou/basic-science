@@ -15,13 +15,16 @@ def lesson : Option Lesson := some {
     ⟨"$\\psi_n(x)=\\sqrt{\\frac2L}\\sin\\frac{n\\pi x}L$", "$\\psi_n(x)=\\sqrt{\\frac2L}\\sin\\frac{n\\pi x}L$"⟩,
     ⟨"$E_n=\\frac{\\hbar^2\\pi^2n^2}{2mL^2},\\quad n=1,2,\\ldots$", "$E_n=\\frac{\\hbar^2\\pi^2n^2}{2mL^2},\\quad n=1,2,\\ldots$"⟩]
   sections := [
+    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Sóng dừng và điều kiện biên", "**Prerequisites** · Standing waves and boundary conditions"⟩, ⟨"Giam hạt trong lớp mỏng hạn chế các trạng thái sóng dừng được phép.", "Confinement in a thin layer limits allowed standing waves."⟩] },
     { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
       ⟨"$L$ là bề rộng giếng. $k_n$ là số sóng cho phép.", "$L$ denotes well width. $k_n$ denotes allowed wave number."⟩,
       ⟨"$\\psi(0)=\\psi(L)=0\\Rightarrow k_nL=n\\pi$", "$\\psi(0)=\\psi(L)=0\\Rightarrow k_nL=n\\pi$"⟩,
       ⟨"Hệ số trước hàm sin chuẩn hóa xác suất trên giếng. Chọn số lượng tử bằng không cho hàm sóng triệt tiêu khắp nơi. Giếng hữu hạn cho phép xuyên ra ngoài.", "The prefactor normalizes probability over the well. Zero quantum number gives a vanishing wavefunction. Finite wells allow penetration outside."⟩] },
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$n=3$", "$n=3$"⟩,
-      ⟨"$E_3/E_1=3^2=9$", "$E_3/E_1=3^2=9$"⟩] }]
+      ⟨"$E_3/E_1=3^2=9$", "$E_3/E_1=3^2=9$"⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"So sánh khoảng mức năng lượng khi thay độ dày lớp bán dẫn.", "Compare level spacings as semiconductor layer thickness changes."⟩] },
+    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Khảo sát giam giữ lượng tử trong lớp giếng silicon.", "Investigates confinement in silicon quantum wells."⟩] }]
   confusions := [⟨"Trạng thái cơ bản có động năng khác không do bị giam trong một khoảng hữu hạn.", "Confinement in a finite interval forces nonzero ground-state kinetic energy."⟩]
   selfCheck := [
     { q := ⟨"Khoảng cách năng lượng hai mức liên tiếp thay đổi thế nào?", "How does the spacing of consecutive levels vary?"⟩, a := ⟨"$E_{n+1}-E_n=(2n+1)E_1$", "$E_{n+1}-E_n=(2n+1)E_1$"⟩ },

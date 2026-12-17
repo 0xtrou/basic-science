@@ -53,13 +53,16 @@ def lesson : Option Lesson := some {
     ⟨"$J=-D\\partial_x c,\\quad\\partial_t c=D\\partial_x^2c$", "$J=-D\\partial_x c,\\quad\\partial_t c=D\\partial_x^2c$"⟩,
     ⟨"$\\langle(\\Delta x)^2\\rangle=2Dt,\\quad t=\\frac{L^2}{2D}$", "$\\langle(\\Delta x)^2\\rangle=2Dt,\\quad t=\\frac{L^2}{2D}$"⟩]
   sections := [
+    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Phương sai và gradient", "**Prerequisites** · Variance and gradients"⟩, ⟨"Chuyển động ngẫu nhiên khiến độ dời trung bình có thể bằng không dù đám hạt lan rộng.", "Random walkers can have zero mean displacement while spreading apart."⟩] },
     { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
       ⟨"$D$ là hệ số khuếch tán. $c$ là nồng độ hạt.", "$D$ denotes diffusion coefficient. $c$ denotes particle concentration."⟩,
       ⟨"$\\partial_t c=-\\partial_x J$", "$\\partial_t c=-\\partial_x J$"⟩,
       ⟨"Độ dời căn quân phương đặc trưng cho phân bố, không phải thời điểm mọi phân tử tới đích. Trong tế bào, màng và bào quan thay đổi điều kiện biên.", "Root mean square displacement characterizes a distribution rather than an arrival deadline. Membranes and organelles alter boundary conditions in cells."⟩] },
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$L=10\\,\\mathrm{\\mu m},\\ D=50\\,\\mathrm{\\mu m^2/s}$", "$L=10\\,\\mathrm{\\mu m},\\ D=50\\,\\mathrm{\\mu m^2/s}$"⟩,
-      ⟨"$t=\\frac{10^2}{2(50)}\\,\\mathrm s=1\\,\\mathrm s$", "$t=\\frac{10^2}{2(50)}\\,\\mathrm s=1\\,\\mathrm s$"⟩] }]
+      ⟨"$t=\\frac{10^2}{2(50)}\\,\\mathrm s=1\\,\\mathrm s$", "$t=\\frac{10^2}{2(50)}\\,\\mathrm s=1\\,\\mathrm s$"⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Theo dõi hạt đánh dấu để suy ra hệ số khuếch tán từ độ dốc bình phương độ dời trung bình.", "Estimate diffusivity from the slope of mean squared tracer displacement."⟩] },
+    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Liên hệ chuyển động Brown với khuếch tán và các đại lượng phân tử.", "Connects Brownian motion to diffusion and molecular quantities."⟩] }]
   confusions := [⟨"Không đồng nhất trung bình độ dời với căn của trung bình bình phương độ dời.", "Mean displacement and root mean square displacement are different observables."⟩]
   selfCheck := [
     { q := ⟨"Nếu ba trục độc lập có cùng hệ số khuếch tán, tổng bình phương độ dời trung bình là gì?", "For three independent axes of equal diffusivity, find mean squared radial displacement."⟩, a := ⟨"$\\langle r^2\\rangle=3(2Dt)=6Dt$", "$\\langle r^2\\rangle=3(2Dt)=6Dt$"⟩ },
