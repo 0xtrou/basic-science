@@ -82,7 +82,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$K_a=10^{-6},\\ C=0.01\\,\\mathrm{mol/L}$", "$K_a=10^{-6},\\ C=0.01\\,\\mathrm{mol/L}$"⟩,
       ⟨"$a_{\\mathrm H^+}\\approx\\sqrt{10^{-6}(0.01)}=10^{-4}$", "$a_{\\mathrm H^+}\\approx\\sqrt{10^{-6}(0.01)}=10^{-4}$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Đối chiếu pH dự đoán và pH đo khi pha loãng cùng một dung dịch.", "Compare predicted and measured pH across a dilution series."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Pha giấm với nước để làm nước trộn salad không làm pH tăng theo tỉ lệ pha. Trong gần đúng axit yếu loãng, pha loãng giấm 100 lần làm pH tăng khoảng một đơn vị.", "Diluting vinegar for salad dressing changes pH nonlinearly. In the dilute weak-acid approximation, a hundredfold dilution raises pH by about one unit."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Thảo luận mối liên hệ giữa pH và phương trình Henderson–Hasselbalch cho hệ đệm.", "Discusses pH and the Henderson–Hasselbalch relation for buffers."⟩] }]
   confusions := [⟨"Mô phỏng trung hòa axit mạnh không dùng gần đúng phân ly yếu của ví dụ.", "The strong-acid neutralization simulation does not use this weak-acid approximation."⟩]
   selfCheck := [

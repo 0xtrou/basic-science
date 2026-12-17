@@ -23,7 +23,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$U=100\\,\\mathrm V$", "$U=100\\,\\mathrm V$"⟩,
       ⟨"$\\lambda\\approx\\frac{1.226}{\\sqrt{100}}\\,\\mathrm{nm}=0.1226\\,\\mathrm{nm}$", "$\\lambda\\approx\\frac{1.226}{\\sqrt{100}}\\,\\mathrm{nm}=0.1226\\,\\mathrm{nm}$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Ước lượng bước sóng chùm electron năng lượng thấp trước khi phân tích nhiễu xạ.", "Estimate low-energy electron wavelengths before interpreting diffraction."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Ảnh phóng đại bề mặt sợi vải trên nhãn sản phẩm đôi khi đến từ kính hiển vi điện tử. Bước sóng electron ngắn cho phép phân giải chi tiết nhỏ hơn ánh sáng khả kiến, dù thấu kính vẫn giới hạn độ nét.", "Magnified fabric fibres in product images may be photographed with an electron microscope. Short electron wavelengths allow finer detail than visible light, though lens quality still limits resolution."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Ghi nhận tán xạ electron trên đơn tinh thể nickel, bằng chứng về tính sóng.", "Reports electron scattering by a nickel crystal as evidence of wave behavior."⟩] }]
   confusions := [⟨"Ở điện áp rất cao cần dùng quan hệ năng lượng và động lượng tương đối tính.", "At high voltage use the relativistic energy–momentum relation."⟩]
   selfCheck := [

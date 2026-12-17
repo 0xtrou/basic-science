@@ -23,7 +23,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$u_X=4\\,\\mathrm m$", "$u_X=4\\,\\mathrm m$"⟩,
       ⟨"$u_Z=\\sqrt{4^2+3^2}\\,\\mathrm m=5\\,\\mathrm m$", "$u_Z=\\sqrt{4^2+3^2}\\,\\mathrm m=5\\,\\mathrm m$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Ước lượng độ không đảm bảo khi lấy hiệu hai số đo trên cùng cảm biến.", "Estimate uncertainty in a difference from one sensor."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Cân tô rỗng được 320 g, cân cả tô và bột được 570 g. Có 250 g bột. Nếu cân luôn báo dư 2 g ở cả hai lần thì phần dư triệt tiêu khi trừ. Số đo dao động từng lần vẫn làm kết quả không chắc chắn.", "An empty bowl reads 320 g and the bowl with flour reads 570 g. You have 250 g of flour. A constant 2 g offset cancels in the subtraction. Random fluctuations between weighings still affect the result."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Dùng phương trình quan sát để phân tích độ không đảm bảo đo.", "Uses observation equations to assess measurement uncertainty."⟩] }]
   confusions := [⟨"Không tương quan đủ để cộng phương sai. Độc lập là điều kiện mạnh hơn.", "Zero covariance suffices to add variances. Independence is stronger."⟩]
   selfCheck := [

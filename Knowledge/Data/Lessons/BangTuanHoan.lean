@@ -66,7 +66,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$Z=11,\\ S=8.8$", "$Z=11,\\ S=8.8$"⟩,
       ⟨"$Z_{\\rm eff}=11-8.8=2.2$", "$Z_{\\rm eff}=11-8.8=2.2$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"So sánh bán kính nguyên tử cùng chu kỳ bằng cách ước lượng mức che chắn.", "Estimate screening to compare atomic radii across a period."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Pin điện thoại dùng ion lithium di chuyển giữa hai điện cực. Che chắn giúp giải thích vì sao lithium dễ mất electron ngoài cùng, còn điện áp thực phụ thuộc vật liệu của cả hai điện cực.", "Lithium ions move between electrodes in your phone battery. Screening helps explain why lithium readily loses its outer electron. Actual voltage depends on both electrode materials."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Đề xuất quy tắc ước lượng hằng số che chắn từ cấu hình electron.", "Proposes rules for estimating screening constants from electron configurations."⟩] }]
   confusions := [⟨"Hệ số che chắn không phải lúc nào cũng bằng số electron lớp trong.", "Screening need not equal the count of inner electrons."⟩]
   selfCheck := [

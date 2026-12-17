@@ -24,7 +24,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$\\alpha=0.30,\\ \\sigma\\approx5.67\\times10^{-8}\\,\\mathrm{W\\,m^{-2}K^{-4}}$", "$\\alpha=0.30,\\ \\sigma\\approx5.67\\times10^{-8}\\,\\mathrm{W\\,m^{-2}K^{-4}}$"⟩,
       ⟨"$T\\approx\\left(\\frac{1361(0.7)}{4(5.67\\times10^{-8})}\\right)^{1/4}\\,\\mathrm K\\approx255\\,\\mathrm K$", "$T\\approx\\left(\\frac{1361(0.7)}{4(5.67\\times10^{-8})}\\right)^{1/4}\\,\\mathrm K\\approx255\\,\\mathrm K$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"So sánh nhiệt độ phát xạ và nhiệt độ bề mặt để khảo sát vai trò khí quyển.", "Compare emission and surface temperatures to investigate atmospheric effects."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Mái sơn trắng thường hấp thụ ít nắng hơn mái tối màu. Nếu phản xạ tăng từ 20 lên 60 phần trăm thì phần năng lượng hấp thụ giảm một nửa với mái không truyền sáng. Nhiệt độ mái còn phụ thuộc gió và cách nhiệt.", "A white roof usually absorbs less sunlight than a dark one. Raising reflectance from 20 to 60 percent halves absorbed sunlight for an opaque roof. Wind and insulation also affect roof temperature."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Tổng hợp các dòng năng lượng giữa bề mặt, khí quyển và không gian.", "Synthesizes energy flows among surface, atmosphere and space."⟩] }]
   confusions := [⟨"Hệ số bốn đến từ tỉ số diện tích cầu và đĩa. Không chia thêm lần nữa cho phần ban đêm.", "The sphere-to-disk ratio already accounts for the unlit side."⟩]
   selfCheck := [

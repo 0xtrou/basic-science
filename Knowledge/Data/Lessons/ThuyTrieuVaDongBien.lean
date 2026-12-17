@@ -24,7 +24,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$t=6.21\\,\\mathrm h$", "$t=6.21\\,\\mathrm h$"⟩,
       ⟨"$\\eta=1.5\\cos\\pi\\,\\mathrm m=-1.5\\,\\mathrm m$", "$\\eta=1.5\\cos\\pi\\,\\mathrm m=-1.5\\,\\mathrm m$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Khớp biên độ và pha với chuỗi trạm triều để dự báo mực nước.", "Fit amplitudes and phases to gauge records to predict water levels."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Khi xem giờ nước lên để đi dạo bãi biển, hai đỉnh triều Mặt Trăng cách nhau khoảng 12 giờ 25 phút. Giờ thực tế còn phụ thuộc các thành phần triều khác và hình dạng bờ.", "A tide table for a beach walk often shows successive lunar high tides about 12 hours 25 minutes apart. Other constituents and coastal geometry shift actual times."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Cải tiến phương pháp phân tích điều hòa số liệu thủy triều.", "Refines harmonic analysis of tidal observations."⟩] }]
   confusions := [⟨"Đỉnh triều không nhất thiết trùng lúc dòng chảy đảo chiều.", "High water need not coincide with current reversal."⟩]
   selfCheck := [

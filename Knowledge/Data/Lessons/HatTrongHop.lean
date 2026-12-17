@@ -23,7 +23,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$n=3$", "$n=3$"⟩,
       ⟨"$E_3/E_1=3^2=9$", "$E_3/E_1=3^2=9$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"So sánh khoảng mức năng lượng khi thay độ dày lớp bán dẫn.", "Compare level spacings as semiconductor layer thickness changes."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Màn hình chấm lượng tử dùng các hạt bán dẫn kích thước khác nhau để tạo màu. Hạt nhỏ hơn thường phát ánh sáng bước sóng ngắn hơn với cùng vật liệu vì giam giữ mạnh hơn.", "Quantum-dot displays use semiconductor particles of different sizes to produce colours. For the same material, smaller dots generally emit shorter wavelengths because confinement is stronger."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Khảo sát giam giữ lượng tử trong lớp giếng silicon.", "Investigates confinement in silicon quantum wells."⟩] }]
   confusions := [⟨"Trạng thái cơ bản có động năng khác không do bị giam trong một khoảng hữu hạn.", "Confinement in a finite interval forces nonzero ground-state kinetic energy."⟩]
   selfCheck := [

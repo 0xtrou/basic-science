@@ -54,7 +54,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$T=298\\,\\mathrm K,\\ n=2,\\ Q=100$", "$T=298\\,\\mathrm K,\\ n=2,\\ Q=100$"⟩,
       ⟨"$E-E^\\circ=-\\frac{RT}{2F}\\ln100\\approx-0.0591\\,\\mathrm V$", "$E-E^\\circ=-\\frac{RT}{2F}\\ln100\\approx-0.0591\\,\\mathrm V$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Đối chiếu điện áp hở mạch của pin ở hai hoạt độ ion.", "Compare open-circuit cell voltages at two ionic activities."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Pin điều khiển từ xa có thể cho điện áp khác nhau khi mới mua và sau nhiều tháng. Thành phần hóa học thay đổi làm đổi thế cân bằng. Khi bấm nút, điện trở trong còn làm điện áp giảm thêm.", "A remote battery can show a different voltage after months of use as reaction composition changes. Pressing a button draws current and internal resistance causes an additional voltage drop."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Marcus xây dựng lý thuyết chuyển electron có xét tái tổ chức môi trường.", "Marcus models electron transfer with environmental reorganization."⟩] }]
   confusions := [⟨"Dãy hoạt động chỉ là quy tắc định tính. Hoạt độ có thể thay đổi chiều tự diễn biến.", "The activity series is qualitative. Activities can reverse the spontaneous direction."⟩]
   selfCheck := [

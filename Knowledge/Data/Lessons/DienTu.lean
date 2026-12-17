@@ -61,7 +61,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$N=50,\\ \\Delta\\Phi_B=2\\,\\mathrm{mWb},\\ \\Delta t=0.1\\,\\mathrm s$", "$N=50,\\ \\Delta\\Phi_B=2\\,\\mathrm{mWb},\\ \\Delta t=0.1\\,\\mathrm s$"⟩,
       ⟨"$\\overline{\\mathcal E}=-50\\frac{0.002}{0.1}\\,\\mathrm V=-1\\,\\mathrm V$", "$\\overline{\\mathcal E}=-50\\frac{0.002}{0.1}\\,\\mathrm V=-1\\,\\mathrm V$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Dự đoán dấu điện áp máy phát khi đảo chiều quay tại cùng vị trí.", "Predict generator voltage polarity when rotation reverses at a fixed position."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Đế sạc không dây tạo từ thông biến thiên qua cuộn dây trong điện thoại. Đặt máy lệch tâm có thể làm ít từ thông móc vòng hơn và giảm công suất truyền.", "A wireless charger varies magnetic flux through a coil in your phone. Off-centre placement can reduce flux linkage and power transfer."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Các thí nghiệm của Faraday ghi nhận cảm ứng do điều kiện từ thay đổi.", "Faraday documents induction under changing magnetic conditions."⟩] }]
   confusions := [⟨"Đảo hướng pháp tuyến cũng đảo quy ước chiều dương của suất điện động.", "Reversing the normal also reverses the positive reference direction for emf."⟩]
   selfCheck := [

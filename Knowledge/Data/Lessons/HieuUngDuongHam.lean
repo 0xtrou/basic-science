@@ -23,7 +23,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$\\kappa L=1$", "$\\kappa L=1$"⟩,
       ⟨"$\\rho_-(L)/\\rho_-(0)=e^{-2}\\approx0.1353$", "$\\rho_-(L)/\\rho_-(0)=e^{-2}\\approx0.1353$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Giải thích độ nhạy của dòng xuyên hầm với khoảng cách đầu dò và bề mặt.", "Explain why tunneling current is sensitive to tip–surface separation."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Khi lưu ảnh vào bộ nhớ flash, một số thiết kế dùng xuyên hầm để chuyển điện tích qua lớp cách điện mỏng. Điện tích được giữ lại làm thay đổi ngưỡng đọc của ô nhớ.", "When you save photos to flash storage, some designs use tunneling to transfer charge across thin insulation. Stored charge shifts the cell’s read threshold."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Trình bày cách tạo ảnh bề mặt bằng kính hiển vi quét xuyên hầm.", "Demonstrates surface imaging with scanning tunneling microscopy."⟩] }]
   confusions := [⟨"Dòng xác suất của riêng nghiệm mũ suy giảm bằng không. Truyền qua cần nghiệm ghép đầy đủ.", "The decaying exponential alone carries zero probability current. Transmission needs the matched solution."⟩]
   selfCheck := [

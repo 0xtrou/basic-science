@@ -38,7 +38,7 @@ function readPalette() {
 const decimalsOf = (step) => (String(step).split('.')[1] ?? '').length;
 
 // Runs one lesson scene. Any failure puts the page into its text fallback instead of breaking the lesson.
-export async function runScene(canvas, sceneUrl, page) {
+export async function runScene(canvas, sceneUrl, page, alternate=false) {
   canvas.dataset.sceneState = 'loading';
   canvas.dataset.models = 'none';
   const stage = canvas.closest('.stage');
@@ -105,7 +105,10 @@ export async function runScene(canvas, sceneUrl, page) {
   let elapsed = 0;
   let onscreen = true;
   let ready = false;
-  let disposed = false;
+  let disposed = false, paused=false;
+  const reset=()=>{resets.forEach(r=>r()); api?.reset?.(); orbit?.reset();};
+  const tools=document.createElement('div');
+  tools.className='selene-tools';
 
   const renderFrame = () => {
     renderer.render(scene, camera);
@@ -113,7 +116,7 @@ export async function runScene(canvas, sceneUrl, page) {
     if (!ready) {
       ready = true;
       canvas.dataset.sceneState = 'ready';
-      labBox?.querySelector('.lab__reset')?.addEventListener('click', () => resets.forEach((r) => r()));
+      labBox?.querySelector('.lab__reset')?.addEventListener('click', reset);
     }
   };
   const staticFrame = () => {
@@ -228,7 +231,7 @@ export async function runScene(canvas, sceneUrl, page) {
   });
 
   const ctx = {
-    THREE, canvas, renderer, scene, camera, size, reducedMotion, palette, lang: page.lang, data: page.data,
+    THREE, alternate, canvas, renderer, scene, camera, size, reducedMotion, palette, lang: page.lang, data: page.data,
     plastic,
     outline,
     edges,
@@ -249,7 +252,7 @@ export async function runScene(canvas, sceneUrl, page) {
     tx: (x) => x[page.lang],
     fmt: (q) => formatQuantity(q, page.lang),
     requestRender() {
-      if (reducedMotion || api?.static) guard(staticFrame);
+      if (!disposed && (paused || reducedMotion || api?.static)) guard(staticFrame);
     },
     onResize(cb) {
       resizeCallbacks.push(cb);
@@ -260,7 +263,7 @@ export async function runScene(canvas, sceneUrl, page) {
       c.enablePan = false;
       c.enableDamping = true;
       Object.assign(c, opts);
-      if (reducedMotion) c.addEventListener('change', () => guard(renderFrame));
+      c.addEventListener('change', () => {if(reducedMotion||api?.static||paused)guard(renderFrame)});
       orbit = c;
       return c;
     },
@@ -382,7 +385,7 @@ export async function runScene(canvas, sceneUrl, page) {
 
   let mod;
   try {
-    mod = await import(sceneUrl);
+    mod = alternate ? await import('./experiments.js') : await import(sceneUrl);
   } catch (err) {
     fail(err, true);
     return;
@@ -394,6 +397,46 @@ export async function runScene(canvas, sceneUrl, page) {
     return;
   }
 
+  const vi=page.lang==='vi';
+  function button(text,action){
+    const b=document.createElement('button');
+    b.className='gz-button gz-button--sm gz-button--outline';
+    b.textContent=text;
+    b.onclick=action;
+    b.type="button";
+    tools.append(b);
+    return b;
+  }
+  if(alternate || !labBox.querySelector('.selene-chart')){
+    const swap=button(alternate?(vi?'Mô hình gốc':'Original model'):'Moonbase 3D',()=>{
+      dispose();
+      controlsHost.replaceChildren();
+      labelsHost.replaceChildren();
+      runScene(canvas,sceneUrl,page,!alternate);
+    });
+    swap.dataset.switchLab=alternate?'original':'moonbase';
+  }
+  if(labBox.querySelector('.selene-chart')){
+    canvas.dataset.selene='true';
+    for(const [label,angle] of [['↶',-.3],['↷',.3],['+',0],['−',0]]){
+      button(label,()=>{
+        const p=camera.position;
+        if(angle)p.applyAxisAngle(new THREE.Vector3(0,1,0),angle);
+        else p.multiplyScalar(label==='+'?.87:1.15);
+        orbit.update();
+      }).setAttribute('aria-label',angle?(vi?'Xoay ':'Rotate ')+label:'Zoom '+label);
+    }
+    button(vi?'Góc chuẩn':'Home view',()=>orbit.reset());
+    if(!api.static&&!reducedMotion){
+      const b=button(vi?'Dừng':'Pause',()=>{
+        paused=!paused;
+        b.textContent=paused?(vi?'Tiếp tục':'Resume'):(vi?'Dừng':'Pause');
+        if(paused)stopLoop();else startLoop();
+      });
+    }
+  }else delete canvas.dataset.selene;
+  frame.after(tools);
+
   function resize() {
     const w = frame.clientWidth;
     const h = frame.clientHeight;
@@ -404,7 +447,7 @@ export async function runScene(canvas, sceneUrl, page) {
     camera.aspect = w / h;
     camera.updateProjectionMatrix();
     for (const cb of resizeCallbacks) cb(w, h);
-    if (reducedMotion || api?.static) staticFrame();
+    if (paused || reducedMotion || api?.static) staticFrame();
   }
 
   // Any error after mount (update, render, a callback) switches the page to the fallback.
@@ -436,7 +479,7 @@ export async function runScene(canvas, sceneUrl, page) {
     if (!disposed) raf = requestAnimationFrame(frameLoop);
   };
   function startLoop() {
-    if (reducedMotion || api?.static || raf || disposed || !onscreen || document.hidden) return;
+    if (paused || reducedMotion || api?.static || raf || disposed || !onscreen || document.hidden) return;
     last = null;
     raf = requestAnimationFrame(frameLoop);
   }
@@ -462,7 +505,7 @@ export async function runScene(canvas, sceneUrl, page) {
 
   function themeChanged() {
     Object.assign(palette, readPalette());
-    if (scene.background?.isColor) scene.background.set(palette.bg);
+    if (!canvas.dataset.selene && scene.background?.isColor) scene.background.set(palette.bg);
     api?.refresh?.();
     if (reducedMotion) guard(staticFrame);
   }
@@ -471,6 +514,9 @@ export async function runScene(canvas, sceneUrl, page) {
     window.removeEventListener('academy-theme', themeChanged);
     if (disposed) return;
     disposed = true;
+    tools.remove();
+    window.removeEventListener('pagehide',dispose);
+    labBox?.querySelector('.lab__reset')?.removeEventListener('click',reset);
     stopLoop();
     ro.disconnect();
     io.disconnect();

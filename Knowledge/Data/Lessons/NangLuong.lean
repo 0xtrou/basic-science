@@ -75,7 +75,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$L=0.25\\,\\mathrm m,\\ g=9.81\\,\\mathrm{m/s^2}$", "$L=0.25\\,\\mathrm m,\\ g=9.81\\,\\mathrm{m/s^2}$"⟩,
       ⟨"$T_0=2\\pi\\sqrt{0.25/9.81}\\,\\mathrm s\\approx1.00\\,\\mathrm s$", "$T_0=2\\pi\\sqrt{0.25/9.81}\\,\\mathrm s\\approx1.00\\,\\mathrm s$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Đo thời gian mười chu kỳ ở hai biên độ để kiểm tra sai số góc nhỏ.", "Time ten swings at two amplitudes to test small-angle error."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Hai xích đu có dây dài khác nhau sẽ dần lệch nhịp dù cùng được thả một lúc. Với góc nhỏ, dây dài gấp bốn lần cho chu kỳ dài gấp đôi.", "Two playground swings with different chain lengths drift out of step when released together. At small angles four times the length gives twice the period."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Xét sự phụ thuộc của chu kỳ vào biên độ lớn.", "Examines the period beyond small oscillations."⟩] }]
   confusions := [⟨"Tăng gấp đôi độ dài chỉ làm chu kỳ góc nhỏ tăng theo căn bậc hai của hai.", "Doubling the length increases the small-angle period by a factor of the square root of two."⟩]
   selfCheck := [

@@ -67,7 +67,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$N_{\\rm b}=8,\\ N_{\\rm a}=4$", "$N_{\\rm b}=8,\\ N_{\\rm a}=4$"⟩,
       ⟨"$\\mathrm{BO}=(8-4)/2=2$", "$\\mathrm{BO}=(8-4)/2=2$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"So sánh phân tử hydro với ion của nó để dự đoán xu hướng độ dài liên kết.", "Compare hydrogen and its molecular ion to predict bond length trends."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Oxy trong không khí có hai electron độc thân ở obitan phản liên kết. Chúng làm oxy bị hút yếu vào vùng từ trường mạnh, tính chất được dùng trong một số máy phân tích oxy.", "Oxygen in air has two unpaired electrons in antibonding orbitals. Its weak attraction toward stronger magnetic fields lets some oxygen analysers measure the oxygen content of air."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Phân tích liên kết một và ba electron, những trường hợp vượt ngoài mô hình cặp đơn giản.", "Examines one- and three-electron bonds beyond simple pairing."⟩] }]
   confusions := [⟨"Không coi mọi cặp electron trong phân tử là cặp liên kết.", "Not every electron pair in a molecule contributes to bonding."⟩]
   selfCheck := [

@@ -69,7 +69,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$R=8\\,\\Omega,\\ U=12\\,\\mathrm V$", "$R=8\\,\\Omega,\\ U=12\\,\\mathrm V$"⟩,
       ⟨"$P=\\frac{12^2}{8}\\,\\mathrm W=18\\,\\mathrm W$", "$P=\\frac{12^2}{8}\\,\\mathrm W=18\\,\\mathrm W$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"So sánh công suất khi giữ dòng với khi giữ áp trên cùng đoạn dây.", "Compare constant-current and constant-voltage heating in the same wire."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Ấm điện 1.500 W chạy bốn phút tiêu thụ 0,1 kWh. Dòng điện làm nóng dây điện trở, rồi nhiệt truyền sang nước và một phần thoát ra môi trường.", "A 1,500 W kettle running for four minutes uses 0.1 kWh. Current heats a resistive element, which warms the water and loses some heat to its surroundings."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Khảo sát thực nghiệm nhiệt sinh ra trong vật dẫn điện.", "Investigates heat released in metallic conductors experimentally."⟩] }]
   confusions := [⟨"Công suất trên thể tích khác tổng công suất của dây.", "Volumetric heating differs from total wire power."⟩]
   selfCheck := [

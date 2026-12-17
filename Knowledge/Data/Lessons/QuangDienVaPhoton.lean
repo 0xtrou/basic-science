@@ -24,7 +24,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$\\lambda=400\\,\\mathrm{nm}$", "$\\lambda=400\\,\\mathrm{nm}$"⟩,
       ⟨"$E\\approx\\frac{1240}{400}\\,\\mathrm{eV}=3.10\\,\\mathrm{eV}$", "$E\\approx\\frac{1240}{400}\\,\\mathrm{eV}=3.10\\,\\mathrm{eV}$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Dùng độ dốc điện thế hãm theo tần số để ước lượng hằng số Planck.", "Estimate Planck’s constant from stopping voltage versus frequency."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Cùng công suất ánh sáng, mỗi photon xanh lam có năng lượng cao hơn photon đỏ nên có ít photon xanh hơn mỗi giây. Khi chụp ảnh, tín hiệu còn tùy hiệu suất chuyển photon thành điện tích của cảm biến.", "At equal optical power each blue photon carries more energy than a red one, so fewer blue photons arrive per second. A camera signal also depends on sensor conversion efficiency."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Millikan dùng phép đo quang điện để xác định hằng số Planck.", "Millikan determines Planck’s constant through photoelectric measurements."⟩] }]
   confusions := [⟨"Công thoát phụ thuộc vật liệu và trạng thái bề mặt.", "Work function depends on the material and surface condition."⟩]
   selfCheck := [

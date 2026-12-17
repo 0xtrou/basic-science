@@ -82,7 +82,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$q^2=0.09$", "$q^2=0.09$"⟩,
       ⟨"$q=0.3,\\quad H=2(0.7)(0.3)=0.42$", "$q=0.3,\\quad H=2(0.7)(0.3)=0.42$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"So sánh số dị hợp tử quan sát với kỳ vọng trước khi kiểm tra cấu trúc quần thể.", "Compare observed and expected heterozygote counts before investigating population structure."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Trong đàn mèo có hai alen màu lông giả định, nếu mỗi alen chiếm một nửa và giao phối ngẫu nhiên thì khoảng một nửa mèo con dự kiến mang cả hai alen. Một lứa nhỏ có thể rất khác tỉ lệ này.", "Imagine a cat population with two equally frequent coat alleles at an autosomal locus. Random mating predicts half the kittens will carry both alleles. One small litter may differ considerably."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Hardy giải thích vì sao tính trội không tự làm alen phổ biến hơn.", "Hardy shows why dominance alone need not increase allele frequency."⟩] }]
   confusions := [⟨"Tần số kỳ vọng trong mô hình khác tần số quan sát được trong mẫu hữu hạn.", "Model expectations and finite-sample observations need not coincide."⟩]
   selfCheck := [

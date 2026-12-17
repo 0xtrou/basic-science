@@ -24,7 +24,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$t=50\\,\\mathrm{yr}$", "$t=50\\,\\mathrm{yr}$"⟩,
       ⟨"$N=\\frac{1000}{1+9e^{-3}}\\approx690.57$", "$N=\\frac{1000}{1+9e^{-3}}\\approx690.57$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Khớp đường tăng trưởng với chuỗi đếm quần thể sinh vật hoang dã.", "Fit growth curves to wildlife census data."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Bèo phủ ao có thể tăng rất nhanh lúc đầu rồi chậm lại vì thiếu chỗ và ánh sáng. Chụp ảnh cùng góc mỗi tuần để xem diện tích phủ có tiến tới một giới hạn không.", "Duckweed can spread rapidly across a pond before space and light become scarce. Weekly photos from the same spot reveal whether coverage approaches a limit."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"May cho thấy mô hình rời rạc có thể sinh hỗn loạn. Phương trình logistic liên tục trong bài không có hành vi đó.", "May shows how discrete maps can become chaotic. The continuous logistic equation here lacks that behavior."⟩] }]
   confusions := [⟨"Tốc độ tăng trên mỗi cá thể giảm dần ngay cả khi tổng số cá thể tăng thêm mỗi năm đang tăng.", "Per capita growth can fall while total annual growth rises."⟩]
   selfCheck := [

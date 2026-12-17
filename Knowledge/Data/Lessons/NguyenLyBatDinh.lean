@@ -23,7 +23,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$\\Delta x=1\\,\\mathrm{nm}$", "$\\Delta x=1\\,\\mathrm{nm}$"⟩,
       ⟨"$\\Delta p_{\\min}=\\frac{\\hbar}{2\\,\\mathrm{nm}}$", "$\\Delta p_{\\min}=\\frac{\\hbar}{2\\,\\mathrm{nm}}$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Ước lượng độ phân kỳ tối thiểu khi thu hẹp chùm hạt theo phương ngang.", "Estimate a lower bound on divergence when narrowing a particle beam."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Ảnh chụp với khẩu độ rất nhỏ có thể kém nét do nhiễu xạ. Chùm sáng bị giới hạn hẹp sẽ loe rộng hơn về góc. Đây là ví dụ quang học của quan hệ Fourier cũng gặp ở gói sóng lượng tử.", "A very small camera aperture can soften a photo through diffraction. A narrower opening broadens the angular spread, an optical example of the Fourier trade-off in quantum wave packets."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Robertson mở rộng bất đẳng thức bất định cho các cặp đại lượng quan sát.", "Robertson generalizes uncertainty bounds to pairs of observables."⟩] }]
   confusions := [⟨"Hiệp phương sai đối xứng khác không làm cận tích độ lệch chuẩn tăng lên.", "Nonzero symmetrized covariance raises the uncertainty-product bound."⟩]
   selfCheck := [

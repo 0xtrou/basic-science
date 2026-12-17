@@ -63,7 +63,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$\\mathrm{He}^+,\\quad Z=2,\\ n=2$", "$\\mathrm{He}^+,\\quad Z=2,\\ n=2$"⟩,
       ⟨"$E_2=-13.6\\frac{2^2}{2^2}\\,\\mathrm{eV}=-13.6\\,\\mathrm{eV}$", "$E_2=-13.6\\frac{2^2}{2^2}\\,\\mathrm{eV}=-13.6\\,\\mathrm{eV}$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Dùng hiệu mức để nhận diện ion một electron trong phổ sao.", "Use energy differences to identify one-electron ions in stellar spectra."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Đèn quảng cáo chứa khí khác nhau phát màu khác nhau vì mỗi nguyên tử có các mức năng lượng riêng. Mô hình một electron giải thích nguồn gốc vạch sáng, còn phổ neon cần tính thêm tương tác nhiều electron.", "Gas signs glow in different colours because each atom has its own energy levels. The one-electron model illustrates spectral lines, while neon requires a treatment of interacting electrons."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Bohr gắn trạng thái dừng với chuyển mức phát xạ trong mô hình nguyên tử sơ khai.", "Bohr connected stationary states with radiative transitions in an early atomic model."⟩] }]
   confusions := [⟨"Mô hình lớp electron trung hòa trong hình không phải phổ của ion một electron.", "The neutral shell illustration is distinct from the single-electron ion spectrum."⟩]
   selfCheck := [

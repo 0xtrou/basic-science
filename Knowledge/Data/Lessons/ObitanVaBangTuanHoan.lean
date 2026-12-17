@@ -24,7 +24,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$\\ell=2$", "$\\ell=2$"⟩,
       ⟨"$N_{\\max}=2(2\\cdot2+1)=10$", "$N_{\\max}=2(2\\cdot2+1)=10$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Đếm chỗ trống của phân lớp khi phân tích cấu hình electron.", "Count subshell vacancies when interpreting electron configurations."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Đèn neon và đèn argon phát màu khác nhau do cấu hình và mức năng lượng electron khác nhau. Quy tắc Pauli giới hạn cách xếp electron, còn muốn biết màu cụ thể cần tính cả chuyển mức.", "Neon and argon lamps glow in different colours because their electron configurations and energy levels differ. Pauli exclusion constrains occupancy, while predicting colours also requires transition energies."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Pauli liên hệ sự khép kín các nhóm electron với cấu trúc phức tạp của phổ.", "Pauli links electron group closure to spectral complexity."⟩] }]
   confusions := [⟨"Sức chứa một phân lớp khác tổng sức chứa của cả lớp.", "Subshell capacity differs from the capacity of a whole shell."⟩]
   selfCheck := [

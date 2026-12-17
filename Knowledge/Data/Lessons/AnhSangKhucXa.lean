@@ -76,7 +76,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$n_1=1.5,\\ n_2=1$", "$n_1=1.5,\\ n_2=1$"⟩,
       ⟨"$\\theta_c=\\arcsin(1/1.5)\\approx41.81^\\circ$", "$\\theta_c=\\arcsin(1/1.5)\\approx41.81^\\circ$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Tính góc giới hạn cho ánh sáng truyền trong lõi sợi quang.", "Compute the critical angle for light in a fibre core."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Nhìn nghiêng chiếc thìa trong cốc nước, ta thấy cán thìa như gãy ở mặt nước. Ánh sáng đổi hướng khi ra khỏi nước nên mắt suy ra sai vị trí phần chìm.", "A spoon looks bent at the surface of a glass of water. Rays change direction as they leave the water, so the submerged part appears displaced."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Thử nghiệm khúc xạ âm mở rộng trực giác hình học của môi trường chiết suất dương.", "Experimental negative refraction extends intuition from positive-index media."⟩] }]
   confusions := [⟨"Phản xạ toàn phần không đồng nghĩa với trường bằng không phía bên kia biên.", "Total internal reflection does not imply zero field beyond the interface."⟩]
   selfCheck := [

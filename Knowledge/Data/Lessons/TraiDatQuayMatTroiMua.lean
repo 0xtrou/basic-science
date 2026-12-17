@@ -24,7 +24,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$\\delta=10^\\circ$", "$\\delta=10^\\circ$"⟩,
       ⟨"$\\alpha=90^\\circ-30^\\circ=60^\\circ$", "$\\alpha=90^\\circ-30^\\circ=60^\\circ$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"So sánh độ cao Mặt Trời giữa hai chí điểm để thiết kế mái che.", "Compare solstice elevations to size a shade canopy."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Ở vĩ độ 40° Bắc, nắng trưa mùa đông chiếu sâu vào phòng có cửa sổ hướng nam hơn mùa hè. So sánh góc cao Mặt Trời giúp chọn độ vươn của mái hiên.", "At 40° north, winter noon sunlight reaches farther into a south-facing room than summer sunlight. Comparing solar elevations helps size an overhang."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Tính bức xạ tới trong mười triệu năm qua từ biến đổi quỹ đạo.", "Computes past insolation over ten million years from orbital changes."⟩] }]
   confusions := [⟨"Xích vĩ là tọa độ của Mặt Trời trên thiên cầu. Vĩ độ mô tả vị trí người quan sát.", "Declination locates the Sun on the celestial sphere. Latitude locates the observer."⟩]
   selfCheck := [

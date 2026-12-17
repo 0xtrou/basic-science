@@ -24,7 +24,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$\\varphi=60^\\circ$", "$\\varphi=60^\\circ$"⟩,
       ⟨"$s=\\frac{\\pi(6371)}{360}\\,\\mathrm{km}\\approx55.60\\,\\mathrm{km}$", "$s=\\frac{\\pi(6371)}{360}\\,\\mathrm{km}\\approx55.60\\,\\mathrm{km}$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Hiệu chỉnh trọng số diện tích khi lấy trung bình bản đồ nhiệt độ.", "Weight temperature map cells by area before averaging."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Trên bản đồ điện thoại, đi về phía đông một độ kinh tuyến ở vĩ độ 60° chỉ dài khoảng 56 km, bằng nửa quãng đường ở xích đạo. Không thể đổi mọi độ kinh tuyến sang cùng số kilômét.", "On a phone map, one degree east along the 60° parallel covers about 56 km, half the equatorial distance. Longitude degrees have no single conversion to kilometres."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Phát triển thuật toán đường trắc địa trên ellipsoid để tính khoảng cách chính xác.", "Develops ellipsoidal geodesic algorithms for precise distances."⟩] }]
   confusions := [⟨"Gần cực, chênh lệch kinh độ lớn vẫn có thể tương ứng với khoảng cách nhỏ.", "Near a pole even a large longitude difference can span a short distance."⟩]
   selfCheck := [

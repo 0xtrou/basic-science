@@ -24,7 +24,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$E_g=2\\,\\mathrm{eV}$", "$E_g=2\\,\\mathrm{eV}$"⟩,
       ⟨"$\\lambda_0\\approx\\frac{1240}2\\,\\mathrm{nm}=620\\,\\mathrm{nm}$", "$\\lambda_0\\approx\\frac{1240}2\\,\\mathrm{nm}=620\\,\\mathrm{nm}$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Ước lượng vùng cấm cần cho đèn phát ánh sáng xanh lam.", "Estimate the band gap needed for blue emission."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Đèn báo đỏ và xanh lam dùng vật liệu có vùng cấm khác nhau. Photon xanh lam có năng lượng lớn hơn nên thường cần bán dẫn vùng cấm rộng hơn.", "Red and blue indicator LEDs use different materials. Blue photons carry more energy and typically require a wider semiconductor band gap."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Báo cáo LED xanh độ sáng cao dựa trên dị cấu trúc nitride.", "Reports high-brightness blue LEDs based on nitride heterostructures."⟩] }]
   confusions := [⟨"Cực đại phổ thực có thể lệch khỏi năng lượng vùng cấm.", "The observed spectral peak can depart from the band gap."⟩]
   selfCheck := [

@@ -75,7 +75,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$m=2\\,\\mathrm{kg},\\ v_i=3\\,\\mathrm{m/s},\\ v_f=-1\\,\\mathrm{m/s}$", "$m=2\\,\\mathrm{kg},\\ v_i=3\\,\\mathrm{m/s},\\ v_f=-1\\,\\mathrm{m/s}$"⟩,
       ⟨"$J=2(-1-3)\\,\\mathrm{N\\,s}=-8\\,\\mathrm{N\\,s}$", "$J=2(-1-3)\\,\\mathrm{N\\,s}=-8\\,\\mathrm{N\\,s}$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Theo dõi xe trên ray để so sánh biến thiên động lượng với tích phân lực.", "Track carts to compare momentum change with the force integral."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Khi bắt bóng, kéo tay lùi theo bóng làm thời gian hãm dài hơn. Cùng một quả bóng dừng từ cùng vận tốc, nếu thời gian hãm gấp đôi thì lực trung bình cần thiết giảm một nửa.", "Move your hands back as you catch a ball. For the same change in momentum, doubling the stopping time halves the average net force."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Dùng video khảo sát động lượng, xung lực và năng lượng trong va chạm nhiều vật.", "Uses video to examine momentum, impulse and energy in multibody collisions."⟩] }]
   confusions := [⟨"Cùng xung lực có thể do các xung có lực cực đại khác nhau tạo ra.", "Different peak forces can produce the same impulse."⟩]
   selfCheck := [

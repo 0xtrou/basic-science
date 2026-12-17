@@ -61,7 +61,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$L=10\\,\\mathrm{\\mu m},\\ D=50\\,\\mathrm{\\mu m^2/s}$", "$L=10\\,\\mathrm{\\mu m},\\ D=50\\,\\mathrm{\\mu m^2/s}$"⟩,
       ⟨"$t=\\frac{10^2}{2(50)}\\,\\mathrm s=1\\,\\mathrm s$", "$t=\\frac{10^2}{2(50)}\\,\\mathrm s=1\\,\\mathrm s$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Theo dõi hạt đánh dấu để suy ra hệ số khuếch tán từ độ dốc bình phương độ dời trung bình.", "Estimate diffusivity from the slope of mean squared tracer displacement."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Một giọt màu thực phẩm trong nước đứng yên lan dần do chuyển động phân tử. Nếu chỉ có khuếch tán, đi xa gấp đôi cần thời gian đặc trưng gấp bốn. Khuấy tạo dòng nên màu lan nhanh hơn.", "Food colouring spreads through still water by molecular motion. With diffusion alone, twice the distance takes four times as long. Stirring speeds mixing by moving the water itself."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Liên hệ chuyển động Brown với khuếch tán và các đại lượng phân tử.", "Connects Brownian motion to diffusion and molecular quantities."⟩] }]
   confusions := [⟨"Không đồng nhất trung bình độ dời với căn của trung bình bình phương độ dời.", "Mean displacement and root mean square displacement are different observables."⟩]
   selfCheck := [

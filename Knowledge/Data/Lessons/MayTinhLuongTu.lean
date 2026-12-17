@@ -24,7 +24,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$\\theta=90^\\circ$", "$\\theta=90^\\circ$"⟩,
       ⟨"$P(1)=\\sin^2(45^\\circ)=1/2$", "$P(1)=\\sin^2(45^\\circ)=1/2$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Đổi cơ sở đo để phân biệt các trạng thái có pha tương đối khác nhau.", "Change measurement basis to distinguish relative phases."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Xoay kính râm phân cực trước màn hình LCD khiến màn hình sáng tối theo góc. Phép chiếu phân cực minh họa cách đổi cơ sở đo làm đổi xác suất qubit. Màn hình này dùng ánh sáng thông thường.", "Rotate polarized sunglasses in front of an LCD and brightness varies with angle. Polarization projection illustrates how changing the measurement basis alters qubit probabilities. The screen uses ordinary light."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Đề xuất truyền trạng thái lượng tử bằng rối chia sẻ và thông tin cổ điển, mở rộng bài toán một qubit.", "Proposes teleportation using shared entanglement and classical communication beyond the single-qubit model."⟩] }]
   confusions := [⟨"Pha toàn cục không ảnh hưởng xác suất đo trong bất kỳ cơ sở nào.", "A global phase cannot alter measurement probabilities in any basis."⟩]
   selfCheck := [

@@ -24,7 +24,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$\\theta=60^\\circ$", "$\\theta=60^\\circ$"⟩,
       ⟨"$F=1361(0.5)\\,\\mathrm{W/m^2}=680.5\\,\\mathrm{W/m^2}$", "$F=1361(0.5)\\,\\mathrm{W/m^2}=680.5\\,\\mathrm{W/m^2}$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"So sánh công suất bức xạ trực tiếp lên các tấm thu có độ nghiêng khác nhau.", "Compare direct irradiance for different collector tilts."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Xoay tấm sạc mặt trời để tia tới lệch 60° so với pháp tuyến làm công suất ánh sáng trực tiếp trên cùng diện tích giảm còn một nửa nếu các điều kiện khác giữ nguyên.", "Turn a solar charger until sunlight is 60° from the panel normal. It intercepts half the direct beam power it would receive facing the Sun under otherwise identical conditions."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Xem xét cách nối chuỗi số liệu bức xạ Mặt Trời qua khoảng trống quan trắc.", "Examines how gaps in the solar irradiance record affect trend estimates."⟩] }]
   confusions := [⟨"Khi Mặt Trời dưới chân trời, không kéo dài hàm cosin sang thông lượng âm.", "Below the horizon direct sunlight vanishes instead of becoming negative."⟩]
   selfCheck := [

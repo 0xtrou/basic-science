@@ -54,3 +54,7 @@ Phạm vi gồm 29 đồ thị và 14 cảnh có sẵn. Đây là kế hoạch t
 | [dai-nang-luong-va-led](https://learn.solo.engineer/bai/dai-nang-luong-va-led/) | Chuyển sang 3D | Dị cấu trúc và phổ phát xạ |
 | [laze](https://learn.solo.engineer/bai/laze/) | Chuyển sang 3D | Buồng cộng hưởng và đường bao cường độ |
 | [may-tinh-luong-tu](https://learn.solo.engineer/bai/may-tinh-luong-tu/) | Chuyển sang 3D | Cầu Bloch và histogram phép đo |
+
+## Bản triển khai
+
+43 bài mở trực tiếp trên bàn Selene. Với 14 mô hình cũ, chọn Mô hình gốc bên dưới khung để đổi thí nghiệm. Đồ thị giữ đơn vị thật, hình khối mô tả quan hệ và không theo tỉ lệ. Địa hình dùng [Moon Dusted 02](https://polyhaven.com/a/moon_dusted_02) của Greg Zaal, Rico Cilliers và Jenelle van Heerden, CC0, bản WebP từ Games/Orbit.

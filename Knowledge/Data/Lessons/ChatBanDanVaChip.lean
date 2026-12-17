@@ -77,7 +77,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$n=10^{21}\\,\\mathrm{m^{-3}},\\ \\mu_n=0.1\\,\\mathrm{m^2/(V\\,s)}$", "$n=10^{21}\\,\\mathrm{m^{-3}},\\ \\mu_n=0.1\\,\\mathrm{m^2/(V\\,s)}$"⟩,
       ⟨"$\\sigma_n=qn\\mu_n\\approx16\\,\\mathrm{S/m}$", "$\\sigma_n=qn\\mu_n\\approx16\\,\\mathrm{S/m}$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Ước lượng độ dẫn màng bán dẫn từ mật độ và độ linh động đo được.", "Estimate film conductivity from carrier density and mobility measurements."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Khi điện thoại tự giảm sáng trong phòng tối, cảm biến ánh sáng đang tạo ít cặp electron và lỗ trống hơn. Mạch đọc dòng quang điện để ước lượng độ sáng xung quanh.", "When your phone dims indoors, its light sensor generates fewer electron–hole pairs. The circuit uses photocurrent to estimate ambient light."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Giới thiệu transistor tiếp xúc điểm, ứng dụng điều khiển dòng trong bán dẫn.", "Introduces the point-contact transistor as a device for controlling semiconductor current."⟩] }]
   confusions := [⟨"Gradient mật độ còn có thể tạo dòng khuếch tán khi không có điện trường.", "Density gradients can drive diffusion current even without a field."⟩]
   selfCheck := [

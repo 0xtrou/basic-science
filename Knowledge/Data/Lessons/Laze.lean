@@ -23,7 +23,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$gL=1$", "$gL=1$"⟩,
       ⟨"$I_{\\rm out}/I_{\\rm in}=e^1\\approx2.718$", "$I_{\\rm out}/I_{\\rm in}=e^1\\approx2.718$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"So sánh ngưỡng khuếch đại của hai buồng cộng hưởng có độ phản xạ khác nhau.", "Compare threshold gain for cavities with different reflectivities."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Máy đọc mã vạch laser quét một vệt sáng hẹp qua các vạch. Buồng cộng hưởng trong diode duy trì chùm sáng khi khuếch đại đủ bù tổn thất. Cảm biến đọc lượng ánh sáng phản xạ.", "A laser barcode reader sweeps a narrow spot across bars. The diode cavity sustains light when gain compensates losses. A sensor reads the reflected intensity."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Maiman báo cáo phát xạ quang kích thích trong ruby.", "Maiman reports stimulated optical radiation in ruby."⟩] }]
   confusions := [⟨"Khuếch đại một lượt lớn hơn một chưa bảo đảm đạt ngưỡng dao động.", "Single-pass amplification above unity does not guarantee oscillation."⟩]
   selfCheck := [

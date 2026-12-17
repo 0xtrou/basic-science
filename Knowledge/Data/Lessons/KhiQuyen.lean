@@ -24,7 +24,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$z=8\\,\\mathrm{km}$", "$z=8\\,\\mathrm{km}$"⟩,
       ⟨"$p=1013e^{-1}\\,\\mathrm{hPa}\\approx372.66\\,\\mathrm{hPa}$", "$p=1013e^{-1}\\,\\mathrm{hPa}\\approx372.66\\,\\mathrm{hPa}$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Hiệu chuẩn cao kế khí áp bằng áp suất mốc và nhiệt độ lớp khí.", "Calibrate a barometric altimeter using reference pressure and layer temperature."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Đồng hồ leo núi dùng áp suất để ước lượng độ cao. Khi thời tiết đổi, đồng hồ có thể báo đang lên dốc dù vẫn ở nhà. Đặt lại mốc ở nơi biết độ cao giúp giảm sai lệch.", "A hiking watch estimates altitude from pressure. Weather changes can make it report a climb while you are at home. Recalibrating at a known elevation reduces drift."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Đánh giá lại phương trình dự báo áp suất ở độ cao lớn.", "Revisits a predictive equation for pressure at high altitude."⟩] }]
   confusions := [⟨"Ở độ cao đặc trưng, áp suất còn khoảng 37 phần trăm giá trị ban đầu.", "One scale height leaves about 37 percent of surface pressure."⟩]
   selfCheck := [

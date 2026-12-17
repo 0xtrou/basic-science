@@ -23,7 +23,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$n=4$", "$n=4$"⟩,
       ⟨"$S_4=\\frac{1+4+9+16}{64}=0.46875$", "$S_4=\\frac{1+4+9+16}{64}=0.46875$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Ước lượng điện năng rồi chia nhỏ khoảng có tải biến thiên nhanh.", "Estimate energy consumption and refine intervals where loads change rapidly."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Máy lạnh không chạy hết công suất suốt đêm. Cộng điện năng từng khoảng để tính tiền điện. Chẳng hạn 1 kW trong hai giờ rồi 0,5 kW trong bốn giờ tiêu thụ tổng cộng 4 kWh.", "An air conditioner cycles overnight. Add energy across intervals to estimate your bill. Two hours at 1 kW and four at 0.5 kW use 4 kWh altogether."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Phân tích cách chia khoảng thích nghi trong quy tắc Simpson.", "Studies adaptive interval selection for Simpson quadrature."⟩] }]
   confusions := [⟨"Tổng hữu hạn phụ thuộc điểm lấy mẫu. Với hàm tăng, đầu trái cho cận dưới.", "Finite sums depend on the sample point. Left endpoints give a lower bound here."⟩]
   selfCheck := [

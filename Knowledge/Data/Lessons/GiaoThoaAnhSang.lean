@@ -23,7 +23,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$\\phi=90^\\circ$", "$\\phi=90^\\circ$"⟩,
       ⟨"$I/I_{\\max}=\\cos^2(45^\\circ)=1/2$", "$I/I_{\\max}=\\cos^2(45^\\circ)=1/2$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Đếm vân giao thoa dịch chuyển để đo thay đổi quang lộ.", "Count moving fringes to measure optical path changes."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Bong bóng xà phòng đổi màu theo góc nhìn vì ánh sáng phản xạ từ hai mặt màng giao thoa. Khi màng mỏng đi, những bước sóng được tăng cường thay đổi.", "Soap bubbles change colour with viewing angle because reflections from both film surfaces interfere. As the film thins, different wavelengths are reinforced."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Young phát triển cách giải thích ánh sáng và màu sắc bằng lý thuyết sóng.", "Young develops a wave account of light and colour."⟩] }]
   confusions := [⟨"Đảo pha chỉ triệt tiêu hoàn toàn khi hai biên độ bằng nhau và cùng phân cực.", "Opposite phases cancel fully only for equal amplitudes and matching polarization."⟩]
   selfCheck := [

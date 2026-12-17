@@ -24,7 +24,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$n=3$", "$n=3$"⟩,
       ⟨"$\\lambda\\approx\\frac{1240}{13.6(1/4-1/9)}\\,\\mathrm{nm}\\approx656.47\\,\\mathrm{nm}$", "$\\lambda\\approx\\frac{1240}{13.6(1/4-1/9)}\\,\\mathrm{nm}\\approx656.47\\,\\mathrm{nm}$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"So khớp vạch phổ đèn phóng điện với bước sóng chuyển mức.", "Match discharge lamp lines to transition wavelengths."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Vùng đỏ trong ảnh tinh vân thường được chụp qua kính lọc gần 656 nm để chọn vạch hydro H-alpha. Bộ lọc làm giảm ánh sáng nền ngoài dải này.", "Red regions in nebula photographs are often captured through a filter near 656 nm that isolates hydrogen H-alpha emission and suppresses background light outside that band."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Khảo sát ánh sáng dư trong phổ Balmer sau kích thích.", "Examines afterglow in the Balmer spectrum following excitation."⟩] }]
   confusions := [⟨"Hệ số năng lượng làm tròn chỉ cho bước sóng xấp xỉ, không dùng để hiệu chuẩn quang phổ.", "Rounded energy constants give approximate lines unsuitable for spectrometer calibration."⟩]
   selfCheck := [

@@ -24,7 +24,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$\\Delta\\lambda=45^\\circ$", "$\\Delta\\lambda=45^\\circ$"⟩,
       ⟨"$\\Delta t=\\frac{45}{15}\\,\\mathrm h=3\\,\\mathrm h$", "$\\Delta t=\\frac{45}{15}\\,\\mathrm h=3\\,\\mathrm h$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Tách hiệu chỉnh kinh độ khỏi hiệu chỉnh do chuyển động biểu kiến không đều.", "Separate longitude correction from nonuniform apparent solar motion."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Hai nơi dùng cùng giờ đồng hồ nhưng cách nhau 15° kinh độ có giờ trưa Mặt Trời lệch khoảng một tiếng. Nơi phía đông thấy Mặt Trời qua kinh tuyến trước.", "Two places sharing a clock time but 15° apart in longitude experience solar noon about an hour apart. The eastern location reaches solar noon first."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Khảo sát cách đọc giờ chuẩn bằng đồng hồ Mặt Trời.", "Examines a sundial designed to indicate standard time."⟩] }]
   confusions := [⟨"Giờ Mặt Trời trung bình không nhất thiết trùng giờ đồng hồ địa phương.", "Local civil time need not match mean solar time."⟩]
   selfCheck := [

@@ -24,7 +24,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$t=20\\,\\mathrm{Myr}$", "$t=20\\,\\mathrm{Myr}$"⟩,
       ⟨"$d=(30\\times20)\\,\\mathrm{km}=600\\,\\mathrm{km}$", "$d=(30\\times20)\\,\\mathrm{km}=600\\,\\mathrm{km}$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Đo khoảng cách giữa hai dải từ cùng tuổi để ước lượng tốc độ mở rộng.", "Estimate spreading rate from the spacing of matching magnetic stripes."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Vệt GPS khi đi bộ có thể lệch vài mét chỉ trong một phút. Hai mảng tách nhau 3 cm mỗi năm phải mất một thế kỷ mới tăng khoảng cách 3 m. Muốn thấy chuyển động này cần chuỗi đo ổn định lâu dài.", "A walking GPS track can wander metres in a minute. Plates separating at 3 cm per year need a century to move 3 m apart. Detecting that motion takes stable long-term measurements."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Tổng hợp dữ liệu địa vật lý để ước lượng chuyển động tương đối của các mảng.", "Combines geophysical constraints to estimate relative plate motions."⟩] }]
   confusions := [⟨"Khoảng cách giữa hai mảng khác khoảng cách từ một mảng tới trục sống núi.", "Total opening differs from the distance travelled by one flank relative to the ridge."⟩]
   selfCheck := [

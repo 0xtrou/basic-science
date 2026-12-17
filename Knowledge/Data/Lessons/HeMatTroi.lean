@@ -23,7 +23,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$a=4\\,\\mathrm{AU}$", "$a=4\\,\\mathrm{AU}$"⟩,
       ⟨"$T\\approx4^{3/2}\\,\\mathrm{yr}=8\\,\\mathrm{yr}$", "$T\\approx4^{3/2}\\,\\mathrm{yr}=8\\,\\mathrm{yr}$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Suy ra bán trục lớn từ chu kỳ và khối lượng sao chủ.", "Infer orbital size from period and stellar mass."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Khi xem truyền hình vệ tinh, chảo thu có thể đứng yên vì vệ tinh địa tĩnh quay cùng tốc độ góc với Trái Đất. Chu kỳ một ngày sao quyết định bán kính quỹ đạo tròn trên xích đạo.", "A satellite TV dish can stay fixed because a geostationary satellite matches Earth’s rotation. A period of one sidereal day determines its circular equatorial orbit radius."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Dùng vận tốc xuyên tâm để phát hiện vật đồng hành quanh sao kiểu Mặt Trời.", "Reports a companion to a solar-type star through radial velocities."⟩] }]
   confusions := [⟨"Với elip, bán kính tức thời thay đổi dù bán trục lớn cố định.", "On an ellipse the instantaneous radius varies even at fixed semimajor axis."⟩]
   selfCheck := [

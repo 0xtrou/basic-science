@@ -121,6 +121,20 @@ async function nonBlankProblem(page) {
   return null;
 }
 
+async function checkLab(page) {
+  const issue = await waitScene(page);
+  if (issue) return issue;
+  if (!await page.locator('canvas[data-selene=true]').count()) return 'missing Moonbase model';
+  const blank = await nonBlankProblem(page);
+  if (blank) return blank;
+  const swap = page.locator('[data-switch-lab=original]');
+  if (await swap.count()) {
+    await swap.click();
+    return waitScene(page);
+  }
+  return null;
+}
+
 async function waitScene(page) {
   try {
     await page.waitForFunction(() => {
@@ -363,7 +377,7 @@ async function visit(context, prof, pg, base, root, full, summaries, requireMode
       await page.locator('.prediction button').first().click();
       if (!await page.locator('.prediction output').textContent()) reasons.push('quiz feedback missing');
       await page.locator('.modes [data-mode=experiment]').click();
-      const sceneProblem = await waitScene(page);
+      const sceneProblem = await checkLab(page);
       if (sceneProblem) reasons.push(sceneProblem);
       else {
         const models = await settledModels(page);
@@ -446,8 +460,8 @@ async function modelTests(browser, base, root, only) {
         await page.route('**/assets/models/index.json', (r) => r.fulfill({ contentType: 'application/json', body: '{"models":["chip"]}' }));
         if (c.abort) await page.route('**/chip.glb', (r) => r.abort());
         else await page.route('**/assets/models/chip.glb', (r) => r.fulfill({ contentType: 'model/gltf-binary', body: fs.readFileSync(FIXTURE) }));
-        await page.goto(`${base}/bai/${slug}/`, { waitUntil: 'load', timeout: 60000 });
-        const sceneProblem = await waitScene(page);
+        await page.goto(`${base}/bai/${slug}/#stage`, { waitUntil: 'load', timeout: 60000 });
+        const sceneProblem = await checkLab(page);
         if (sceneProblem) reasons.push(sceneProblem);
         else {
           const got = await settledModels(page);

@@ -23,7 +23,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$a=3$", "$a=3$"⟩,
       ⟨"$\\det A=2(3)-2=4$", "$\\det A=2(3)-2=4$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Kiểm tra định thức trước khi đảo phép hiệu chỉnh ảnh, rồi xem giá trị kỳ dị để đánh giá độ nhạy.", "Check the determinant before inverting an image calibration, then inspect singular values for sensitivity."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Khi chỉnh ảnh, kéo chiều ngang gấp đôi và chiều dọc còn một nửa giữ nguyên diện tích nhưng làm mặt người biến dạng. Định thức cho biết diện tích thay đổi bao nhiêu, còn hình dáng phụ thuộc cả phép biến đổi.", "Stretching a photo to twice its width and half its height preserves area but distorts faces. The determinant measures area change while shape depends on the full transformation."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Mở rộng phân tích giá trị kỳ dị cho các ma trận có ràng buộc.", "Extends singular value analysis to constrained matrix problems."⟩] }]
   confusions := [⟨"Diện tích bằng không khi và chỉ khi hai cột phụ thuộc tuyến tính.", "Zero area is equivalent to linear dependence of the two columns."⟩]
   selfCheck := [

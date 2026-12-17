@@ -23,7 +23,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$h=0.5$", "$h=0.5$"⟩,
       ⟨"$D=\\frac{2.5^2-2^2}{0.5}=4.5$", "$D=\\frac{2.5^2-2^2}{0.5}=4.5$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"So sánh đạo hàm phổ trước và sau khi làm trơn để phát hiện đỉnh yếu.", "Compare spectral derivatives before and after smoothing to locate weak peaks."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Ứng dụng chạy bộ ghi vị trí mỗi vài giây. Chia quãng đường giữa hai lần ghi cho thời gian cho ta tốc độ trung bình. Cửa sổ quá ngắn khiến nhiễu GPS làm số trên màn hình nhảy liên tục.", "Your running app estimates speed from distance between GPS fixes divided by elapsed time. Too short an interval makes GPS noise appear as sudden changes in pace."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Dùng bình phương tối thiểu cục bộ để làm trơn và lấy đạo hàm dữ liệu.", "Local least squares supports both smoothing and numerical differentiation."⟩] }]
   confusions := [⟨"Không thay trực tiếp bước bằng không trong thương ban đầu. Đạo hàm là giới hạn của thương.", "The original quotient is undefined at zero step. Its limit defines the derivative."⟩]
   selfCheck := [

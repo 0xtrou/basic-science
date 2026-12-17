@@ -24,7 +24,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$P=120\\,\\mathrm{mm}$", "$P=120\\,\\mathrm{mm}$"⟩,
       ⟨"$\\Delta S=(120-60-35)\\,\\mathrm{mm}=25\\,\\mathrm{mm}$", "$\\Delta S=(120-60-35)\\,\\mathrm{mm}=25\\,\\mathrm{mm}$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Ước lượng lượng nước dự trữ bị rút trong một tháng khô.", "Estimate storage depletion during a dry month."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Mưa 10 mm trên mái nhà 50 mét vuông cho tối đa 500 lít nước. Lượng vào bồn thấp hơn vì một phần bám mái, rò rỉ hoặc tràn máng.", "Ten millimetres of rain on a 50 square metre roof supplies at most 500 litres. Wetting, leaks and gutter overflow reduce the amount reaching a tank."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Khảo sát thay đổi cân bằng nước năm ở lưu vực có bốc thoát hơi phụ thuộc nước ngầm.", "Studies annual water balance shifts in catchments with groundwater-dependent evapotranspiration."⟩] }]
   confusions := [⟨"Lượng mưa và lưu lượng ở cửa ra phải quy về cùng diện tích và khoảng thời gian.", "Convert outlet discharge and rainfall to the same area and time interval."⟩]
   selfCheck := [

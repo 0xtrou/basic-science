@@ -555,3 +555,6 @@ html[data-theme=light] {
 .paper cite { font-style: normal; font-weight: 700; }
 .paper p { margin: .45rem 0; }
 .paper a { font-size: .9em; }
+.selene-tools { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0; }
+.stage .selene-chart { height:auto; width:min(100%,480px); margin:12px auto; }
+.selene-tools button { min-width:40px; min-height:40px; }

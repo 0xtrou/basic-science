@@ -24,7 +24,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$\\theta=0.30$", "$\\theta=0.30$"⟩,
       ⟨"$W=500(0.30)\\,\\mathrm{mm}=150\\,\\mathrm{mm}$", "$W=500(0.30)\\,\\mathrm{mm}=150\\,\\mathrm{mm}$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Tích phân độ ẩm từ cảm biến nhiều độ sâu để ước lượng nước vùng rễ.", "Integrate depth-resolved sensor readings to estimate root-zone storage."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Một chậu có 10 lít đất tăng độ ẩm thể tích từ 20 lên 30 phần trăm đã giữ thêm một lít nước nếu độ ẩm đều. Nước thoát qua đáy không nằm trong lượng tăng đó.", "A pot with ten litres of soil retains one extra litre as uniform volumetric moisture rises from 20 to 30 percent. Water draining out is outside that gain."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Liên hệ đường giữ nước với độ dẫn thủy lực trong đất chưa bão hòa.", "Links water retention to hydraulic conductivity in unsaturated soil."⟩] }]
   confusions := [⟨"Độ ẩm khối lượng cần mật độ khối khô để đổi sang độ ẩm thể tích.", "Converting gravimetric to volumetric moisture requires dry bulk density."⟩]
   selfCheck := [

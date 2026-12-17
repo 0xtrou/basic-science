@@ -62,7 +62,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$\\sigma=5\\times10^7\\,\\mathrm{S/m}$", "$\\sigma=5\\times10^7\\,\\mathrm{S/m}$"⟩,
       ⟨"$\\rho=1/\\sigma=2\\times10^{-8}\\,\\Omega\\,\\mathrm m$", "$\\rho=1/\\sigma=2\\times10^{-8}\\,\\Omega\\,\\mathrm m$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"So sánh tổn hao dây dẫn ở cùng dòng và nhiệt độ bằng điện trở suất đo được.", "Compare wire losses at fixed current and temperature using measured resistivity."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Cáp sạc dài và mảnh có thể làm điện thoại nhận điện áp thấp hơn. Với cùng vật liệu và tiết diện, dây dài gấp đôi có điện trở gấp đôi nên sụt áp gấp đôi nếu dòng không đổi.", "A long thin charging cable can deliver less voltage to your phone. Doubling the length doubles resistance and voltage drop at the same current and cross section."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Tổng hợp dữ liệu điện trở suất của bốn kim loại để kiểm tra mô hình vận chuyển.", "Compiles resistivity data for four metals against which transport models can be tested."⟩] }]
   confusions := [⟨"Vận tốc trôi khác vận tốc chuyển động nhiệt vi mô.", "Drift velocity differs from microscopic thermal velocity."⟩]
   selfCheck := [

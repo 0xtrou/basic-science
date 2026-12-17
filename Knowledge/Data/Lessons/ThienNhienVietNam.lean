@@ -24,7 +24,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$H=10\\,\\mathrm m$", "$H=10\\,\\mathrm m$"⟩,
       ⟨"$\\Delta T=\\frac{100}{4.1(10)}\\,\\mathrm K\\approx2.44\\,\\mathrm K$", "$\\Delta T=\\frac{100}{4.1(10)}\\,\\mathrm K\\approx2.44\\,\\mathrm K$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"So sánh đáp ứng nhiệt của vùng nước nông và sâu khi cùng nhận một xung nhiệt.", "Compare shallow and deep water responses to equal heat pulses."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Ra biển buổi trưa, cát thường nóng nhanh hơn nước. Nước trộn nhiệt xuống sâu nên cùng một lượng nhiệt trải trên nhiều vật chất hơn. Chênh lệch nhiệt này góp phần tạo gió biển.", "At midday beach sand often warms faster than seawater. Mixing spreads heat through a deeper water layer. The temperature difference helps drive a sea breeze."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Khảo sát quan hệ giữa tương phản nhiệt đất biển và gió mùa hè châu Á.", "Investigates the link between land–sea thermal contrast and the Asian summer monsoon."⟩] }]
   confusions := [⟨"Sử dụng phần năng lượng thực sự được giữ lại sau khi trừ tổn thất nhiệt.", "Use net stored energy after thermal losses."⟩]
   selfCheck := [

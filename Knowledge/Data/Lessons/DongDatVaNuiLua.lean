@@ -24,7 +24,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
       ⟨"$\\Delta t=10\\,\\mathrm s$", "$\\Delta t=10\\,\\mathrm s$"⟩,
       ⟨"$d=\\frac{6(3.5)}{6-3.5}(10)\\,\\mathrm{km}=84\\,\\mathrm{km}$", "$d=\\frac{6(3.5)}{6-3.5}(10)\\,\\mathrm{km}=84\\,\\mathrm{km}$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Kết hợp khoảng cách từ nhiều trạm để thu hẹp vùng chấn tiêu.", "Combine ranges from multiple stations to constrain the hypocentre."⟩] },
+    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Nếu bản tin địa chấn ghi hai đợt sóng P và S tới một trạm cách nhau 10 giây, mô hình trong bài cho khoảng cách tới chấn tiêu khoảng 84 km. Một trạm chưa cho biết hướng.", "If an earthquake report shows P and S arrivals ten seconds apart, the lesson model places the focus about 84 km from that station. One station alone cannot give direction."⟩] },
     { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"PREM mô tả cấu trúc Trái Đất theo bán kính, giải thích giới hạn của giả thiết vận tốc đều.", "PREM describes radial Earth structure and exposes the limits of uniform wave speeds."⟩] }]
   confusions := [⟨"Khoảng cách đến chấn tiêu là khoảng cách xiên. Chấn tâm là hình chiếu lên mặt đất.", "Hypocentral distance is a slant distance. The epicentre is the surface projection."⟩]
   selfCheck := [
