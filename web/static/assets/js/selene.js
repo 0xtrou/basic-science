@@ -1,5 +1,5 @@
 // Coordinates are diagram units. Pool geometry and instance buffers across slider updates.
-export function bench(ctx) {
+export function bench(ctx, plot) {
   const { THREE: T, scene, camera, canvas } = ctx;
   const cyan = 0x49e8ff,
     amber = 0xffad51,
@@ -613,8 +613,68 @@ export function bench(ctx) {
             dot([p[0] + 0.28, p[1] + 0.29, p[2]], 0.11, i / 75 < x ? cyan : pink);
         }
         break;
-      default:
-        throw Error('Unknown experiment ' + id);
+      case 'cay-khung-nho-nhat':
+      case 'duong-di-ngan-nhat-voi-trong-so-khong-am': {
+        const tree = id === 'cay-khung-nho-nhat';
+        const via = tree ? x <= 7 : x + 2 <= 7;
+        const left = [-2,-1,0], top = [0,1.6,0], right = [2,-1,0];
+        line(left,top,tree || via ? amber : blue,.06);
+        line(top,right,via ? amber : blue,.06);
+        line(left,right,via ? blue : amber,.06);
+        for (const p of [left,top,right]) ball(p,.18,cyan);
+        break;
+      }
+      case 'bac-dinh-va-dinh-ly-bat-tay':
+      case 'lien-thong-va-duong-di-euler': {
+        const points = Array.from({length:x}, (_,i) => [2*cos(tau*i/x), 0, 2*sin(tau*i/x)]);
+        points.forEach((p,i) => {
+          ball(p,.15,i ? cyan : amber);
+          for(let j=0;j<i;j++) if(id.startsWith('bac-') || j===i-1) line(p,points[j]);
+        });
+        break;
+      }
+      case 'dong-du-va-so-hoc-dong-ho':
+        ring(2,0,cyan);
+        for(let i=0;i<24;i++) ball([2*sin(i*tau/24),0,-2*cos(i*tau/24)],.08,i===y ? amber : cyan);
+        line([0,0,0],[2*sin(y*tau/24),0,-2*cos(y*tau/24)],amber,.06);
+        break;
+      case 'ellipse-va-tieu-diem': {
+        path(t=>[2.5*cos(t*tau),1.5*sin(t*tau),0],cyan);
+        const p=[x/2,y/2,0];
+        for(const f of [-2,2]) {
+          ball([f,0,0],.1,white);
+          line([f,0,0],p,pink);
+        }
+        ball(p,.14,amber);
+        break;
+      }
+      case 'khoang-cach-giua-hai-duong-cheo-nhau':
+        line([-2,0,0],[2,0,0],cyan,.14);
+        line([0,x*.45,-2],[0,x*.45,2],pink,.14);
+        line([0,0,0],[0,x*.45,0],amber,.05);
+        ball([0,x*.45,0],.16,amber);
+        break;
+      case 'giai-phuong-trinh-bang-bat-dang-thuc': {
+        const h=Math.sqrt(x+1), k=Math.sqrt(5-x);
+        box([-.95,h/2-1.6,0],[1.5,h,1.5],cyan);
+        box([.95,k/2-1.6,0],[1.5,k,1.5],amber);
+        axis(Math.sqrt(3)-1.6,white);
+        break;
+      }
+      default: {
+        if (!plot) throw Error('Unknown experiment ' + id);
+        const {values,low,high,discrete}=plot;
+        const n=values.length-1;
+        const height=z=>3*(z-low)/(high-low || 1);
+        axis(-1.5,blue);
+        values.forEach((z,i)=>{
+          const h=height(z), left=5*i/n-2.5;
+          if(discrete) box([left,h/2-1.5,0],[3/n,h+.02,.32],Math.round(u*n)===i ? amber : cyan);
+          else if(i) line([left-5/n,height(values[i-1])-1.5,0],[left,h-1.5,0],cyan,.028);
+        });
+        line([5*u-2.5,-1.5,0],[5*u-2.5,3*v-1.5,0],amber);
+        ball([5*u-2.5,3*v-1.5,0],.13,amber);
+      }
     }
     for (const mesh of batches) {
       if (mesh.count > mesh.instanceMatrix.count) throw Error('Instance capacity exceeded');

@@ -1,6 +1,9 @@
 #!/usr/bin/env node
 // Renders the static site from build/knowledge.json (Lean export) with web/templates and copies web/static into dist/.
 // Usage: node scripts/render.mjs [--in build/knowledge.json] [--out dist] [--selftest]
+import { mathModules } from './math-modules.mjs';
+import { models } from '../web/static/assets/js/math-models.js';
+const moduleOf = l => l.subject === 'toan' ? mathModules[l.stage-1] : undefined;
 import { readings } from './readings.mjs';
 import { practice } from './practice.mjs';
 import katex from 'katex';
@@ -18,7 +21,7 @@ const SITE = 'https://learn.solo.engineer';
 // The one table of courses (order = display order). A new course is one more row here; nothing else enumerates subjects.
 export const COURSES = [
   { key: "toan", name: { vi: "Toán", en: "Mathematics" }, route: { vi: "toan", en: "math" }, badge: "primary",
-    desc: { vi: "Phân tích sai phân, tổng Riemann và định thức qua đồ thị tương tác.", en: "Explore finite differences, Riemann sums and determinants with interactive graphs." } },
+    desc: { vi: "Từ chứng minh và bất đẳng thức đến hình học, giải tích, xác suất và toán rời rạc.", en: "Explore proofs, inequalities, geometry, calculus, probability and discrete mathematics." } },
   { key: 'ly', name: { vi: 'Vật lý', en: 'Physics' }, route: { vi: 'vat-ly', en: 'physics' }, badge: 'info',
     desc: { vi: 'Chuyển động, năng lượng, dòng điện, ánh sáng, điện từ và chip bán dẫn, có mô hình tương tác.',
       en: 'Motion, energy, electric current, light, electromagnetism and semiconductor chips, with interactive models.' } },
@@ -105,7 +108,11 @@ const courseList = (k, subject) => sortedLessons(k).filter((l) => l.subject === 
 // Lesson numbers count inside each course (subject), following the Lean order.
 function numberByCourse(k) {
   const n = {};
-  return { ...k, lessons: sortedLessons(k).map((l) => ({ ...l, order: (n[l.subject] = (n[l.subject] ?? 0) + 1) })) };
+  return { ...k, lessons: sortedLessons(k).map((l) => {
+    const order = n[l.subject] = (n[l.subject] ?? 0) + 1;
+    const stage = l.subject === 'toan' ? mathModules.findIndex(m => order <= m.end) + 1 : l.stage;
+    return { ...l, order, stage };
+  }) };
 }
 
 function quantityText(k, id, lang) {
@@ -171,9 +178,9 @@ const soundToggle = (lang) => `<button type="button" id="sound-toggle" class="gz
   `<path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="snd-on" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/><path class="snd-off" d="M16 9l5 6M21 9l-5 6"/></svg></button>`;
 
 // Lesson image, optional: empty string when the file is absent, so a page is valid without it.
-const imageFile = (slug, staticDir) => path.join(staticDir, 'assets/img/lessons', slug + '.webp');
+const imageFile = (slug, staticDir) => path.join(staticDir, 'assets/img/lessons', slug + (models[slug] ? '.svg' : '.webp'));
 const artImg = (slug, staticDir, cls, lazy = false) => fs.existsSync(imageFile(slug, staticDir))
-  ? `<img class="${cls}" src="/assets/img/lessons/${slug}.webp" alt="" width="640" height="640" decoding="async"${lazy ? ' loading="lazy"' : ''}>` : '';
+  ? `<img class="${cls}" src="/assets/img/lessons/${slug}.${models[slug] ? "svg" : "webp"}" alt="" width="640" height="640" decoding="async"${lazy ? ' loading="lazy"' : ''}>` : '';
 
 
 // Reading time: words in the lead, key ideas, section paragraphs and mix-ups, plus 2 minutes with the model.
@@ -210,17 +217,17 @@ function curriculumHtml(k, lang, current, staticDir, lessons) {
       `<span class="curriculum__text"><span class="curriculum__title">${esc(title)}</span></span>${doneMark}</a>${isCur ? tocHtml(U, 'curriculum__toc') : ''}</li>`;
   };
   const curStage = lessons.find((l) => l.slug === current)?.stage;
-  return [1, 2, 3].map((g) => {
+  return [...new Set(lessons.map(l => l.stage))].map((g) => {
     const items = lessons.filter((l) => l.stage === g);
     if (!items.length) return '';
     if (home) {
       const mins = items.reduce((n, l) => n + minutes(l, lang), 0);
-      return `<section class="stage-block" aria-labelledby="h-stage-${g}"><header class="stage-block__head"><h3 id="h-stage-${g}" class="stage-block__title">${esc(U.stageTitle[g])}</h3>` +
+      return `<section class="stage-block" aria-labelledby="h-stage-${g}"><header class="stage-block__head"><h3 id="h-stage-${g}" class="stage-block__title">${esc(moduleOf(items[0])?.[lang] ?? U.stageTitle[g])}</h3>` +
         `<span class="stage-block__meta">${items.length} ${esc(U.lessons)} · ${mins} ${esc(U.min)}</span></header><ol class="curriculum curriculum--grid">${items.map(card).join('')}</ol>
         <details class="stage-quiz"><summary>${lang==='vi'?'Kiểm tra cuối chương':'Stage quiz'} · <span aria-live="polite">0 / ${items.length}</span></summary>
-        ${items.map(item=>quiz(item.slug,lang,txt(item.title,lang))).join('')}</details></section>`;
+        ${items.map(item=>quiz(item,lang,txt(item.title,lang))).join('')}</details></section>`;
     }
-    return `<details class="gz-accordion__item"${g === curStage ? ' open' : ''}><summary class="gz-accordion__trigger"><span class="curriculum__stage">${esc(U.stageTitle[g])}</span>${CHEVRON}</summary>` +
+    return `<details class="gz-accordion__item"${g === curStage ? ' open' : ''}><summary class="gz-accordion__trigger"><span class="curriculum__stage">${esc(moduleOf(items[0])?.[lang] ?? U.stageTitle[g])}</span>${CHEVRON}</summary>` +
       `<div class="gz-accordion__inner"><ol class="curriculum">${items.map(row).join('')}</ol></div></details>`;
   }).join('');
 }
@@ -238,13 +245,13 @@ function sectionsHtml(k, lesson, lang, sections = lesson.sections) {
     return h;
   }).join('');
   if (lesson.mnemonic && lang === 'vi') out += mnemonicHtml(lesson.mnemonic);
-  const paper = papers[lesson.slug];
+  const paper = papers[lesson.slug] ?? moduleOf(lesson)?.paper;
   if (paper) {
     out += `<article class="paper gz-card"><cite>${esc(paper.title)}</cite>
       <p>${esc(paper.authors)} · ${paper.year}</p>
       <a href="https://doi.org/${esc(paper.doi)}">DOI ${esc(paper.doi)} ↗</a></article>`;
   }
-  const reading = readings[lesson.slug];
+  const reading = readings[lesson.slug] ?? moduleOf(lesson)?.reading;
   if (reading) out += `<p class="reading-source">${lang === 'vi' ? 'Đọc thêm' : 'Further reading'} · <a href="${esc(reading[1])}">${esc(reading[0])}</a></p>`;
   return out;
 }
@@ -263,7 +270,7 @@ function dataJson(k, lesson, lang) {
     if (!f?.quantity) throw new Error(`scene.facts: unknown or non-numeric fact "${id}" in ${lesson.slug}`);
     facts[id] = f.quantity;
   }
-  return JSON.stringify({ lang, labels, data, facts })
+  return JSON.stringify({ lang, labels, data, facts, math: !!models[lesson.slug] })
     .replace(/[<>&\u2028\u2029]/g, (c) => '\\u' + c.charCodeAt(0).toString(16).padStart(4, '0'));
 }
 
@@ -283,8 +290,18 @@ function fill(tpl, slots, lang) {
 
 const readTemplate = (name) => fs.readFileSync(path.join(ROOT, 'web/templates', name), 'utf8');
 
-function quiz(slug,lang,title) {
-  const question = practice[slug];
+function quiz(lesson,lang,title) {
+  const slug = lesson.slug;
+  let question = practice[slug];
+  if (models[slug]) {
+    const [[min,max,start,step],evaluate] = models[slug];
+    const value = Number((start === max ? start - step : Math.min(max,start + step)).toFixed(6));
+    const result = evaluate(value);
+    const truth = lesson.order % 3 !== 1;
+    const proposed = truth ? result : result + Math.max(1, Math.abs(result));
+    const symbol = lesson.scene.labels.find(l=>l.key === 'first').text.en;
+    question = [truth, lesson.scene.caption.en + ' · $' + symbol + '=' + value + '\\Rightarrow y\\approx ' + Number(proposed.toFixed(5)) + '$'];
+  }
   const vi = lang === 'vi';
   return question ? `<div class="prediction gz-card" data-quiz="${slug}" data-answer="${question[0]}">${title ? `<a href="${lessonUrl(slug,lang)}">${esc(title)}</a>` : ''}<strong>${inline(question[1],lang)}</strong>
       <div class="hero-actions" hidden><button class="gz-button gz-button--outline" value="true">${vi?'Đúng':'True'}</button><button class="gz-button gz-button--outline" value="false">${vi?'Sai':'False'}</button></div><output aria-live="polite"></output></div>` : '';
@@ -319,7 +336,7 @@ function renderLesson(k, lesson, lang, staticDir = STATIC) {
   const vi = lang === 'vi';
   const slots = {
     MODES: `<nav class="modes" hidden><button class="gz-button gz-button--ghost" data-mode="learn">${vi?'Học':'Learn'}</button><button class="gz-button gz-button--ghost" data-mode="experiment">${vi?'Thực hành':'Experiment'}</button><button class="gz-button gz-button--ghost" data-mode="quiz">Quiz</button><button class="focus-mode gz-button gz-button--ghost">${vi?'Ẩn mục lục':'Focus'}</button></nav>`,
-    PRACTICE: quiz(lesson.slug, lang),
+    PRACTICE: quiz(lesson, lang),
     LANG: lang,
     TITLE: esc(t(lesson.title)),
     DESCRIPTION: esc(t(lesson.description)),
@@ -445,7 +462,8 @@ function renderCourse(k, subject, lang, staticDir = STATIC) {
   }
   const mins = list.reduce((n, l) => n + minutes(l, lang), 0);
   const stages = new Set(list.map((l) => l.stage)).size;
-  const learn = list.slice(0, 6)
+  const learn = subject === 'toan' ? mathModules.map((m,i) =>
+    `<li>${CHECK}<a href="#h-stage-${i+1}">${esc(m[lang])}</a></li>`).join('') : list.slice(0, 6)
     .map((l) => `<li>${CHECK}<span>${inline(txt(l.core[0], lang), lang, k)}</span></li>`).join('');
   return landing(k, lang, {
     TITLE: esc(U.courseName[subject]), DESCRIPTION: esc(U.courseDesc[subject]), H1: esc(U.courseName[subject]), INTRO: esc(U.courseDesc[subject]),
@@ -560,7 +578,7 @@ function discovery(k, staticDir) {
     const courses = SUBJECTS.filter(s => courseList(k, s).length);
     const course = s => ({ '@type': 'Course', name: U.courseName[s], url: SITE + courseUrl(s, lang) });
     const add = (item, description, slug, extra = {}) => {
-      const image = slug && fs.existsSync(imageFile(slug, staticDir)) ? SITE + '/assets/img/lessons/' + slug + '.webp' : undefined;
+      const image = slug && fs.existsSync(imageFile(slug, staticDir)) ? SITE + '/assets/img/lessons/' + slug + (models[slug] ? '.svg' : '.webp') : undefined;
       records.push({ '@context': 'https://schema.org', ...item, description, inLanguage: lang,
         isAccessibleForFree: true, image, ...extra });
     };
@@ -573,7 +591,7 @@ function discovery(k, staticDir) {
         hasPart: lessons.map(ref),
       });
       for (const l of lessons) add(ref(l), txt(l.description, lang), l.slug, {
-        citation: papers[l.slug] && 'https://doi.org/' + papers[l.slug].doi,
+        citation: (papers[l.slug] ?? moduleOf(l)?.paper) && 'https://doi.org/' + (papers[l.slug] ?? moduleOf(l).paper).doi,
         isPartOf: course(s), learningResourceType: 'Interactive lesson', timeRequired: 'PT' + minutes(l, lang) + 'M',
       });
     }
@@ -819,6 +837,21 @@ function main() {
   fs.rmSync(args.out, { recursive: true, force: true });
   fs.mkdirSync(args.out, { recursive: true });
   fs.cpSync(path.join(ROOT, 'web/static'), args.out, { recursive: true });
+  for (const [slug, [[a,b,x,step],evaluate]] of Object.entries(models)) {
+    const count = step === 1 ? b-a : 80;
+    const samples = Array.from({length:count+1}, (_,i)=>evaluate(a+(b-a)*i/count));
+    const lo = Math.min(...samples), range = Math.max(...samples)-lo || 1;
+    const points = samples.map((z,i)=>[Math.round(12+104*i/count),Math.round(105-82*(z-lo)/range)]);
+    const plot = step === 1
+      ? points.map(([u,v])=>`<path d="M${u} 110V${v}"/>`).join('')
+      : `<polyline points="${points.join(' ')}"/>`;
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="640" height="640">
+      <rect width="128" height="128" fill="#0d1931"/>
+      <path d="M12 26H116M12 54H116M12 82H116M12 110H116M38 12V110M64 12V110M90 12V110" stroke="#284165"/>
+      <g stroke="#55e8ff" fill="none" stroke-width="2.5" stroke-linecap="round">${plot}</g>
+      <circle cx="${12+104*(x-a)/(b-a)}" cy="${105-82*(evaluate(x)-lo)/range}" r="5" fill="#ffae56"/></svg>`;
+    fs.writeFileSync(imageFile(slug, args.out),svg);
+  }
   const mathDir = path.join(ROOT, 'node_modules/katex');
   const target = path.join(args.out, 'vendor/katex');
   fs.mkdirSync(target, {recursive:true});

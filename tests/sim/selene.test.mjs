@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import * as Three from '../../web/static/vendor/three-0.170.0/three.module.min.js';
+import { models, mount as math } from '../../web/static/assets/js/math-models.js';
 import { keys } from '../../web/static/assets/js/selene-keys.js';
 import { mount as experiment } from '../../web/static/assets/js/experiments.js';
 import { K } from './_k.mjs';
@@ -31,11 +32,11 @@ for (const lesson of K.lessons) {
     t.after(() => {
       globalThis.document = previous;
     });
-    assert.equal(keys[lesson.slug].length, 2);
+    if (!models[lesson.slug]) assert.equal(keys[lesson.slug].length, 2);
     const scene = new Three.Scene(),
       inputs = [];
     const graph = lesson.scene.labels.some((l) => l.key === 'first');
-    const mount = graph
+    const mount = models[lesson.slug] ? math : graph
       ? (await import('../../web/static/assets/scenes/' + lesson.slug + '.js')).mount
       : experiment;
     const api = mount({

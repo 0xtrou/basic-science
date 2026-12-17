@@ -1,3 +1,4 @@
+import Knowledge.Data.Mathematics
 import Knowledge.Data.Lessons.PhanSo
 import Knowledge.Data.Lessons.PhanTram
 import Knowledge.Data.Lessons.HinhChuNhat
@@ -79,11 +80,11 @@ import Knowledge.Data.Lessons.MayTinhLuongTu
 
 namespace Knowledge
 
-def allConcepts : List Concept := Data.concepts
-def plan : List PlanEntry := Data.plan
+def allConcepts : List Concept := Data.concepts ++ Data.mathUnits.map Data.MathUnit.concept
+def plan : List PlanEntry := Data.plan ++ Data.mathUnits.map Data.MathUnit.entry
 
 /-- Lesson facts plus facts generated from datasets. -/
-def allFacts : List Fact :=
+def allFacts : List Fact := (Data.mathUnits.map Data.MathUnit.fact) ++
   Data.PhanSo.facts ++
   Data.PhanTram.facts ++
   Data.HinhChuNhat.facts ++
@@ -161,7 +162,7 @@ def allFacts : List Fact :=
   Data.datasetFacts
 
 /-- Only lessons whose SOW has filled in the data. -/
-def allLessons : List Lesson :=
+def allLessons : List Lesson := (Data.mathUnits.map Data.MathUnit.lesson) ++
   [Data.PhanSo.lesson,
   Data.PhanTram.lesson,
   Data.HinhChuNhat.lesson,

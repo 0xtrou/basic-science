@@ -1,6 +1,6 @@
 # Mathematics · Learn Academy
 
-121 bài dự kiến trong 9 học phần, gồm 3 bài đã mở và 118 bài cần biên soạn. Dấu chọn chỉ bài đã có trên Academy.
+121 bài trong 9 học phần, gồm 31 bài toán rời rạc.
 
 ## Lộ trình ưu tiên
 
@@ -12,148 +12,148 @@ Mỗi bài dự kiến có bản Anh và Việt, kiến thức tiên quyết, l�
 
 ## 1. Nền tảng toán học · Mathematical Foundations (8)
 
-- [ ] Mệnh đề và điều kiện cần, đủ
-- [ ] Biến và lượng từ trong định nghĩa
-- [ ] Cấu trúc một chứng minh trực tiếp
-- [ ] Phản ví dụ và kiểm tra giả thiết
-- [ ] Miền xác định và tập giá trị
-- [ ] Hàm hợp và hàm ngược
-- [ ] Tính đầy đủ của số thực và cận đúng
-- [ ] Giá trị tuyệt đối và khoảng cách
+- [x] Mệnh đề và điều kiện cần, đủ
+- [x] Biến và lượng từ trong định nghĩa
+- [x] Cấu trúc một chứng minh trực tiếp
+- [x] Phản ví dụ và kiểm tra giả thiết
+- [x] Miền xác định và tập giá trị
+- [x] Hàm hợp và hàm ngược
+- [x] Tính đầy đủ của số thực và cận đúng
+- [x] Giá trị tuyệt đối và khoảng cách
 
 ## 2. Đại số · Algebra (12)
 
-- [ ] Đa thức và định lý phần dư
-- [ ] Nghiệm và bội nghiệm
-- [ ] Hệ thức Viète
-- [ ] Số phức và mặt phẳng Argand
-- [ ] Dạng cực và căn bậc cao
-- [ ] Phương trình hữu tỉ
-- [ ] Phương trình chứa căn và nghiệm ngoại lai
-- [ ] Phương trình mũ và logarit
-- [ ] Phương trình lượng giác
-- [ ] Hệ phương trình đối xứng
-- [ ] Phương trình có tham số
-- [ ] Phương pháp Newton và hội tụ địa phương
+- [x] Đa thức và định lý phần dư
+- [x] Nghiệm và bội nghiệm
+- [x] Hệ thức Viète
+- [x] Số phức và mặt phẳng Argand
+- [x] Dạng cực và căn bậc cao
+- [x] Phương trình hữu tỉ
+- [x] Phương trình chứa căn và nghiệm ngoại lai
+- [x] Phương trình mũ và logarit
+- [x] Phương trình lượng giác
+- [x] Hệ phương trình đối xứng
+- [x] Phương trình có tham số
+- [x] Phương pháp Newton và hội tụ địa phương
 
 ## 3. Bất đẳng thức · Inequalities (12)
 
-- [ ] Thứ tự và tổng bình phương
-- [ ] AM–GM và điều kiện đẳng thức
-- [ ] Cauchy–Schwarz và phép chiếu
-- [ ] Bất đẳng thức tam giác
-- [ ] Giải phương trình bằng bất đẳng thức
-- [ ] Giải hệ bằng điều kiện đẳng thức đồng thời
-- [ ] Hàm lồi và Jensen
-- [ ] Phương pháp tiếp tuyến
-- [ ] Chebyshev cho hai dãy cùng thứ tự
-- [ ] Hölder và số mũ liên hợp
-- [ ] Minkowski và chuẩn
-- [ ] Cực trị có ràng buộc và cận sắc
+- [x] Thứ tự và tổng bình phương
+- [x] AM–GM và điều kiện đẳng thức
+- [x] Cauchy–Schwarz và phép chiếu
+- [x] Bất đẳng thức tam giác
+- [x] Giải phương trình bằng bất đẳng thức
+- [x] Giải hệ bằng điều kiện đẳng thức đồng thời
+- [x] Hàm lồi và Jensen
+- [x] Phương pháp tiếp tuyến
+- [x] Chebyshev cho hai dãy cùng thứ tự
+- [x] Hölder và số mũ liên hợp
+- [x] Minkowski và chuẩn
+- [x] Cực trị có ràng buộc và cận sắc
 
 ## 4. Hình học · Geometry (16)
 
-- [ ] Tiên đề và phép dựng Euclid
-- [ ] Đồng dạng và vị tự
-- [ ] Đường tròn và phương tích
-- [ ] Nghịch đảo qua đường tròn
-- [ ] Tọa độ barycentric
-- [ ] Bất đẳng thức hình học
-- [ ] Vectơ và tích vô hướng
-- [ ] Đường thẳng và mặt phẳng
-- [ ] Tích có hướng và thể tích
-- [ ] Khoảng cách giữa hai đường chéo nhau
-- [ ] Thiết diện đa diện
-- [ ] Ellipse và tiêu điểm
-- [ ] Parabol và phản xạ
-- [ ] Hyperbol và tiệm cận
-- [ ] Mặt bậc hai
-- [ ] Tam giác cầu và độ dư góc
+- [x] Tiên đề và phép dựng Euclid
+- [x] Đồng dạng và vị tự
+- [x] Đường tròn và phương tích
+- [x] Nghịch đảo qua đường tròn
+- [x] Tọa độ barycentric
+- [x] Bất đẳng thức hình học
+- [x] Vectơ và tích vô hướng
+- [x] Đường thẳng và mặt phẳng
+- [x] Tích có hướng và thể tích
+- [x] Khoảng cách giữa hai đường chéo nhau
+- [x] Thiết diện đa diện
+- [x] Ellipse và tiêu điểm
+- [x] Parabol và phản xạ
+- [x] Hyperbol và tiệm cận
+- [x] Mặt bậc hai
+- [x] Tam giác cầu và độ dư góc
 
 ## 5. Đại số tuyến tính · Linear Algebra (10)
 
-- [ ] Hệ tuyến tính và khử Gauss
-- [ ] Không gian vectơ và không gian con
-- [ ] Cơ sở và số chiều
-- [ ] Ánh xạ tuyến tính và ma trận
-- [ ] Hạt nhân, ảnh và định lý hạng
+- [x] Hệ tuyến tính và khử Gauss
+- [x] Không gian vectơ và không gian con
+- [x] Cơ sở và số chiều
+- [x] Ánh xạ tuyến tính và ma trận
+- [x] Hạt nhân, ảnh và định lý hạng
 - [x] [Định thức và biến đổi tuyến tính](https://learn.solo.engineer/bai/dai-so-tuyen-tinh/)
-- [ ] Trị riêng và vectơ riêng
-- [ ] Chéo hóa
-- [ ] Trực giao hóa Gram–Schmidt
-- [ ] Bình phương tối thiểu và phân rã giá trị kỳ dị
+- [x] Trị riêng và vectơ riêng
+- [x] Chéo hóa
+- [x] Trực giao hóa Gram–Schmidt
+- [x] Bình phương tối thiểu và phân rã giá trị kỳ dị
 
 ## 6. Giải tích · Calculus (14)
 
-- [ ] Dãy hội tụ và giới hạn
-- [ ] Giới hạn hàm theo epsilon và delta
-- [ ] Liên tục và định lý giá trị trung gian
+- [x] Dãy hội tụ và giới hạn
+- [x] Giới hạn hàm theo epsilon và delta
+- [x] Liên tục và định lý giá trị trung gian
 - [x] [Đạo hàm và sai phân](https://learn.solo.engineer/bai/dao-ham/)
-- [ ] Quy tắc dây chuyền
-- [ ] Định lý giá trị trung bình
-- [ ] Taylor và số dư
+- [x] Quy tắc dây chuyền
+- [x] Định lý giá trị trung bình
+- [x] Taylor và số dư
 - [x] [Tích phân và tổng Riemann](https://learn.solo.engineer/bai/tich-phan/)
-- [ ] Định lý cơ bản của giải tích
-- [ ] Đổi biến và tích phân từng phần
-- [ ] Tích phân suy rộng
-- [ ] Chuỗi và tiêu chuẩn hội tụ
-- [ ] Đạo hàm riêng và gradient
-- [ ] Tích phân nhiều lớp và Jacobian
+- [x] Định lý cơ bản của giải tích
+- [x] Đổi biến và tích phân từng phần
+- [x] Tích phân suy rộng
+- [x] Chuỗi và tiêu chuẩn hội tụ
+- [x] Đạo hàm riêng và gradient
+- [x] Tích phân nhiều lớp và Jacobian
 
 ## 7. Phương trình vi phân · Differential Equations (8)
 
-- [ ] Trường hướng và bài toán giá trị đầu
-- [ ] Tồn tại và duy nhất nghiệm
-- [ ] Phương trình tách biến
-- [ ] Phương trình tuyến tính cấp một
-- [ ] Dao động tuyến tính cấp hai
-- [ ] Hệ tuyến tính và mặt phẳng pha
-- [ ] Ổn định và tuyến tính hóa
-- [ ] Euler, Runge–Kutta và sai số
+- [x] Trường hướng và bài toán giá trị đầu
+- [x] Tồn tại và duy nhất nghiệm
+- [x] Phương trình tách biến
+- [x] Phương trình tuyến tính cấp một
+- [x] Dao động tuyến tính cấp hai
+- [x] Hệ tuyến tính và mặt phẳng pha
+- [x] Ổn định và tuyến tính hóa
+- [x] Euler, Runge–Kutta và sai số
 
 ## 8. Xác suất và thống kê · Probability and Statistics (10)
 
-- [ ] Không gian xác suất và biến cố
-- [ ] Xác suất có điều kiện và Bayes
-- [ ] Độc lập và phép thử Bernoulli
-- [ ] Biến ngẫu nhiên rời rạc
-- [ ] Mật độ và phân phối liên tục
-- [ ] Kỳ vọng, phương sai và hiệp phương sai
-- [ ] Luật số lớn và giới hạn trung tâm
-- [ ] Ước lượng và khoảng tin cậy
-- [ ] Kiểm định giả thuyết
-- [ ] Hồi quy tuyến tính và phần dư
+- [x] Không gian xác suất và biến cố
+- [x] Xác suất có điều kiện và Bayes
+- [x] Độc lập và phép thử Bernoulli
+- [x] Biến ngẫu nhiên rời rạc
+- [x] Mật độ và phân phối liên tục
+- [x] Kỳ vọng, phương sai và hiệp phương sai
+- [x] Luật số lớn và giới hạn trung tâm
+- [x] Ước lượng và khoảng tin cậy
+- [x] Kiểm định giả thuyết
+- [x] Hồi quy tuyến tính và phần dư
 
 ## 9. Toán rời rạc · Discrete Mathematics (31)
 
-- [ ] Bảng chân trị và tính thỏa được
-- [ ] Tương đương logic và dạng chuẩn
-- [ ] Logic vị từ và thứ tự lượng từ
-- [ ] Phép toán tập hợp và tập lũy thừa
-- [ ] Quan hệ tương đương và phân hoạch
-- [ ] Ánh xạ, song ánh và lực lượng
-- [ ] Quy nạp mạnh và thứ tự tốt
-- [ ] Phản chứng và tính vô hạn của số nguyên tố
-- [ ] Quy tắc cộng và nhân
-- [ ] Hoán vị, chỉnh hợp và đối xứng
-- [ ] Tổ hợp và nhị thức Newton
-- [ ] Tổ hợp lặp và phân phối vật giống nhau
-- [ ] Nguyên lý Dirichlet
-- [ ] Bao hàm và loại trừ
-- [ ] Thiết lập truy hồi bằng phân trường hợp
-- [ ] Truy hồi tuyến tính và nghiệm đặc trưng
-- [ ] Hàm sinh thường
-- [ ] Bậc đỉnh và định lý bắt tay
-- [ ] Liên thông và đường đi Euler
-- [ ] Đồ thị hai phía và ghép cặp
-- [ ] Đường đi ngắn nhất với trọng số không âm
-- [ ] Đồ thị phẳng và công thức Euler
-- [ ] Cây có gốc và duyệt cây
-- [ ] Cây khung nhỏ nhất
-- [ ] Chia hết và thuật toán Euclid
-- [ ] Đồng dư và số học đồng hồ
-- [ ] Định lý số dư Trung Hoa
-- [ ] Đại số Boolean và cổng logic
-- [ ] Tối giản mạch bằng bản đồ Karnaugh
-- [ ] Ôtômát hữu hạn và ngôn ngữ chính quy
-- [ ] Văn phạm phi ngữ cảnh và cây phân tích
+- [x] Bảng chân trị và tính thỏa được
+- [x] Tương đương logic và dạng chuẩn
+- [x] Logic vị từ và thứ tự lượng từ
+- [x] Phép toán tập hợp và tập lũy thừa
+- [x] Quan hệ tương đương và phân hoạch
+- [x] Ánh xạ, song ánh và lực lượng
+- [x] Quy nạp mạnh và thứ tự tốt
+- [x] Phản chứng và tính vô hạn của số nguyên tố
+- [x] Quy tắc cộng và nhân
+- [x] Hoán vị, chỉnh hợp và đối xứng
+- [x] Tổ hợp và nhị thức Newton
+- [x] Tổ hợp lặp và phân phối vật giống nhau
+- [x] Nguyên lý Dirichlet
+- [x] Bao hàm và loại trừ
+- [x] Thiết lập truy hồi bằng phân trường hợp
+- [x] Truy hồi tuyến tính và nghiệm đặc trưng
+- [x] Hàm sinh thường
+- [x] Bậc đỉnh và định lý bắt tay
+- [x] Liên thông và đường đi Euler
+- [x] Đồ thị hai phía và ghép cặp
+- [x] Đường đi ngắn nhất với trọng số không âm
+- [x] Đồ thị phẳng và công thức Euler
+- [x] Cây có gốc và duyệt cây
+- [x] Cây khung nhỏ nhất
+- [x] Chia hết và thuật toán Euclid
+- [x] Đồng dư và số học đồng hồ
+- [x] Định lý số dư Trung Hoa
+- [x] Đại số Boolean và cổng logic
+- [x] Tối giản mạch bằng bản đồ Karnaugh
+- [x] Ôtômát hữu hạn và ngôn ngữ chính quy
+- [x] Văn phạm phi ngữ cảnh và cây phân tích

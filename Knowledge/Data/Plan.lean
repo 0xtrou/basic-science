@@ -5,9 +5,9 @@ open Knowledge
 /-- 71 lessons: Vật lý 15, Hóa học 15, Sinh học 16, Địa lý 14, Lượng tử 11. `order` = position in the course.
     Rows are grouped by subject. -/
 def plan : List PlanEntry := [
-  ⟨1, "dao-ham", ⟨"Đạo hàm và sai phân", "Derivatives and finite differences"⟩, .toan, .s1, ⟨"Xét đạo hàm và sai phân. Đại lượng D biến đổi ra sao theo h?", "Explore derivatives and finite differences. How does D vary with h?"⟩⟩,
-  ⟨2, "tich-phan", ⟨"Tích phân và tổng Riemann", "Integration and Riemann sums"⟩, .toan, .s1, ⟨"Xét tích phân và tổng riemann. Đại lượng S biến đổi ra sao theo n?", "Explore integration and riemann sums. How does S vary with n?"⟩⟩,
-  ⟨3, "dai-so-tuyen-tinh", ⟨"Định thức và biến đổi tuyến tính", "Determinants and linear maps"⟩, .toan, .s1, ⟨"Xét định thức và biến đổi tuyến tính. Đại lượng det A biến đổi ra sao theo a?", "Explore determinants and linear maps. How does det A vary with a?"⟩⟩,
+  ⟨62, "dao-ham", ⟨"Đạo hàm và sai phân", "Derivatives and finite differences"⟩, .toan, .s1, ⟨"Xét đạo hàm và sai phân. Đại lượng D biến đổi ra sao theo h?", "Explore derivatives and finite differences. How does D vary with h?"⟩⟩,
+  ⟨66, "tich-phan", ⟨"Tích phân và tổng Riemann", "Integration and Riemann sums"⟩, .toan, .s1, ⟨"Xét tích phân và tổng riemann. Đại lượng S biến đổi ra sao theo n?", "Explore integration and riemann sums. How does S vary with n?"⟩⟩,
+  ⟨54, "dai-so-tuyen-tinh", ⟨"Định thức và biến đổi tuyến tính", "Determinants and linear maps"⟩, .toan, .s1, ⟨"Xét định thức và biến đổi tuyến tính. Đại lượng det A biến đổi ra sao theo a?", "Explore determinants and linear maps. How does det A vary with a?"⟩⟩,
   ⟨1, "bat-dinh-do", ⟨"Lan truyền độ không đảm bảo đo", "Propagation of measurement uncertainty"⟩, .ly, .s1, ⟨"Xét lan truyền độ không đảm bảo đo. Đại lượng u (m) biến đổi ra sao theo uₓ (m)?", "Explore propagation of measurement uncertainty. How does u (m) vary with uₓ (m)?"⟩⟩,
   ⟨2, "chuyen-dong-va-luc", ⟨"Động lượng và xung lực", "Momentum and impulse"⟩, .ly, .s1, ⟨"Động lượng và xung lực. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Momentum and impulse. Examine the model, its assumptions and its limits."⟩⟩,
   ⟨3, "ap-suat-va-luc-day", ⟨"Áp suất và lực đẩy Ác-si-mét", "Pressure and buoyancy"⟩, .ly, .s1, ⟨"Càng lặn sâu áp suất càng lớn; vật nổi hay chìm tùy khối lượng riêng.", "The deeper you dive the greater the pressure; things float or sink by density."⟩⟩,

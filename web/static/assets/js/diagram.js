@@ -6,7 +6,6 @@ export function graph(ctx, [min, max, value, step], evaluate) {
   canvas.width = 800;
   canvas.height = 600;
   const g = canvas.getContext('2d');
-  const draw = bench(ctx);
   canvas.className = 'selene-chart';
   canvas.setAttribute('role', 'img');
   canvas.setAttribute('aria-label', ctx.t('result') + ' / ' + ctx.t('first'));
@@ -17,7 +16,7 @@ export function graph(ctx, [min, max, value, step], evaluate) {
   const original = [...caption.childNodes];
   const key = document.createElement('p');
   key.textContent =
-    keys[id][vi ? 0 : 1] + (vi ? ' Hình minh họa không theo tỉ lệ.' : ' Schematic, not to scale.');
+    (keys[id] ?? ['Màu cam đánh dấu lựa chọn hiện tại.', 'Amber marks the current selection.'])[vi ? 0 : 1] + (vi ? ' Hình minh họa không theo tỉ lệ.' : ' Schematic, not to scale.');
   if (ctx.alternate) caption.replaceChildren(key);
   else caption.prepend(key);
   const alt = ctx.canvas.getAttribute('aria-label');
@@ -38,6 +37,7 @@ export function graph(ctx, [min, max, value, step], evaluate) {
   const values = Array.from({ length: count + 1 }, (_, i) => evaluate(min + ((max - min) * i) / count));
   const low = Math.min(...values),
     high = Math.max(...values);
+  const draw = bench(ctx, {values, low, high, discrete});
   const X = (x) => 115 + (625 * (x - min)) / (max - min);
   const Y = (y) => (high === low ? 265 : 445 - (360 * (y - low)) / (high - low));
   function dot(x, y, r) {
