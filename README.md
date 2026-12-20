@@ -53,3 +53,7 @@ English opens at `/` and Vietnamese at `/vi`. Cloudflare Pages serves the latter
 The browser loads Three.js 0.170.0 locally from web/static/vendor/three-0.170.0. The directory contains the upstream minified module, licenses and the five required addons minified with esbuild (ES modules, no bundling). When upgrading, update the versioned directory, lesson import map, preload and render self-test together.
 
 [Mathematics curriculum roadmap](MATHEMATICS.md)
+
+### Optional PhysZ heat exchange lab
+
+Build the local PhysZ SDK and copy its generated JavaScript files, LICENSE and THIRD_PARTY_NOTICES into `web/static/vendor/physz/` before rendering the site. Open the energy lesson with `?lab=thermal`. Only that lesson imports the SDK. The plot compares two equal 100 J/K bodies with an analytical decay curve over ten seconds. Reduced motion samples two seconds. Omit the query to restore the standard lesson.

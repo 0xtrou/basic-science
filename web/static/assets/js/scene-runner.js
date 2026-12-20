@@ -385,7 +385,11 @@ export async function runScene(canvas, sceneUrl, page, alternate=false) {
 
   let mod;
   try {
-    mod = alternate ? await import('./experiments.js') : await import(sceneUrl);
+    const thermal = new URL(sceneUrl, location.href).pathname.endsWith('/nang-luong.js')
+      && new URLSearchParams(location.search).get('lab') === 'thermal';
+    mod = thermal ? await import('../scenes/thermal-pair.js')
+      : alternate ? await import('./experiments.js') : await import(sceneUrl);
+    if (!canvas.isConnected) { renderer.dispose(); return; }
   } catch (err) {
     fail(err, true);
     return;
@@ -407,7 +411,7 @@ export async function runScene(canvas, sceneUrl, page, alternate=false) {
     tools.append(b);
     return b;
   }
-  if(alternate || !labBox.querySelector('.selene-chart')){
+  if(!api.thermal && (alternate || !labBox.querySelector('.selene-chart'))){
     const swap=button(alternate?(vi?'Mô hình gốc':'Original model'):'Moonbase 3D',()=>{
       dispose();
       controlsHost.replaceChildren();
@@ -435,6 +439,13 @@ export async function runScene(canvas, sceneUrl, page, alternate=false) {
       });
     }
   }else delete canvas.dataset.selene;
+  if (api.thermal && !reducedMotion) {
+    const toggle = button(vi ? 'Dừng' : 'Pause', () => {
+      paused = !paused;
+      toggle.textContent = paused ? (vi ? 'Tiếp tục' : 'Resume') : (vi ? 'Dừng' : 'Pause');
+      if (paused) stopLoop(); else startLoop();
+    });
+  }
   frame.after(tools);
 
   function resize() {
