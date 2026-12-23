@@ -1,13 +1,21 @@
 import './course.js';
 import { sound } from './sound.js';
 
+// Enable :active button press states on iOS Safari (transitions-dev/39-button-press-and-hover).
+document.addEventListener('touchstart', () => {}, { passive: true });
+
 const toggle = document.getElementById('sound-toggle');
 if (toggle) {
-  toggle.setAttribute('aria-pressed', String(sound.enabled));
+  const syncSound = (on) => {
+    toggle.setAttribute('aria-pressed', String(on));
+    const swap = toggle.querySelector('.t-icon-swap');
+    if (swap) swap.dataset.state = on ? 'a' : 'b';
+  };
+  syncSound(sound.enabled);
   toggle.addEventListener('click', () => {
     if (sound.toggle()) sound.press();
   });
-  sound.onChange((on) => toggle.setAttribute('aria-pressed', String(on)));
+  sound.onChange(syncSound);
 }
 
 const PRESS_SELECTOR = '.gz-button, .gz-toggle, .gz-accordion__trigger, a.gz-card--interactive';
@@ -56,33 +64,69 @@ if (finder) {
   finder.hidden = false;
 }
 
+// 06-modal open/close helper for native <dialog>
+function animateModalOpen(dialog) {
+  dialog.classList.remove('is-closing');
+  dialog.showModal();
+  requestAnimationFrame(() => dialog.classList.add('is-open'));
+}
+function animateModalClose(dialog) {
+  if (!dialog.open) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    dialog.classList.remove('is-open', 'is-closing');
+    dialog.close();
+    return;
+  }
+  const ms = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--modal-close-dur')) || 150;
+  dialog.classList.remove('is-open');
+  dialog.classList.add('is-closing');
+  setTimeout(() => {
+    dialog.classList.remove('is-closing');
+    if (dialog.open) dialog.close();
+  }, ms);
+}
+
+const EXPAND_SVG = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>';
+const CLOSE_SVG = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>';
+
 const playground = document.querySelector('#stage');
 if (playground) {
   const vi = document.documentElement.lang === 'vi';
-  const toggle = document.createElement('button');
-  toggle.className = 'expand-lab gz-button gz-button--outline';
+  const expandBtn = document.createElement('button');
+  expandBtn.type = 'button';
+  expandBtn.className = 'expand-lab gz-button gz-button--outline gz-button--sm';
   const modal = document.createElement('dialog');
-  modal.className = 'play-dialog';
+  modal.className = 'play-dialog t-modal';
   modal.setAttribute('aria-label', document.querySelector('h1').textContent);
   document.body.append(modal);
   const anchor = document.createComment('playground');
   playground.before(anchor);
-  playground.prepend(toggle);
-  const label = () => toggle.textContent = modal.open
-    ? (vi ? 'Đóng' : 'Close')
-    : (vi ? '⛶  Mở rộng mô phỏng' : '⛶  Expand simulation');
-  label();
-  toggle.onclick = () => {
-    if (modal.open) return modal.close();
-    modal.append(playground);
-    modal.showModal();
-    label();
-    toggle.focus();
+  playground.prepend(expandBtn);
+  const label = () => {
+    expandBtn.innerHTML = modal.open
+      ? `${CLOSE_SVG}<span>${vi ? 'Đóng' : 'Close'}</span>`
+      : `${EXPAND_SVG}<span>${vi ? 'Mở rộng mô phỏng' : 'Expand simulation'}</span>`;
   };
+  label();
+  expandBtn.onclick = () => {
+    if (modal.open) return animateModalClose(modal);
+    modal.append(playground);
+    animateModalOpen(modal);
+    label();
+    expandBtn.focus();
+  };
+  modal.addEventListener('cancel', (e) => {
+    e.preventDefault();
+    animateModalClose(modal);
+  });
+  modal.addEventListener('click', (e) => {
+    if (e.target === modal) animateModalClose(modal);
+  });
   modal.onclose = () => {
+    modal.classList.remove('is-open', 'is-closing');
     anchor.after(playground);
     label();
-    toggle.focus();
+    expandBtn.focus();
   };
 }
 
@@ -91,7 +135,7 @@ if (scope) {
   const slider = scope.querySelector('input');
   const draw = () => {
     const hz = slider.valueAsNumber;
-    slider.style.setProperty("--fill", (hz - slider.min) / (slider.max - slider.min) * 100 + "%");
+    slider.style.setProperty('--fill', (hz - slider.min) / (slider.max - slider.min) * 100 + '%');
     scope.querySelector('output').value = hz + ' Hz';
     scope.querySelector('polyline').setAttribute('points', Array.from({ length: 401 },
       (_, x) => [x, (90 - 65 * Math.sin(2 * Math.PI * hz * x / 400)).toFixed(2)].join(',')).join(' '));
