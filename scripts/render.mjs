@@ -406,7 +406,7 @@ const badge = (U, s) => `<span class="gz-badge gz-badge--${BADGE_CLASS[s]}">${es
 function landing(k, lang, slots) {
   const U = UI[lang];
   return fill(readTemplate('home.html'), {
-    LANG: lang, HOME_HREF: homeUrl(lang), SOUND_TOGGLE: soundToggle(lang), NAV_COURSE: '', HERO_PROGRESS: '', PREVIEW: '', ...slots,
+    LANG: lang, HOME_HREF: homeUrl(lang), SOUND_TOGGLE: soundToggle(lang), NAV_COURSE: '', HERO_PROGRESS: '', PREVIEW: '', HOME_STYLE: '', ...slots,
   }, lang);
 }
 
@@ -418,21 +418,21 @@ function renderHome(k, lang, staticDir = STATIC) {
     const list = courseList(k, s);
     if (!list.length) {
       return `<li><article class="course-card course-card--${s} gz-card">` +
-        `<header class="course-card__head">${badge(U, s)}<h3 class="course-card__title">${esc(U.courseName[s])}</h3></header>` +
+        `<h3 class="course-card__title">${esc(U.subject[s])}</h3>` +
         `<p class="course-card__desc">${esc(U.courseDesc[s])}</p><p class="course-card__stats">${esc(U.comingSoon)}</p>` +
         `<div class="course-card__art course-card__art--soon" aria-hidden="true">${'<span class="course-card__tile"></span>'.repeat(3)}</div>` +
         `<a class="course-card__cta gz-button gz-button--outline" href="${courseUrl(s, lang)}">${esc(U.openCourse)}</a></article></li>`;
     }
     const mins = list.reduce((n, l) => n + minutes(l, lang), 0);
     const stages = new Set(list.map((l) => l.stage)).size;
-    const strip = list.filter((l) => fs.existsSync(imageFile(l.slug, staticDir))).slice(0, 3).map((l) => artImg(l.slug, staticDir, 'course-card__img', true)).join('');
+    const cover = list.find(l => fs.existsSync(imageFile(l.slug, staticDir)));
     return `<li><article class="course-card course-card--${s} gz-card" data-course data-slugs="${list.map((l) => esc(l.slug)).join(' ')}">` +
-      `<header class="course-card__head">${badge(U, s)}<h3 class="course-card__title">${esc(U.courseName[s])}</h3></header>` +
+      `<h3 class="course-card__title">${esc(U.subject[s])}</h3>` +
       `<p class="course-card__desc">${esc(U.courseDesc[s])}</p>` +
       `<p class="course-card__stats">${list.length} ${esc(U.lessons)} · ${stages} ${esc(U.stages)} · ≈ ${mins} ${esc(U.min)}</p>` +
-      (strip ? `<div class="course-card__art" aria-hidden="true">${strip}</div>` : '') +
+      (cover ? artImg(cover.slug, staticDir, 'course-card__img', true) : '') +
       `<div class="course-card__progress">${progressBar(U, list.length, ' gz-progress--sm')}${progressText(U, list.length)}</div>` +
-      `<a class="course-card__cta t-learn gz-button gz-button--primary" href="${courseUrl(s, lang)}" data-continue="${esc(U.continueTag)}"><span class="course-card__cta-label">${esc(U.openCourse)}</span>${LEARN_CHEVRON}</a></article></li>`;
+      `<a class="course-card__cta t-learn gz-button gz-button--ghost" href="${courseUrl(s, lang)}" data-continue="${esc(U.continueTag)}"><span class="course-card__cta-label">${esc(U.openCourse)}</span>${LEARN_CHEVRON}</a></article></li>`;
   }).join('');
   const vi = lang === 'vi';
   const activeSubjects = subjects.filter((s) => courseList(k, s).length > 0);
@@ -453,16 +453,19 @@ function renderHome(k, lang, staticDir = STATIC) {
       <small>${lang === 'vi' ? 'Kéo để đổi số chu kỳ trong một giây.' : 'Drag to change the number of cycles in one second.'}</small></div>
     </section>`;
   return landing(k, lang, {
+    HOME_STYLE: '<link rel="stylesheet" href="/assets/css/landing.css">',
     TITLE: esc(U.homeTitle), DESCRIPTION: esc(U.homeIntro), H1: esc(U.homeTitle), INTRO: esc(U.homeIntro),
     CANONICAL: SITE + homeUrl(lang), ALT_LINKS: altLinks(homeUrl('vi'), homeUrl('en')),
     LANG_SWITCH: langSwitch(lang, homeUrl(otherLang(lang))),
-    EYEBROW: '',
-    PREVIEW: `<div class="orbit" aria-hidden="true"></div><a class="credit" href="https://images.nasa.gov/details/as08-14-2383">Earthrise · Apollo 8 / NASA</a><aside class="overview gz-card"><strong>${vi?'Tiến độ':'Your progress'}</strong><b id="completed">0 / ${k.lessons.length}</b><progress max="${k.lessons.length}" value="0"></progress><span id="score"></span><span id="study-time"></span><a class="t-learn" href="#practice">${vi?'Ôn tập':'Review'}${LEARN_CHEVRON}</a></aside>`,
+    EYEBROW: `${activeSubjects.length} ${vi ? 'môn học' : 'subjects'} · ${k.lessons.length} ${esc(U.lessons)}`,
+    PREVIEW: `<img class="panorama" src="/assets/img/observatory.webp" width="1440" height="480" alt="" fetchpriority="high">
+      <div class="resume"><div class="next-up" hidden></div><div class="hero-actions"><a id="hero-cta" class="gz-button gz-button--outline gz-button--lg" href="#khoa-hoc">${esc(U.chooseCourse)}</a></div></div>
+      <aside class="overview gz-card"><strong>${vi?'Tiến độ':'Your progress'}</strong><b id="completed">0 / ${k.lessons.length}</b><progress max="${k.lessons.length}" value="0"></progress><span id="score"></span><span id="study-time"></span><a class="t-learn" href="#practice">${vi?'Ôn tập':'Review'}${LEARN_CHEVRON}</a></aside>`,
     STATS: '',
     HERO_CTA: `<div class="finder" hidden>
       <input class="gz-input" type="search" aria-label="${lang === 'vi' ? 'Tìm bài học' : 'Find a lesson'}" placeholder="${lang === 'vi' ? 'Tìm bài học, ví dụ ánh sáng…' : 'Find a lesson, e.g. light…'}">
       <p role="status"></p><div hidden>${k.lessons.map(l => `<a href="${lessonUrl(l.slug, lang)}#stage">${esc(txt(l.title, lang))}</a>`).join('')}</div>
-    </div><div class="next-up" hidden></div><div class="hero-actions"><a id="hero-cta" class="gz-button gz-button--outline gz-button--lg" href="#khoa-hoc">${esc(U.chooseCourse)}</a></div>`,
+    </div>`,
     BODY: `<section id="khoa-hoc" class="course-curriculum" aria-labelledby="h-khoa-hoc"><div class="section-head"><div><h2 class="mon__title" id="h-khoa-hoc">${esc(U.coursesHeading)}</h2></div></div><ul class="course-cards">${cards}</ul></section>
     <section id="practice"><div class="section-head"><div><h2>${vi?'Luyện tập & ôn bài':'Practice & review'}</h2></div></div><div class="library review"></div></section>
     <section id="playground"><div class="section-head"><div><h2>${vi?'Phòng thực hành':'Playground'}</h2><p class="section-head__sub">${vi ? 'Chỉnh thông số trực tiếp và mở nhanh mô phỏng 3D theo từng môn học.' : 'Adjust parameters live and jump directly into interactive 3D models by subject.'}</p></div></div>${wave}${pgTabs}<div class="library experiments">${library}</div></section>`,
