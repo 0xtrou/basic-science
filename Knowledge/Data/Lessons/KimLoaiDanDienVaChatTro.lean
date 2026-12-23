@@ -46,35 +46,93 @@ def facts : List Fact := [
 /-- Lesson `kim-loai-dan-dien-va-chat-tro` (Bài 4, môn Hóa học, giai đoạn 1). -/
 def lesson : Option Lesson := some {
   slug := "kim-loai-dan-dien-va-chat-tro"
-  description := ⟨"Mô hình Drude và thời gian hồi phục. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Drude transport and relaxation. Examine the model, its assumptions and its limits."⟩
-  lead := ⟨"Giữ nguyên mật độ và khối lượng. Nếu thời gian hồi phục giảm từ 20 xuống 10 femtôgiây thì điện trở suất đổi thế nào?", "At fixed density and mass, how does resistivity change when relaxation time falls from 20 to 10 femtoseconds?"⟩
+  description := ⟨"Vì sao kim loại dẫn điện, vì sao vàng dẫn điện tốt, và vì sao “trơ” không có nghĩa là cách điện.",
+                  "Why metals conduct electricity, why gold conducts well, and why “inert” does not mean an insulator."⟩
+  lead := ⟨"Nhiều người nghe nói vàng “trơ” nên tưởng vàng không dẫn điện — thực ra vàng dẫn điện tốt thứ ba trong các kim loại quen thuộc. “Trơ” chỉ có nghĩa là khó phản ứng hóa học.",
+           "Hearing that gold is “inert”, many people assume it cannot conduct electricity — in fact gold ranks third among familiar metals. “Inert” only means chemically unreactive."⟩
   concepts := ["lien-ket-kim-loai", "kim-loai-dan-dien", "chat-tro"]
   core := [
-    ⟨"Trong mô hình Drude, lực điện và sự hồi phục động lượng cân bằng ở trạng thái dừng. Nhân vận tốc trôi với mật độ điện tích để tìm mật độ dòng.", "In the Drude model electrical forcing balances momentum relaxation at steady state. Multiply drift velocity by charge density to obtain current density."⟩,
-    ⟨"$0=-e\\mathbf E-\\frac{m\\mathbf v_d}{\\tau}$", "$0=-e\\mathbf E-\\frac{m\\mathbf v_d}{\\tau}$"⟩,
-    ⟨"$\\mathbf J=-ne\\mathbf v_d,\\quad\\sigma=\\frac{ne^2\\tau}m$", "$\\mathbf J=-ne\\mathbf v_d,\\quad\\sigma=\\frac{ne^2\\tau}m$"⟩]
+    ⟨"Kim loại có biển electron tự do chuyển động trong mạng ion dương, nên dẫn điện rất tốt.",
+     "A metal has a sea of free electrons moving through its lattice of positive ions, so it conducts electricity well."⟩,
+    ⟨"Điện trở suất $\\rho$ (đơn vị $\\Omega\\cdot\\mathrm{m}$) càng nhỏ thì vật liệu dẫn điện càng tốt; với một dây dẫn, $R = \\rho\\frac{l}{S}$.",
+     "The smaller the resistivity $\\rho$ (in $\\Omega\\cdot\\mathrm{m}$), the better the conductor; for a wire, $R = \\rho\\frac{l}{S}$."⟩,
+    ⟨"Thứ tự dẫn điện từ tốt đến kém: $\\mathrm{Ag} > \\mathrm{Cu} > \\mathrm{Au} > \\mathrm{Al} > \\mathrm{Fe}$ (bạc, đồng, vàng, nhôm, sắt).",
+     "Conduction from best to worst: $\\mathrm{Ag} > \\mathrm{Cu} > \\mathrm{Au} > \\mathrm{Al} > \\mathrm{Fe}$ (silver, copper, gold, aluminium, iron)."⟩,
+    ⟨"“Trơ” nghĩa là khó phản ứng hóa học (không gỉ, không xỉn), không liên quan trực tiếp đến khả năng dẫn điện.",
+     "“Inert” means hard to react chemically (no rust or tarnish); it is separate from electrical conduction."⟩
+  ]
   sections := [
-    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Mật độ dòng điện và điện trường", "**Prerequisites** · Current density and electric fields"⟩, ⟨"Cùng điện trường nhưng các kim loại cho dòng khác nhau do mật độ hạt tải và tán xạ.", "At equal field, carrier density and scattering produce different currents in metals."⟩] },
-    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
-      ⟨"$\\tau$ là thời gian hồi phục động lượng. $n$ là mật độ electron dẫn.", "$\\tau$ denotes momentum relaxation time. $n$ denotes conduction electron density."⟩,
-      ⟨"$\\mathbf v_d=-\\frac{e\\tau}m\\mathbf E$", "$\\mathbf v_d=-\\frac{e\\tau}m\\mathbf E$"⟩,
-      ⟨"Thời gian hồi phục mô tả mất động lượng có hướng. Độ dẫn cao không quyết định tính trơ hóa học hoặc năng lượng tự do phản ứng.", "Relaxation time describes loss of directed momentum. High conductivity does not determine chemical inertness or reaction free energy."⟩] },
-    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
-      ⟨"$\\sigma=5\\times10^7\\,\\mathrm{S/m}$", "$\\sigma=5\\times10^7\\,\\mathrm{S/m}$"⟩,
-      ⟨"$\\rho=1/\\sigma=2\\times10^{-8}\\,\\Omega\\,\\mathrm m$", "$\\rho=1/\\sigma=2\\times10^{-8}\\,\\Omega\\,\\mathrm m$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Cáp sạc dài và mảnh có thể làm điện thoại nhận điện áp thấp hơn. Với cùng vật liệu và tiết diện, dây dài gấp đôi có điện trở gấp đôi nên sụt áp gấp đôi nếu dòng không đổi.", "A long thin charging cable can deliver less voltage to your phone. Doubling the length doubles resistance and voltage drop at the same current and cross section."⟩] },
-    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Tổng hợp dữ liệu điện trở suất của bốn kim loại để kiểm tra mô hình vận chuyển.", "Compiles resistivity data for four metals against which transport models can be tested."⟩] }]
-  confusions := [⟨"Vận tốc trôi khác vận tốc chuyển động nhiệt vi mô.", "Drift velocity differs from microscopic thermal velocity."⟩]
+    { heading := ⟨"Vì sao kim loại dẫn điện?", "Why do metals conduct electricity?"⟩
+      paras := [
+        ⟨"Trong kim loại, các ion dương xếp đều đặn thành mạng tinh thể. Giữa chúng là các **electron tự do** chuyển động khắp mạng — lực hút tĩnh điện giữa biển electron tự do và các ion dương chính là **liên kết kim loại**. Khi nối hai đầu thanh kim loại vào nguồn điện, các electron tự do này trôi có hướng và tạo thành dòng điện.",
+         "Inside a metal, positive ions form a regular lattice bathed in **free electrons** that roam throughout — electrostatic attraction between the sea of free electrons and the positive ions is the **metallic bond**. Connect the metal to a power source and those free electrons drift in one direction, producing an electric current."⟩
+      ]
+      bullets := []
+      table := none },
+    { heading := ⟨"Xếp hạng dẫn điện", "Ranking how well metals conduct"⟩
+      paras := [
+        ⟨"Mức độ cản dòng điện của vật liệu đo bằng **điện trở suất** $\\rho$, đơn vị $\\Omega\\cdot\\mathrm{m}$, liên hệ với điện trở dây qua công thức $R = \\rho\\frac{l}{S}$. $\\rho$ càng nhỏ thì dẫn điện càng tốt (xem kỹ hơn ở [bài Dòng điện và điện trở](lesson:dong-dien-va-dien-tro)).",
+         "How strongly a material resists current is measured by its **resistivity** $\\rho$, in $\\Omega\\cdot\\mathrm{m}$, tied to wire resistance by $R = \\rho\\frac{l}{S}$. Smaller $\\rho$ means better conduction (see [the Electric Current and Resistance lesson](lesson:dong-dien-va-dien-tro))."⟩,
+        ⟨"So sánh điện trở suất của năm kim loại quen thuộc ở $20^\\circ\\mathrm{C}$ ta thấy $\\rho_{\\mathrm{Ag}} < \\rho_{\\mathrm{Cu}} < \\rho_{\\mathrm{Au}} < \\rho_{\\mathrm{Al}} < \\rho_{\\mathrm{Fe}}$.",
+         "Comparing the resistivities of five familiar metals at $20^\\circ\\mathrm{C}$ gives $\\rho_{\\mathrm{Ag}} < \\rho_{\\mathrm{Cu}} < \\rho_{\\mathrm{Au}} < \\rho_{\\mathrm{Al}} < \\rho_{\\mathrm{Fe}}$."⟩
+      ]
+      bullets := []
+      table := some {
+        caption := ⟨"Điện trở suất ở $20^\\circ\\mathrm{C}$", "Resistivity at $20^\\circ\\mathrm{C}$"⟩
+        header := [⟨"Kim loại", "Metal"⟩, ⟨"Điện trở suất $\\rho$", "Resistivity $\\rho$"⟩, ⟨"Nhận xét", "Note"⟩]
+        rows := [
+          [⟨"Bạc ($\\mathrm{Ag}$)", "Silver ($\\mathrm{Ag}$)"⟩, .both "{q:rho-ag}", ⟨"Tốt nhất, nhưng đắt và dễ xỉn đen", "Best, but costly and tarnishes black"⟩],
+          [⟨"Đồng ($\\mathrm{Cu}$)", "Copper ($\\mathrm{Cu}$)"⟩, .both "{q:rho-cu}", ⟨"Đứng thứ 2, rẻ hơn bạc nên làm dây điện", "2nd, cheaper than silver, so it makes wires"⟩],
+          [⟨"Vàng ($\\mathrm{Au}$)", "Gold ($\\mathrm{Au}$)"⟩, .both "{q:rho-au}", ⟨"Đứng thứ 3, vừa dẫn điện tốt vừa không gỉ", "3rd, conducts well and never rusts"⟩],
+          [⟨"Nhôm ($\\mathrm{Al}$)", "Aluminium ($\\mathrm{Al}$)"⟩, .both "{q:rho-al}", ⟨"Nhẹ, dẫn điện kém đồng khoảng 37%", "Light, conducts about 37% less well than copper"⟩],
+          [⟨"Sắt ($\\mathrm{Fe}$)", "Iron ($\\mathrm{Fe}$)"⟩, .both "{q:rho-fe}", ⟨"Kém hơn nhiều: $\\rho$ gấp khoảng {q:kl-sat-gap-dong} lần đồng", "Much worse: $\\rho$ is about {q:kl-sat-gap-dong} times copper's"⟩]
+        ]
+      } },
+    { heading := ⟨"“Trơ” là gì?", "What does “inert” mean?"⟩
+      paras := [
+        ⟨"“Trơ” nghĩa là khó phản ứng hóa học, ví dụ khó bị ăn mòn hay gỉ. Oxi hóa là quá trình nhường electron, không nhất thiết có oxi tham gia. Từ “trơ” không nói gì về chuyện dẫn điện.",
+         "“Inert” means hard to react chemically, such as resisting corrosion or rust. Oxidation is the loss of electrons and does not always involve oxygen. The word says nothing about conducting electricity."⟩,
+        ⟨"Khí hiếm như agon ($\\mathrm{Ar}$) vừa trơ về hóa học vừa cách điện ở điều kiện thường. Hai tính chất này hoàn toàn tách biệt: khí agon cách điện vì không có electron tự do, không phải vì nó trơ.",
+         "Noble gases such as argon ($\\mathrm{Ar}$) are both chemically inert and insulating at room conditions. Those are two separate facts: argon insulates because it has no free electrons, not because it is inert."⟩
+      ]
+      bullets := []
+      table := none },
+    { heading := ⟨"Vì sao vàng được ưa chuộng trong đồ điện tử?", "Why is gold valued in electronics?"⟩
+      paras := [
+        ⟨"Vàng vừa dẫn điện tốt vừa không gỉ, không xỉn, nên chân tiếp xúc luôn sạch bóng và truyền tín hiệu ổn định suốt nhiều năm. Vì thế vàng được mạ lên đầu cắm HDMI, chân RAM và dùng làm dây nối siêu mảnh trong chip — xem thêm [bài Chất bán dẫn và chip](lesson:chat-ban-dan-va-chip).",
+         "Gold conducts well and never rusts or tarnishes, so electrical contacts stay clean and reliable for years. That is why it plates HDMI plugs, RAM pins and forms hair-thin bonding wires inside chips — see [the Semiconductors and Chips lesson](lesson:chat-ban-dan-va-chip)."⟩
+      ]
+      bullets := []
+      table := none }
+  ]
+  confusions := [
+    ⟨"“Vàng không dẫn điện” là sai. Vàng dẫn điện rất tốt, đứng thứ 3 ngay sau bạc và đồng.",
+     "“Gold does not conduct electricity” is wrong. Gold conducts very well, 3rd right behind silver and copper."⟩,
+    ⟨"“Trơ nghĩa là cách điện” là sai. Khí hiếm cách điện vì không có electron tự do, không phải vì chúng trơ về hóa học.",
+     "“Inert means insulating” is wrong. Noble gases insulate because they lack free electrons, not because they are chemically inert."⟩,
+    ⟨"“Chất dẫn điện tốt nhất thì dùng cho mọi thứ” là sai. Thực tế còn phụ thuộc giá thành, khối lượng và độ bền bề mặt: đồng rẻ nên làm dây điện trong nhà, nhôm nhẹ nên làm dây tải điện cao thế.",
+     "“Always use the best conductor” is wrong. Cost, weight and surface durability matter too: copper is affordable for household wiring, and light aluminium is used for overhead power lines."⟩
+  ]
   selfCheck := [
-    { q := ⟨"Giữ nguyên mật độ và khối lượng. Nếu thời gian hồi phục giảm từ 20 xuống 10 femtôgiây thì điện trở suất đổi thế nào?", "At fixed density and mass, how does resistivity change when relaxation time falls from 20 to 10 femtoseconds?"⟩, a := ⟨"$\\rho'/\\rho=\\tau/\\tau'=2$", "$\\rho'/\\rho=\\tau/\\tau'=2$"⟩ },
-    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$\\sigma/\\tau=ne^2/m$", "$\\sigma/\\tau=ne^2/m$"⟩ }]
+    { q := ⟨"Xếp bạc ($\\mathrm{Ag}$), đồng ($\\mathrm{Cu}$) và vàng ($\\mathrm{Au}$) theo khả năng dẫn điện từ tốt đến kém.",
+            "Rank silver ($\\mathrm{Ag}$), copper ($\\mathrm{Cu}$) and gold ($\\mathrm{Au}$) from best to worst conductor."⟩,
+      a := ⟨"Bạc, rồi đồng, rồi vàng — vì $\\rho_{\\mathrm{Ag}} < \\rho_{\\mathrm{Cu}} < \\rho_{\\mathrm{Au}}$.",
+            "Silver, then copper, then gold — because $\\rho_{\\mathrm{Ag}} < \\rho_{\\mathrm{Cu}} < \\rho_{\\mathrm{Au}}$."⟩ },
+    { q := ⟨"Vàng là kim loại trơ. Vậy vàng có phải là chất cách điện không?",
+            "Gold is an inert metal. Does that make gold an insulator?"⟩,
+      a := ⟨"Không. “Trơ” chỉ nói về phản ứng hóa học; vàng có biển electron tự do nên vẫn dẫn điện rất tốt.",
+            "No. “Inert” describes chemical reactivity only; gold has a sea of free electrons, so it conducts very well."⟩ },
+    { q := ⟨"Vì sao khí agon ($\\mathrm{Ar}$) cách điện ở điều kiện thường?", "Why does argon gas ($\\mathrm{Ar}$) insulate at ordinary conditions?"⟩,
+      a := ⟨"Vì agon gồm các nguyên tử đứng riêng lẻ có lớp vỏ đã đầy, không có electron tự do để mang dòng điện.",
+            "Because argon consists of lone atoms with full shells and no free electrons to carry current."⟩ }
+  ]
   scene := {
     alt := ⟨"Mạng ion kim loại với các electron xanh trôi qua; chọn khí agon thì không còn electron tự do.",
            "A metal ion lattice with blue electrons drifting through it; choose argon and no free electrons remain."⟩
     altLong := ⟨"Các quả cầu màu là ion kim loại đứng yên thành mạng. Chấm xanh là electron tự do, trôi từ cực âm sang cực dương; hiệu điện thế và vật liệu quyết định chúng trôi nhanh hay chậm. Chọn khí agon để thấy các nguyên tử đứng riêng lẻ, không có electron trôi.",
                "The coloured spheres are metal ions fixed in a lattice. Blue dots are free electrons drifting from the negative to the positive end; the voltage and the material decide how fast they move. Choose argon to see lone atoms with no electrons drifting."⟩
-    caption := ⟨"Chọn vật liệu và kéo thanh hiệu điện thế. Electron xanh trôi nhanh hơn nghĩa là điện trở suất nhỏ hơn; khí agon không có electron tự do. Tốc độ trôi trong hình là tương đối, tỉ lệ nghịch với điện trở suất (coi như mọi kim loại có cùng số electron tự do); tốc độ thật còn phụ thuộc số electron tự do của từng kim loại và nhỏ hơn nhiều so với hình vẽ.",
-               "Choose a material and drag the voltage. Blue electrons drifting faster means a lower resistivity; argon has no free electrons. The drift speed shown is relative, inversely proportional to resistivity (as if every metal had the same number of free electrons); the real speed also depends on each metal's free-electron density and is far smaller than drawn."⟩
+    caption := ⟨"Chọn vật liệu và kéo thanh hiệu điện thế. Electron xanh trôi nhanh hơn ứng với điện trở suất $\\rho$ nhỏ hơn; khí agon không có electron tự do. Tốc độ trôi trong hình là tương đối (tỉ lệ nghịch với $\\rho$) và được phóng nhanh để dễ quan sát.",
+               "Choose a material and drag the voltage slider. Faster blue electrons correspond to lower resistivity $\\rho$; argon has no free electrons. The drift speed shown is relative (inversely proportional to $\\rho$) and sped up so you can see it clearly."⟩
     data := ["resistivity"]
     labels := [
       { key := "mat-label", text := ⟨"Vật liệu", "Material"⟩ },

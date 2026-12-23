@@ -1,45 +1,175 @@
+// Self-contained bilingual True/False checks for each of the 43 core lessons.
 export const practice = {
-  'dao-ham': [false, "$D(0.1)=4.01$"],
-  'tich-phan': [true, "$\\int_0^1 t^2\\,dt=\\frac13$"],
-  'dai-so-tuyen-tinh': [false, "$\\det A<0\\Rightarrow S<0$"],
-  'bat-dinh-do': [true, "$\\operatorname{Cov}(X,Y)>0\\Rightarrow u_Z^2<u_X^2+u_Y^2$"],
-  'he-mat-troi': [false, "$T(2a)=2T(a)$"],
-  'ban-do-va-toa-do': [true, "$s(-\\varphi)=s(\\varphi)$"],
-  'trai-dat-tu-quay': [false, "$\\Delta t(15^\\circ)=15\\,\\mathrm{min}$"],
-  'trai-dat-quay-mat-troi-mua': [true, "$\\alpha(\\delta=0^\\circ)=50^\\circ$"],
-  'kien-tao-mang': [false, "$3\\,\\mathrm{cm/yr}=3\\,\\mathrm{km/Myr}$"],
-  'dong-dat-va-nui-lua': [true, "$v_P>v_S>0\\Rightarrow t_P<t_S$"],
-  'khi-quyen': [false, "$p(H)=p_0/2$"],
-  'khi-hau-va-dai-khi-hau': [true, "$F(90^\\circ)=0$"],
-  'vong-tuan-hoan-nuoc': [true, "$\\Delta S=0\\iff P=95\\,\\mathrm{mm}$"],
-  'thuy-trieu-va-dong-bien': [false, "$\\eta(T/4)=-A$"],
-  'dat-va-sinh-quyen': [true, "$0\\le\\theta\\le1$"],
-  'dan-so-va-do-thi': [false, "$\\dot N(K)>0$"],
-  'bien-doi-khi-hau': [true, "$\\frac{\\partial T}{\\partial\\alpha}<0\\quad(0<\\alpha<1)$"],
-  'gio-mua': [false, "$\\Delta T(2H)=2\\Delta T(H)$"],
-  'giao-thoa-anh-sang': [true, "$I(\\pi)=0$"],
-  'quang-dien-va-photon': [false, "$E(400\\,\\mathrm{nm})>4\\,\\mathrm{eV}$"],
-  'nguyen-tu-bo-quang-pho': [true, "$\\lambda_{4\\to2}<\\lambda_{3\\to2}$"],
-  'luong-tinh-song-hat': [false, "$\\lambda(4U)=\\lambda(U)/4$"],
-  'nguyen-ly-bat-dinh': [false, "$\\forall\\psi:\\ \\Delta x\\Delta p=\\hbar/2$"],
-  'hat-trong-hop': [true, "$E_n(2L)=E_n(L)/4$"],
-  'obitan-va-bang-tuan-hoan': [false, "$N_{\\max}(\\ell=1)=8$"],
-  'hieu-ung-duong-ham': [true, "$e^{-2\\kappa(2L)}=(e^{-2\\kappa L})^2$"],
-  'dai-nang-luong-va-led': [false, "$\\lambda_0(2E_g)=2\\lambda_0(E_g)$"],
-  'laze': [true, "$0<R_1R_2<1\\Rightarrow g_{\\rm th}>\\alpha$"],
-  'may-tinh-luong-tu': [false, "$P(1)_{\\theta=\\pi}=0$"],
-  'chuyen-dong-va-luc': [false, "$J=6\\,\\mathrm{N\\,s},\\ m=2\\,\\mathrm{kg}\\Rightarrow\\Delta v=6\\,\\mathrm{m/s}$"],
-  'nang-luong': [true, "$T_0(4L)=2T_0(L)$"],
-  'dong-dien-va-dien-tro': [false, "$P(2I)=2P(I)\\quad(R=\\mathrm{const})$"],
-  'anh-sang-khuc-xa': [false, "$n_1<n_2\\Rightarrow\\theta_2>\\theta_1\\quad(0<\\theta_1<90^\\circ)$"],
-  'dien-tu': [true, "$\\dot\\Phi_B=0\\Rightarrow\\mathcal E=0$"],
-  'chat-ban-dan-va-chip': [false, "$n=p\\Rightarrow\\sigma=0\\quad(n>0,\\ \\mu_n,\\mu_p>0)$"],
-  'nguyen-tu-electron': [true, "$E_1(Z=2)=4E_1(Z=1)$"],
-  'bang-tuan-hoan': [false, "$\\frac{\\partial Z_{\\rm eff}}{\\partial S}=1\\quad(Z=\\mathrm{const})$"],
-  'lien-ket-hoa-hoc': [true, "$\\Delta N_{\\rm a}=1,\\ \\Delta N_{\\rm b}=0\\Rightarrow\\Delta\\mathrm{BO}=-1/2$"],
-  'kim-loai-dan-dien-va-chat-tro': [false, "$\\sigma\\propto1/\\tau\\quad(n,m=\\mathrm{const})$"],
-  'axit-bazo-muoi': [false, "$a_{\\mathrm H^+}=10^{-4}\\Rightarrow\\mathrm{pH}=10$"],
-  'day-hoat-dong-hoa-hoc': [true, "$Q=1\\Rightarrow E=E^\\circ$"],
-  'te-bao': [false, "$t(2L)=2t(L)$"],
-  'adn-di-truyen': [true, "$p=0.7\\Rightarrow H=0.42$"],
+  'dao-ham': [false, {
+    vi: 'Với $f(t)=t^2$, độ dốc cát tuyến từ $t=2$ đến $t=2+h$ là $D(h)=4+h$, nên tại $h=0{,}1$ ta có $D(0{,}1)=4{,}01$.',
+    en: 'For $f(t)=t^2$, the secant slope from $t=2$ to $t=2+h$ is $D(h)=4+h$, so $D(0.1)=4.01$.',
+  }],
+  'tich-phan': [true, {
+    vi: 'Diện tích chính xác dưới đường cong $f(t)=t^2$ trên đoạn $[0,1]$ là $\\int_0^1 t^2\\,dt=\\frac{1}{3}$.',
+    en: 'The exact area under $f(t)=t^2$ on $[0,1]$ is $\\int_0^1 t^2\\,dt=\\frac{1}{3}$.',
+  }],
+  'dai-so-tuyen-tinh': [false, {
+    vi: 'Khi định thức $\\det A<0$, diện tích hình bình hành ảnh $S=\\lvert\\det A\\rvert$ cũng là số âm.',
+    en: 'When $\\det A<0$, the area $S=\\lvert\\det A\\rvert$ of the transformed parallelogram is also negative.',
+  }],
+  'bat-dinh-do': [true, {
+    vi: 'Khi lấy hiệu hai phép đo $Z=X-Y$, nếu $X$ và $Y$ lệch cùng chiều ($\\operatorname{Cov}(X,Y)>0$) thì độ không đảm bảo giảm: $u_Z^2<u_X^2+u_Y^2$.',
+    en: 'For a difference $Z=X-Y$, positive shared error ($\\operatorname{Cov}(X,Y)>0$) partially cancels so $u_Z^2<u_X^2+u_Y^2$.',
+  }],
+  'he-mat-troi': [false, {
+    vi: 'Quanh Mặt Trời, nếu bán trục lớn $a$ của hành tinh tăng gấp đôi thì chu kỳ quay $T$ cũng tăng đúng gấp đôi.',
+    en: 'Around the Sun, doubling a planet’s orbital distance $a$ also exactly doubles its orbital period $T$.',
+  }],
+  'ban-do-va-toa-do': [true, {
+    vi: 'Độ dài $1^\\circ$ kinh độ ở vĩ độ nam $-\\varphi$ bằng đúng độ dài $1^\\circ$ kinh độ ở vĩ độ bắc $\\varphi$: $s(-\\varphi)=s(\\varphi)$.',
+    en: 'One degree of longitude has the same length at southern latitude $-\\varphi$ as at northern latitude $\\varphi$: $s(-\\varphi)=s(\\varphi)$.',
+  }],
+  'trai-dat-tu-quay': [false, {
+    vi: 'Vì Trái Đất tự quay $15^\\circ$ mỗi giờ, chênh lệch $15^\\circ$ kinh độ tương ứng với $15$ phút giờ Mặt Trời.',
+    en: 'Because Earth turns $15^\\circ$ per hour, a $15^\\circ$ difference in longitude equals $15\\,\\mathrm{min}$ of solar time.',
+  }],
+  'trai-dat-quay-mat-troi-mua': [true, {
+    vi: 'Tại vĩ độ $\\varphi=40^\\circ\\,\\mathrm{B}$, vào ngày xuân phân hay thu phân ($\\delta=0^\\circ$), độ cao Mặt Trời lúc giữa trưa là $\\alpha=50^\\circ$.',
+    en: 'At latitude $\\varphi=40^\\circ\\,\\mathrm{N}$, on an equinox ($\\delta=0^\\circ$) the noon Sun stands at altitude $\\alpha=50^\\circ$.',
+  }],
+  'kien-tao-mang': [false, {
+    vi: 'Tốc độ tách mảng $3\\,\\mathrm{cm/n\\breve{a}m}$ tương đương với $3\\,\\mathrm{km}$ trong mỗi triệu năm.',
+    en: 'A plate spreading speed of $3\\,\\mathrm{cm/yr}$ equals $3\\,\\mathrm{km/Myr}$.',
+  }],
+  'dong-dat-va-nui-lua': [true, {
+    vi: 'Từ cùng một tâm động đất ở khoảng cách $d>0$, vì sóng P nhanh hơn sóng S ($v_P>v_S>0$) nên sóng P luôn tới trạm đo trước ($t_P<t_S$).',
+    en: 'From an earthquake at distance $d>0$, because $v_P>v_S>0$, P waves always arrive before S waves ($t_P<t_S$).',
+  }],
+  'khi-quyen': [false, {
+    vi: 'Theo công thức khí áp $p(z)=p_0e^{-z/H}$, khi lên cao đúng một độ cao đặc trưng $z=H$ thì áp suất giảm đúng một nửa ($p_0/2$).',
+    en: 'Under $p(z)=p_0e^{-z/H}$, climbing one scale height $z=H$ reduces atmospheric pressure by exactly half ($p_0/2$).',
+  }],
+  'khi-hau-va-dai-khi-hau': [true, {
+    vi: 'Khi tia nắng chiếu là là song song mặt đất ($\\theta=90^\\circ$), thông lượng bức xạ chiếu lên mặt ngang bằng $0$: $F(90^\\circ)=0$.',
+    en: 'When sunlight grazes parallel to a flat surface ($\\theta=90^\\circ$), the irradiance on that surface drops to zero: $F(90^\\circ)=0$.',
+  }],
+  'vong-tuan-hoan-nuoc': [true, {
+    vi: 'Trong mô hình lưu vực có bốc hơi $ET=60\\,\\mathrm{mm}$ và dòng chảy $Q=35\\,\\mathrm{mm}$, trữ lượng nước giữ nguyên ($\\Delta S=0$) khi lượng mưa $P=95\\,\\mathrm{mm}$.',
+    en: 'In a catchment with $ET=60\\,\\mathrm{mm}$ and runoff $Q=35\\,\\mathrm{mm}$, water storage stays unchanged ($\\Delta S=0$) when rainfall $P=95\\,\\mathrm{mm}$.',
+  }],
+  'thuy-trieu-va-dong-bien': [false, {
+    vi: 'Với mực nước triều $\\eta(t)=A\\cos(2\\pi t/T)$, tại thời điểm $t=T/4$ mực nước xuống tới mức thấp nhất $-A$.',
+    en: 'For a tidal wave $\\eta(t)=A\\cos(2\\pi t/T)$, at $t=T/4$ the water level reaches its lowest point $-A$.',
+  }],
+  'dat-va-sinh-quyen': [true, {
+    vi: 'Độ ẩm thể tích $\\theta$ (tỉ lệ thể tích nước trên tổng thể tích đất) luôn nằm trong khoảng $0\\le\\theta\\le\\phi<1$, với $\\phi$ là độ rỗng của đất.',
+    en: 'Volumetric soil moisture $\\theta$ (water volume per bulk soil volume) always satisfies $0\\le\\theta\\le\\phi<1$, where $\\phi$ is soil porosity.',
+  }],
+  'dan-so-va-do-thi': [false, {
+    vi: 'Trong mô hình tăng trưởng logistic có sức chứa $K$, khi quần thể đạt $N=K$ thì tốc độ tăng dân số vẫn lớn hơn $0$.',
+    en: 'In logistic growth with carrying capacity $K$, once the population reaches $N=K$ its growth rate is still greater than $0$.',
+  }],
+  'bien-doi-khi-hau': [true, {
+    vi: 'Nếu Trái Đất phản xạ nhiều ánh sáng Mặt Trời hơn (albedo $\\alpha$ tăng) mà không có thay đổi khác, nhiệt độ cân bằng bức xạ $T$ sẽ giảm.',
+    en: 'If Earth reflects more sunlight (higher albedo $\\alpha$) with nothing else changing, its radiative equilibrium temperature $T$ decreases.',
+  }],
+  'gio-mua': [false, {
+    vi: 'Với cùng lượng nhiệt hấp thụ, nếu độ sâu lớp nước biển trộn đều $H$ tăng gấp đôi thì độ tăng nhiệt độ $\\Delta T$ cũng tăng gấp đôi.',
+    en: 'For the same heat input, doubling the ocean mixed-layer depth $H$ also doubles the temperature rise $\\Delta T$.',
+  }],
+  'giao-thoa-anh-sang': [true, {
+    vi: 'Khi hai sóng ánh sáng kết hợp cùng biên độ lệch pha nhau nửa chu kỳ ($\\phi=180^\\circ=\\pi$), chúng triệt tiêu nhau tạo vân tối ($I=0$).',
+    en: 'When two coherent, equal-amplitude light waves are half a cycle out of phase ($\\phi=180^\\circ=\\pi$), they cancel to darkness ($I=0$).',
+  }],
+  'quang-dien-va-photon': [false, {
+    vi: 'Ánh sáng tím bước sóng $\\lambda=400\\,\\mathrm{nm}$ có năng lượng photon $E\\approx 1240/400\\,\\mathrm{eV}$ lớn hơn $4\\,\\mathrm{eV}$.',
+    en: 'Violet light at $\\lambda=400\\,\\mathrm{nm}$ carries photon energy $E\\approx 1240/400\\,\\mathrm{eV}$ greater than $4\\,\\mathrm{eV}$.',
+  }],
+  'nguyen-tu-bo-quang-pho': [true, {
+    vi: 'Trong nguyên tử Hydro, bước nhảy $n=4\\to 2$ giải phóng nhiều năng lượng hơn $n=3\\to 2$ nên phát ra bước sóng ngắn hơn ($\\lambda_{4\\to 2}<\\lambda_{3\\to 2}$).',
+    en: 'In hydrogen, the $n=4\\to 2$ transition releases more energy than $n=3\\to 2$, emitting a shorter wavelength ($\\lambda_{4\\to 2}<\\lambda_{3\\to 2}$).',
+  }],
+  'luong-tinh-song-hat': [false, {
+    vi: 'Nếu tăng hiệu điện thế gia tốc electron $U$ lên gấp $4$ lần thì bước sóng de Broglie $\\lambda\\propto 1/\\sqrt{U}$ giảm đi $4$ lần.',
+    en: 'Increasing an electron’s accelerating voltage $U$ by $4\\times$ reduces its de Broglie wavelength $\\lambda\\propto 1/\\sqrt{U}$ by $4\\times$.',
+  }],
+  'nguyen-ly-bat-dinh': [false, {
+    vi: 'Theo nguyên lý bất định Heisenberg, mọi trạng thái lượng tử đều có tích $\\Delta x\\,\\Delta p$ bằng đúng $\\hbar/2$.',
+    en: 'According to Heisenberg’s uncertainty principle, every quantum state has $\\Delta x\\,\\Delta p$ equal to exactly $\\hbar/2$.',
+  }],
+  'hat-trong-hop': [true, {
+    vi: 'Với hạt trong hộp rộng $L$, nếu mở rộng hộp lên $2L$ thì mức năng lượng $E_n\\propto 1/L^2$ giảm còn một phần tư: $E_n(2L)=E_n(L)/4$.',
+    en: 'For a particle in a box of width $L$, doubling the box to $2L$ drops every energy level $E_n\\propto 1/L^2$ to one quarter: $E_n(2L)=E_n(L)/4$.',
+  }],
+  'obitan-va-bang-tuan-hoan': [false, {
+    vi: 'Phân lớp $p$ ($\\ell=1$) chứa tối đa $8$ electron theo công thức $N_{\\max}=2(2\\ell+1)$.',
+    en: 'A $p$ subshell ($\\ell=1$) holds at most $8$ electrons by $N_{\\max}=2(2\\ell+1)$.',
+  }],
+  'hieu-ung-duong-ham': [true, {
+    vi: 'Vì xác suất xuyên hầm giảm theo hàm mũ $e^{-2\\kappa L}$, tăng gấp đôi bề dày rào thế sẽ bình phương hệ số suy giảm: $e^{-2\\kappa(2L)}=(e^{-2\\kappa L})^2$.',
+    en: 'Because tunnelling decays as $e^{-2\\kappa L}$, doubling the barrier width squares the attenuation factor: $e^{-2\\kappa(2L)}=(e^{-2\\kappa L})^2$.',
+  }],
+  'dai-nang-luong-va-led': [false, {
+    vi: 'Đèn LED có khe năng lượng $E_g$ lớn gấp đôi sẽ phát ra ánh sáng có bước sóng $\\lambda\\approx 1240/E_g$ dài gấp đôi.',
+    en: 'An LED with twice the band gap $E_g$ emits light of twice the wavelength $\\lambda\\approx 1240/E_g$.',
+  }],
+  'laze': [true, {
+    vi: 'Vì hai gương cộng hưởng phản xạ không hoàn hảo ($0<R_1R_2<1$), hệ số khuếch đại ngưỡng laser phải lớn hơn hệ số suy hao môi trường ($g_{\\rm th}>\\alpha$).',
+    en: 'Because cavity mirrors have $0<R_1R_2<1$, threshold laser gain must exceed internal medium loss ($g_{\\rm th}>\\alpha$).',
+  }],
+  'may-tinh-luong-tu': [false, {
+    vi: 'Trên cầu Bloch, tại cực nam $\\theta=180^\\circ$ ($\\pi$), xác suất đo được trạng thái $|1\\rangle$ bằng $0$.',
+    en: 'On the Bloch sphere, at the south pole $\\theta=180^\\circ$ ($\\pi$), the probability of measuring $|1\\rangle$ is $0$.',
+  }],
+  'chuyen-dong-va-luc': [false, {
+    vi: 'Một xe khối lượng $2\\,\\mathrm{kg}$ chịu hợp lực $6\\,\\mathrm{N}$ sẽ thu gia tốc $a=F/m=6\\,\\mathrm{m/s^2}$.',
+    en: 'A $2\\,\\mathrm{kg}$ cart pushed by a net force of $6\\,\\mathrm{N}$ accelerates at $a=F/m=6\\,\\mathrm{m/s^2}$.',
+  }],
+  'nang-luong': [true, {
+    vi: 'Khi bỏ qua lực cản, một vật rơi tự do có thế năng giảm bao nhiêu thì động năng tăng đúng bấy nhiêu để tổng cơ năng không đổi.',
+    en: 'Ignoring air resistance, whatever potential energy a falling object loses turns into an equal gain in kinetic energy, keeping mechanical energy constant.',
+  }],
+  'dong-dien-va-dien-tro': [false, {
+    vi: 'Theo định luật Ôm $I=U/R$, khi giữ nguyên điện áp $U$ và tăng điện trở dây $R$ lên gấp đôi thì cường độ dòng điện $I$ tăng gấp đôi.',
+    en: 'By Ohm’s law $I=U/R$, keeping voltage $U$ fixed and doubling resistance $R$ doubles the current $I$.',
+  }],
+  'anh-sang-khuc-xa': [false, {
+    vi: 'Khi tia sáng đi xiên từ không khí ($n_1\\approx 1$) vào nước ($n_2\\approx 1{,}33$), góc khúc xạ lớn hơn góc tới ($r>i$).',
+    en: 'When a ray enters water ($n_2\\approx 1.33$) obliquely from air ($n_1\\approx 1$), the refracted angle is larger than the incident angle ($r>i$).',
+  }],
+  'dien-tu': [true, {
+    vi: 'Nếu giữ nam châm đứng yên hoàn toàn bên trong cuộn dây thì từ thông không đổi và không có dòng điện cảm ứng chạy qua dây.',
+    en: 'Holding a magnet completely still inside a coil keeps magnetic flux constant, so no induced current flows.',
+  }],
+  'chat-ban-dan-va-chip': [false, {
+    vi: 'Vàng được dùng làm dây nối siêu mảnh trong chip điện tử vì vàng là chất cách điện tốt.',
+    en: 'Gold is used for tiny bonding wires inside microchips because gold is an electrical insulator.',
+  }],
+  'nguyen-tu-electron': [true, {
+    vi: 'Một nguyên tử trung hòa khi mất đi $1$ electron sẽ có nhiều proton hơn electron nên trở thành ion dương mang điện tích $+1$.',
+    en: 'When a neutral atom loses $1$ electron, it has one more proton than electrons and becomes a positive $+1$ ion.',
+  }],
+  'bang-tuan-hoan': [false, {
+    vi: 'Các nguyên tố nằm cùng một hàng ngang (chu kì) luôn có tính chất hóa học giống nhau hơn các nguyên tố cùng một cột dọc (nhóm).',
+    en: 'Elements in the same horizontal row (period) share more similar chemical properties than elements in the same vertical column (group).',
+  }],
+  'lien-ket-hoa-hoc': [true, {
+    vi: 'Trong phân tử nước $\\mathrm{H_2O}$, nguyên tử oxi và hai nguyên tử hiđro dùng chung cặp electron tạo liên kết cộng hóa trị.',
+    en: 'In a water molecule $\\mathrm{H_2O}$, oxygen and hydrogen atoms share electron pairs to form covalent bonds.',
+  }],
+  'kim-loai-dan-dien-va-chat-tro': [false, {
+    vi: 'Vàng được gọi là kim loại \"trơ\" về mặt hóa học nên vàng dẫn điện kém hơn sắt.',
+    en: 'Because gold is chemically inert, it conducts electricity more poorly than iron.',
+  }],
+  'axit-bazo-muoi': [false, {
+    vi: 'Dung dịch có $\\mathrm{pH}=3$ có tính bazơ mạnh hơn nước tinh khiết ($\\mathrm{pH}=7$).',
+    en: 'A solution with $\\mathrm{pH}=3$ is more basic than pure water ($\\mathrm{pH}=7$).',
+  }],
+  'day-hoat-dong-hoa-hoc': [true, {
+    vi: 'Vì sắt ($\\mathrm{Fe}$) đứng trước đồng ($\\mathrm{Cu}$) trong dãy hoạt động hóa học, sắt đẩy được đồng ra khỏi dung dịch $\\mathrm{CuSO_4}$.',
+    en: 'Because iron ($\\mathrm{Fe}$) sits ahead of copper ($\\mathrm{Cu}$) in the reactivity series, iron displaces copper from $\\mathrm{CuSO_4}$ solution.',
+  }],
+  'te-bao': [false, {
+    vi: 'Cả tế bào động vật lẫn tế bào thực vật đều có thành tế bào xenlulôzơ và lục lạp để quang hợp.',
+    en: 'Both animal cells and plant cells have cellulose cell walls and chloroplasts for photosynthesis.',
+  }],
+  'adn-di-truyen': [true, {
+    vi: 'Trên chuỗi xoắn kép ADN, bazơ $\\mathrm{A}$ luôn bắt cặp bổ sung với $\\mathrm{T}$, còn $\\mathrm{G}$ bắt cặp với $\\mathrm{C}$.',
+    en: 'In a DNA double helix, base $\\mathrm{A}$ always pairs with $\\mathrm{T}$, and $\\mathrm{G}$ always pairs with $\\mathrm{C}$.',
+  }],
 };

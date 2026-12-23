@@ -133,7 +133,8 @@ export function mount(ctx) {
       const b1 = bases[1][i].position;
       const k0 = bbs[0][i].position;
       const k1 = bbs[1][i].position;
-      [k0, b0, k1, b1, b0, b1].forEach((q, j) => {
+      const pairEnd = sep < 0.5 ? b1 : b0;
+      [k0, b0, k1, b1, b0, pairEnd].forEach((q, j) => {
         r[o + j * 3] = q.x;
         r[o + j * 3 + 1] = q.y;
         r[o + j * 3 + 2] = q.z;

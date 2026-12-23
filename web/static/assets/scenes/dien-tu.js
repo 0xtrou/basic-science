@@ -160,7 +160,7 @@ export function mount(ctx) {
         dirKey = dir;
         ro.dir.set(ctx.t(dir));
       }
-      const explain = dir === 'dir-none' ? 'explain-off' : 'explain-on';
+      const explain = moving && state.speed > 0 ? 'explain-on' : 'explain-off';
       if (explain !== explainKey) {
         explainKey = explain;
         ro.explain.set(ctx.t(explain));

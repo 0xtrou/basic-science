@@ -21,8 +21,12 @@ test('friction force and acceleration with 10 N on 2 kg', () => {
 test('a pull below static friction keeps the cart still', () => {
   const c = cart({ F: 3, m: 2, mu, g, trackLen });
   assert.equal(c.moving, false);
+  close(c.fr, 3);
   assert.equal(c.a, 0);
   assert.equal(c.at(5).x, 0);
+  const c0 = cart({ F: 0, m: 2, mu, g, trackLen });
+  assert.equal(c0.moving, false);
+  close(c0.fr, 0);
 });
 
 test('no friction: run ends at the track end, pauses, then restarts', () => {

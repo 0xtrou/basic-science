@@ -184,7 +184,7 @@ export function bench(ctx, plot) {
         path(p, cyan, 0.04);
         const m = p(0.5),
           n = p(0.5 + x / 2);
-        line([-1.6, -0.2 - 0.448 * y, 0], n, amber, 0.027);
+        line([-1.6, -0.2 - 0.224 * y, 0], n, amber, 0.027);
         dot(m, 0.11, white);
         dot(n, 0.11, amber);
         break;
@@ -229,11 +229,16 @@ export function bench(ctx, plot) {
         for (let j = 0; j < 6; j++) E -= (E - 0.4 * sin(E) - phase) / (1 - 0.4 * cos(E));
         ball(p(E), 0.16, blue);
         path(
-          (t) => [5 * t - 2.5, 1.25 + (0.55 * cos(t * tau)) / ((1 - 0.4 * cos(t * tau)) * Math.sqrt(x)), 0],
+          (t) => {
+            const ang = t * tau;
+            const mean = (ang - 0.4 * sin(ang)) / tau;
+            return [5 * mean - 2.5, 1.25 + (0.55 * cos(ang)) / ((1 - 0.4 * cos(ang)) * Math.sqrt(x)), 0];
+          },
           amber,
         );
+        const curM = (((phase % tau) + tau) % tau) / tau;
         dot(
-          [(5 * (E % tau)) / tau - 2.5, 1.25 + (0.55 * cos(E)) / ((1 - 0.4 * cos(E)) * Math.sqrt(x)), 0],
+          [5 * curM - 2.5, 1.25 + (0.55 * cos(E)) / ((1 - 0.4 * cos(E)) * Math.sqrt(x)), 0],
           0.08,
           white,
         );
@@ -249,11 +254,11 @@ export function bench(ctx, plot) {
       }
       case 'trai-dat-tu-quay':
         globe();
-        line(lat(0, a), lat(0, a, 2.2), amber, 0.045);
+        line(lat(0, a), lat(0, a, 1.82), amber, 0.045);
         for (const s of [-1, 1]) {
-          path((t) => [s * 2.35 + 0.51 * cos(t * tau), 0.51 * sin(t * tau), 0], white);
+          path((t) => [s * 2.5 + 0.46 * cos(t * tau), 0.46 * sin(t * tau), 0], white);
           const b = s < 0 ? 0 : a;
-          line([s * 2.35, 0, 0], [s * 2.35 + 0.43 * sin(b), 0.43 * cos(b), 0], amber, 0.04);
+          line([s * 2.5, 0, 0], [s * 2.5 + 0.39 * sin(b), 0.39 * cos(b), 0], amber, 0.04);
         }
         break;
       case 'trai-dat-quay-mat-troi-mua':
@@ -267,15 +272,21 @@ export function bench(ctx, plot) {
         break;
       case 'kien-tao-mang':
         for (let i = -10; i <= 10; i++) line([i * 0.26, 0, 1.52], [i * 0.26, 0, i % 5 ? 1.65 : 1.8], white);
-        for (let i = -20; i <= 20; i++) {
-          const offset = (i === 0 ? 0 : Math.sign(i) * ((u * 10) % 1)) * 0.13;
-          box(
-            [i * 0.13 + offset, -0.4, 0],
-            [0.129, 0.55, 3],
-            (Math.abs(i) - Math.floor(u * 10) + 10) % 5 < 2 ? blue : dark,
-          );
+        {
+          const shift = u * 20;
+          const frac = shift - Math.floor(shift);
+          const phaseIdx = Math.floor(shift);
+          for (const s of [-1, 1]) {
+            box([s * (0.065 * frac), -0.4, 0], [Math.max(0.004, 0.13 * frac), 0.55, 3], (phaseIdx % 5 < 2) ? blue : dark);
+            for (let k = 0; k < 20; k++) {
+              const cx = (k + 0.5 + frac) * 0.13;
+              if (cx > 2.66) continue;
+              const ageIdx = k + 1 + phaseIdx;
+              box([s * cx, -0.4, 0], [0.129, 0.55, 3], ((ageIdx % 5) + 5) % 5 < 2 ? blue : dark);
+            }
+            line([s * 2.6 * u, 0, -1.5], [s * 2.6 * u, 0, 1.5], amber, 0.055);
+          }
         }
-        for (const s of [-1, 1]) line([s * 2.6 * u, 0, -1.5], [s * 2.6 * u, 0, 1.5], amber, 0.055);
         line([0, 0, -1.5], [0, 0, 1.5], pink, 0.035);
         break;
       case 'dong-dat-va-nui-lua':
@@ -285,16 +296,21 @@ export function bench(ctx, plot) {
           [0.63, pink],
         ])
           path((t) => [r * cos(t * tau), r * sin(t * tau), -0.65], c, 0.12);
-        for (const [r, c] of [
-          [1, cyan],
-          [3.5 / 6, amber],
-        ])
-          path(
-            (t) => [((1.8 * r * x) / 60) * cos(t * tau), ((1.8 * r * x) / 60) * sin(t * tau), 0],
-            c,
-            0.035,
-          );
-        dot([0, 0, 0], 0.1, white);
+        {
+          const epi = [0, 1.88, 0];
+          const maxR = 1.65 * (x / 60);
+          for (const [ratio, c] of [
+            [1, cyan],
+            [3.5 / 6, amber],
+          ]) {
+            const rad = Math.max(0.08, maxR * ratio);
+            path((t) => {
+              const ang = pi + t * pi;
+              return [rad * cos(ang), 1.88 + rad * sin(ang), 0];
+            }, c, 0.035);
+          }
+          dot(epi, 0.11, white);
+        }
         break;
       case 'khi-quyen':
         for (let i = 0; i < 22; i++)
@@ -304,20 +320,27 @@ export function bench(ctx, plot) {
         break;
       case 'khi-hau-va-dai-khi-hau':
         box([0, 0, 0], [3.6, 0.14, 2.5], blue, new T.Quaternion().setFromAxisAngle(V(0, 0, 1), a));
-        for (let i = -4; i <= 4; i++)
-          for (let j = -2; j <= 2; j++)
-            line(
-              [i * 0.4 * cos(a), 2, j * 0.45],
-              [i * 0.4 * cos(a), i * 0.4 * sin(a), j * 0.45],
-              amber,
-              0.02,
-            );
+        {
+          const halfW = 1.8 * cos(a);
+          const slope = Math.tan(a);
+          for (let i = -4; i <= 4; i++) {
+            const rx = i * 0.42;
+            const hit = Math.abs(rx) <= halfW + 0.01 && cos(a) > 0.02;
+            for (let j = -2; j <= 2; j++)
+              line(
+                [rx, 2, j * 0.45],
+                [rx, hit ? rx * slope : -1.5, j * 0.45],
+                hit ? amber : 0x3b4d63,
+                hit ? 0.022 : 0.011,
+              );
+          }
+        }
         break;
       case 'vong-tuan-hoan-nuoc':
         for (let i = -9; i <= 9; i++)
           box([i * 0.28, -1.9 + i * i * 0.011, 0], [0.28, 0.6 + i * i * 0.022, 2.6], dark);
         box([0, -1.29 + u * 0.72, 0], [3.5, 0.18 + 1.44 * u, 2.62], blue);
-        axis(-0.43, white);
+        axis(-0.516, white);
         break;
       case 'thuy-trieu-va-dong-bien':
         for (let i = -2; i <= 2; i++) box([i, -0.3, -0.9], [0.18, 3.3, 0.18], white);
@@ -390,7 +413,7 @@ export function bench(ctx, plot) {
       case 'luong-tinh-song-hat':
         for (let i = -3; i <= 3; i++) for (let j = -2; j <= 2; j++) ball([0, 0.48 * i, 0.48 * j], 0.13, blue);
         for (let i = -4; i <= 4; i++)
-          if (Math.abs(i * y) < 1) line([0, 0, 0], [2.5 * cos(Math.asin(i * y)), 2.5 * i * y, 0], cyan);
+          if (Math.abs(i * y) <= sin(1)) line([0, 0, 0], [2.5 * cos(Math.asin(i * y)), 2.5 * i * y, 0], cyan);
         path((t) => [2.55 * cos(2 * t - 1), 2.55 * sin(2 * t - 1), 0], amber);
         break;
       case 'nguyen-ly-bat-dinh':
@@ -438,7 +461,7 @@ export function bench(ctx, plot) {
         for (const s of [-1, 1]) box([0, s * (0.35 + 0.92 * u), 0], [3.3, 0.32, 2], s > 0 ? blue : dark);
         path(
           (t) => [2.7 * t, 1.6 * t, 0.22 * sin(12 * x * t)],
-          y > 570 ? pink : y > 490 ? 0x56ffa5 : cyan,
+          y > 750 ? 0x8c2f39 : y > 620 ? pink : y > 570 ? amber : y > 490 ? 0x56ffa5 : y >= 380 ? cyan : 0x9d7bff,
           0.045,
           128,
         );

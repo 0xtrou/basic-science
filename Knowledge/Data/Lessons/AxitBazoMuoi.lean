@@ -25,8 +25,8 @@ def facts : List Fact := [
                   "A table-salt (NaCl) solution is nearly neutral and does not change the colour of litmus paper."⟩,
     sources := [{ subject := .hoa, lop := 9 }] },
   { id := "ab-ph", concept := "thang-ph",
-    statement := ⟨"Thang pH chạy từ 0 đến 14: pH nhỏ hơn 7 là axit, bằng 7 là trung tính, lớn hơn 7 là bazơ.",
-                  "The pH scale runs from 0 to 14: below 7 is acidic, 7 is neutral, above 7 is basic."⟩,
+    statement := ⟨"Với các dung dịch nước loãng thường gặp, thang pH chạy từ 0 đến 14 (axit hay bazơ mạnh rất đậm đặc có thể hơi vượt ngoài khoảng này): pH nhỏ hơn 7 là axit, bằng 7 là trung tính (ở 25 °C), lớn hơn 7 là bazơ.",
+                  "For common dilute aqueous solutions, the pH scale runs from 0 to 14 (very concentrated strong acids or bases can lie slightly outside 0–14): below 7 is acidic, 7 is neutral (at 25 °C), above 7 is basic."⟩,
     sources := [{ subject := .hoa, lop := 9 }, { subject := .hoa, lop := 11 }] },
   { id := "ab-ph-trung-tinh", concept := "thang-ph",
     statement := ⟨"Nước tinh khiết ở 25 °C có pH bằng 7; mốc trung tính này phụ thuộc nhiệt độ.",
@@ -66,34 +66,97 @@ def facts : List Fact := [
 /-- Lesson `axit-bazo-muoi` (Bài 8, môn Hóa học, giai đoạn 2). -/
 def lesson : Option Lesson := some {
   slug := "axit-bazo-muoi"
-  description := ⟨"Cân bằng axit yếu và hoạt độ. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Weak acid equilibria and activity. Examine the model, its assumptions and its limits."⟩
-  lead := ⟨"Kiểm tra tỉ lệ phân ly với nồng độ ban đầu một phần mười mol trên lít và hằng số axit mười mũ âm năm.", "Check the dissociated fraction for an initial tenth of a mole per litre and acid constant ten to the negative fifth."⟩
+  description := ⟨"Axit làm quỳ tím đỏ còn bazơ làm quỳ tím xanh. Thêm giọt axit và bazơ vào cốc nước để thấy chúng trung hòa nhau.",
+                  "Acids turn litmus red and bases turn it blue. Add acid and base drops to a beaker and watch them neutralise each other."⟩
+  lead := ⟨"Nước chanh chua gắt, xà phòng trơn nhờn, nước muối mặn dịu: đứng sau ba cảm giác quen thuộc hằng ngày ấy là ba họ chất quan trọng nhất của hóa học — axit, bazơ và muối.",
+           "Lemon juice tastes sharp, soap feels slippery, salt water tastes salty: behind those everyday sensations stand three cornerstone families of chemistry — acids, bases and salts."⟩
   concepts := ["axit-bazo", "muoi", "thang-ph"]
   core := [
-    ⟨"Xét axit yếu đơn chức trong nước, bỏ qua tự phân ly của nước và lấy hệ số hoạt độ bằng một. Dùng nồng độ chuẩn một mol trên lít để hoạt độ không thứ nguyên.", "Consider a weak monoprotic acid in water. Neglect water autoionization and take activity coefficients as unity. Normalize concentrations by one mole per litre to obtain dimensionless activities."⟩,
-    ⟨"$K_a=\\frac{a_{\\mathrm H^+}a_{\\mathrm A^-}}{a_{\\mathrm{HA}}}\\approx\\frac{x^2}{c^\\circ(C-x)}$", "$K_a=\\frac{a_{\\mathrm H^+}a_{\\mathrm A^-}}{a_{\\mathrm{HA}}}\\approx\\frac{x^2}{c^\\circ(C-x)}$"⟩,
-    ⟨"$\\mathrm{pH}=-\\log_{10}a_{\\mathrm H^+},\\quad x\\approx\\sqrt{K_a c^\\circ C}$", "$\\mathrm{pH}=-\\log_{10}a_{\\mathrm H^+},\\quad x\\approx\\sqrt{K_a c^\\circ C}$"⟩]
+    ⟨"Axit phân li ra ion $\\mathrm{H^+}$ khi tan trong nước (làm quỳ tím hóa đỏ); bazơ tan (kiềm) phân li ra ion $\\mathrm{OH^-}$ (làm quỳ tím hóa xanh).",
+     "An acid releases $\\mathrm{H^+}$ ions in water (turning litmus red); a soluble base (alkali) releases $\\mathrm{OH^-}$ ions (turning litmus blue)."⟩,
+    ⟨"Khi axit gặp bazơ, ion $\\mathrm{H^+}$ kết hợp với $\\mathrm{OH^-}$ tạo thành nước: $\\mathrm{H^+} + \\mathrm{OH^-} \\to \\mathrm{H_2O}$ (phản ứng trung hòa).",
+     "When an acid meets a base, $\\mathrm{H^+}$ joins $\\mathrm{OH^-}$ to form water: $\\mathrm{H^+} + \\mathrm{OH^-} \\to \\mathrm{H_2O}$ (neutralisation)."⟩,
+    ⟨"Muối gồm ion kim loại (hoặc $\\mathrm{NH_4^+}$) kết hợp với gốc axit; ví dụ muối ăn $\\mathrm{NaCl}$.",
+     "A salt pairs a metal ion (or $\\mathrm{NH_4^+}$) with an acid radical; for example table salt $\\mathrm{NaCl}$."⟩,
+    ⟨"Thang $\\mathrm{pH} = -\\log_{10}[\\mathrm{H^+}]$ thường chạy từ $0$ đến $14$ cho dung dịch nước loãng: nhỏ hơn $7$ là axit, bằng $7$ là trung tính (ở $25^\\circ\\mathrm{C}$), lớn hơn $7$ là bazơ.",
+     "The scale $\\mathrm{pH} = -\\log_{10}[\\mathrm{H^+}]$ runs from $0$ to $14$ for common dilute aqueous solutions: below $7$ is acidic, $7$ is neutral (at $25^\\circ\\mathrm{C}$), above $7$ is basic."⟩
+  ]
   sections := [
-    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Cân bằng hóa học và logarit", "**Prerequisites** · Chemical equilibrium and logarithms"⟩, ⟨"Độ phân ly của axit yếu phụ thuộc nồng độ. Muốn liên hệ với pH cần phân biệt hoạt độ và nồng độ.", "Weak acid dissociation depends on concentration. Connecting it to pH requires distinguishing activity from concentration."⟩] },
-    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
-      ⟨"$C$ là nồng độ axit ban đầu. $x$ là nồng độ proton cân bằng.", "$C$ denotes initial acid concentration. $x$ denotes equilibrium proton concentration."⟩,
-      ⟨"$x^2+K_a c^\\circ x-K_a c^\\circ C=0$", "$x^2+K_a c^\\circ x-K_a c^\\circ C=0$"⟩,
-      ⟨"Nồng độ proton phải nhỏ so với nồng độ axit ban đầu để dùng căn gần đúng. Nếu không, giữ mẫu số đầy đủ. Ở độ pha loãng rất cao phải xét cân bằng nước.", "Proton concentration must be small relative to initial acid concentration for the square-root approximation. Otherwise retain the full denominator. At extreme dilution include water equilibrium."⟩] },
-    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
-      ⟨"$K_a=10^{-6},\\ C=0.01\\,\\mathrm{mol/L}$", "$K_a=10^{-6},\\ C=0.01\\,\\mathrm{mol/L}$"⟩,
-      ⟨"$a_{\\mathrm H^+}\\approx\\sqrt{10^{-6}(0.01)}=10^{-4}$", "$a_{\\mathrm H^+}\\approx\\sqrt{10^{-6}(0.01)}=10^{-4}$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Pha giấm với nước để làm nước trộn salad không làm pH tăng theo tỉ lệ pha. Trong gần đúng axit yếu loãng, pha loãng giấm 100 lần làm pH tăng khoảng một đơn vị.", "Diluting vinegar for salad dressing changes pH nonlinearly. In the dilute weak-acid approximation, a hundredfold dilution raises pH by about one unit."⟩] },
-    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Thảo luận mối liên hệ giữa pH và phương trình Henderson–Hasselbalch cho hệ đệm.", "Discusses pH and the Henderson–Hasselbalch relation for buffers."⟩] }]
-  confusions := [⟨"Mô phỏng trung hòa axit mạnh không dùng gần đúng phân ly yếu của ví dụ.", "The strong-acid neutralization simulation does not use this weak-acid approximation."⟩]
+    { heading := ⟨"Axit và quỳ tím", "Acids and litmus paper"⟩
+      paras := [
+        ⟨"Quỳ tím là giấy thử màu tím. Khi tan trong nước, **axit** phân li và giải phóng ion $\\mathrm{H^+}$, ví dụ axit clohiđric $\\mathrm{HCl}$ hay axit sunfuric $\\mathrm{H_2SO_4}$. Dung dịch axit làm **quỳ tím hóa đỏ**.",
+         "Litmus paper is a purple indicator strip. Dissolved in water, an **acid** dissociates and releases $\\mathrm{H^+}$ ions, such as hydrochloric acid $\\mathrm{HCl}$ or sulfuric acid $\\mathrm{H_2SO_4}$. Acidic solutions turn **litmus paper red**."⟩
+      ]
+      bullets := [
+        ⟨"Nước chanh và giấm ăn có vị chua vì chứa các axit yếu.", "Lemon juice and vinegar taste sour because they contain weak acids."⟩
+      ]
+      table := none },
+    { heading := ⟨"Bazơ (kiềm)", "Bases (alkalis)"⟩
+      paras := [
+        ⟨"**Bazơ** tan trong nước (gọi là **kiềm**) giải phóng ion $\\mathrm{OH^-}$, ví dụ natri hiđroxit $\\mathrm{NaOH}$ và kali hiđroxit $\\mathrm{KOH}$. Dung dịch kiềm làm **quỳ tím hóa xanh** và thường có cảm giác nhờn tay như nước xà phòng.",
+         "A water-soluble **base** (an **alkali**) releases $\\mathrm{OH^-}$ ions, such as sodium hydroxide $\\mathrm{NaOH}$ and potassium hydroxide $\\mathrm{KOH}$. Alkaline solutions turn **litmus paper blue** and often feel soapy."⟩
+      ]
+      bullets := []
+      table := none },
+    { heading := ⟨"Trung hòa: khi axit gặp bazơ", "Neutralisation: when an acid meets a base"⟩
+      paras := [
+        ⟨"Khi trộn axit với bazơ, ion $\\mathrm{H^+}$ và $\\mathrm{OH^-}$ kết hợp thành phân tử nước. Đó là **phản ứng trung hòa**:",
+         "When an acid and a base mix, $\\mathrm{H^+}$ and $\\mathrm{OH^-}$ combine into water. That is **neutralisation**:"⟩,
+        ⟨"$\\mathrm{H^+} + \\mathrm{OH^-} \\to \\mathrm{H_2O}, \\qquad \\mathrm{HCl} + \\mathrm{NaOH} \\to \\mathrm{NaCl} + \\mathrm{H_2O}$",
+         "$\\mathrm{H^+} + \\mathrm{OH^-} \\to \\mathrm{H_2O}, \\qquad \\mathrm{HCl} + \\mathrm{NaOH} \\to \\mathrm{NaCl} + \\mathrm{H_2O}$"⟩
+      ]
+      bullets := []
+      table := none },
+    { heading := ⟨"Muối là gì?", "What is a salt?"⟩
+      paras := [
+        ⟨"**Muối** gồm ion kim loại (hoặc ion amoni $\\mathrm{NH_4^+}$) ghép với **gốc axit**, chẳng hạn $\\mathrm{NaCl}$ (muối ăn), $\\mathrm{CuSO_4}$ (đồng sunfat) hay muối axit như $\\mathrm{NaHCO_3}$ (baking soda). Cách liên kết ion trong muối ăn được giải thích ở [bài Liên kết hóa học](lesson:lien-ket-hoa-hoc).",
+         "A **salt** consists of a metal ion (or ammonium $\\mathrm{NH_4^+}$) paired with an **acid radical**, such as $\\mathrm{NaCl}$ (table salt), $\\mathrm{CuSO_4}$ (copper sulfate) or an acid salt like $\\mathrm{NaHCO_3}$ (baking soda). Ionic bonding in table salt is explored in [the Chemical Bonds lesson](lesson:lien-ket-hoa-hoc)."⟩,
+        ⟨"Dung dịch muối ăn $\\mathrm{NaCl}$ gần trung tính nên không làm đổi màu giấy quỳ tím.",
+         "A table-salt ($\\mathrm{NaCl}$) solution is nearly neutral and leaves litmus paper unchanged."⟩
+      ]
+      bullets := []
+      table := none },
+    { heading := ⟨"Thang pH", "The pH scale"⟩
+      paras := [
+        ⟨"**pH** đo độ axit hay bazơ của dung dịch theo công thức $\\mathrm{pH} = -\\log_{10}[\\mathrm{H^+}]$, với $[\\mathrm{H^+}]$ là nồng độ mol/L của ion $\\mathrm{H^+}$ trong dung dịch loãng. Khoảng $0$ đến $14$ là thang chuẩn cho các dung dịch nước loãng thường gặp (axit mạnh hoặc bazơ mạnh rất đậm đặc có thể hơi thấp hơn $0$ hoặc vượt quá $14$). Ở $25^\\circ\\mathrm{C}$, nước tinh khiết có $\\mathrm{pH} =$ {q:ab-ph-trung-tinh}.",
+         "**pH** measures acidity via $\\mathrm{pH} = -\\log_{10}[\\mathrm{H^+}]$, where $[\\mathrm{H^+}]$ is the molar concentration of $\\mathrm{H^+}$ in a dilute solution. The range $0$ to $14$ is the standard scale for common dilute aqueous solutions (very concentrated strong acids or bases can lie slightly below $0$ or above $14$). At $25^\\circ\\mathrm{C}$, pure water has $\\mathrm{pH} =$ {q:ab-ph-trung-tinh}."⟩,
+        ⟨"Vì có logarit cơ số $10$, mỗi bậc pH chênh nhau đúng **$10$ lần** nồng độ $\\mathrm{H^+}$: dung dịch $\\mathrm{pH} = 3$ ($[\\mathrm{H^+}] = 10^{-3}\\,\\mathrm{mol/L}$) có nồng độ $\\mathrm{H^+}$ gấp $10$ lần dung dịch $\\mathrm{pH} = 4$ ($[\\mathrm{H^+}] = 10^{-4}\\,\\mathrm{mol/L}$).",
+         "Because of the base-$10$ logarithm, every step of $1$ in pH is a **$10\\times$** change in $\\mathrm{H^+}$ concentration: a $\\mathrm{pH} = 3$ solution ($[\\mathrm{H^+}] = 10^{-3}\\,\\mathrm{mol/L}$) has $10$ times more $\\mathrm{H^+}$ per litre than a $\\mathrm{pH} = 4$ solution ($[\\mathrm{H^+}] = 10^{-4}\\,\\mathrm{mol/L}$)."⟩,
+        ⟨"Ở $25^\\circ\\mathrm{C}$, nước luôn giữ tích $[\\mathrm{H^+}][\\mathrm{OH^-}] = 10^{-14}\\,(\\mathrm{mol/L})^2$. Trong nước tinh khiết, $[\\mathrm{H^+}] = [\\mathrm{OH^-}] = 10^{-7}\\,\\mathrm{mol/L}$ nên không bên nào trội hơn và nước trung tính.",
+         "At $25^\\circ\\mathrm{C}$, water always satisfies $[\\mathrm{H^+}][\\mathrm{OH^-}] = 10^{-14}\\,(\\mathrm{mol/L})^2$. Pure water has $[\\mathrm{H^+}] = [\\mathrm{OH^-}] = 10^{-7}\\,\\mathrm{mol/L}$, so neither ion dominates and water is neutral."⟩
+      ]
+      bullets := []
+      table := none }
+  ]
+  confusions := [
+    ⟨"$\\mathrm{pH} = 7$ không có nghĩa là “không có ion”. Nước tinh khiết vẫn có $\\mathrm{H^+}$ và $\\mathrm{OH^-}$ ở nồng độ $10^{-7}\\,\\mathrm{mol/L}$, chỉ là hai loại bằng nhau.",
+     "$\\mathrm{pH} = 7$ does not mean “no ions”. Pure water still holds $\\mathrm{H^+}$ and $\\mathrm{OH^-}$ at $10^{-7}\\,\\mathrm{mol/L}$ each, simply in equal balance."⟩,
+    ⟨"Axit không phải lúc nào cũng gây bỏng: nước chanh, giấm ăn là dung dịch axit yếu. Ngược lại, cả axit mạnh lẫn kiềm mạnh đậm đặc đều ăn mòn da rất nguy hiểm.",
+     "Acids are not always dangerous: lemon juice and vinegar are dilute weak acids. Conversely, both concentrated strong acids and concentrated strong bases can cause severe burns."⟩,
+    ⟨"Trung hòa không làm các chất “biến mất”: $\\mathrm{H^+}$ và $\\mathrm{OH^-}$ hóa thành nước $\\mathrm{H_2O}$, còn các ion $\\mathrm{Na^+}$ và $\\mathrm{Cl^-}$ vẫn ở lại trong cốc thành nước muối.",
+     "Neutralisation does not make substances “vanish”: $\\mathrm{H^+}$ and $\\mathrm{OH^-}$ form water $\\mathrm{H_2O}$, while $\\mathrm{Na^+}$ and $\\mathrm{Cl^-}$ remain in the beaker as salt water."⟩
+  ]
   selfCheck := [
-    { q := ⟨"Kiểm tra tỉ lệ phân ly với nồng độ ban đầu một phần mười mol trên lít và hằng số axit mười mũ âm năm.", "Check the dissociated fraction for an initial tenth of a mole per litre and acid constant ten to the negative fifth."⟩, a := ⟨"$x/C\\approx\\sqrt{10^{-5}/0.1}=0.01$", "$x/C\\approx\\sqrt{10^{-5}/0.1}=0.01$"⟩ },
-    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$-\\log_{10}(10^{-4})=4$", "$-\\log_{10}(10^{-4})=4$"⟩ }]
+    { q := ⟨"Trộn dung dịch $\\mathrm{HCl}$ với $\\mathrm{NaOH}$ thu được những chất nào?",
+            "What do $\\mathrm{HCl}$ and $\\mathrm{NaOH}$ produce when mixed?"⟩,
+      a := ⟨"Muối ăn $\\mathrm{NaCl}$ và nước $\\mathrm{H_2O}$: $\\mathrm{HCl} + \\mathrm{NaOH} \\to \\mathrm{NaCl} + \\mathrm{H_2O}$.",
+            "Table salt $\\mathrm{NaCl}$ and water $\\mathrm{H_2O}$: $\\mathrm{HCl} + \\mathrm{NaOH} \\to \\mathrm{NaCl} + \\mathrm{H_2O}$."⟩ },
+    { q := ⟨"Dung dịch $\\mathrm{pH} = 3$ có nồng độ $\\mathrm{H^+}$ lớn gấp bao nhiêu lần dung dịch $\\mathrm{pH} = 5$?",
+            "How many times higher is the $\\mathrm{H^+}$ concentration at $\\mathrm{pH} = 3$ than at $\\mathrm{pH} = 5$?"⟩,
+      a := ⟨"Chênh $2$ bậc pH nên gấp $10^2 = 100$ lần ($10^{-3}$ so với $10^{-5}\\,\\mathrm{mol/L}$).",
+            "A gap of $2$ pH units means $10^2 = 100$ times higher ($10^{-3}$ versus $10^{-5}\\,\\mathrm{mol/L}$)."⟩ },
+    { q := ⟨"Nhúng giấy quỳ tím vào nước muối ăn ($\\mathrm{NaCl}$), giấy quỳ có đổi màu không?",
+            "If you dip litmus paper into table-salt water ($\\mathrm{NaCl}$), does it change colour?"⟩,
+      a := ⟨"Không. Dung dịch $\\mathrm{NaCl}$ gần trung tính nên quỳ tím giữ nguyên màu tím.",
+            "No. An $\\mathrm{NaCl}$ solution is nearly neutral, so the litmus stays purple."⟩ }
+  ]
   scene := {
     alt := ⟨"Thêm giọt axit (H⁺) và bazơ (OH⁻) vào cốc nước: chúng kết hợp thành nước, còn giấy quỳ đổi màu theo pH.",
            "Acid (H⁺) and base (OH⁻) drops go into a beaker: they join into water, and the litmus strip changes colour with pH."⟩
     altLong := ⟨"Một cốc nước hình trụ. Hai thanh trượt thêm dung dịch axit HCl và bazơ NaOH theo mL. Hạt đỏ là H⁺, hạt xanh là OH⁻; khi gặp nhau chúng thành hạt nước xám. Hạt cam và tím là Na⁺ và Cl⁻. Giấy quỳ bên cạnh đổi màu theo pH.",
                "A cylindrical beaker of water. Two sliders add HCl acid and NaOH base solutions, in mL. Red dots are H⁺, blue dots are OH⁻; when they meet they become grey water molecules. Orange and purple dots are Na⁺ and Cl⁻. A litmus strip beside the beaker changes colour with the pH."⟩
-    caption := ⟨"So sánh sự trung hòa axit mạnh và bazơ mạnh trong cốc với cân bằng axit yếu trong bài.", "Compare the strong acid–base neutralization in the beaker with weak-acid equilibrium in the text."⟩
+    caption := ⟨"Cốc có sẵn {q:ab-the-tich-nuoc} nước tinh khiết. Kéo hai thanh trượt để thêm $\\mathrm{HCl}$ và $\\mathrm{NaOH}$ ({q:ab-nong-do-hcl} mỗi loại). $\\mathrm{pH}$ tính đúng theo $\\mathrm{pH} = -\\log_{10}[\\mathrm{H^+}]$ từ lượng ion còn dư; số hạt vẽ thu nhỏ tỉ lệ $30$ hạt mỗi milimol.",
+               "The beaker starts with {q:ab-the-tich-nuoc} of pure water. Drag the sliders to add $\\mathrm{HCl}$ and $\\mathrm{NaOH}$ ({q:ab-nong-do-hcl} each). $\\mathrm{pH}$ is computed from $\\mathrm{pH} = -\\log_{10}[\\mathrm{H^+}]$ using the real leftover ions; particles are scaled at $30$ per millimole."⟩
     data := []
     facts := ["ab-nong-do-hcl", "ab-nong-do-naoh", "ab-the-tich-nuoc", "ab-tich-so-ion-nuoc"]
     labels := [

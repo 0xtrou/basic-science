@@ -45,35 +45,84 @@ def facts : List Fact := [
 /-- Lesson `dien-tu` (Bài 11, môn Vật lí, giai đoạn 2). -/
 def lesson : Option Lesson := some {
   slug := "dien-tu"
-  description := ⟨"Định luật Faraday và từ thông. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Faraday induction and flux. Examine the model, its assumptions and its limits."⟩
-  lead := ⟨"Từ thông mỗi vòng tăng ba miliweber trong một phần mười giây qua 200 vòng. Tìm suất điện động trung bình.", "Flux per turn increases by three milliwebers in a tenth of a second across 200 turns. Find mean emf."⟩
+  description := ⟨"Nam châm, dòng điện và cảm ứng điện từ. Đưa nam châm qua lại trong cuộn dây để xem vì sao từ có thể tạo ra điện.",
+                  "Magnets, currents and electromagnetic induction. Move a magnet through a coil to see how magnetism can make electricity."⟩
+  lead := ⟨"Nam châm hút dính cánh cửa tủ lạnh, dòng điện làm kim la bàn xoay lệch, còn nam châm đưa qua lại trong cuộn dây lại thắp sáng bóng đèn. Cả ba cùng kể một câu chuyện: điện và từ gắn bó chặt chẽ với nhau.",
+           "A magnet sticks to a fridge door, an electric current swings a compass needle, and moving a magnet through a coil lights a bulb. All three are one story: electricity and magnetism are tightly linked."⟩
   concepts := ["tu-truong", "cam-ung-dien-tu"]
   core := [
-    ⟨"Chọn chiều pháp tuyến và chiều đi quanh vòng dây theo quy tắc bàn tay phải. Tích phân thành phần pháp tuyến của từ trường qua mặt căng trên vòng.", "Choose surface normal and loop orientation by the right-hand rule. Integrate the field's normal component over a surface spanning the loop."⟩,
-    ⟨"$\\Phi_B=\\int_S\\mathbf B\\cdot d\\mathbf A$", "$\\Phi_B=\\int_S\\mathbf B\\cdot d\\mathbf A$"⟩,
-    ⟨"$\\mathcal E=-N\\frac{d\\Phi_B}{dt}$", "$\\mathcal E=-N\\frac{d\\Phi_B}{dt}$"⟩]
+    ⟨"Nam châm có hai cực Bắc ($\\mathrm{N}$) và Nam ($\\mathrm{S}$): cực cùng tên đẩy nhau, khác tên hút nhau; xung quanh nó có từ trường biểu diễn bằng đường sức từ.",
+     "A magnet has north ($\\mathrm{N}$) and south ($\\mathrm{S}$) poles: like poles repel and unlike poles attract; it is surrounded by a magnetic field drawn as field lines."⟩,
+    ⟨"Dòng điện cũng tạo ra từ trường (thí nghiệm Ơ-xtét, 1820) — điện sinh ra từ.",
+     "An electric current also creates a magnetic field (Oersted's 1820 discovery) — electricity makes magnetism."⟩,
+    ⟨"Khi từ thông $\\Phi$ xuyên qua cuộn dây kín gồm $N$ vòng thay đổi, trong cuộn xuất hiện suất điện động cảm ứng $\\mathcal{E} = -N\\frac{\\Delta\\Phi}{\\Delta t}$ và dòng điện cảm ứng.",
+     "When the magnetic flux $\\Phi$ through a closed $N$-turn coil changes, an induced EMF $\\mathcal{E} = -N\\frac{\\Delta\\Phi}{\\Delta t}$ drives an induced current."⟩,
+    ⟨"Điều quyết định là sự **biến thiên**: nam châm đứng yên trong cuộn dây ($\\Delta\\Phi = 0$) thì không tạo ra dòng điện.",
+     "What matters is **change**: a magnet resting still inside the coil ($\\Delta\\Phi = 0$) produces no current."⟩
+  ]
   sections := [
-    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Tích vô hướng và đạo hàm", "**Prerequisites** · Dot products and derivatives"⟩, ⟨"Nam châm đứng yên cạnh cuộn dây không duy trì dòng cảm ứng. Đại lượng cần theo dõi là từ thông theo thời gian.", "A stationary magnet beside a fixed coil does not sustain induction. Track flux over time."⟩] },
-    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
-      ⟨"$N$ là số vòng dây. $\\Phi_B$ là từ thông qua mỗi vòng.", "$N$ denotes number of turns. $\\Phi_B$ denotes magnetic flux per turn."⟩,
-      ⟨"$\\Phi_B=BA\\cos\\theta\\quad(\\mathbf B=\\mathrm{const})$", "$\\Phi_B=BA\\cos\\theta\\quad(\\mathbf B=\\mathrm{const})$"⟩,
-      ⟨"Các vòng được giả sử móc vòng cùng từ thông. Dấu âm biểu thị định luật Lenz. Ngay cả trong từ trường không đổi, quay vòng dây có thể làm thay đổi từ thông.", "Each turn is assumed to link the same flux. The minus sign expresses Lenz’s law. Even in a steady field, turning the loop can change flux."⟩] },
-    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
-      ⟨"$N=50,\\ \\Delta\\Phi_B=2\\,\\mathrm{mWb},\\ \\Delta t=0.1\\,\\mathrm s$", "$N=50,\\ \\Delta\\Phi_B=2\\,\\mathrm{mWb},\\ \\Delta t=0.1\\,\\mathrm s$"⟩,
-      ⟨"$\\overline{\\mathcal E}=-50\\frac{0.002}{0.1}\\,\\mathrm V=-1\\,\\mathrm V$", "$\\overline{\\mathcal E}=-50\\frac{0.002}{0.1}\\,\\mathrm V=-1\\,\\mathrm V$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Đế sạc không dây tạo từ thông biến thiên qua cuộn dây trong điện thoại. Đặt máy lệch tâm có thể làm ít từ thông móc vòng hơn và giảm công suất truyền.", "A wireless charger varies magnetic flux through a coil in your phone. Off-centre placement can reduce flux linkage and power transfer."⟩] },
-    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Các thí nghiệm của Faraday ghi nhận cảm ứng do điều kiện từ thay đổi.", "Faraday documents induction under changing magnetic conditions."⟩] }]
-  confusions := [⟨"Đảo hướng pháp tuyến cũng đảo quy ước chiều dương của suất điện động.", "Reversing the normal also reverses the positive reference direction for emf."⟩]
+    { heading := ⟨"Nam châm và từ trường", "Magnets and magnetic fields"⟩
+      paras := [
+        ⟨"Mọi nam châm đều có hai cực: **cực Bắc ($\\mathrm{N}$)** và **cực Nam ($\\mathrm{S}$)**. Cực cùng tên đẩy nhau, khác tên hút nhau. Nam châm hút mạnh một số kim loại như **sắt, niken, coban**, nhưng không hút **vàng hay đồng** (nhôm chỉ bị hút rất yếu nên gần như không thấy).",
+         "Every magnet has two poles, **north ($\\mathrm{N}$)** and **south ($\\mathrm{S}$)**. Like poles push apart and unlike poles pull together. A magnet pulls strongly on **iron, nickel and cobalt**, but not on **gold or copper** (aluminium is pulled so weakly you barely notice)."⟩,
+        ⟨"Không gian quanh nam châm tồn tại **từ trường**, tức vùng có lực từ tác dụng. Ta hình dung từ trường bằng **đường sức từ**: bên ngoài nam châm, đường sức đi ra từ cực Bắc và đi vào cực Nam.",
+         "The space around a magnet holds a **magnetic field**, a region where magnetic forces act. We picture it with **field lines**: outside the magnet, lines emerge from the north pole and enter the south pole."⟩
+      ]
+      bullets := []
+      table := none },
+    { heading := ⟨"Dòng điện cũng có từ trường", "A current also makes a magnetic field"⟩
+      paras := [
+        ⟨"Năm 1820, Ơ-xtét tình cờ thấy kim la bàn đặt gần dây có dòng điện bị xoay lệch: **dòng điện cũng tạo ra từ trường**. Đó là nguyên lý của nam châm điện dùng trong cần cẩu phế liệu, loa nghe nhạc và động cơ điện.",
+         "In 1820, Oersted noticed a compass needle deflect beside a current-carrying wire: an **electric current also creates a magnetic field**. That is the principle behind electromagnets in scrapyard cranes, loudspeakers and electric motors."⟩
+      ]
+      bullets := []
+      table := none },
+    { heading := ⟨"Cảm ứng điện từ: từ nam châm ra điện", "Electromagnetic induction: from magnets to electricity"⟩
+      paras := [
+        ⟨"Năm 1831, Fa-ra-đây phát hiện chiều ngược lại: khi số đường sức từ (đo bằng **từ thông** $\\Phi = B S \\cos\\alpha$) xuyên qua một cuộn dây kín biến thiên, trong cuộn dây xuất hiện **suất điện động cảm ứng** và **dòng điện cảm ứng**:",
+         "In 1831, Faraday discovered the reverse effect: when the number of field lines (measured by **magnetic flux** $\\Phi = B A \\cos\\theta$) through a closed coil changes, an **induced EMF** and **induced current** appear:"⟩,
+        ⟨"$\\mathcal{E} = -N\\frac{\\Delta\\Phi}{\\Delta t}$",
+         "$\\mathcal{E} = -N\\frac{\\Delta\\Phi}{\\Delta t}$"⟩,
+        ⟨"Trong đó $N$ là số vòng dây và $\\frac{\\Delta\\Phi}{\\Delta t}$ là tốc độ biến thiên từ thông (dấu trừ cho biết dòng cảm ứng chống lại sự thay đổi gây ra nó). Nam châm đứng yên trong cuộn dây thì $\\Delta\\Phi = 0 \\Rightarrow \\mathcal{E} = 0$, đèn tắt. Đưa nam châm qua lại càng nhanh thì $\\left|\\frac{\\Delta\\Phi}{\\Delta t}\\right|$ càng lớn và đèn càng sáng.",
+         "Here $N$ is the number of coil turns and $\\frac{\\Delta\\Phi}{\\Delta t}$ is how fast the flux changes (the minus sign reflects Lenz's law: the induced current opposes the change that creates it). A stationary magnet has $\\Delta\\Phi = 0 \\Rightarrow \\mathcal{E} = 0$, so the lamp stays dark; moving it faster increases $\\left|\\frac{\\Delta\\Phi}{\\Delta t}\\right|$ and brightens the lamp."⟩
+      ]
+      bullets := []
+      table := none },
+    { heading := ⟨"Máy phát điện và sạc không dây", "Generators and wireless charging"⟩
+      paras := [
+        ⟨"**Máy phát điện** ở nhà máy thủy điện, điện gió hay đinamô xe đạp đều dựa trên cảm ứng điện từ: quay nam châm hoặc cuộn dây để từ thông $\\Phi$ biến thiên liên tục, biến cơ năng thành điện năng (xem [bài Năng lượng](lesson:nang-luong) và [bài Dòng điện và điện trở](lesson:dong-dien-va-dien-tro)). Đế sạc không dây điện thoại cũng dùng một cuộn dây tạo từ trường biến thiên để cảm ứng dòng điện sang cuộn dây nằm trong máy.",
+         "**Generators** in hydroelectric dams, wind turbines and bicycle dynamos all rely on induction: spinning a magnet or coil continuously varies $\\Phi$, converting mechanical energy into electricity (see [the Energy lesson](lesson:nang-luong) and [the Electric Current and Resistance lesson](lesson:dong-dien-va-dien-tro)). Wireless phone chargers work the same way, using a changing magnetic field to induce current in a coil inside your phone."⟩
+      ]
+      bullets := []
+      table := none }
+  ]
+  confusions := [
+    ⟨"Nam châm đứng yên trong cuộn dây không sinh dòng điện ($\\Delta\\Phi = 0$). Phải làm từ thông xuyên qua cuộn dây **thay đổi** thì mới có dòng điện cảm ứng.",
+     "A magnet resting inside a coil produces no current ($\\Delta\\Phi = 0$). The magnetic flux through the coil must **change** to induce current."⟩,
+    ⟨"Nam châm không hút mọi kim loại. Nó hút mạnh sắt, niken, coban, nhưng không hút vàng hay đồng và chỉ hút nhôm rất yếu.",
+     "A magnet does not attract every metal. It pulls strongly on iron, nickel and cobalt, does not attract gold or copper, and attracts aluminium only very weakly."⟩,
+    ⟨"Đường sức từ là hình vẽ giúp hình dung hướng và độ mạnh của từ trường, không phải những sợi dây vật chất nối hai cực.",
+     "Field lines are a visual map of a magnetic field's direction and strength, not physical strings stretching between the poles."⟩
+  ]
   selfCheck := [
-    { q := ⟨"Từ thông mỗi vòng tăng ba miliweber trong một phần mười giây qua 200 vòng. Tìm suất điện động trung bình.", "Flux per turn increases by three milliwebers in a tenth of a second across 200 turns. Find mean emf."⟩, a := ⟨"$\\overline{\\mathcal E}=-200\\frac{0.003}{0.1}\\,\\mathrm V=-6\\,\\mathrm V$", "$\\overline{\\mathcal E}=-200\\frac{0.003}{0.1}\\,\\mathrm V=-6\\,\\mathrm V$"⟩ },
-    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$\\mathcal E=-N(0)=0$", "$\\mathcal E=-N(0)=0$"⟩ }]
+    { q := ⟨"Vì sao bóng đèn nối với cuộn dây tắt khi nam châm nằm yên bên trong cuộn?",
+            "Why is the lamp wired to the coil dark when the magnet rests still inside it?"⟩,
+      a := ⟨"Vì từ thông qua cuộn dây không đổi ($\\Delta\\Phi = 0$), nên $\\mathcal{E} = 0$ và không có dòng điện cảm ứng.",
+            "Because the flux through the coil is constant ($\\Delta\\Phi = 0$), so $\\mathcal{E} = 0$ and no induced current flows."⟩ },
+    { q := ⟨"Nếu đưa nam châm qua lại trong cuộn dây nhanh gấp đôi, độ lớn suất điện động cảm ứng thay đổi thế nào?",
+            "If you swing the magnet back and forth twice as fast, how does the peak induced EMF change?"⟩,
+      a := ⟨"Tăng gấp đôi, vì $\\left|\\mathcal{E}\\right| = N\\left|\\frac{\\Delta\\Phi}{\\Delta t}\\right|$ tỉ lệ thuận với tốc độ biến thiên từ thông.",
+            "It doubles, because $\\left|\\mathcal{E}\\right| = N\\left|\\frac{\\Delta\\Phi}{\\Delta t}\\right|$ is proportional to how fast the flux changes."⟩ },
+    { q := ⟨"Nam châm có hút được chiếc nhẫn vàng nguyên chất không?", "Can a magnet attract a pure gold ring?"⟩,
+      a := ⟨"Không, nam châm không hút vàng.", "No, magnets do not attract gold."⟩ }
+  ]
   scene := {
     alt := ⟨"Nam châm đưa qua lại trong cuộn dây nối với bóng đèn; đèn sáng khi nam châm đang chuyển động.",
            "A magnet moves in and out of a coil wired to a lamp; the lamp glows while the magnet is moving."⟩
     altLong := ⟨"Một thanh nam châm có nửa trái đỏ (cực Bắc N) và nửa phải xanh (cực Nam S) đi qua một cuộn dây tròn. Cuộn dây nối bằng hai dây dẫn tới một bóng đèn phía dưới. Nút chọn đưa nam châm qua lại hoặc để nó đứng yên; thanh trượt đổi tốc độ. Khi nam châm chuyển động, đèn sáng và dòng chữ giải thích hiện ra.",
                "A bar magnet with a red north half and a blue south half passes through a round coil. Two wires connect the coil to a lamp below. A button swings the magnet or keeps it still; a slider sets the speed. While the magnet moves, the lamp glows and a note explains why."⟩
-    caption := ⟨"Đưa nam châm qua lại hoặc để nó đứng yên, rồi quan sát đèn và đồ thị. Độ lớn suất điện động cảm ứng tính theo sự biến thiên của từ thông qua cuộn dây, ở đơn vị tương đối; đường sức từ chỉ là cách vẽ để hình dung.",
-               "Swing the magnet or keep it still, then watch the lamp and the graph. The size of the induced EMF is computed from the change of the magnetic flux through the coil, in relative units; the field lines are only a drawing to help picture the field."⟩
+    caption := ⟨"Đưa nam châm qua lại hoặc để nó đứng yên trong cuộn dây {q:dtu-so-vong} vòng, rồi quan sát bóng đèn và đồ thị. Suất điện động cảm ứng $\\mathcal{E}$ tính theo tốc độ biến thiên từ thông qua cuộn dây ở đơn vị tương đối.",
+               "Swing the magnet or hold it still inside the {q:dtu-so-vong}-turn coil and watch the lamp and graph. Induced EMF $\\mathcal{E}$ is computed from the rate of change of flux through the coil in relative units."⟩
     facts := ["dtu-so-vong"]
     labels := [
       { key := "move-label", text := ⟨"Chuyển động của nam châm", "Magnet motion"⟩ },

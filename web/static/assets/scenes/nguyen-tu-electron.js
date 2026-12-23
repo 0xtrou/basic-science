@@ -1,11 +1,10 @@
 import * as THREE from 'three';
 
-// Electron capacity of shells 1 to 3 (first 18 elements). Same rule as the elements dataset (2, 8, 8);
-// tests/sim/atom.test.mjs checks the dataset against it. Radii, speeds (rad/s) and tilts (rad about X) per shell.
-const CAP = [2, 8, 8];
-const RADIUS = [1.4, 2.3, 3.2];
-const SPEED = [1.2, 0.8, 0.5];
-const TILT = [0, 0.5, -0.5];
+// Electron capacity of shells 1 to 4 (first 18 elements fill 2, 8, 8; 4th shell holds the extra electron for Ar-).
+const CAP = [2, 8, 8, 2];
+const RADIUS = [1.4, 2.3, 3.2, 4.0];
+const SPEED = [1.2, 0.8, 0.5, 0.35];
+const TILT = [0, 0.5, -0.5, 0.25];
 const GOLDEN = Math.PI * (3 - Math.sqrt(5));
 
 export function mount(ctx) {
@@ -77,7 +76,7 @@ export function mount(ctx) {
     const A = el.massNumber;
     const N = A - Z;
     const delta = state.mode === 'lose' ? -1 : state.mode === 'gain' ? 1 : 0;
-    const ne = Math.min(18, Math.max(0, Z + delta));
+    const ne = Math.min(20, Math.max(0, Z + delta));
     const R = 0.18 * Math.cbrt(A);
 
     // Nucleus: A points on a Fibonacci sphere; point i is a proton when the running count of Z protons steps up.

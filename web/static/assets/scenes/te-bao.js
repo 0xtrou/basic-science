@@ -91,9 +91,8 @@ export function mount(ctx) {
       };
       box(2.8, 2.2, 2.2, 'wall', glass(P.good, 0.2));
       box(2.6, 2.0, 2.0, 'membrane', glass(P.accent, 0.2));
-      const vac = new THREE.Mesh(new THREE.SphereGeometry(1.1, 32, 24), glass(0x93c5fd, 0.3));
+      const vac = add(new THREE.Mesh(new THREE.SphereGeometry(1.1, 32, 24), glass(0x93c5fd, 0.3)), 'vacuole');
       vac.position.set(-1.6, 0.3, 0.3);
-      cell.add(vac);
       CHLORO.forEach((p, i) => {
         const geo = new THREE.SphereGeometry(0.3, 16, 12);
         geo.scale(1.3, 0.8, 0.5);

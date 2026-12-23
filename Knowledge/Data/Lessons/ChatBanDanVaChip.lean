@@ -61,35 +61,103 @@ def facts : List Fact := [
 /-- Lesson `chat-ban-dan-va-chip` (Bài 14, môn Vật lý, giai đoạn 3). -/
 def lesson : Option Lesson := some {
   slug := "chat-ban-dan-va-chip"
-  description := ⟨"Vận chuyển hạt tải trong bán dẫn. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Carrier transport in semiconductors. Examine the model, its assumptions and its limits."⟩
-  lead := ⟨"Nếu mật độ electron gấp đôi nhưng độ linh động giảm một phần tư thì độ dẫn riêng do electron thay đổi thế nào?", "If electron density doubles but mobility falls by one quarter, how does electron conductivity change?"⟩
+  description := ⟨"Chất bán dẫn nằm giữa kim loại và cách điện. Pha tạp, đi-ốt và tranzito tạo ra con chip; vàng là dây nối trong đó.",
+                  "A semiconductor sits between a metal and an insulator. Doping, diodes and transistors make up a chip; gold is the wiring inside it."⟩
+  lead := ⟨"Điện thoại và máy tính bạn đang dùng chạy nhờ hàng tỉ công tắc tí hon khắc trên một lát silic nhỏ hơn móng tay. Bí mật nằm ở nhóm vật liệu đứng giữa kim loại và chất cách điện: chất bán dẫn.",
+           "The phone or computer in front of you runs on billions of tiny switches carved into a sliver of silicon smaller than a fingernail. The secret is a class of materials between metals and insulators: semiconductors."⟩
   concepts := ["chat-ban-dan", "chip"]
   core := [
-    ⟨"Trong điện trường yếu, vận tốc trôi của electron và lỗ trống ngược chiều. Điện tích trái dấu làm hai đóng góp dòng điện cùng chiều.", "In weak fields electrons and holes drift in opposite directions. Their opposite charges make the conventional current contributions add."⟩,
-    ⟨"$\\mathbf v_n=-\\mu_n\\mathbf E,\\quad\\mathbf v_p=\\mu_p\\mathbf E$", "$\\mathbf v_n=-\\mu_n\\mathbf E,\\quad\\mathbf v_p=\\mu_p\\mathbf E$"⟩,
-    ⟨"$\\sigma=q(n\\mu_n+p\\mu_p)$", "$\\sigma=q(n\\mu_n+p\\mu_p)$"⟩]
+    ⟨"Chất bán dẫn có điện trở suất $\\rho$ nằm giữa kim loại ($\\sim 10^{-8}\\,\\Omega\\cdot\\mathrm{m}$) và chất cách điện ($\\ge 10^{10}\\,\\Omega\\cdot\\mathrm{m}$); bán dẫn tinh khiết dẫn điện tốt hơn khi nóng lên.",
+     "A semiconductor's resistivity $\\rho$ sits between metals ($\\sim 10^{-8}\\,\\Omega\\cdot\\mathrm{m}$) and insulators ($\\ge 10^{10}\\,\\Omega\\cdot\\mathrm{m}$); pure semiconductors conduct better when warmed."⟩,
+    ⟨"Pha tạp lượng cực nhỏ nguyên tử khác vào silic ($\\mathrm{Si}$, $Z = 14$) tạo bán dẫn loại n (pha $\\mathrm{P}$, dư electron tự do) hoặc loại p (pha $\\mathrm{B}$, tạo lỗ trống).",
+     "Doping silicon ($\\mathrm{Si}$, $Z = 14$) with trace impurities produces n-type (with $\\mathrm{P}$, extra free electrons) or p-type (with $\\mathrm{B}$, mobile holes)."⟩,
+    ⟨"Ghép vùng p và vùng n tạo đi-ốt (chỉ cho dòng qua một chiều); ghép tiếp thành tranzito — công tắc điện tử tí hon xây nên con chip hàng tỉ tranzito.",
+     "Joining p-type and n-type creates a diode (one-way current valve); combining junctions builds transistors — microscopic switches packed by the billions into chips."⟩,
+    ⟨"Vàng ($\\mathrm{Au}$) trong chip không phải chất bán dẫn mà là dây nối mảnh và lớp mạ chân tiếp xúc vì dẫn điện tốt và không bị gỉ.",
+     "Gold ($\\mathrm{Au}$) inside a chip is not a semiconductor — it serves as ultra-fine bonding wire and contact plating because it conducts well and never corrodes."⟩
+  ]
   sections := [
-    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Điện tích và vận tốc trôi", "**Prerequisites** · Charge and drift velocity"⟩, ⟨"Dòng điện trong bán dẫn có hai loại hạt tải. Hướng trôi trái nhau vẫn tạo dòng quy ước cùng chiều.", "Two carrier types drift oppositely in semiconductors yet contribute current in the same direction."⟩] },
-    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
-      ⟨"$n,p$ là mật độ electron và lỗ trống. $\\mu_n,\\mu_p$ là độ linh động của từng loại hạt tải.", "$n,p$ denotes electron and hole densities. $\\mu_n,\\mu_p$ denotes respective carrier mobilities."⟩,
-      ⟨"$\\mathbf J=q(p\\mathbf v_p-n\\mathbf v_n)$", "$\\mathbf J=q(p\\mathbf v_p-n\\mathbf v_n)$"⟩,
-      ⟨"Dùng độ lớn điện tích nguyên tố. Mật độ hạt tải tự do có thể khác mật độ pha tạp. Tán xạ do tạp chất làm thay đổi độ linh động.", "Use the positive elementary charge. Free carrier density can differ from dopant density. Impurity scattering affects mobility."⟩] },
-    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
-      ⟨"$n=10^{21}\\,\\mathrm{m^{-3}},\\ \\mu_n=0.1\\,\\mathrm{m^2/(V\\,s)}$", "$n=10^{21}\\,\\mathrm{m^{-3}},\\ \\mu_n=0.1\\,\\mathrm{m^2/(V\\,s)}$"⟩,
-      ⟨"$\\sigma_n=qn\\mu_n\\approx16\\,\\mathrm{S/m}$", "$\\sigma_n=qn\\mu_n\\approx16\\,\\mathrm{S/m}$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Khi điện thoại tự giảm sáng trong phòng tối, cảm biến ánh sáng đang tạo ít cặp electron và lỗ trống hơn. Mạch đọc dòng quang điện để ước lượng độ sáng xung quanh.", "When your phone dims indoors, its light sensor generates fewer electron–hole pairs. The circuit uses photocurrent to estimate ambient light."⟩] },
-    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Giới thiệu transistor tiếp xúc điểm, ứng dụng điều khiển dòng trong bán dẫn.", "Introduces the point-contact transistor as a device for controlling semiconductor current."⟩] }]
-  confusions := [⟨"Gradient mật độ còn có thể tạo dòng khuếch tán khi không có điện trường.", "Density gradients can drive diffusion current even without a field."⟩]
+    { heading := ⟨"Ở giữa kim loại và cách điện", "Between metals and insulators"⟩
+      paras := [
+        ⟨"Điện trở suất $\\rho$ đo mức độ cản trở dòng điện của vật liệu (xem [bài Kim loại dẫn điện và chất trơ](lesson:kim-loai-dan-dien-va-chat-tro)). Điện trở suất của chất bán dẫn nằm lọt giữa kim loại như đồng ({q:rho-cu}) và các chất cách điện như thủy tinh hay cao su: $\\rho_{\\mathrm{Cu}} \\ll \\rho_{\\mathrm{Si}} \\ll \\rho_{\\mathrm{glass}}$.",
+         "Resistivity $\\rho$ measures how strongly a material opposes current (see [the Metals, Conduction and Inertness lesson](lesson:kim-loai-dan-dien-va-chat-tro)). A semiconductor's resistivity lies right between metals like copper ({q:rho-cu}) and insulators like glass or rubber: $\\rho_{\\mathrm{Cu}} \\ll \\rho_{\\mathrm{Si}} \\ll \\rho_{\\mathrm{glass}}$."⟩
+      ]
+      bullets := []
+      table := some {
+        caption := ⟨"Điện trở suất (bậc độ lớn ở nhiệt độ phòng), từ nhỏ đến lớn", "Resistivity (order of magnitude at room temperature), smallest to largest"⟩
+        header := [⟨"Vật liệu", "Material"⟩, ⟨"Điện trở suất $\\rho$", "Resistivity $\\rho$"⟩, ⟨"Nhận xét", "Note"⟩]
+        rows := [
+          [⟨"Kim loại", "Metal"⟩, Text.both "{q:cbd-rho-kl}", ⟨"Dẫn điện tốt", "Conducts well"⟩],
+          [⟨"Silic tinh khiết ($\\mathrm{Si}$)", "Pure silicon ($\\mathrm{Si}$)"⟩, Text.both "{q:cbd-rho-si}", ⟨"Chất bán dẫn, nằm ở giữa", "Semiconductor, in between"⟩],
+          [⟨"Thủy tinh, cao su", "Glass, rubber"⟩, Text.both "{q:cbd-rho-cd}", ⟨"Cách điện, còn có thể lớn hơn nhiều", "Insulators, often far larger"⟩]
+        ]
+      } },
+    { heading := ⟨"Silic và ảnh hưởng của nhiệt độ", "Silicon and temperature"⟩
+      paras := [
+        ⟨"Silic ($\\mathrm{Si}$) có số hiệu nguyên tử $Z =$ {q:cbd-si-z}, các lớp electron xếp $2, 8, 4$ (nhóm IVA, chu kì 3). Trong tinh thể silic tinh khiết, mỗi nguyên tử dùng $4$ electron ngoài cùng liên kết cộng hóa trị với $4$ hàng xóm, nên ở nhiệt độ phòng có rất ít electron tự do.",
+         "Silicon ($\\mathrm{Si}$) has atomic number $Z =$ {q:cbd-si-z} and electron shells $2, 8, 4$ (group IVA, period 3). In a pure silicon crystal, each atom shares its $4$ outer electrons covalently with $4$ neighbours, leaving very few free electrons at room temperature."⟩,
+        ⟨"Khi nóng lên, nhiều liên kết bị phá vỡ hơn nên **bán dẫn tinh khiết dẫn điện tốt hơn** ($\\rho$ giảm) — trái ngược hẳn với kim loại, vốn dẫn điện kém đi khi nóng.",
+         "When warmed, thermal energy frees more electrons, so a **pure semiconductor conducts better** ($\\rho$ drops) — the exact opposite of a metal, which conducts worse when hot."⟩
+      ]
+      bullets := []
+      table := none },
+    { heading := ⟨"Pha tạp: loại n và loại p", "Doping: n-type and p-type"⟩
+      paras := [
+        ⟨"Sức mạnh thật sự của bán dẫn nằm ở **pha tạp** — trộn một lượng cực nhỏ nguyên tử khác vào mạng silic để điều khiển độ dẫn điện chính xác theo ý muốn:",
+         "The real power of semiconductors is **doping** — mixing tiny amounts of chosen atoms into silicon to tune conductivity with pinpoint control:"⟩
+      ]
+      bullets := [
+        ⟨"**Loại n**: pha phôtpho ($\\mathrm{P}$, $5$ electron ngoài cùng). Bốn electron nối với silic, còn dư $1$ electron tự do dễ dàng chạy đi mang điện.",
+         "**n-type**: add phosphorus ($\\mathrm{P}$, $5$ outer electrons). Four bond with silicon, leaving $1$ spare free electron to carry current."⟩,
+        ⟨"**Loại p**: pha bo ($\\mathrm{B}$, $3$ electron ngoài cùng). Thiếu $1$ electron nên xuất hiện một “lỗ trống” nhảy từ liên kết này sang liên kết khác như hạt mang điện dương.",
+         "**p-type**: add boron ($\\mathrm{B}$, $3$ outer electrons). One missing electron creates a “hole” that hops from bond to bond like a positive charge carrier."⟩
+      ]
+      table := none },
+    { heading := ⟨"Từ đi-ốt đến con chip", "From diodes to chips"⟩
+      paras := [
+        ⟨"Ghép vùng loại p sát vùng loại n tạo ra **mối nối p-n**, chủ yếu chỉ cho dòng điện đi qua theo một chiều (dòng ngược cực nhỏ trước khi đánh thủng): đó là **đi-ốt**. Từ các mối nối p-n, kỹ sư chế tạo **tranzito** — một công tắc siêu nhỏ dùng tín hiệu điện để đóng hoặc ngắt dòng điện hàng tỉ lần mỗi giây. Một con chip hiện đại tích hợp hàng tỉ tranzito như thế trên diện tích chỉ vài $\\mathrm{cm^2}$.",
+         "Joining p-type to n-type builds a **p-n junction** that passes current mainly in one direction (a **diode**). Combining junctions gives a **transistor** — a microscopic switch using voltage to turn current on or off billions of times per second. A modern processor packs billions of transistors onto a few $\\mathrm{cm^2}$."⟩
+      ]
+      bullets := []
+      table := none },
+    { heading := ⟨"Vậy vàng làm gì trong con chip?", "So what is gold doing in a chip?"⟩
+      paras := [
+        ⟨"Vàng ($\\mathrm{Au}$) đứng thứ 3 về dẫn điện ({q:rho-au}) và gần như không bao giờ gỉ, nên được kéo thành những sợi **dây nối** mảnh hơn sợi tóc (cỡ vài chục $\\mu\\mathrm{m}$) nối lõi silic ra chân cắm và **mạ** lên các đầu tiếp xúc.",
+         "Gold ($\\mathrm{Au}$) ranks 3rd in conduction ({q:rho-au}) and virtually never corrodes, so it is drawn into hair-thin **bonding wires** (tens of $\\mu\\mathrm{m}$ wide) linking the silicon die to its pins, and **plated** onto external contacts."⟩,
+        ⟨"Nhiều chip ngày nay chuyển sang dây đồng ($\\mathrm{Cu}$) hoặc nhôm ($\\mathrm{Al}$) để tiết kiệm chi phí. Như vậy vàng đóng vai trò kim loại dẫn điện bền bỉ bên ngoài lõi bán dẫn, chứ không phải vật liệu làm nên các tranzito.",
+         "Many modern chips use copper ($\\mathrm{Cu}$) or aluminium ($\\mathrm{Al}$) wires to cut cost. Either way, gold serves as durable metal wiring outside the active silicon, not as the material that builds the transistors."⟩
+      ]
+      bullets := []
+      table := none }
+  ]
+  confusions := [
+    ⟨"Vàng không phải chất bán dẫn. Vàng là kim loại dẫn điện tốt và trơ về hóa học nên làm dây nối và tiếp điểm rất bền.",
+     "Gold is not a semiconductor. It is a chemically inert metal that conducts well, making it ideal for reliable wires and contacts."⟩,
+    ⟨"“Bán dẫn” không có nghĩa là “chỉ dẫn một nửa dòng điện”. Ý của từ này là khả năng dẫn điện nằm giữa kim loại và cách điện, và có thể điều chỉnh mạnh mẽ bằng pha tạp và điện trường.",
+     "“Semiconductor” does not mean “conducts half the current”. It means conductivity sits between metals and insulators and can be dramatically tuned by doping and electric fields."⟩,
+    ⟨"Bán dẫn loại p không mang điện tích dương cả khối. Cả loại n lẫn loại p đều trung hòa về điện; chúng chỉ khác nhau ở loại hạt tải điện đa số (electron ở loại n, lỗ trống ở loại p).",
+     "A piece of p-type silicon is not positively charged overall. Both n-type and p-type are electrically neutral; they differ in their majority charge carriers (electrons in n-type, holes in p-type)."⟩
+  ]
   selfCheck := [
-    { q := ⟨"Nếu mật độ electron gấp đôi nhưng độ linh động giảm một phần tư thì độ dẫn riêng do electron thay đổi thế nào?", "If electron density doubles but mobility falls by one quarter, how does electron conductivity change?"⟩, a := ⟨"$\\sigma'_n/\\sigma_n=2(1-0.25)=1.5$", "$\\sigma'_n/\\sigma_n=2(1-0.25)=1.5$"⟩ },
-    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$\\sigma=qn(\\mu_n+\\mu_p)>0$", "$\\sigma=qn(\\mu_n+\\mu_p)>0$"⟩ }]
+    { q := ⟨"Vì sao nhiều người hay nhớ nhầm rằng “vàng không dẫn điện”?",
+            "Why do many people mistakenly think “gold does not conduct electricity”?"⟩,
+      a := ⟨"Vì nhầm khái niệm “trơ” (khó phản ứng hóa học) với “cách điện”. Vàng vừa trơ vừa dẫn điện rất tốt ($\\rho_{\\mathrm{Au}} =$ {q:rho-au}).",
+            "They confuse “inert” (hard to react chemically) with “insulating”. Gold is both inert and an excellent conductor ($\\rho_{\\mathrm{Au}} =$ {q:rho-au})."⟩ },
+    { q := ⟨"Pha thêm phôtpho ($\\mathrm{P}$) vào silic ($\\mathrm{Si}$) tạo bán dẫn loại nào? Vì sao?",
+            "Adding phosphorus ($\\mathrm{P}$) to silicon ($\\mathrm{Si}$) makes which type of semiconductor, and why?"⟩,
+      a := ⟨"Loại n, vì $\\mathrm{P}$ có $5$ electron lớp ngoài cùng trong khi $\\mathrm{Si}$ chỉ cần $4$ để liên kết, nên dư $1$ electron tự do.",
+            "n-type, because $\\mathrm{P}$ has $5$ outer electrons while $\\mathrm{Si}$ bonds with $4$, leaving $1$ spare free electron."⟩ },
+    { q := ⟨"Tranzito đóng vai trò gì trong con chip máy tính?", "What role does a transistor play inside a computer chip?"⟩,
+      a := ⟨"Nó là một công tắc điện tử siêu nhỏ, dùng tín hiệu điện để đóng hoặc ngắt dòng điện.",
+            "It acts as a tiny electronic switch that uses an electrical signal to turn current on or off."⟩ }
+  ]
   scene := {
     alt := ⟨"Mô hình silic với lưới nguyên tử và electron, hoặc con chip có dây vàng nối ra chân.",
            "Model of silicon: a lattice of atoms and electrons, or a chip with gold wires to its pins."⟩
     altLong := ⟨"Chế độ silic tinh khiết là một lưới nguyên tử với các liên kết và electron. Chế độ loại n thêm một nguyên tử phôtpho và một electron tự do. Chế độ loại p có một chỗ thiếu electron, gọi là lỗ trống, nhảy từ liên kết này sang liên kết khác. Chế độ con chip là một con chip nhỏ với các dây vàng nối ra chân.",
                "Pure silicon is a lattice of atoms with bonds and electrons. The n-type mode adds a phosphorus atom and one free electron. The p-type mode has one missing electron, called a hole, that hops from bond to bond. The chip mode shows a small chip with gold wires running to its pins."⟩
-    caption := ⟨"Hình minh họa, không đúng tỉ lệ và không phải cấu trúc đo được. Chọn chế độ để xem silic tinh khiết, loại n, loại p, hoặc con chip với dây vàng.",
-               "An illustration, not to scale and not a measured structure. Choose a mode to see pure silicon, n-type, p-type, or a chip with gold wires."⟩
+    caption := ⟨"Hình minh họa không theo tỉ lệ thật. Chọn từng chế độ để quan sát mạng tinh thể $\\mathrm{Si}$ tinh khiết, pha tạp loại n ($\\mathrm{P}$), loại p ($\\mathrm{B}$) và cấu trúc con chip có dây nối bằng vàng.",
+               "An illustration, not to scale. Switch modes to explore the pure $\\mathrm{Si}$ crystal lattice, n-type ($\\mathrm{P}$) and p-type ($\\mathrm{B}$) doping, and the chip package with gold bonding wires."⟩
     data := ["resistivity"]
     labels := [
       { key := "mode-label", text := ⟨"Chế độ", "Mode"⟩ },

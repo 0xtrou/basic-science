@@ -12,10 +12,10 @@
     "doi": "10.1007/s00211-014-0684-3"
   },
   "dai-so-tuyen-tinh": {
-    "title": "The Restricted Singular Value Decomposition: Properties and Applications",
-    "authors": "Bart L. R. De Moor, Gene H. Golub",
-    "year": 1991,
-    "doi": "10.1137/0612029"
+    "title": "Assistant teaching of linear algebra based on geometric interpretation and practical application",
+    "authors": "Li Wang, Xiqiang Liu, Gui Zhang",
+    "year": 2019,
+    "doi": "10.1145/3369255.3369316"
   },
   "nguyen-tu-electron": {
     "title": "On the Constitution of Atoms and Molecules",
@@ -48,10 +48,10 @@
     "doi": "10.1088/1361-6552/abb06b"
   },
   "nang-luong": {
-    "title": "The Large-Angle Pendulum Period",
-    "authors": "L. Edward Millet",
-    "year": 2003,
-    "doi": "10.1119/1.1557505"
+    "title": "On the mechanical equivalent of heat",
+    "authors": "James Prescott Joule",
+    "year": 1850,
+    "doi": "10.1098/rstl.1850.0004"
   },
   "dong-dien-va-dien-tro": {
     "title": "XXXVIII. On the heat evolved by metallic conductors of electricity, and in the cells of a battery during electrolysis",
@@ -66,16 +66,16 @@
     "doi": "10.1016/0002-9343(73)90160-5"
   },
   "day-hoat-dong-hoa-hoc": {
-    "title": "On the Theory of Oxidation-Reduction Reactions Involving Electron Transfer. I",
-    "authors": "R. A. Marcus",
-    "year": 1956,
-    "doi": "10.1063/1.1742723"
+    "title": "The activity series of the metals",
+    "authors": "William F. Kieffer",
+    "year": 1950,
+    "doi": "10.1021/ed027p659"
   },
   "anh-sang-khuc-xa": {
-    "title": "Experimental Verification of a Negative Index of Refraction",
-    "authors": "R. A. Shelby, D. R. Smith, S. Schultz",
-    "year": 2001,
-    "doi": "10.1126/science.1058847"
+    "title": "What causes total internal reflection?",
+    "authors": "Arthur Guertin, Douglas Giancoli",
+    "year": 1983,
+    "doi": "10.1119/1.2341401"
   },
   "dien-tu": {
     "title": "Experimental Researches in Electricity",
@@ -84,16 +84,16 @@
     "doi": "10.1098/rstl.1832.0006"
   },
   "te-bao": {
-    "title": "Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen",
-    "authors": "A. Einstein",
-    "year": 1905,
-    "doi": "10.1002/andp.19053220806"
+    "title": "A unifying concept: the history of cell theory",
+    "authors": "Paolo Mazzarello",
+    "year": 1999,
+    "doi": "10.1038/8964"
   },
   "adn-di-truyen": {
-    "title": "Mendelian Proportions in a Mixed Population",
-    "authors": "G. H. Hardy",
-    "year": 1908,
-    "doi": "10.1126/science.28.706.49"
+    "title": "Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid",
+    "authors": "J. D. Watson, F. H. C. Crick",
+    "year": 1953,
+    "doi": "10.1038/171737a0"
   },
   "chat-ban-dan-va-chip": {
     "title": "The Transistor, A Semi-Conductor Triode",
@@ -204,10 +204,10 @@
     "doi": "10.1103/physrev.7.355"
   },
   "nguyen-tu-bo-quang-pho": {
-    "title": "Afterglow of the Balmer Spectrum of Hydrogen",
-    "authors": "RENÉE HERMAN, LOUIS HERMAN",
-    "year": 1948,
-    "doi": "10.1038/162261a0"
+    "title": "On the Constitution of Atoms and Molecules (Part II)",
+    "authors": "Niels Bohr",
+    "year": 1913,
+    "doi": "10.1080/14786441308634993"
   },
   "luong-tinh-song-hat": {
     "title": "The Scattering of Electrons by a Single Crystal of Nickel",
@@ -247,7 +247,7 @@
   },
   "laze": {
     "title": "Stimulated Optical Radiation in Ruby",
-    "authors": "T. H. MAIMAN",
+    "authors": "T. H. Maiman",
     "year": 1960,
     "doi": "10.1038/187493a0"
   },

@@ -290,21 +290,38 @@ function fill(tpl, slots, lang) {
 
 const readTemplate = (name) => fs.readFileSync(path.join(ROOT, 'web/templates', name), 'utf8');
 
-function quiz(lesson,lang,title) {
+function quiz(lesson, lang, title) {
   const slug = lesson.slug;
+  const vi = lang === 'vi';
   let question = practice[slug];
   if (models[slug]) {
-    const [[min,max,start,step],evaluate] = models[slug];
-    const value = Number((start === max ? start - step : Math.min(max,start + step)).toFixed(6));
+    const [[min, max, start, step], evaluate] = models[slug];
+    const value = Number((start === max ? start - step : Math.min(max, start + step)).toFixed(6));
     const result = evaluate(value);
-    const truth = lesson.order % 3 !== 1;
-    const proposed = truth ? result : result + Math.max(1, Math.abs(result));
-    const symbol = lesson.scene.labels.find(l=>l.key === 'first').text.en;
-    question = [truth, lesson.scene.caption.en + ' · $' + symbol + '=' + value + '\\Rightarrow y\\approx ' + Number(proposed.toFixed(5)) + '$'];
+    // Deterministic balanced hash of slug (avoids gameable periodic order % 3 pattern).
+    const h = [...slug].reduce((acc, c) => ((acc * 31 + c.charCodeAt(0)) >>> 0), 7);
+    const truth = (h & 1) === 0;
+    const delta = Math.max(1, Math.abs(result) >= 2 ? Math.round(Math.abs(result) * 0.5) : 1);
+    const dir = (h & 2) === 0 ? 1 : -1;
+    let proposed = truth ? result : result + dir * delta;
+    if (!truth && Math.abs(proposed - result) < 1e-6) proposed = result + 1;
+    const fmtN = (n) => {
+      const clean = Math.abs(n) < 1e-12 ? 0 : Number(n.toFixed(4));
+      return vi ? String(clean).replace('.', '{,}') : String(clean);
+    };
+    const isExact = Math.abs(proposed - Number(proposed.toFixed(2))) < 1e-9;
+    const rel = isExact ? '=' : '\\approx ';
+    const symbol = lesson.scene.labels.find((l) => l.key === 'first').text[lang];
+    const eq = lesson.scene.caption[lang];
+    const prompt = vi
+      ? `Với mô hình ${eq}, khi $${symbol}=${fmtN(value)}$ thì $y${rel}${fmtN(proposed)}$.`
+      : `In the model ${eq}, when $${symbol}=${fmtN(value)}$ we get $y${rel}${fmtN(proposed)}$.`;
+    question = [truth, prompt];
   }
-  const vi = lang === 'vi';
-  return question ? `<div class="prediction gz-card" data-quiz="${slug}" data-answer="${question[0]}">${title ? `<a href="${lessonUrl(slug,lang)}">${esc(title)}</a>` : ''}<strong>${inline(question[1],lang)}</strong>
-      <div class="hero-actions" hidden><button class="gz-button gz-button--outline" value="true">${vi?'Đúng':'True'}</button><button class="gz-button gz-button--outline" value="false">${vi?'Sai':'False'}</button></div><output aria-live="polite"></output></div>` : '';
+  if (!question) return '';
+  const text = typeof question[1] === 'string' ? question[1] : txt(question[1], lang);
+  return `<div class="prediction gz-card" data-quiz="${slug}" data-answer="${question[0]}">${title ? `<a href="${lessonUrl(slug, lang)}">${esc(title)}</a>` : ''}<strong>${inline(text, lang)}</strong>
+      <div class="hero-actions" hidden><button class="gz-button gz-button--outline" value="true">${vi ? 'Đúng' : 'True'}</button><button class="gz-button gz-button--outline" value="false">${vi ? 'Sai' : 'False'}</button></div><output aria-live="polite"></output></div>`;
 }
 
 function renderLesson(k, lesson, lang, staticDir = STATIC) {

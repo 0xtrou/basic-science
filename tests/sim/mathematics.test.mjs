@@ -15,7 +15,7 @@ test('Mathematics modules cover the entire published sequence', () => {
     assert.ok(start>=min && start<=max,slug);
     for(let i=0;i<=Math.round((max-min)/step);i++)
       assert.ok(Number.isFinite(evaluate(Number((min+i*step).toFixed(8)))),slug);
-    const answers = lesson.selfCheck.slice(-2).flatMap(q=>[...q.a.en.matchAll(/approx (-?[0-9.]+)/g)].map(m=>Number(m[1])));
+    const answers = lesson.selfCheck.slice(-2).flatMap(q=>[...q.a.en.matchAll(/(?:=|\\approx)\s*(-?[0-9.]+)/g)].map(m=>Number(m[1])));
     assert.equal(answers.length,3,slug);
     for(const [i,x] of [start,min,max].entries())
       assert.ok(Math.abs(evaluate(x)-answers[i])<=0.00000501,slug);

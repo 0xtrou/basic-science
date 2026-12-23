@@ -121,17 +121,24 @@ async function nonBlankProblem(page) {
   return null;
 }
 
-async function checkLab(page) {
+async function checkLab(page, checkSwap = true) {
   const issue = await waitScene(page);
   if (issue) return issue;
-  if (!await page.locator('canvas[data-selene=true]').count()) return 'missing Moonbase model';
   const blank = await nonBlankProblem(page);
   if (blank) return blank;
-  const swap = page.locator('[data-switch-lab=original]');
-  if (await swap.count()) {
-    await swap.click();
+  const moon = page.locator('[data-switch-lab=moonbase]');
+  if (await moon.count()) {
+    if (!checkSwap) return null;
+    await moon.click();
+    const moonIssue = await waitScene(page);
+    if (moonIssue) return moonIssue;
+    if (!await page.locator('canvas[data-selene=true]').count()) return 'missing Moonbase model';
+    const moonBlank = await nonBlankProblem(page);
+    if (moonBlank) return moonBlank;
+    await page.locator('[data-switch-lab=original]').click();
     return waitScene(page);
   }
+  if (!await page.locator('canvas[data-selene=true]').count()) return 'missing Moonbase model';
   return null;
 }
 
@@ -461,7 +468,7 @@ async function modelTests(browser, base, root, only) {
         if (c.abort) await page.route('**/chip.glb', (r) => r.abort());
         else await page.route('**/assets/models/chip.glb', (r) => r.fulfill({ contentType: 'model/gltf-binary', body: fs.readFileSync(FIXTURE) }));
         await page.goto(`${base}/bai/${slug}/#stage`, { waitUntil: 'load', timeout: 60000 });
-        const sceneProblem = await checkLab(page);
+        const sceneProblem = await checkLab(page, false);
         if (sceneProblem) reasons.push(sceneProblem);
         else {
           const got = await settledModels(page);

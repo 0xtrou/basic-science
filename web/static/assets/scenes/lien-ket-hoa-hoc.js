@@ -138,10 +138,11 @@ export function mount(ctx) {
     const sharedMat = ctx.plastic('electron', { opacity: 0, unique: true });
     const oRing = new THREE.Mesh(ringGeo(1.3), ringMat);
     const hRings = H.map(() => new THREE.Mesh(ringGeo(0.8), ringMat));
-    const oElectrons = Array.from({ length: 6 }, () => new THREE.Mesh(smallGeo, preMat));
+    const oBondElectrons = Array.from({ length: 2 }, () => new THREE.Mesh(smallGeo, preMat));
+    const oLoneElectrons = Array.from({ length: 4 }, () => new THREE.Mesh(smallGeo, ctx.plastic('electron')));
     const hElectrons = H.map(() => new THREE.Mesh(smallGeo, preMat));
     const shared = Array.from({ length: 4 }, () => new THREE.Mesh(smallGeo, sharedMat));
-    group.add(O, ...H, oRing, ...hRings, ...oElectrons, ...hElectrons, ...shared);
+    group.add(O, ...H, oRing, ...hRings, ...oBondElectrons, ...oLoneElectrons, ...hElectrons, ...shared);
     const labels = [ctx.addLabel('O', O), ctx.addLabel('H', H[0]), ctx.addLabel('H', H[1])];
     return {
       group,
@@ -163,9 +164,17 @@ export function mount(ctx) {
             shared[2 * i + j].position.set(mid.x + 0.18 * Math.cos(b), mid.y + 0.18 * Math.sin(b), 0);
           }
         });
-        oElectrons.forEach((m, k) => {
-          const a = (k * Math.PI) / 3 + t * 0.6;
+        oBondElectrons.forEach((m, k) => {
+          const a = ((k + 4) * Math.PI) / 3 + t * 0.6;
           m.position.set(1.3 * Math.cos(a), 1.3 * Math.sin(a), 0);
+        });
+        const loneAngles = [0.65, 0.95, Math.PI - 0.95, Math.PI - 0.65];
+        oLoneElectrons.forEach((m, k) => {
+          const orbitA = (k * Math.PI) / 3 + t * 0.6;
+          const ox = 1.3 * Math.cos(orbitA), oy = 1.3 * Math.sin(orbitA);
+          const la = loneAngles[k];
+          const lx = 1.15 * Math.cos(la), ly = 1.15 * Math.sin(la);
+          m.position.set(lerp(ox, lx, f), lerp(oy, ly, f), 0);
         });
         ringMat.opacity = 0.5 * (1 - f);
         preMat.opacity = 1 - f;

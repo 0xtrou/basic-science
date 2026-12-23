@@ -2,8 +2,9 @@
 
 // The cart runs until it reaches the end of the track or tMax, then holds for `pause` seconds and restarts.
 export function cart({ F, m, mu, g, trackLen, tMax = 6, pause = 0.6 }) {
-  const fr = mu * m * g;
-  const moving = F > fr;
+  const frMax = mu * m * g;
+  const moving = F > frMax;
+  const fr = moving ? frMax : Math.max(0, F);
   const fNet = moving ? F - fr : 0;
   const a = fNet / m;
   const tRun = a > 0 ? Math.min(tMax, Math.sqrt((2 * trackLen) / a)) : tMax;

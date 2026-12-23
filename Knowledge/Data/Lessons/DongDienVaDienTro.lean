@@ -33,8 +33,8 @@ def facts : List Fact := [
     quantity := some ⟨5, -1, "A"⟩,
     sources := [{ subject := .ly, lop := 9 }] },
   { id := "dt-day-dan", concept := "dien-tro",
-    statement := ⟨"Điện trở của dây dẫn tỉ lệ thuận với chiều dài l, tỉ lệ nghịch với tiết diện S và phụ thuộc vật liệu: R = ρ·l / S (ρ là điện trở suất, xem Bài 4).",
-                  "A wire's resistance is proportional to its length l, inversely proportional to its cross-section S, and depends on the material: R = ρ·l / S (ρ is resistivity, see Lesson 4)."⟩,
+    statement := ⟨"Điện trở của dây dẫn tỉ lệ thuận với chiều dài l, tỉ lệ nghịch với tiết diện S và tùy thuộc vào vật liệu dây dẫn: R = ρ·l / S (ρ là điện trở suất của vật liệu).",
+                  "A wire's resistance is proportional to its length l, inversely proportional to its cross-section S, and depends on the wire material: R = ρ·l / S (ρ is the material's resistivity)."⟩,
     sources := [{ subject := .ly, lop := 9 }] },
   { id := "dt-cong-suat", concept := "dien-tro",
     statement := ⟨"Công suất điện P = U·I, đơn vị oát (W).",
@@ -53,34 +53,102 @@ def facts : List Fact := [
 /-- Lesson `dong-dien-va-dien-tro` (Bài 7, môn Vật lí, giai đoạn 1). -/
 def lesson : Option Lesson := some {
   slug := "dong-dien-va-dien-tro"
-  description := ⟨"Dẫn điện liên tục và công suất Joule. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "Continuum conduction and Joule heating. Examine the model, its assumptions and its limits."⟩
-  lead := ⟨"Dây dài 2 m, tiết diện một milimét vuông, độ dẫn năm mươi triệu siemens trên mét. Tìm điện trở.", "A two-metre wire has area one square millimetre and conductivity fifty million siemens per metre. Find its resistance."⟩
+  description := ⟨"Dòng điện là dòng electron chuyển dời có hướng. Đổi vật liệu, chiều dài, tiết diện dây và hiệu điện thế để xem I, R, P thay đổi.",
+                  "An electric current is a directed flow of electrons. Change the wire material, length, thickness and voltage to see R, I and P change."⟩
+  lead := ⟨"Bật công tắc, bóng đèn sáng ngay tức khắc. Phía sau ánh sáng ấy là một dòng electron tự do đang trôi có hướng dọc theo sợi dây kim loại.",
+           "Flip a wall switch and the lamp lights immediately. Behind that glow is a directed stream of free electrons drifting along the metal wire."⟩
   concepts := ["dong-dien", "dien-tro"]
   core := [
-    ⟨"Trong vật liệu Ohm đẳng hướng, mật độ dòng điện tỉ lệ với điện trường. Lấy dây đồng chất có tiết diện đều và nhiệt độ không đổi.", "In an isotropic ohmic material current density is proportional to electric field. Consider a uniform wire at constant temperature."⟩,
-    ⟨"$\\mathbf J=\\sigma\\mathbf E,\\quad I=JA,\\quad U=EL$", "$\\mathbf J=\\sigma\\mathbf E,\\quad I=JA,\\quad U=EL$"⟩,
-    ⟨"$R=\\frac{L}{\\sigma A},\\quad P=I^2R=\\frac{U^2}R$", "$R=\\frac{L}{\\sigma A},\\quad P=I^2R=\\frac{U^2}R$"⟩]
+    ⟨"Dòng điện là dòng các điện tích chuyển dời có hướng (trong dây kim loại, đó là các electron tự do).",
+     "An electric current is a directed flow of charge (in a metal wire, free electrons)."⟩,
+    ⟨"Định luật Ôm nối ba đại lượng cường độ dòng điện $I$, hiệu điện thế $U$ và điện trở $R$: $I = \\frac{U}{R}$.",
+     "Ohm's law links current $I$, voltage $U$ and resistance $R$: $I = \\frac{U}{R}$."⟩,
+    ⟨"Điện trở dây dẫn phụ thuộc vật liệu, chiều dài $l$ và tiết diện $S$: $R = \\rho\\frac{l}{S}$ — dây càng dài hoặc càng mảnh thì $R$ càng lớn.",
+     "A wire's resistance depends on material, length $l$ and cross-section $S$: $R = \\rho\\frac{l}{S}$ — longer or thinner wires have larger $R$."⟩,
+    ⟨"Công suất điện là $P = U I$ (đơn vị $\\mathrm{W}$); electron thực tế chạy ngược chiều dòng điện quy ước.",
+     "Electrical power is $P = U I$ (in $\\mathrm{W}$); electrons actually travel opposite to conventional current."⟩
+  ]
   sections := [
-    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Định luật Ohm và công suất", "**Prerequisites** · Ohm’s law and power"⟩, ⟨"Điện trở biến năng lượng điện thành nhiệt. Cách cấp nguồn quyết định hệ quả khi thay đổi tiết diện.", "Resistance converts electrical energy to heat. The supply mode determines how cross-section changes affect heating."⟩] },
-    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
-      ⟨"$\\sigma$ là độ dẫn điện. $A$ là diện tích tiết diện.", "$\\sigma$ denotes electrical conductivity. $A$ denotes cross-sectional area."⟩,
-      ⟨"$P=\\int_V\\mathbf J\\cdot\\mathbf E\\,dV$", "$P=\\int_V\\mathbf J\\cdot\\mathbf E\\,dV$"⟩,
-      ⟨"Tích vô hướng của mật độ dòng và điện trường cho công suất trên thể tích. Khi giảm tiết diện, công suất tổng thay đổi ngược chiều tùy giữ dòng hay giữ áp.", "The dot product of current density and field gives power per volume. Reducing area has opposite effects on total power at fixed current and at fixed voltage."⟩] },
-    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
-      ⟨"$R=8\\,\\Omega,\\ U=12\\,\\mathrm V$", "$R=8\\,\\Omega,\\ U=12\\,\\mathrm V$"⟩,
-      ⟨"$P=\\frac{12^2}{8}\\,\\mathrm W=18\\,\\mathrm W$", "$P=\\frac{12^2}{8}\\,\\mathrm W=18\\,\\mathrm W$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Ấm điện 1.500 W chạy bốn phút tiêu thụ 0,1 kWh. Dòng điện làm nóng dây điện trở, rồi nhiệt truyền sang nước và một phần thoát ra môi trường.", "A 1,500 W kettle running for four minutes uses 0.1 kWh. Current heats a resistive element, which warms the water and loses some heat to its surroundings."⟩] },
-    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Khảo sát thực nghiệm nhiệt sinh ra trong vật dẫn điện.", "Investigates heat released in metallic conductors experimentally."⟩] }]
-  confusions := [⟨"Công suất trên thể tích khác tổng công suất của dây.", "Volumetric heating differs from total wire power."⟩]
+    { heading := ⟨"Dòng điện là gì?", "What is an electric current?"⟩
+      paras := [
+        ⟨"Trong dây kim loại có sẵn rất nhiều **electron tự do** không bị giữ chặt vào một nguyên tử cố định. Khi nối hai đầu dây vào pin hoặc nguồn điện, các electron này bị đẩy trôi theo một hướng xác định: đó là **dòng điện**.",
+         "A metal wire holds vast numbers of **free electrons** not bound to a single atom. Connecting its ends to a battery pushes these electrons in one steady direction: that directed flow of charge is an **electric current**."⟩,
+        ⟨"Mỗi electron thực ra trôi rất chậm (thường dưới $1\\,\\mathrm{mm/s}$). Tuy vậy đèn vẫn sáng gần như ngay lập tức vì ngay khi đóng mạch, điện trường lan truyền gần bằng tốc độ ánh sáng dọc theo dây, thúc đẩy toàn bộ electron cùng bắt đầu trôi ngay tại chỗ.",
+         "Individual electrons drift very slowly (typically under $1\\,\\mathrm{mm/s}$). Yet the lamp lights almost instantaneously because closing the switch sends an electric field down the wire near the speed of light, setting electrons everywhere in motion at once."⟩
+      ]
+      bullets := [
+        ⟨"Theo quy ước, ở mạch ngoài dòng điện đi từ cực dương sang cực âm của nguồn; bên trong nguồn đi từ cực âm sang cực dương. Các electron mang điện âm thực tế trôi theo chiều ngược lại.",
+         "By convention, in the external circuit current runs from positive to negative, and inside the source from negative to positive. Negatively charged electrons actually drift the opposite way."⟩
+      ]
+      table := none },
+    { heading := ⟨"Ba đại lượng: $I$, $U$, $R$", "Three quantities: $I$, $U$, $R$"⟩
+      paras := [
+        ⟨"**Cường độ dòng điện $I$** cho biết lượng điện tích chảy qua tiết diện dây mỗi giây. **Hiệu điện thế $U$** (điện áp) là độ chênh điện thế giữa hai đầu dây thúc đẩy dòng điện. **Điện trở $R$** đo mức độ cản trở dòng điện của dây.",
+         "**Current $I$** measures how much charge passes a wire cross-section each second. **Voltage $U$** is the potential difference between the ends that drives the flow. **Resistance $R$** measures how strongly the wire opposes the current."⟩
+      ]
+      bullets := []
+      table := some {
+        caption := ⟨"Ba đại lượng và đơn vị", "Three quantities and their units"⟩
+        header := [⟨"Đại lượng", "Quantity"⟩, ⟨"Kí hiệu", "Symbol"⟩, ⟨"Đơn vị", "Unit"⟩]
+        rows := [
+          [⟨"Cường độ dòng điện", "Current"⟩, .both "$I$", ⟨"ampe ($\\mathrm{A}$)", "ampere ($\\mathrm{A}$)"⟩],
+          [⟨"Hiệu điện thế", "Voltage"⟩, .both "$U$", ⟨"vôn ($\\mathrm{V}$)", "volt ($\\mathrm{V}$)"⟩],
+          [⟨"Điện trở", "Resistance"⟩, .both "$R$", ⟨"ôm ($\\Omega$)", "ohm ($\\Omega$)"⟩]
+        ]
+      } },
+    { heading := ⟨"Định luật Ôm", "Ohm's law"⟩
+      paras := [
+        ⟨"Với dây dẫn kim loại ở nhiệt độ không đổi, định luật Ôm phát biểu: $I = \\frac{U}{R}$. Hiệu điện thế $U$ càng lớn thì dòng điện $I$ càng mạnh; điện trở $R$ càng lớn thì dòng điện càng nhỏ. Ví dụ, với $U = 6\\,\\mathrm{V}$ và $R = 12\\,\\Omega$ thì $I = \\frac{6}{12} =$ {q:dt-vi-du}.",
+         "For a metal wire at constant temperature, Ohm's law states $I = \\frac{U}{R}$. Higher voltage $U$ drives a stronger current $I$; higher resistance $R$ reduces it. For instance, with $U = 6\\,\\mathrm{V}$ and $R = 12\\,\\Omega$, $I = \\frac{6}{12} =$ {q:dt-vi-du}."⟩
+      ]
+      bullets := []
+      table := none },
+    { heading := ⟨"Điện trở của một sợi dây", "The resistance of a wire"⟩
+      paras := [
+        ⟨"Điện trở dây dẫn phụ thuộc vào **vật liệu dây dẫn**, **chiều dài $l$** và **tiết diện $S$** (diện tích lát cắt ngang dây): $R = \\rho\\frac{l}{S}$, trong đó $\\rho$ là **điện trở suất** đặc trưng cho từng vật liệu (xem thêm [bài Kim loại dẫn điện và chất trơ](lesson:kim-loai-dan-dien-va-chat-tro)).",
+         "A wire's resistance depends on the **wire material**, its **length $l$** and its **cross-section $S$**: $R = \\rho\\frac{l}{S}$, where $\\rho$ is the material's **resistivity** (see [the Metals, Conduction and Inertness lesson](lesson:kim-loai-dan-dien-va-chat-tro))."⟩,
+        ⟨"Ở $20^\\circ\\mathrm{C}$, điện trở suất của đồng là {q:rho-cu}, còn của sắt là {q:rho-fe}. Sắt cản dòng mạnh hơn đồng khoảng 6 lần, nên cùng kích thước thì dây sắt có điện trở lớn hơn nhiều.",
+         "At $20^\\circ\\mathrm{C}$, copper has resistivity {q:rho-cu}, whereas iron has {q:rho-fe}. Iron resists current about 6 times more strongly, so an iron wire of the same size has much higher resistance."⟩
+      ]
+      bullets := []
+      table := none },
+    { heading := ⟨"Công suất điện", "Electrical power"⟩
+      paras := [
+        ⟨"Công suất điện $P = U I$ (cũng có thể viết $P = I^2 R = \\frac{U^2}{R}$ với điện trở thuần), đo bằng **oát** ($\\mathrm{W}$), cho biết điện năng chuyển thành ánh sáng, nhiệt hay cơ năng nhanh đến mức nào.",
+         "Electrical power $P = U I$ (also $P = I^2 R = \\frac{U^2}{R}$ for a resistor), measured in **watts** ($\\mathrm{W}$), tells how quickly electrical energy converts into light, heat or motion."⟩
+      ]
+      bullets := []
+      table := none }
+  ]
+  confusions := [
+    ⟨"Electron đi ngược chiều dòng điện quy ước: ở mạch ngoài dòng điện quy ước chạy từ cực dương sang cực âm, còn electron tự do mang điện âm trôi từ cực âm về cực dương.",
+     "Electrons travel opposite to conventional current: outside the battery, conventional current runs from positive to negative, while negatively charged electrons drift from negative to positive."⟩,
+    ⟨"Electron trôi rất chậm (dưới $1\\,\\mathrm{mm/s}$) nhưng đèn sáng gần như tức thì, vì điện trường lan dọc dây dẫn gần bằng tốc độ ánh sáng ngay khi đóng công tắc.",
+     "Electrons drift slowly (under $1\\,\\mathrm{mm/s}$), yet the bulb glows almost instantly because the electric field races along the wire near the speed of light as soon as the switch closes."⟩,
+    ⟨"Dòng điện không bị “dùng hết” khi đi qua bóng đèn. Trong mạch nối tiếp, cường độ dòng điện $I$ bằng nhau ở mọi điểm; thứ chuyển hóa thành ánh sáng và nhiệt là năng lượng điện.",
+     "Current is not “used up” inside a lamp. In a series loop, the current $I$ is identical everywhere; what converts into light and heat is electrical energy."⟩
+  ]
   selfCheck := [
-    { q := ⟨"Dây dài 2 m, tiết diện một milimét vuông, độ dẫn năm mươi triệu siemens trên mét. Tìm điện trở.", "A two-metre wire has area one square millimetre and conductivity fifty million siemens per metre. Find its resistance."⟩, a := ⟨"$R=\\frac{2}{(5\\times10^7)(10^{-6})}\\,\\Omega=0.04\\,\\Omega$", "$R=\\frac{2}{(5\\times10^7)(10^{-6})}\\,\\Omega=0.04\\,\\Omega$"⟩ },
-    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$(2I)^2R=4I^2R$", "$(2I)^2R=4I^2R$"⟩ }]
+    { q := ⟨"Với $U = 12\\,\\mathrm{V}$ và $R = 4\\,\\Omega$, cường độ dòng điện $I$ và công suất $P$ bằng bao nhiêu?",
+            "With $U = 12\\,\\mathrm{V}$ and $R = 4\\,\\Omega$, what are the current $I$ and power $P$?"⟩,
+      a := ⟨"$I = \\frac{U}{R} = \\frac{12}{4} = 3\\,\\mathrm{A}$ và $P = U I = 12 \\times 3 = 36\\,\\mathrm{W}$.",
+            "$I = \\frac{U}{R} = \\frac{12}{4} = 3\\,\\mathrm{A}$ and $P = U I = 12 \\times 3 = 36\\,\\mathrm{W}$."⟩ },
+    { q := ⟨"Giữ nguyên vật liệu và tiết diện $S$, nếu dây dài gấp đôi thì điện trở $R$ thay đổi thế nào?",
+            "Keeping the material and cross-section $S$ the same, if the wire length doubles, how does $R$ change?"⟩,
+      a := ⟨"$R$ tăng gấp đôi, vì theo $R = \\rho\\frac{l}{S}$, điện trở tỉ lệ thuận với chiều dài $l$.",
+            "$R$ doubles, because in $R = \\rho\\frac{l}{S}$, resistance is proportional to length $l$."⟩ },
+    { q := ⟨"Giữ nguyên vật liệu và chiều dài $l$, nếu tiết diện dây $S$ tăng gấp đôi thì $R$ thay đổi thế nào?",
+            "Keeping the material and length $l$ fixed, if the cross-section $S$ doubles, how does $R$ change?"⟩,
+      a := ⟨"$R$ giảm một nửa, vì điện trở tỉ lệ nghịch với tiết diện $S$.",
+            "$R$ is halved, because resistance is inversely proportional to cross-section $S$."⟩ }
+  ]
   scene := {
     alt := ⟨"Sợi dây nối với nguồn và đèn; các electron chạy dọc dây. Nút chọn vật liệu và thanh trượt đổi U, chiều dài, tiết diện.",
            "A wire connected to a source and a lamp, with electrons running along it. Buttons pick the material; sliders change U, length and thickness."⟩
     altLong := ⟨"Một sợi dây nằm ngang. Bên trái là pin, bên phải là cực dương đánh dấu màu đỏ. Các chấm xanh là electron chạy từ cực âm về phía cực dương. Mũi tên vàng chỉ chiều dòng điện quy ước, ngược chiều electron. Dây phía dưới dẫn về một bóng đèn. Số liệu R, I, P đổi theo vật liệu, chiều dài, tiết diện và hiệu điện thế.",
                "A horizontal wire. On the left is a battery, on the right a red positive terminal. Blue dots are electrons moving from the negative end toward the positive end. A yellow arrow shows the conventional current, which runs opposite to the electrons. A thin wire below leads to a lamp. R, I and P change with material, length, thickness and voltage."⟩
-    caption := ⟨"Đổi vật liệu và tiết diện dây. Quan sát công suất khi giữ điện áp cố định.", "Change material and area. Observe power at fixed voltage."⟩
+    caption := ⟨"Chọn vật liệu và kéo thanh trượt đổi $U$, chiều dài $l$ và tiết diện $S$. Các số đo $R$, $I$, $P$ tính đúng theo $R = \\rho\\frac{l}{S}$, $I = \\frac{U}{R}$ và $P = U I$ với điện trở suất thật; tốc độ electron được phóng nhanh để dễ quan sát.",
+               "Pick a material and adjust $U$, length $l$ and cross-section $S$. Readouts follow $R = \\rho\\frac{l}{S}$, $I = \\frac{U}{R}$ and $P = U I$ using real resistivities; electron motion is sped up for visibility."⟩
     data := ["resistivity"]
     facts := ["dt-day-dai", "dt-day-tiet-dien"]
     labels := [

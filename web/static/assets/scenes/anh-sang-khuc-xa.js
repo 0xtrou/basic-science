@@ -127,7 +127,10 @@ export function mount(ctx) {
     ro.crit.set(n1 > n2 ? ctx.t('fmt-deg', { v: Math.round(toDeg(criticalAngle(n1, n2))) }) : ctx.t('ro-nocrit'));
     ro.refl.set(ctx.t('fmt-pct', { v: ctx.num(R * 100, 1) }));
     ro.v.set(ctx.t('fmt-ms', { v: ctx.sci(speedInMedium(c, m.n.value), 3) }));
-    ro.note.set(ctx.t(tir ? 'note-tir' : into ? 'note-in-lean' : 'note-out-lean'));
+    const normalNote = ctx.lang === 'vi'
+      ? 'Tia tới vuông góc mặt phân cách (0°) nên đi thẳng, không đổi hướng.'
+      : 'At 0° the ray hits straight on and passes through without bending.';
+    ro.note.set(state.angle === 0 ? normalNote : ctx.t(tir ? 'note-tir' : into ? 'note-in-lean' : 'note-out-lean'));
   }
 
   return {

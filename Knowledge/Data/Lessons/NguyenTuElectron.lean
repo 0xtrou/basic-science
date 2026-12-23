@@ -27,8 +27,8 @@ def facts : List Fact := [
     quantity := some ⟨1, -10, "m"⟩,
     sources := [{ subject := .hoa, lop := 8 }] },
   { id := "el-xep-lop", concept := "electron-lop",
-    statement := ⟨"Electron xếp thành từng lớp. Với 18 nguyên tố đầu: lớp 1 chứa tối đa 2 electron, lớp 2 tối đa 8, lớp 3 tối đa 8.",
-                  "Electrons sit in shells. For the first 18 elements: shell 1 holds at most 2, shell 2 at most 8, shell 3 at most 8."⟩,
+    statement := ⟨"Electron xếp thành từng lớp có sức chứa tối đa 2n² (lớp 1 tối đa 2, lớp 2 tối đa 8, lớp 3 tối đa 18). Riêng với 18 nguyên tố đầu, lớp 3 điền đến 8 electron trước khi bắt đầu điền sang lớp 4.",
+                  "Electrons sit in shells with maximum capacity 2n² (shell 1 holds at most 2, shell 2 at most 8, shell 3 at most 18). For the first 18 elements, shell 3 fills to 8 electrons before shell 4 begins."⟩,
     sources := [{ subject := .hoa, lop := 8 }] },
   { id := "el-ngoai-cung", concept := "electron-lop",
     statement := ⟨"Số electron ở lớp ngoài cùng quyết định tính chất hóa học của nguyên tử.",
@@ -47,35 +47,95 @@ def facts : List Fact := [
 /-- Lesson `nguyen-tu-electron` (Bài 1, môn Hóa học, giai đoạn 1). -/
 def lesson : Option Lesson := some {
   slug := "nguyen-tu-electron"
-  description := ⟨"Ion một electron và điện tích hạt nhân. Phân tích mô hình, giả thiết và giới hạn áp dụng.", "One-electron ions and nuclear charge. Examine the model, its assumptions and its limits."⟩
-  lead := ⟨"Tìm năng lượng photon khi ion heli một electron chuyển từ mức hai xuống mức một.", "Find the photon energy when singly ionized helium drops from level two to level one."⟩
+  description := ⟨"Nguyên tử gồm hạt nhân và các electron xếp thành lớp. Xoay mô hình 3D, đổi số proton và xem ion hình thành.",
+                  "An atom is a nucleus plus electrons in shells. Rotate the 3D model, change the proton count and watch ions form."⟩
+  lead := ⟨"Từ hạt muối ăn trên bàn, ánh đỏ cam của đèn neon đến bóng đèn LED trên màn hình, mọi thứ quanh ta đều được ghép từ những viên gạch siêu nhỏ gọi là nguyên tử.",
+           "From table salt on the kitchen counter to glowing neon signs and LED screens, everything around us is built from tiny building blocks called atoms."⟩
   concepts := ["nguyen-tu", "electron-lop", "ion"]
   core := [
-    ⟨"Với ion một electron, dùng thế Coulomb của hạt nhân điểm và bỏ qua chuyển động hạt nhân. Mốc năng lượng là electron tự do ở vô cực.", "For a one-electron ion use the potential of a point nucleus and neglect nuclear motion. Energy is zero for a free electron at infinity."⟩,
-    ⟨"$V(r)=-\\frac{Ze^2}{4\\pi\\epsilon_0r}$", "$V(r)=-\\frac{Ze^2}{4\\pi\\epsilon_0r}$"⟩,
-    ⟨"$E_n\\approx-13.6\\frac{Z^2}{n^2}\\,\\mathrm{eV}$", "$E_n\\approx-13.6\\frac{Z^2}{n^2}\\,\\mathrm{eV}$"⟩]
+    ⟨"Nguyên tử gồm hạt nhân (proton mang điện dương, thường kèm nơtron không mang điện) và lớp vỏ gồm các electron mang điện âm.",
+     "An atom consists of a nucleus (positively charged protons, usually with neutral neutrons) surrounded by negatively charged electrons."⟩,
+    ⟨"Nguyên tử trung hòa về điện vì số proton bằng số electron; số proton $Z$ quyết định tên nguyên tố ($Z = 11$ là natri, $Z = 17$ là clo).",
+     "An atom is electrically neutral because protons equal electrons; the proton number $Z$ defines the element ($Z = 11$ is sodium, $Z = 17$ is chlorine)."⟩,
+    ⟨"Lớp electron thứ $n$ chứa tối đa $2n^2$ electron ($2, 8, 18, \\dots$); riêng với 18 nguyên tố đầu, lớp 3 điền đến 8 trước khi bắt đầu sang lớp 4.",
+     "Shell $n$ holds at most $2n^2$ electrons ($2, 8, 18, \\dots$); for the first 18 elements, shell 3 fills to 8 before shell 4 begins."⟩,
+    ⟨"Số electron lớp ngoài cùng quyết định tính chất hóa học; nguyên tử mất hay nhận electron sẽ trở thành ion mang điện.",
+     "The outer-shell electrons govern chemical behaviour; losing or gaining electrons turns an atom into a charged ion."⟩
+  ]
   sections := [
-    { heading := ⟨"Bối cảnh", "Context"⟩, paras := [⟨"**Kiến thức cần có** · Thế năng điện và mức năng lượng", "**Prerequisites** · Electric potential energy and energy levels"⟩, ⟨"Các vạch phổ rời rạc đặt ra câu hỏi vì sao nguyên tử chỉ trao đổi một số mức năng lượng.", "Discrete spectral lines raised the question of why atoms exchange only certain energies."⟩] },
-    { heading := ⟨"Diễn giải mô hình", "Interpreting the model"⟩, paras := [
-      ⟨"$Z$ là số proton. $n$ là số lượng tử chính.", "$Z$ denotes proton number. $n$ denotes principal quantum number."⟩,
-      ⟨"$E_{\\rm bind}=0-E_n$", "$E_{\\rm bind}=0-E_n$"⟩,
-      ⟨"Điện tích hạt nhân lớn hơn làm bán kính đặc trưng giảm và độ lớn năng lượng liên kết tăng. Nguyên tử trung hòa nhiều electron còn có tương tác đẩy giữa các electron.", "Increasing nuclear charge shrinks the characteristic radius and increases binding energy. Neutral many-electron atoms also have electron repulsion."⟩] },
-    { heading := ⟨"Ví dụ tính toán", "Worked example"⟩, paras := [
-      ⟨"$\\mathrm{He}^+,\\quad Z=2,\\ n=2$", "$\\mathrm{He}^+,\\quad Z=2,\\ n=2$"⟩,
-      ⟨"$E_2=-13.6\\frac{2^2}{2^2}\\,\\mathrm{eV}=-13.6\\,\\mathrm{eV}$", "$E_2=-13.6\\frac{2^2}{2^2}\\,\\mathrm{eV}=-13.6\\,\\mathrm{eV}$"⟩] },
-    { heading := ⟨"Ứng dụng thực tế", "Practical application"⟩, paras := [⟨"Đèn quảng cáo chứa khí khác nhau phát màu khác nhau vì mỗi nguyên tử có các mức năng lượng riêng. Mô hình một electron giải thích nguồn gốc vạch sáng, còn phổ neon cần tính thêm tương tác nhiều electron.", "Gas signs glow in different colours because each atom has its own energy levels. The one-electron model illustrates spectral lines, while neon requires a treatment of interacting electrons."⟩] },
-    { heading := ⟨"Nghiên cứu liên quan", "Related research"⟩, paras := [⟨"Bohr gắn trạng thái dừng với chuyển mức phát xạ trong mô hình nguyên tử sơ khai.", "Bohr connected stationary states with radiative transitions in an early atomic model."⟩] }]
-  confusions := [⟨"Mô hình lớp electron trung hòa trong hình không phải phổ của ion một electron.", "The neutral shell illustration is distinct from the single-electron ion spectrum."⟩]
+    { heading := ⟨"Ba loại hạt", "Three kinds of particles"⟩
+      paras := [
+        ⟨"Nguyên tử được tạo thành từ ba loại hạt cơ bản. **Proton** (điện tích $+1$) và **nơtron** (điện tích $0$, phần lớn nguyên tử đều có trừ hiđro thường) tụ lại ở hạt nhân tại tâm. **Electron** (điện tích $-1$) chuyển động quanh hạt nhân.",
+         "An atom is built from three basic particles. **Protons** (charge $+1$) and **neutrons** (charge $0$, present in almost all atoms except ordinary hydrogen) sit tightly packed in the central nucleus. **Electrons** (charge $-1$) move around it."⟩,
+        ⟨"Một proton hoặc nơtron nặng gấp khoảng {q:nt-ti-so-khoi-luong} lần một electron, nên gần như toàn bộ khối lượng nguyên tử tập trung ở hạt nhân.",
+         "A proton or neutron is about {q:nt-ti-so-khoi-luong} times heavier than an electron, so nearly all of an atom's mass lives in its nucleus."⟩,
+        ⟨"Đường kính nguyên tử cỡ {q:nt-duong-kinh}. Hạt nhân nhỏ hơn nguyên tử hàng chục nghìn lần, nên phần lớn thể tích nguyên tử thực ra là khoảng trống.",
+         "An atom is about {q:nt-duong-kinh} across. The nucleus is tens of thousands of times smaller than the whole atom, so most of an atom is empty space."⟩
+      ]
+      bullets := []
+      table := some {
+        caption := ⟨"Ba loại hạt cấu tạo nên nguyên tử", "Three particles that build an atom"⟩
+        header := [⟨"Hạt", "Particle"⟩, ⟨"Điện tích", "Charge"⟩, ⟨"Vị trí", "Location"⟩]
+        rows := [
+          [.both "Proton", .both "$+1$", ⟨"Hạt nhân", "Nucleus"⟩],
+          [⟨"Nơtron", "Neutron"⟩, .both "$0$", ⟨"Hạt nhân", "Nucleus"⟩],
+          [.both "Electron", .both "$-1$", ⟨"Lớp vỏ", "Shells"⟩]
+        ]
+      } },
+    { heading := ⟨"Electron xếp thành lớp", "Electrons sit in shells"⟩
+      paras := [
+        ⟨"Electron không phân bố ngẫu nhiên mà xếp theo từng **lớp** (các mức năng lượng gần nhau; vòng tròn trong hình chỉ là cách vẽ trực quan). Sức chứa tối đa của lớp thứ $n$ tuân theo công thức $2n^2$: lớp 1 tối đa $2 \\cdot 1^2 = 2$, lớp 2 tối đa $2 \\cdot 2^2 = 8$, lớp 3 tối đa $2 \\cdot 3^2 = 18$ electron.",
+         "Electrons do not sit at random. They occupy **shells** of similar energy (concentric rings are a visual model). Shell $n$ has maximum capacity $2n^2$: shell 1 holds at most $2 \\cdot 1^2 = 2$, shell 2 at most $2 \\cdot 2^2 = 8$, and shell 3 at most $2 \\cdot 3^2 = 18$ electrons."⟩,
+        ⟨"Riêng với 18 nguyên tố đầu tiên (từ H đến Ar), các electron điền lần lượt vào lớp 1 (tối đa 2), lớp 2 (tối đa 8) và lớp 3 đến 8 electron — sau đó ở nguyên tố thứ 19 (kali), electron mới bắt đầu điền vào lớp 4 trước khi quay lại lấp nốt phần còn lại của lớp 3. Khi electron nhảy giữa các mức năng lượng, nguyên tử phát ra ánh sáng có màu đặc trưng — đó là nguyên lý của đèn neon và đèn LED.",
+         "For the first 18 elements (H through Ar), electrons fill shell 1 (up to 2), shell 2 (up to 8) and shell 3 up to 8 — then at element 19 (potassium), electrons start filling shell 4 before later completing the rest of shell 3. When electrons hop between energy levels, atoms emit light of characteristic colours — the physics behind neon signs and LEDs."⟩
+      ]
+      bullets := [
+        ⟨"Natri ($\\mathrm{Na}$, $Z = 11$): $11$ electron xếp $2, 8, 1$.", "Sodium ($\\mathrm{Na}$, $Z = 11$): $11$ electrons arranged $2, 8, 1$."⟩,
+        ⟨"Clo ($\\mathrm{Cl}$, $Z = 17$): $17$ electron xếp $2, 8, 7$.", "Chlorine ($\\mathrm{Cl}$, $Z = 17$): $17$ electrons arranged $2, 8, 7$."⟩,
+        ⟨"Agon ($\\mathrm{Ar}$, $Z = 18$): $18$ electron xếp $2, 8, 8$.", "Argon ($\\mathrm{Ar}$, $Z = 18$): $18$ electrons arranged $2, 8, 8$."⟩
+      ]
+      table := none },
+    { heading := ⟨"Ion: khi nguyên tử mất hoặc nhận electron", "Ions: when an atom loses or gains electrons"⟩
+      paras := [
+        ⟨"**Ion** là nguyên tử (hoặc nhóm nguyên tử) đã mất hay nhận thêm electron nên mang điện tích. **Số proton $Z$ không đổi**, vì thế nguyên tố vẫn giữ nguyên. Mất electron tạo **ion dương** (cation); nhận electron tạo **ion âm** (anion). Hạt muối ăn quen thuộc chính là mạng tinh thể gồm vô số ion $\\mathrm{Na^+}$ và $\\mathrm{Cl^-}$ hút nhau.",
+         "An **ion** is an atom (or group of atoms) that has lost or gained electrons and therefore carries a net charge. The **proton number $Z$ never changes**, so the element stays the same. Losing electrons makes a **positive ion** (cation); gaining electrons makes a **negative ion** (anion). Ordinary table salt is simply a crystal of $\\mathrm{Na^+}$ and $\\mathrm{Cl^-}$ ions attracting each other."⟩
+      ]
+      bullets := [
+        ⟨"Natri mất 1 electron: $\\mathrm{Na} \\to \\mathrm{Na^+} + e^-$ (còn $10$ electron, xếp $2, 8$).",
+         "Sodium loses 1 electron: $\\mathrm{Na} \\to \\mathrm{Na^+} + e^-$ ($10$ electrons left, arranged $2, 8$)."⟩,
+        ⟨"Clo nhận 1 electron: $\\mathrm{Cl} + e^- \\to \\mathrm{Cl^-}$ (có $18$ electron, xếp $2, 8, 8$ giống agon).",
+         "Chlorine gains 1 electron: $\\mathrm{Cl} + e^- \\to \\mathrm{Cl^-}$ ($18$ electrons, arranged $2, 8, 8$ like argon)."⟩
+      ]
+      table := none }
+  ]
+  confusions := [
+    ⟨"Electron không quay theo quỹ đạo tròn như hành tinh quanh Mặt Trời. Các vòng tròn trong hình là mô hình đơn giản hóa; vật lý lượng tử mô tả electron bằng đám mây xác suất.",
+     "Electrons do not orbit on circular tracks like planets around the Sun. The rings are a simplified model; quantum physics describes electrons as probability clouds."⟩,
+    ⟨"Lớp 3 không phải chỉ chứa tối đa 8 electron. Sức chứa thật của lớp 3 là $2 \\cdot 3^2 = 18$; chỉ riêng 18 nguyên tố đầu mới dừng ở $8$ trước khi lớp 4 bắt đầu.",
+     "Shell 3 does not hold at most 8 electrons. Its true capacity is $2 \\cdot 3^2 = 18$; only for the first 18 elements does it pause at $8$ before shell 4 starts."⟩,
+    ⟨"Đổi số electron chỉ tạo ra ion của cùng một nguyên tố. Muốn đổi sang nguyên tố khác phải đổi số proton $Z$.",
+     "Changing the electron count only makes an ion of the same element. Getting a different element requires changing the proton number $Z$."⟩
+  ]
   selfCheck := [
-    { q := ⟨"Tìm năng lượng photon khi ion heli một electron chuyển từ mức hai xuống mức một.", "Find the photon energy when singly ionized helium drops from level two to level one."⟩, a := ⟨"$E_\\gamma=13.6(2^2)(1-1/4)\\,\\mathrm{eV}=40.8\\,\\mathrm{eV}$", "$E_\\gamma=13.6(2^2)(1-1/4)\\,\\mathrm{eV}=40.8\\,\\mathrm{eV}$"⟩ },
-    { q := ⟨"Dùng công thức nào để kiểm tra nhận định đúng hoặc sai ở trên?", "Which calculation tests the true-or-false statement above?"⟩, a := ⟨"$E_1(2)/E_1(1)=2^2$", "$E_1(2)/E_1(1)=2^2$"⟩ }]
+    { q := ⟨"Natri có $Z = 11$. Nguyên tử trung hòa có bao nhiêu electron và xếp vào các lớp thế nào?",
+            "Sodium has $Z = 11$. How many electrons does a neutral atom have, and how are they arranged?"⟩,
+      a := ⟨"$11$ electron, xếp theo các lớp $2, 8, 1$.", "$11$ electrons, arranged $2, 8, 1$."⟩ },
+    { q := ⟨"Theo công thức $2n^2$, lớp electron thứ $3$ có sức chứa tối đa bao nhiêu electron?",
+            "By the formula $2n^2$, what is the maximum capacity of the 3rd electron shell?"⟩,
+      a := ⟨"$2 \\cdot 3^2 = 18$ electron (riêng với 18 nguyên tố đầu, lớp 3 điền đến $8$ trước khi mở lớp 4).",
+            "$2 \\cdot 3^2 = 18$ electrons (for the first 18 elements, shell 3 fills to $8$ before shell 4 starts)."⟩ },
+    { q := ⟨"Clo ($Z = 17$) nhận thêm 1 electron thì trở thành ion gì và có bao nhiêu electron?",
+            "Chlorine ($Z = 17$) gains one electron. Which ion does it become, and how many electrons does it have?"⟩,
+      a := ⟨"Ion âm $\\mathrm{Cl^-}$, có $18$ electron, xếp $2, 8, 8$ giống khí hiếm agon.",
+            "The negative ion $\\mathrm{Cl^-}$, with $18$ electrons arranged $2, 8, 8$ like argon."⟩ }
+  ]
   scene := {
     alt := ⟨"Mô hình nguyên tử: hạt nhân ở giữa, các electron chạy trên ba lớp vòng quanh.",
            "Atom model: a nucleus in the middle with electrons moving on three shells around it."⟩
     altLong := ⟨"Hạt nhân ở giữa gồm proton màu đỏ và nơtron màu xám. Ba vòng mờ là ba lớp electron, electron màu xanh chạy trên các vòng. Thanh trượt đổi số proton Z; ba nút chọn trung hòa, mất hoặc nhận 1 electron.",
                "The nucleus in the middle has red protons and grey neutrons. Three faint rings are the electron shells, with blue electrons moving on them. The slider changes the proton count Z; three buttons choose neutral, losing or gaining one electron."⟩
-    caption := ⟨"Kéo để xoay. Hạt nhân được vẽ to hơn thật rất nhiều để dễ nhìn. Thử đổi Z từ 1 đến 18 và xem các lớp electron đầy dần: 2, rồi 8, rồi 8.",
-               "Drag to rotate. The nucleus is drawn much larger than it really is, so it is easier to see. Try Z from 1 to 18 and watch the electron shells fill: 2, then 8, then 8."⟩
+    caption := ⟨"Kéo để xoay. Hạt nhân được vẽ to hơn thật rất nhiều để dễ nhìn. Thử đổi $Z$ từ $1$ đến $18$ để xem ba lớp đầu điền dần $2$, rồi $8$, rồi $8$, và bấm thử trạng thái mất hay nhận 1 electron.",
+               "Drag to rotate. The nucleus is drawn much larger than in reality so it is easy to see. Vary $Z$ from $1$ to $18$ to watch the first three shells fill $2$, $8$, $8$, and try losing or gaining 1 electron."⟩
     data := ["elements"]
     labels := [
       { key := "slider-z", text := ⟨"Số proton Z", "Number of protons Z"⟩ },
@@ -87,7 +147,7 @@ def lesson : Option Lesson := some {
       { key := "ro-particles", text := ⟨"Hạt", "Particles"⟩ },
       { key := "ro-shells", text := ⟨"Lớp electron", "Electron shells"⟩ },
       { key := "ro-charge", text := ⟨"Điện tích", "Charge"⟩ },
-      { key := "fmt-element", text := ⟨"{symbol} ({name}), Z: {z}", "{symbol} ({name}), Z: {z}"⟩ },
+      { key := "fmt-element", text := ⟨"{symbol} ({name}), Z = {z}", "{symbol} ({name}), Z = {z}"⟩ },
       { key := "fmt-particles", text := ⟨"{p} proton, {n} nơtron, {e} electron", "{p} protons, {n} neutrons, {e} electrons"⟩ },
       { key := "fmt-no-electrons", text := ⟨"không có electron", "no electrons"⟩ },
       { key := "fmt-neutral", text := ⟨"trung hòa (0)", "neutral (0)"⟩ },

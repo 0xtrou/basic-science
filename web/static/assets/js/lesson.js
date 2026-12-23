@@ -13,7 +13,7 @@ if (canvas) {
         canvas,
         new URL(page.math ? './math-models.js' : '../scenes/' + canvas.dataset.scene + '.js', import.meta.url).href,
         page,
-        Object.hasOwn(labs, canvas.dataset.scene),
+        false,
       );
     },
     { rootMargin: '200px' },

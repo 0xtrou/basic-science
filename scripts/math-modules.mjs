@@ -4,14 +4,14 @@ export const mathModules = [
     "en": "Mathematical Foundations",
     "end": 8,
     "reading": [
-      "MIT 6.1200J",
+      "MIT 6.1200J · Mathematics for Computer Science",
       "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/"
     ],
     "paper": {
-      "title": "Counterexamples in intuitionistic analysis using kripke's schema",
-      "authors": "Hull",
-      "year": 1969,
-      "doi": "10.1002/malq.19690151601"
+      "title": "Virtual Manipulatives and Students’ Counterexamples During Proving",
+      "authors": "Kotaro Komatsu, Keith Jones",
+      "year": 2019,
+      "doi": "10.1007/978-3-030-28483-1_16"
     }
   },
   {
@@ -24,7 +24,7 @@ export const mathModules = [
     ],
     "paper": {
       "title": "A study of accelerated Newton methods for multiple polynomial roots",
-      "authors": "Galántai, Hegedűs",
+      "authors": "Aurél Galántai, Csaba J. Hegedűs",
       "year": 2009,
       "doi": "10.1007/s11075-009-9332-x"
     }
@@ -39,7 +39,7 @@ export const mathModules = [
     ],
     "paper": {
       "title": "A visual proof of the Cauchy–Schwarz inequality",
-      "authors": "Le",
+      "authors": "Tuan Minh Le",
       "year": 2026,
       "doi": "10.1080/00255572.2025.2605545"
     }
@@ -49,14 +49,14 @@ export const mathModules = [
     "en": "Geometry",
     "end": 48,
     "reading": [
-      "MIT 18.900",
+      "MIT 18.900 · Geometry and Topology in the Plane",
       "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/"
     ],
     "paper": {
-      "title": "On the Möbius geometry of Euclidean triangles",
-      "authors": "Hertrich-Jeromin, King, O'Hara",
-      "year": 2013,
-      "doi": "10.4171/em/228"
+      "title": "Triangle Relations",
+      "authors": "David Gans",
+      "year": 1973,
+      "doi": "10.1016/b978-0-12-274850-9.50010-6"
     }
   },
   {
@@ -64,14 +64,14 @@ export const mathModules = [
     "en": "Linear Algebra",
     "end": 58,
     "reading": [
-      "MIT 18.06",
+      "MIT 18.06 · Linear Algebra",
       "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/"
     ],
     "paper": {
-      "title": "Simultaneous singular value decomposition",
-      "authors": "Maehara, Murota",
-      "year": 2011,
-      "doi": "10.1016/j.laa.2011.01.007"
+      "title": "Assistant teaching of linear algebra based on geometric interpretation and practical application",
+      "authors": "Li Wang, Xiqiang Liu, Gui Zhang",
+      "year": 2019,
+      "doi": "10.1145/3369255.3369316"
     }
   },
   {
@@ -79,14 +79,14 @@ export const mathModules = [
     "en": "Calculus",
     "end": 72,
     "reading": [
-      "OpenStax Calculus Volume 1",
+      "OpenStax Calculus Volumes 1–3",
       "https://openstax.org/details/books/calculus-volume-1"
     ],
     "paper": {
-      "title": "Numerical integration on 2D/3D arbitrary domains: Adaptive quadrature/cubature rule for domains with curved boundaries",
-      "authors": "Niknejadi, Boroomand",
-      "year": 2025,
-      "doi": "10.1016/j.cad.2024.103807"
+      "title": "Geometric series, Descartes, and the fundamental theorem of calculus",
+      "authors": "Jeff D. Farmer",
+      "year": 2000,
+      "doi": "10.2307/3621653"
     }
   },
   {
@@ -94,12 +94,12 @@ export const mathModules = [
     "en": "Differential Equations",
     "end": 80,
     "reading": [
-      "MIT 18.03",
+      "MIT 18.03 · Differential Equations",
       "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/"
     ],
     "paper": {
       "title": "Runge–Kutta methods for linear ordinary differential equations",
-      "authors": "Zingg, Chisholm",
+      "authors": "D. W. Zingg, T. T. Chisholm",
       "year": 1999,
       "doi": "10.1016/s0168-9274(98)00129-9"
     }
@@ -114,7 +114,7 @@ export const mathModules = [
     ],
     "paper": {
       "title": "Confidence intervals for a binomial proportion",
-      "authors": "Vollset",
+      "authors": "Stein Emil Vollset",
       "year": 1993,
       "doi": "10.1002/sim.4780120902"
     }
@@ -124,14 +124,14 @@ export const mathModules = [
     "en": "Discrete Mathematics",
     "end": 121,
     "reading": [
-      "MIT 6.1200J",
+      "MIT 6.1200J · Mathematics for Computer Science",
       "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/"
     ],
     "paper": {
-      "title": "A note on k-shortest paths problem",
-      "authors": "Gravin, Chen",
-      "year": 2010,
-      "doi": "10.1002/jgt.20510"
+      "title": "A note on two problems in connexion with graphs",
+      "authors": "E. W. Dijkstra",
+      "year": 1959,
+      "doi": "10.1007/bf01386390"
     }
   }
 ];
