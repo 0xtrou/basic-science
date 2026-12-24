@@ -400,4 +400,92 @@ export const practice = {
     vi: 'Với vật $5\\,\\mathrm{kg}$, $L = 35\\,\\mathrm{cm}$ và $d = 7\\,\\mathrm{cm}$, lực cơ khoảng $300\\,\\mathrm{N}$.',
     en: 'With a $5\\,\\mathrm{kg}$ load, $L = 35\\,\\mathrm{cm}$ and $d = 7\\,\\mathrm{cm}$, the muscle force is about $300\\,\\mathrm{N}$.',
   }],
+  'chuoi-fourier': [true, {
+    vi: 'Tổng $10$ số hạng đầu $S_{10}(\\frac{\\pi}{2}) \\approx 0.9682$ nhỏ hơn $1$, nên riêng tổng này nằm dưới mức $1$ ở điểm giữa đỉnh phẳng.',
+    en: 'The sum of the first $10$ terms, $S_{10}(\\frac{\\pi}{2}) \\approx 0.9682$, is below $1$, so this particular sum sits under the level $1$ at the middle of the flat top.',
+  }],
+  'xich-markov': [false, {
+    vi: 'Hôm nay nắng thì xác suất nắng sau $2$ ngày bằng $0.8$, vì xác suất nắng giữ nguyên $0.8$ qua mỗi ngày.',
+    en: 'If today is sunny, the chance of sun after $2$ days is $0.8$, because the chance of sun stays at $0.8$ each day.',
+  }],
+  'mat-ma-khoa-cong-khai': [true, {
+    vi: 'Với $n = 33$ và $e = 3$, tin $m = 4$ được mã thành $c = 31$, vì $4^{3} = 64 = 33 + 31$.',
+    en: 'With $n = 33$ and $e = 3$, the message $m = 4$ is encoded as $c = 31$, because $4^{3} = 64 = 33 + 31$.',
+  }],
+  'entropy-va-thong-tin': [false, {
+    vi: 'Đồng xu có xác suất ngửa $0.9$ có entropy lớn hơn đồng xu cân, vì đồng xu lệch luôn cho nhiều thông tin hơn mỗi lần tung.',
+    en: 'A coin with heads probability $0.9$ has larger entropy than a fair coin, because a biased coin always gives more information per toss.',
+  }],
+  'chuyen-dong-tron-va-ve-tinh': [false, {
+    vi: 'Vệ tinh ở độ cao $400\\,\\mathrm{km}$ bay với vận tốc khoảng $7.67\\,\\mathrm{km/s}$ thì một vòng quanh Trái Đất mất khoảng $60$ phút.',
+    en: 'A satellite at $400\\,\\mathrm{km}$ moving at about $7.67\\,\\mathrm{km/s}$ takes about $60$ minutes for one lap of the Earth.',
+  }],
+  'vi-sao-may-bay-bay-duoc': [true, {
+    vi: 'Với cùng cánh $S = 120\\,\\mathrm{m^2}$ và cùng hệ số $C = 1.5$, máy bay ở $140\\,\\mathrm{m/s}$ có lực nâng gấp bốn lần ở $70\\,\\mathrm{m/s}$.',
+    en: 'With the same wing $S = 120\\,\\mathrm{m^2}$ and the same coefficient $C = 1.5$, an aircraft at $140\\,\\mathrm{m/s}$ has four times the lift it has at $70\\,\\mathrm{m/s}$.',
+  }],
+  'tan-sac-va-mau-sac': [false, {
+    vi: 'Thủy tinh có chiết suất lớn hơn với ánh sáng đỏ, nên tia đỏ bị lệch nhiều hơn tia tím khi đi qua lăng kính.',
+    en: 'Glass has a larger refractive index for red light, so the red ray bends more than the violet ray through a prism.',
+  }],
+  'dao-dong-va-cong-huong': [true, {
+    vi: 'Con lắc đơn dài $1\\,\\mathrm{m}$ có chu kì khoảng $2\\,\\mathrm{s}$, và khi thay quả nặng bằng quả nặng khác khối lượng thì chu kì này không đổi.',
+    en: 'A simple pendulum $1\\,\\mathrm{m}$ long has a period of about $2\\,\\mathrm{s}$, and replacing the bob with one of a different mass leaves this period unchanged.',
+  }],
+  'dong-co-nhiet-va-tu-lanh': [false, {
+    vi: 'Với nguồn nóng $600\\,\\mathrm{K}$ và nguồn lạnh $300\\,\\mathrm{K}$, một động cơ có hiệu suất $60\\%$ là khả thi về nguyên tắc.',
+    en: 'With a hot source at $600\\,\\mathrm{K}$ and a cold source at $300\\,\\mathrm{K}$, an engine with $60\\%$ efficiency is possible in principle.',
+  }],
+  'thuyet-tuong-doi-hep': [true, {
+    vi: 'Ở tốc độ $0.1c$, hệ số $\\gamma$ xấp xỉ $1.005$, nên hiệu ứng giãn thời gian nhỏ nhưng vẫn khác không.',
+    en: 'At a speed of $0.1c$, the factor $\\gamma$ is about $1.005$, so the time-dilation effect is small but not zero.',
+  }],
+  'clo-iot-va-halogen': [false, {
+    vi: 'Ở $\\mathrm{pH} = 8.5$, khoảng $50\\%$ clo tự do ở dạng $\\mathrm{HOCl}$.',
+    en: 'At $\\mathrm{pH} = 8.5$, about $50\\%$ of the free chlorine is $\\mathrm{HOCl}$.',
+  }],
+  'luu-huynh-va-mua-axit': [true, {
+    vi: 'Nước mưa sạch có $\\mathrm{pH}$ khoảng $5.6$ vì hòa tan $\\mathrm{CO_2}$ trong không khí, nên vẫn thấp hơn $7$.',
+    en: 'Clean rain has $\\mathrm{pH}$ about $5.6$ because it dissolves $\\mathrm{CO_2}$ from air, so it is still below $7$.',
+  }],
+  'thuy-tinh-gom-xi-mang': [false, {
+    vi: 'Nung $100\\,\\mathrm{kg}$ đá vôi nguyên chất thải tối đa $100\\,\\mathrm{kg}$ $\\mathrm{CO_2}$.',
+    en: 'Heating $100\\,\\mathrm{kg}$ of pure limestone releases at most $100\\,\\mathrm{kg}$ of $\\mathrm{CO_2}$.',
+  }],
+  'dong-phan': [true, {
+    vi: 'Ankan $\\mathrm{C_4H_{10}}$ có $2$ đồng phân cấu tạo, còn $\\mathrm{C_3H_8}$ chỉ có $1$.',
+    en: 'The alkane $\\mathrm{C_4H_{10}}$ has $2$ structural isomers, while $\\mathrm{C_3H_8}$ has only $1$.',
+  }],
+  'chuan-do-va-dung-dich-dem': [false, {
+    vi: 'Dung dịch đệm giữ $\\mathrm{pH}$ không đổi tuyệt đối dù thêm bao nhiêu axit hoặc bazơ.',
+    en: 'A buffer keeps its $\\mathrm{pH}$ exactly constant however much acid or base is added.',
+  }],
+  'nito-amoniac-phan-bon': [false, {
+    vi: 'Bao phân $50\\,\\mathrm{kg}$ ghi 16-16-8 chứa $16\\,\\mathrm{kg}$ $\\mathrm{P_2O_5}$.',
+    en: 'A $50\\,\\mathrm{kg}$ bag labelled 16-16-8 contains $16\\,\\mathrm{kg}$ of $\\mathrm{P_2O_5}$.',
+  }],
+  'dieu-hoa-gen': [false, {
+    vi: 'Với mô hình $A = 100x^2/(1+x^2)$, khi $x = 3$ thì mức bật $A$ đạt khoảng $96\\%$.',
+    en: 'With the model $A = 100x^2/(1+x^2)$, when $x = 3$ the activity $A$ reaches about $96\\%$.',
+  }],
+  'cong-nghe-gen': [true, {
+    vi: 'Với hiệu suất $E = 50$, số bản sau $30$ chu kì PCR từ một phân tử là $1.5^{30} \\approx 1.9 \\times 10^5$.',
+    en: 'With efficiency $E = 50$, the number of copies after $30$ PCR cycles from one molecule is $1.5^{30} \\approx 1.9 \\times 10^5$.',
+  }],
+  'ung-thu': [false, {
+    vi: 'Theo mô hình $R(t) = (t/40)^6$, tỉ lệ ở tuổi $50$ so với tuổi $40$ là khoảng $10$ lần.',
+    en: 'In the model $R(t) = (t/40)^6$, the rate at age $50$ compared with age $40$ is about $10$ times.',
+  }],
+  'cay-phat-sinh-su-song': [true, {
+    vi: 'Nếu hai nhánh ADN ti thể khác nhau $6\\%$ các vị trí, công thức $T = d/2$ cho thời gian tách khoảng $3$ triệu năm.',
+    en: 'If two mitochondrial DNA lineages differ at $6\\%$ of sites, the formula $T = d/2$ gives a split about $3$ million years ago.',
+  }],
+  'chu-trinh-cacbon-va-nito': [false, {
+    vi: 'Mỗi $1$ ppm mức tăng $\\mathrm{CO_2}$ tương ứng với khoảng $4.2$ tỉ tấn C ở lại khí quyển.',
+    en: 'Each $1$ ppm rise in $\\mathrm{CO_2}$ corresponds to about $4.2$ billion tonnes of C staying in the air.',
+  }],
+  'da-dang-sinh-hoc': [true, {
+    vi: 'Với $z = 0.25$, nếu còn $25\\%$ diện tích rừng thì mô hình cho khoảng $71\\%$ số loài còn lại.',
+    en: 'With $z = 0.25$, if $25\\%$ of the forest area remains, the model gives about $71\\%$ of species remaining.',
+  }],
 };

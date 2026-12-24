@@ -1,6 +1,6 @@
 # Mathematics · Learn Academy
 
-129 bài trong 10 học phần, gồm 31 bài toán rời rạc.
+133 bài trong 11 học phần, gồm 31 bài toán rời rạc.
 
 ## Lộ trình ưu tiên
 
@@ -168,3 +168,10 @@ Mỗi bài dự kiến có bản Anh và Việt, kiến thức tiên quyết, l�
 - [x] Tối giản mạch bằng bản đồ Karnaugh
 - [x] Ôtômát hữu hạn và ngôn ngữ chính quy
 - [x] Văn phạm phi ngữ cảnh và cây phân tích
+
+## 11. Toán ứng dụng · Applied Mathematics (4)
+
+- [x] Chuỗi Fourier
+- [x] Xích Markov
+- [x] Mật mã khóa công khai RSA
+- [x] Entropy và lượng thông tin

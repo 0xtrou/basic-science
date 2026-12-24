@@ -33,7 +33,7 @@ export function graph(ctx, [min, max, value, step], evaluate, view) {
   );
   const output = ctx.ui.readout(ctx.t('result'));
   const fmt = new Intl.NumberFormat(ctx.lang, { maximumSignificantDigits: 5 }).format;
-  const discrete = ['n', 'ℓ', 'Z', 'e⁻'].includes(ctx.t('first'));
+  const discrete = ['n', 'ℓ', 'Z', 'e⁻', 'm'].includes(ctx.t('first'));
   const count = discrete ? max - min : 400;
   const values = Array.from({ length: count + 1 }, (_, i) => evaluate(min + ((max - min) * i) / count));
   const low = Math.min(...values),
