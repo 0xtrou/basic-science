@@ -60,7 +60,7 @@ Follow `brief.md`. In your practice and image file names, <letter> is F.
 | `ch-rieng` | Con lắc đơn dao động nhỏ có chu kì T = 2π√(l/g), không phụ thuộc khối lượng | none | ly 12 |
 | `ch-cong-huong` | Cộng hưởng xảy ra khi tần số lực cưỡng bức gần bằng tần số riêng của hệ | none | ly 12 |
 | `ch-khuech-dai` | Với hệ số tắt 0.1, đẩy đúng tần số riêng cho biên độ gấp 5 lần khi đẩy rất chậm | `⟨5, 0, ""⟩` | ly 12 |
-| `ch-tacoma` | Cầu Tacoma Narrows sập năm 1940 do dao động tự kích trong gió, không phải cộng hưởng cưỡng bức đơn giản | none | ext:Billah, K. Y. and Scanlan, R. H. (1991). Resonance, Tacoma Narrows bridge failure, and undergraduate physics textbooks. American Journal of Physics 59(2), 118-124. |
+| `ch-tacoma` | Cầu Tacoma Narrows sập năm 1940 do dao động tự kích trong gió, không phải cộng hưởng cưỡng bức đơn giản | none | ext:Green, D. and Unruh, W. G. (2006). The failure of the Tacoma Bridge: A physical model. American Journal of Physics 74(8), 706-716. |
 
 ## dong-co-nhiet-va-tu-lanh
 
