@@ -54,7 +54,7 @@ def lesson : Option Lesson := some {
   core := [
     ⟨"Nhiễm sắc thể là ADN cuộn cùng prôtêin; mỗi loài có bộ $2n$ riêng, như người $2n = 46$ và ruồi giấm $2n = 8$. Số nhiễm sắc thể không cho biết loài nào tiến hóa hơn.", "Chromosomes are DNA wound around protein; each species has its own $2n$, such as $2n = 46$ in humans and $2n = 8$ in fruit flies. The chromosome count does not show which species is more evolved."⟩,
     ⟨"**Nguyên phân**: $1$ tế bào $2n$ cho $2$ tế bào $2n$ giống hệt, dùng để lớn lên và thay thế tế bào cũ. Sau $n$ lần, số tế bào là $2^n$.", "**Mitosis**: $1$ cell ($2n$) gives $2$ identical cells ($2n$), used for growth and replacement. After $n$ rounds the count is $2^n$."⟩,
-    ⟨"**Giảm phân**: $1$ tế bào $2n$ cho $4$ giao tử $n$; thụ tinh ghép hai giao tử $n$ lại thành $2n$.", "**Meiosis**: $1$ cell ($2n$) gives $4$ gametes ($n$); fertilisation joins two gametes ($n$) back into $2n$."⟩,
+    ⟨"**Giảm phân**: $1$ tế bào $2n$ cho $4$ tế bào con $n$ (ở nam thành $4$ tinh trùng; ở nữ chỉ $1$ thành trứng); thụ tinh ghép hai giao tử $n$ lại thành $2n$.", "**Meiosis**: $1$ cell ($2n$) gives $4$ cells with $n$ (in males four sperm; in females only one becomes an egg); fertilisation joins two gametes ($n$) back into $2n$."⟩,
     ⟨"Mỗi cặp nhiễm sắc thể phân li độc lập, nên một người có thể tạo khoảng $2^{23} \\approx 8.4$ triệu loại giao tử, chưa kể trao đổi chéo.", "Each chromosome pair segregates independently, so one person can make about $2^{23} \\approx 8.4$ million kinds of gamete, before counting crossing over."⟩]
   sections := [
     { heading := ⟨"Nguyên phân: từ một thành hai, rồi thành nhiều", "Mitosis: one becomes two, then many"⟩, paras := [
@@ -84,7 +84,7 @@ def lesson : Option Lesson := some {
     ⟨"Giảm phân không làm mất gen: nó chia các cặp nhiễm sắc thể ngẫu nhiên, nên mỗi giao tử vẫn nhận một chiếc từ mỗi cặp.", "Meiosis does not lose genes: it separates chromosome pairs at random, so each gamete still gets one chromosome from every pair."⟩,
     ⟨"Nhiễm sắc thể giới tính XX hay XY chỉ là một cặp trong $23$ cặp của người.", "The sex chromosomes, XX or XY, are only one pair among the $23$ pairs in humans."⟩]
   selfCheck := [
-    { q := ⟨"Tế bào gan người có bao nhiêu nhiễm sắc thể, và tinh trùng có bao nhiêu?", "How many chromosomes does a human liver cell have, and how many does a sperm cell have?"⟩, a := ⟨"Tế bào gan là tế bào $2n$ nên có $46$; tinh trùng là giao tử $n$ nên có $23$.", "A liver cell is $2n$, so $46$; a sperm cell is a gamete with $n$, so $23$."⟩ },
+    { q := ⟨"Tế bào da người có bao nhiêu nhiễm sắc thể, và tinh trùng có bao nhiêu?", "How many chromosomes does a human skin cell have, and how many does a sperm cell have?"⟩, a := ⟨"Tế bào da là tế bào $2n$ nên có $46$; tinh trùng là giao tử $n$ nên có $23$.", "A skin cell is $2n$, so $46$; a sperm cell is a gamete with $n$, so $23$."⟩ },
     { q := ⟨"Đậu Hà Lan có $2n = 14$. Nếu chỉ tính sự phân li độc lập của các cặp nhiễm sắc thể, cây tạo được bao nhiêu loại giao tử?", "Garden peas have $2n = 14$. Counting only independent assortment of the chromosome pairs, how many kinds of gamete can a plant make?"⟩, a := ⟨"Có $7$ cặp, mỗi cặp cho $2$ khả năng, nên $2^7 = 128$ loại giao tử.", "There are $7$ pairs, each with $2$ options, so $2^7 = 128$ kinds of gamete."⟩ },
     { q := ⟨"Sau hai lần nguyên phân liên tiếp từ một tế bào, có bao nhiêu tế bào?", "After two rounds of mitosis in a row from one cell, how many cells are there?"⟩, a := ⟨"$N = 2^2 = 4$ tế bào.", "$N = 2^2 = 4$ cells."⟩ }]
   scene := {

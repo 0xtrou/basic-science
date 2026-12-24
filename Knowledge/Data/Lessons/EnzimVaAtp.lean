@@ -29,8 +29,8 @@ def facts : List Fact := [
                   "While not yet denatured, each $10\\,^\\circ\\mathrm{C}$ rise makes an enzyme reaction about $2$ times faster."⟩,
     quantity := some ⟨2, 0, ""⟩, sources := [ext citeBerg] },
   { id := "ez-nhiet-bien-tinh", concept := "enzim",
-    statement := ⟨"Trên khoảng $45$ đến $50\\,^\\circ\\mathrm{C}$, đa số enzim của người bị biến tính (mất hình dạng) và mất tác dụng.",
-                  "Above roughly $45$ to $50\\,^\\circ\\mathrm{C}$, most human enzymes denature (lose their shape) and stop working."⟩,
+    statement := ⟨"Trên khoảng $45$ đến $50\\,^\\circ\\mathrm{C}$, nhiều enzim của người bị biến tính (mất hình dạng) và mất tác dụng.",
+                  "Above roughly $45$ to $50\\,^\\circ\\mathrm{C}$, many human enzymes denature (lose their shape) and stop working."⟩,
     quantity := some ⟨47, 0, "°C"⟩, sources := [ext citeBerg] },
   { id := "ez-atp-nang-luong", concept := "atp",
     statement := ⟨"Thủy phân $1\\,\\mathrm{mol}$ ATP thành ADP giải phóng khoảng $7.3\\,\\mathrm{kcal}$.",
@@ -64,7 +64,7 @@ def lesson : Option Lesson := some {
       ⟨"Trong đó $v$ là tốc độ phản ứng, $V_{\\max}$ là tốc độ tối đa khi enzim đã bão hòa, $[S]$ là nồng độ cơ chất ($\\mathrm{mM}$), còn $K_m$ là nồng độ cơ chất cho nửa tốc độ tối đa ($\\mathrm{mM}$). Mô hình giả định chỉ có một cơ chất, lượng enzim cố định và phản ứng đã ổn định. Giá trị $K_m = 2\\,\\mathrm{mM}$ dùng ở đây là số minh họa, không phải số đo của một enzim cụ thể.", "Here $v$ is the reaction rate, $V_{\\max}$ the maximum rate when the enzyme is saturated, $[S]$ the substrate concentration ($\\mathrm{mM}$) and $K_m$ the substrate concentration giving half of $V_{\\max}$ ($\\mathrm{mM}$). The model assumes one substrate, a fixed amount of enzyme and a steady reaction. The value $K_m = 2\\,\\mathrm{mM}$ used here is illustrative, not measured for any particular enzyme."⟩,
       ⟨"Ví dụ: với $[S] = 2\\,\\mathrm{mM}$, $\\dfrac{v}{V_{\\max}} = \\dfrac{2}{2 + 2} = 50\\,\\%$. Enzim đang bận một nửa.", "Example: with $[S] = 2\\,\\mathrm{mM}$, $\\dfrac{v}{V_{\\max}} = \\dfrac{2}{2 + 2} = 50\\,\\%$. Half the enzymes are busy."⟩] },
     { heading := ⟨"Nhiệt độ và pH: vùng làm việc tốt nhất", "Temperature and pH: the best working zone"⟩, paras := [
-      ⟨"Nếu không bị biến tính, cứ nóng thêm $10\\,^\\circ\\mathrm{C}$ thì phản ứng enzim nhanh lên khoảng $2$ lần. Nhưng trên khoảng $45$ đến $50\\,^\\circ\\mathrm{C}$, đa số enzim của người bị biến tính và mất tác dụng. Mỗi enzim có một pH tối ưu riêng:", "If it is not denatured, each $10\\,^\\circ\\mathrm{C}$ rise speeds an enzyme reaction about $2$ times. Above roughly $45$ to $50\\,^\\circ\\mathrm{C}$, most human enzymes denature and stop working. Each enzyme has its own best pH:"⟩],
+      ⟨"Nếu không bị biến tính, cứ nóng thêm $10\\,^\\circ\\mathrm{C}$ thì phản ứng enzim nhanh lên khoảng $2$ lần. Nhưng trên khoảng $45$ đến $50\\,^\\circ\\mathrm{C}$, nhiều enzim của người bị biến tính và mất tác dụng. Mỗi enzim có một pH tối ưu riêng:", "If it is not denatured, each $10\\,^\\circ\\mathrm{C}$ rise speeds an enzyme reaction about $2$ times. Above roughly $45$ to $50\\,^\\circ\\mathrm{C}$, many human enzymes denature and stop working. Each enzyme has its own best pH:"⟩],
       table := some {
         caption := ⟨"Ba enzim tiêu hóa và pH tối ưu", "Three digestive enzymes and their optimum pH"⟩
         header := [⟨"Enzim", "Enzyme"⟩, ⟨"Nơi làm việc", "Where it works"⟩, ⟨"pH tối ưu", "Optimum pH"⟩]

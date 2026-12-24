@@ -79,7 +79,7 @@ def lesson : Option Lesson := some {
       ⟨"Một chuỗi $10$ axit amin có $20^{10} \\approx 1.0 \\times 10^{13}$ cách sắp xếp khác nhau. Mỗi cách có thể cho một prôtêin với chức năng riêng, nên bảng chữ cái nhỏ vẫn đủ tạo ra đa dạng lớn.", "A chain of $10$ amino acids has $20^{10} \\approx 1.0 \\times 10^{13}$ possible orders. Each order can give a protein with its own function, so a small alphabet still builds great variety."⟩] }]
   confusions := [
     ⟨"Chất hữu cơ không có nghĩa là sạch hay tự nhiên: 'hữu cơ' thường chỉ hợp chất có cacbon.", "'Organic' does not mean clean or natural: it usually means a compound containing carbon."⟩,
-    ⟨"Lipit không được nối từ những mắt xích giống nhau như prôtêin, nên đừng xem mỡ là một chuỗi đa phân tử.", "Lipids are not joined from identical repeating units like proteins, so do not treat fat as a polymer chain."⟩,
+    ⟨"Lipit không được nối từ những mắt xích giống nhau như prôtêin, nên đừng xem mỡ là một chuỗi polime.", "Lipids are not joined from identical repeating units like proteins, so do not treat fat as a polymer chain."⟩,
     ⟨"Nước không cung cấp năng lượng, nhưng thiếu nước thì mọi phản ứng sống đều dừng lại.", "Water does not supply energy, but without water every living reaction stops."⟩]
   selfCheck := [
     { q := ⟨"C, H, O và N cộng lại chiếm bao nhiêu phần trăm khối lượng cơ thể?", "What percentage of body mass do C, H, O and N make up together?"⟩, a := ⟨"$65 + 18 + 10 + 3 = 96$, tức khoảng $96\\,\\%$.", "$65 + 18 + 10 + 3 = 96$, or about $96\\,\\%$."⟩ },

@@ -15,7 +15,7 @@ def facts : List Fact := [
     statement := ⟨"Chỉ khoảng $10\\%$ năng lượng của một bậc dinh dưỡng được truyền lên bậc kế tiếp; phần còn lại mất đi làm nhiệt hô hấp hoặc chưa được ăn.",
                   "Only about $10\\%$ of the energy at one feeding level passes to the next level; the rest is lost as respiratory heat or is never eaten."⟩,
     quantity := some ⟨10, 0, "%"⟩,
-    sources := [ext "Lindeman, R. L. (1942). The trophic-dynamic aspect of ecology. Ecology 23, 399-417."] },
+    sources := [ext "Pauly, D. and Christensen, V. (1995). Primary production required to sustain global fisheries. Nature 374, 255-257."] },
   { id := "st-so-bac", concept := "nang-luong-sinh-thai",
     statement := ⟨"Vì vậy chuỗi thức ăn thường chỉ có $4$ đến $5$ bậc.",
                   "As a result, food chains usually have only $4$ to $5$ levels."⟩,

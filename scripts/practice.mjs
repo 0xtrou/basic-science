@@ -221,8 +221,8 @@ export const practice = {
     en: 'At $20\\,^\\circ\\mathrm{C}$, $100\\,\\mathrm{g}$ of water dissolves at most about $50\\,\\mathrm{g}$ of NaCl.',
   }],
   'hidrocacbon-va-nhien-lieu': [true, {
-    vi: 'Với mọi ankan $\\mathrm{C_nH_{2n+2}}$ có $n \\geq 1$, đốt cháy hoàn toàn $1\\,\\mathrm{kg}$ nhiên liệu thải ra ít hơn $3.14\\,\\mathrm{kg}$ $\\mathrm{CO_2}$.',
-    en: 'For every alkane $\\mathrm{C_nH_{2n+2}}$ with $n \\geq 1$, complete combustion of $1\\,\\mathrm{kg}$ of fuel releases less than $3.14\\,\\mathrm{kg}$ of $\\mathrm{CO_2}$.',
+    vi: 'Với mọi ankan $\\mathrm{C_nH_{2n+2}}$ có $n \\geq 1$, đốt cháy hoàn toàn $1\\,\\mathrm{kg}$ nhiên liệu thải ra ít hơn $3.15\\,\\mathrm{kg}$ $\\mathrm{CO_2}$.',
+    en: 'For every alkane $\\mathrm{C_nH_{2n+2}}$ with $n \\geq 1$, complete combustion of $1\\,\\mathrm{kg}$ of fuel releases less than $3.15\\,\\mathrm{kg}$ of $\\mathrm{CO_2}$.',
   }],
   'toc-do-phan-ung-va-can-bang': [false, {
     vi: 'Chất xúc tác làm tăng hằng số cân bằng $K$, nên hiệu suất của phản ứng thuận nghịch cao hơn.',

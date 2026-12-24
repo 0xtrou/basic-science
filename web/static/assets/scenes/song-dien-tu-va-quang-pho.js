@@ -2,8 +2,8 @@ import { graph } from '../js/diagram.js';
 
 export const evaluate = (l) => 299792.458 / l;
 export const key = [
-  'Dải màu chạy từ tím 380 nm tới đỏ 760 nm. Hai sóng vuông góc là điện trường và từ trường, vẽ dài gấp khoảng hai triệu lần. Màu dải chỉ gần đúng.',
-  'The strip runs from violet at 380 nm to red at 760 nm. The two perpendicular waves are the electric and magnetic fields, magnified about two million times. Strip colours are approximate.',
+  'Dải màu chạy từ tím 380 nm tới đỏ 760 nm. Hai sóng vuông góc là điện trường và từ trường, vẽ dài gấp hàng chục nghìn lần. Màu dải chỉ gần đúng.',
+  'The strip runs from violet at 380 nm to red at 760 nm. The two perpendicular waves are the electric and magnetic fields, magnified tens of thousands of times. Strip colours are approximate.',
 ];
 const draw = (k, { x, y, u, v }) => {
   const hue = [0x7b2cff, 0x3b4dff, 0x1f9bff, 0x18d8c8, 0x35d04a, 0xa8e022, 0xffe11f, 0xffa61f, 0xff5a1f, 0xff2a1f, 0xd01a1a, 0x8f1010];

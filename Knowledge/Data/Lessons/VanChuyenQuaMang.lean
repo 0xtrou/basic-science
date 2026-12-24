@@ -22,7 +22,7 @@ def facts : List Fact := [
                   "A $0.9\\,\\%$ NaCl solution is isotonic with blood, so red cells neither swell nor shrink."⟩,
     quantity := some ⟨9, -1, "%"⟩, sources := [sinh 8] },
   { id := "vc-nong-do-mau", concept := "khuech-tan-tham-thau",
-    statement := ⟨"Máu có nồng độ chất tan khoảng $0.3\\,\\mathrm{mol}$ hạt trên lít (thẩm thấu mol); đây là con số kiểm tra đối với NaCl $0.9\\,\\%$ (khoảng $0.154\\,\\mathrm{mol}$ NaCl, phân li thành $2$ ion).",
+    statement := ⟨"Máu có nồng độ chất tan khoảng $0.3\\,\\mathrm{mol}$ hạt trên lít (thẩm thấu mol); con số này khớp với NaCl $0.9\\,\\%$ (khoảng $0.154\\,\\mathrm{mol}$ NaCl, phân li thành $2$ ion).",
                   "Blood has a solute concentration of about $0.3\\,\\mathrm{mol}$ of particles per litre (osmolarity); this checks against $0.9\\,\\%$ NaCl (about $0.154\\,\\mathrm{mol}$ NaCl, which splits into $2$ ions)."⟩,
     quantity := some ⟨3, -1, "mol/L"⟩ },
   { id := "vc-khuech-tan", concept := "khuech-tan-tham-thau",
@@ -66,8 +66,8 @@ def lesson : Option Lesson := some {
       ⟨"Khuếch tán và thẩm thấu không cần năng lượng vì chúng đi theo chiều nồng độ giảm. Bơm natri–kali thì khác: mỗi chu trình đẩy $3$ ion Na⁺ ra ngoài và đưa $2$ ion K⁺ vào trong, ngược chiều nồng độ, và tốn $1$ phân tử ATP. Năng lượng lấy từ phản ứng thủy phân ATP.", "Diffusion and osmosis need no energy because they follow the concentration gradient. The sodium–potassium pump does not: each cycle pushes $3$ Na⁺ out and brings $2$ K⁺ in, against the gradient, using $1$ ATP. The energy comes from ATP hydrolysis."⟩] }]
   confusions := [
     ⟨"Nước không đi về phía loãng hơn; nó đi về phía có nhiều chất tan hơn (ưu trương).", "Water does not move toward the more dilute side; it moves toward the side with more solute."⟩,
-    ⟨"Khuếch tán không dừng khi nồng độ bằng nhau: các phân tử vẫn chuyển động, chỉ là không còn dòng thực.", "Diffusion does not stop as a reflex of equal concentration: molecules keep moving, but there is no net flow."⟩,
-    ⟨"Truyền nước muối $0.9\\,\\%$ không phải để đưa thêm muối vào cơ thể, mà để không làm hồng cầu phồng hay teo.", "A $0.9\\,\\%$ saline drip is not meant to add salt to the body, but to keep red cells from swelling or shrinking."⟩]
+    ⟨"Khuếch tán không dừng khi nồng độ bằng nhau: các phân tử vẫn chuyển động, chỉ là không còn dòng thực.", "Diffusion does not stop when concentrations are equal: molecules keep moving, but there is no net flow."⟩,
+    ⟨"Truyền nước muối $0.9\\,\\%$ là để bù nước và muối; nồng độ $0.9\\,\\%$ được chọn để hồng cầu không phồng hay teo.", "A $0.9\\,\\%$ saline drip replaces water and salt; the $0.9\\,\\%$ strength is chosen so that red cells neither swell nor shrink."⟩]
   selfCheck := [
     { q := ⟨"Vì sao rau héo ngâm vào nước sạch lại tươi lên?", "Why do wilted vegetables perk up when soaked in clean water?"⟩, a := ⟨"Bên trong tế bào rau đặc hơn nước sạch, nên nước đi vào trong và tế bào căng lên.", "The cell's inside is more concentrated than clean water, so water enters and the cells swell back up."⟩ },
     { q := ⟨"Theo công thức, hồng cầu trong dung dịch NaCl $3\\,\\%$ còn bao nhiêu phần trăm thể tích?", "Using the formula, what percentage of its volume does a red cell keep in $3\\,\\%$ NaCl?"⟩, a := ⟨"$\\dfrac{V}{V_0} = 40 + \\dfrac{54}{3} = 40 + 18 = 58\\,\\%$, tức teo còn khoảng $58\\,\\%$ thể tích.", "$\\dfrac{V}{V_0} = 40 + \\dfrac{54}{3} = 40 + 18 = 58\\,\\%$, so it shrinks to about $58\\,\\%$ of its volume."⟩ },

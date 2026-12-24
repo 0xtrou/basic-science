@@ -37,8 +37,8 @@ def facts : List Fact := [
                   "In 2015 the world produced about $381 \\times 10^{9}\\,\\mathrm{kg}$ of plastic, about $381$ million tonnes."⟩,
     quantity := some ⟨381, 9, "kg"⟩, sources := [ext .hoa citeGeyer] },
   { id := "pl-tai-che", concept := "vat-lieu-polime",
-    statement := ⟨"Trong toàn bộ nhựa từng được sản xuất đến nay, chỉ khoảng $9\\%$ đã được tái chế.",
-                  "Of all the plastic ever made to date, only about $9\\%$ has been recycled."⟩,
+    statement := ⟨"Tính đến năm $2015$, trong toàn bộ rác nhựa đã thải ra, chỉ khoảng $9\\%$ được tái chế.",
+                  "Of all the plastic waste generated up to $2015$, only about $9\\%$ had been recycled."⟩,
     quantity := some ⟨9, 0, "%"⟩, sources := [ext .hoa citeGeyer] }]
 
 def lesson : Option Lesson := some {
@@ -49,8 +49,8 @@ def lesson : Option Lesson := some {
   core := [
     ⟨"Polime là phân tử khổng lồ gồm $n$ mắt xích giống nhau nối lại, nên khối lượng phân tử $M = n \\times M_{\\mathrm{mx}}$.", "A polymer is a giant molecule of $n$ identical repeat units joined together, so its molecular mass is $M = n \\times M_{\\mathrm{mx}}$."⟩,
     ⟨"Polietilen (PE) có mắt xích $\\mathrm{CH_2CH_2}$ nặng $28\\,\\mathrm{g/mol}$. Với $n$ cỡ vài nghìn, $M$ đã lên tới cỡ chục nghìn $\\mathrm{g/mol}$.", "Polyethylene (PE) has a $\\mathrm{CH_2CH_2}$ unit of $28\\,\\mathrm{g/mol}$. With $n$ in the thousands, $M$ reaches tens of thousands of $\\mathrm{g/mol}$."⟩,
-    ⟨"Mạch thẳng cho **chất dẻo nhiệt** (nóng chảy được, tái chế được). Mạch **nối ngang** cho cao su đàn hồi; nối ngang càng nhiều thì vật liệu càng cứng và không nóng chảy.", "Straight chains give **thermoplastics** (they melt and can be recycled). **Cross-linked** chains give elastic rubber; more cross-links make the material harder and unable to melt."⟩,
-    ⟨"Khoảng $9\\%$ trong toàn bộ nhựa từng sản xuất đến nay được tái chế. Năm $2015$ thế giới sản xuất khoảng $381$ triệu tấn nhựa.", "About $9\\%$ of all plastic ever made has been recycled. In $2015$ the world produced about $381$ million tonnes of plastic."⟩]
+    ⟨"Mạch thẳng cho **nhựa nhiệt dẻo** (nóng chảy được, tái chế được). Mạch **nối ngang** cho cao su đàn hồi; nối ngang càng nhiều thì vật liệu càng cứng và không nóng chảy.", "Straight chains give **thermoplastics** (they melt and can be recycled). **Cross-linked** chains give elastic rubber; more cross-links make the material harder and unable to melt."⟩,
+    ⟨"Tính đến năm $2015$, trong toàn bộ rác nhựa đã thải ra, chỉ khoảng $9\\%$ được tái chế. Năm $2015$ thế giới sản xuất khoảng $381$ triệu tấn nhựa.", "Of all the plastic waste generated up to $2015$, only about $9\\%$ had been recycled. In $2015$ the world produced about $381$ million tonnes of plastic."⟩]
   sections := [
     { heading := ⟨"Mắt xích và khối lượng phân tử", "Repeat units and molecular mass"⟩, paras := [
       ⟨"Mô hình giả định: mọi mắt xích giống nhau, và $n$ là một số trung bình, vì các mạch trong cùng một mẫu có độ dài khác nhau. Khi đó:", "The model assumes all repeat units are identical, and $n$ is an average, because chains in one sample differ in length. Then:"⟩,
@@ -73,7 +73,7 @@ def lesson : Option Lesson := some {
     { q := ⟨"Vì sao lưu hóa làm cao su bền và đàn hồi hơn?", "Why does vulcanisation make rubber stronger and more elastic?"⟩, a := ⟨"Lưu huỳnh tạo các cầu nối giữa các mạch, nên mạch không trượt tự do khi kéo và trở về hình dạng khi thôi kéo.", "Sulfur forms bridges between chains, so they cannot slide freely when stretched and return to shape when released."⟩ }]
   scene := {
     alt := ⟨"Mạch polime cuộn rối với n mắt xích; kéo n để thấy khối lượng phân tử tăng theo tỉ lệ 28n kg/mol.", "A tangled polymer chain of n repeat units: drag n to see the molecular mass grow as 28n kg/mol."⟩
-    altLong := ⟨"Mô hình 3D là một mạch polime cuộn rối gồm các hạt cam và trắng xen kẽ, với số hạt tăng theo n. Đồ thị bên cạnh vẽ khối lượng phân tử theo số mắt xích, tính bằng nghìn, từ 1 đến 50.", "The 3D model is a tangled polymer chain of alternating amber and white beads, with more beads as n grows. A graph beside it plots molecular mass against the repeat-unit count, in thousands, from 1 to 50."⟩
+    altLong := ⟨"Mô hình 3D là một mạch polime cuộn rối gồm các hạt cam và xanh xen kẽ, với số hạt tăng theo n. Đồ thị bên cạnh vẽ khối lượng phân tử theo số mắt xích, tính bằng nghìn, từ 1 đến 50.", "The 3D model is a tangled polymer chain of alternating amber and cyan beads, with more beads as n grows. A graph beside it plots molecular mass against the repeat-unit count, in thousands, from 1 to 50."⟩
     caption := ⟨"Kéo $n$ từ $1$ đến $50$ nghìn mắt xích. Công thức $M = 28n\\,\\mathrm{kg/mol}$ với $n$ tính bằng nghìn; $n = 10$ cho $M = 280\\,\\mathrm{kg/mol}$. Mỗi hạt là $250$ mắt xích, và hình cuộn chỉ minh họa.", "Drag $n$ from $1$ to $50$ thousand repeat units. The formula is $M = 28n\\,\\mathrm{kg/mol}$ with $n$ in thousands; $n = 10$ gives $M = 280\\,\\mathrm{kg/mol}$. Each bead stands for $250$ units, and the coil shape is illustrative."⟩
     labels := [⟨"first", ⟨"n (nghìn)", "n (thousand)"⟩⟩, ⟨"result", ⟨"M (kg/mol)", "M (kg/mol)"⟩⟩]
     data := []
