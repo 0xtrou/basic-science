@@ -2,7 +2,7 @@ import { graph } from '../js/diagram.js';
 
 export const evaluate = (U) => 2 * (100 / U) ** 2;
 export const key = [
-  "Hai cột điện cao dần theo điện áp. Dây càng hồng dày là dòng càng lớn; số hạt cam là phần nhiệt hao phí trên dây.",
+  "Hai cột điện cao dần theo điện áp. Dây hồng càng dày thì dòng càng lớn; số hạt cam là phần nhiệt hao phí trên dây.",
   "The two pylons grow with voltage. A thicker pink wire carries more current; amber beads are the heat lost along it.",
 ];
 const draw = (k, { x, y, u, v }) => {

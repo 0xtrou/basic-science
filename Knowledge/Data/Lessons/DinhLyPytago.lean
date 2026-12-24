@@ -52,13 +52,13 @@ def lesson : Option Lesson := some {
       ⟨"Thợ xây đánh dấu từ góc tường một đoạn $3$ m trên cạnh này và $4$ m trên cạnh kia. Nếu đường chéo nối hai điểm đánh dấu đo đúng $5$ m, góc đó vuông. Nếu đo lệch, góc chưa vuông và cần chỉnh lại.",
        "A builder marks $3$ m along one wall from the corner and $4$ m along the other. If the diagonal between the two marks measures exactly $5$ m, the corner is square. If it is off, the corner is not square and needs adjusting."⟩] },
     { heading := ⟨"Đường chéo và đường đi tắt", "Diagonals and shortcuts"⟩, paras := [
-      ⟨"Hình vuông cạnh $1$ có đường chéo $\\sqrt{2} \\approx 1.4142$. Đây là số vô tỉ, không viết được dưới dạng phân số đơn giản. Đi tắt qua công viên là đi theo đường thẳng, nên ngắn hơn đi theo hai cạnh của lối đi, và độ dài đường thẳng đó cũng tính bằng định lý này.",
-       "A unit square has a diagonal of $\\sqrt{2} \\approx 1.4142$. This is an irrational number and cannot be written as a simple fraction. Cutting across a park follows a straight line, so it is shorter than walking the two sides of the path, and that straight distance is also given by this theorem."⟩] }
+      ⟨"Hình vuông cạnh $1$ có đường chéo $\\sqrt{2} \\approx 1.4142$. Đây là số vô tỉ, không viết được thành phân số của hai số nguyên. Đi tắt qua công viên là đi theo đường thẳng, nên ngắn hơn đi theo hai cạnh của lối đi, và độ dài đường thẳng đó cũng tính bằng định lý này.",
+       "A unit square has a diagonal of $\\sqrt{2} \\approx 1.4142$. This is an irrational number and cannot be written as a ratio of two whole numbers. Cutting across a park follows a straight line, so it is shorter than walking the two sides of the path, and that straight distance is also given by this theorem."⟩] }
   ]
   confusions := [
     ⟨"$c = a + b$ là sai: với $3$ và $4$ thì $c = 5$, còn $a + b = 7$. Cạnh huyền luôn ngắn hơn tổng hai cạnh góc vuông.", "$c = a + b$ is wrong: with $3$ and $4$, $c = 5$, while $a + b = 7$. The hypotenuse is always shorter than the sum of the two legs."⟩,
     ⟨"Định lý chỉ dùng cho tam giác vuông. Với tam giác thường, $a^2 + b^2 = c^2$ nói chung không đúng.", "The theorem applies only to right triangles. For an ordinary triangle, $a^2 + b^2 = c^2$ is generally false."⟩,
-    ⟨"Không cạnh nào cũng có thể là $c$: cạnh huyền dài nhất, nên không tồn tại tam giác vuông có $a = 3$ mà $c = 2$.", "Not every side can be $c$: the hypotenuse is the longest, so there is no right triangle with $a = 3$ and $c = 2$."⟩]
+    ⟨"Không phải cạnh nào cũng có thể là $c$: cạnh huyền dài nhất, nên không tồn tại tam giác vuông có $a = 3$ mà $c = 2$.", "Not every side can be $c$: the hypotenuse is the longest, so there is no right triangle with $a = 3$ and $c = 2$."⟩]
   selfCheck := [
     { q := ⟨"Một tam giác vuông có hai cạnh góc vuông $6$ cm và $8$ cm. Cạnh huyền dài bao nhiêu xăng-ti-mét?", "A right triangle has legs $6$ cm and $8$ cm. How long is the hypotenuse, in centimetres?"⟩,
       a := ⟨"$c^2 = 36 + 64 = 100$, nên $c = 10$ cm.", "$c^2 = 36 + 64 = 100$, so $c = 10$ cm."⟩ },
@@ -69,7 +69,7 @@ def lesson : Option Lesson := some {
   scene := {
     alt := ⟨"Tam giác vuông 3D có cạnh đứng cố định bằng 4, cạnh đáy hồng là a, cạnh huyền cam là c, kèm đồ thị c theo a.", "A 3D right triangle with a fixed upright leg of 4, a pink base a and an amber hypotenuse c, beside a graph of c against a."⟩
     altLong := ⟨"Tam giác vuông có cạnh đứng cố định bằng 4 đơn vị, cạnh đáy hồng là a và cạnh huyền cam là c, cả hai đổi khi a thay đổi. Đồ thị bên cạnh cho thấy c tăng khi a tăng.", "A right triangle with a fixed upright leg of 4 units, a pink base a and an amber hypotenuse c, which change as a changes. A graph beside it shows c rising as a rises."⟩
-    caption := ⟨"Kéo $a$ từ $0$ đến $8$ để thấy cạnh huyền $c = \\sqrt{a^2 + 16}$ thay đổi. Với $a = 3$, $c = 5$. Hình là minh họa cùng tỉ lệ, còn mô hình giữ góc vuông cố định giữa hai cạnh góc vuông.", "Drag $a$ from $0$ to $8$ to see the hypotenuse $c = \\sqrt{a^2 + 16}$ change. With $a = 3$, $c = 5$. The figure is an illustration to scale, and the model keeps the right angle between the two legs."⟩
+    caption := ⟨"Kéo $a$ từ $0$ đến $8$ để thấy cạnh huyền $c = \\sqrt{a^2 + 16}$ thay đổi. Với $a = 3$, $c = 5$. Hình là minh họa, còn mô hình giữ góc vuông cố định giữa hai cạnh góc vuông.", "Drag $a$ from $0$ to $8$ to see the hypotenuse $c = \\sqrt{a^2 + 16}$ change. With $a = 3$, $c = 5$. The figure is an illustration, and the model keeps the right angle between the two legs."⟩
     labels := [⟨"first", ⟨"a", "a"⟩⟩, ⟨"result", ⟨"c", "c"⟩⟩]
     data := []
   }

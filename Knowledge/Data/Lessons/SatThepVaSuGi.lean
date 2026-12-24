@@ -54,7 +54,7 @@ def lesson : Option Lesson := some {
   ]
   confusions := [
     ⟨"Inox vẫn có thể gỉ, nhất là trong nước muối hoặc khi bề mặt bị trầy xước làm mất màng bảo vệ.", "Stainless steel can still rust, especially in salt water or when a scratch removes the protective film."⟩,
-    ⟨"Sắt cần cả nước và oxi để gỉ. Chỉ có nước trong bình kín hoặc chỉ có không khí khô thì sắt hầu như không gỉ.", "Iron needs both water and oxygen to rust. With water alone in a sealed container, or dry air alone, iron barely rusts."⟩,
+    ⟨"Sắt cần cả nước và oxi để gỉ. Trong nước đã đun sôi để đuổi hết khí và đậy kín, hoặc trong không khí khô, sắt hầu như không gỉ.", "Iron needs both water and oxygen to rust. In water that has been boiled to drive out dissolved air and then sealed, or in dry air, iron barely rusts."⟩,
     ⟨"Gang không phải sắt nguyên chất. Gang là hợp kim sắt có nhiều cacbon hơn thép.", "Cast iron is not pure iron. It is an iron alloy with more carbon than steel."⟩]
   selfCheck := [
     { q := ⟨"Quặng chứa $50\\%$ $\\mathrm{Fe_2O_3}$. Nếu thu hồi hết sắt từ $1$ tấn quặng, được bao nhiêu $\\mathrm{kg}$ sắt?", "The ore contains $50\\%$ $\\mathrm{Fe_2O_3}$. If all the iron is recovered from $1$ tonne of ore, how many $\\mathrm{kg}$ of iron do you get?"⟩,

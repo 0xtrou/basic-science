@@ -42,7 +42,7 @@ def lesson : Option Lesson := some {
       ⟨"$m = \\dfrac{c \\cdot V \\cdot M}{1\\,000} = 0.9\\,c$", "$m = \\dfrac{c \\cdot V \\cdot M}{1\\,000} = 0.9\\,c$"⟩,
       ⟨"Trong đó $m$ là khối lượng đường tính bằng $\\mathrm{g}$, $c$ là đường huyết, $V$ là thể tích máu và $M$ là khối lượng mol; chia cho $1\\,000$ để đổi $\\mathrm{mg}$ thành $\\mathrm{g}$. Mô hình giả định máu trộn đều và nồng độ đồng đều khắp cơ thể.",
        "Here $m$ is the mass of sugar in $\\mathrm{g}$, $c$ is blood sugar, $V$ is the blood volume and $M$ is the molar mass; dividing by $1\\,000$ converts $\\mathrm{mg}$ to $\\mathrm{g}$. The model assumes the blood is evenly mixed and the concentration is the same throughout the body."⟩,
-      ⟨"Ví dụ: với $c = 5\\,\\mathrm{mmol/L}$, $m = 0.9 \\times 5 = 4.5\\,\\mathrm{g}$, khoảng một thìa cà phê đường cho cả dòng máu.",
+      ⟨"Ví dụ: với $c = 5\\,\\mathrm{mmol/L}$, $m = 0.9 \\times 5 = 4.5\\,\\mathrm{g}$, khoảng một thìa cà phê đường cho toàn bộ máu trong người.",
        "Example: with $c = 5\\,\\mathrm{mmol/L}$, $m = 0.9 \\times 5 = 4.5\\,\\mathrm{g}$, about one teaspoon of sugar for the whole blood volume."⟩,
       ⟨"Một bữa có $60\\,\\mathrm{g}$ carbohydrate không đổ hết vào máu cùng lúc. Đường được đưa vào dần qua tiêu hóa, còn insulin và gan điều chỉnh lượng đường theo thời gian.",
        "A meal with $60\\,\\mathrm{g}$ of carbohydrate does not pour into the blood all at once. Sugar enters gradually through digestion, while insulin and the liver adjust the level over time."⟩] }

@@ -10,7 +10,7 @@ def facts : List Fact := [
     statement := ⟨"Nhiệt truyền bằng dẫn nhiệt, đối lưu và bức xạ nhiệt.", "Heat travels by conduction, convection and thermal radiation."⟩,
     sources := [ly 8] },
   { id := "tn-dan-nhiet", concept := "truyen-nhiet",
-    statement := ⟨"Chất khí dẫn nhiệt kém nhất, chất rắn tốt hơn, kim loại dẫn nhiệt tốt nhất.", "Gases conduct heat worst, solids better, and metals conduct heat best."⟩,
+    statement := ⟨"Chất khí thường dẫn nhiệt kém, chất rắn thường tốt hơn, và kim loại dẫn nhiệt rất tốt.", "Gases usually conduct heat poorly, solids usually better, and metals very well."⟩,
     sources := [ly 8] },
   { id := "tn-xop", concept := "truyen-nhiet",
     statement := ⟨"Hệ số dẫn nhiệt của xốp cách nhiệt thông dụng khoảng $0.04\\,\\mathrm{W/(m\\,K)}$.", "The thermal conductivity of common insulating foam is about $0.04\\,\\mathrm{W/(m\\,K)}$."⟩,
@@ -31,13 +31,13 @@ def lesson : Option Lesson := some {
   lead := ⟨"Vì sao áo len giữ ấm cho bạn dù bản thân sợi len không tự sinh nhiệt, còn phích nước có thể giữ nước nóng nhiều giờ? Nhiệt luôn đi từ nơi nóng sang nơi lạnh, và vật liệu ngăn giữa hai bên quyết định nhiệt đi nhanh hay chậm.", "Why does a wool sweater keep you warm when its fibres make no heat, and why can a vacuum flask keep water hot for hours? Heat always flows from hot to cold, and the material between the two sides sets how fast it goes."⟩
   concepts := ["truyen-nhiet"]
   core := [
-    ⟨"Nhiệt truyền theo ba cách: dẫn nhiệt qua vật rắn tiếp xúc, đối lưu theo dòng chất lỏng hoặc chất khí chuyển động, và bức xạ nhiệt bằng sóng điện từ, đi được cả qua chân không.", "Heat travels in three ways: conduction through touching solids, convection carried by moving fluid, and radiation by electromagnetic waves, which also cross a vacuum."⟩,
-    ⟨"Chất khí dẫn nhiệt kém nhất, chất rắn tốt hơn, và kim loại thường dẫn nhiệt tốt nhất. Vì vậy không khí bị nhốt trong sợi len hay bọt xốp là lớp cách nhiệt tốt.", "Gases conduct heat worst, solids better, and metals usually conduct best. So air trapped in wool fibres or foam makes a good insulator."⟩,
+    ⟨"Nhiệt truyền theo ba cách: dẫn nhiệt từ phần này sang phần kia của vật hoặc giữa các vật chạm nhau, đối lưu theo dòng chất lỏng hoặc chất khí chuyển động, và bức xạ nhiệt bằng sóng điện từ, đi được cả qua chân không.", "Heat travels in three ways: conduction within a material or between touching objects, convection carried by moving fluid, and radiation by electromagnetic waves, which also cross a vacuum."⟩,
+    ⟨"Chất khí thường dẫn nhiệt kém, chất rắn thường tốt hơn, và kim loại dẫn nhiệt rất tốt. Vì vậy không khí bị nhốt trong sợi len hay bọt xốp là lớp cách nhiệt tốt.", "Gases usually conduct heat poorly, solids usually better, and metals very well. So air trapped in wool fibres or foam makes a good insulator."⟩,
     ⟨"Hệ số dẫn nhiệt $\\lambda$ của xốp cách nhiệt thông dụng khoảng $0.04\\,\\mathrm{W/(m\\,K)}$, nên một tấm xốp dày làm chậm dòng nhiệt rất nhiều.", "The thermal conductivity $\\lambda$ of common insulating foam is about $0.04\\,\\mathrm{W/(m\\,K)}$, so a thick foam sheet slows the heat flow a great deal."⟩,
     ⟨"Phích nước làm chậm cả ba đường: chân không ngăn dẫn nhiệt và đối lưu, còn thành bạc phản xạ lại phần bức xạ. Không có cách nào chặn hoàn toàn, nên nước vẫn nguội dần.", "A vacuum flask slows all three routes: the vacuum stops conduction and convection, and the silvered walls reflect radiation back. Nothing blocks heat completely, so the water still cools slowly."⟩]
   sections := [
     { heading := ⟨"Ba đường đi của nhiệt", "Three routes of heat"⟩, paras := [
-      ⟨"Đưa tay gần bếp đang nóng, bạn vẫn thấy ấm dù không chạm vào: đó là bức xạ. Nước trong nồi đặt trên bếp, phần đáy nóng lên, nhẹ đi rồi bốc lên, còn nước lạnh chìm xuống: đó là đối lưu. Cắm đầu một chiếc thìa kim loại vào nồi nước sôi, đầu cầm cũng nóng dần: đó là dẫn nhiệt. Cả ba đều là đường đi của nhiệt từ nơi nóng sang nơi lạnh.",
+      ⟨"Đưa tay gần bếp đang nóng, bạn vẫn thấy ấm dù không chạm vào: đó là bức xạ. Đun một nồi nước, nước ở đáy nóng lên, nhẹ đi và nổi lên trên, còn nước lạnh chìm xuống: đó là đối lưu. Cắm đầu một chiếc thìa kim loại vào nồi nước sôi, đầu cầm cũng nóng dần: đó là dẫn nhiệt. Cả ba đều là đường đi của nhiệt từ nơi nóng sang nơi lạnh.",
        "Hold a hand near a hot stove and you feel warmth without touching it: that is radiation. Water in a pan on a burner heats at the bottom, rises as it becomes lighter, and cooler water sinks: that is convection. Put one end of a metal spoon into boiling water and the handle warms up: that is conduction. All three carry heat from hot to cold."⟩] },
     { heading := ⟨"Dẫn nhiệt qua tấm xốp", "Conduction through foam"⟩, paras := [
       ⟨"Khi hai mặt của một tấm vật liệu có nhiệt độ khác nhau, nhiệt đi qua tấm theo một dòng ổn định, với công suất:",

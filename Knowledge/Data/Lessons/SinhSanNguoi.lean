@@ -34,7 +34,7 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Từ tế bào sinh sản đến thai", "From reproductive cells to a pregnancy"⟩, paras := [
       ⟨"Nhau thai là nơi trao đổi khí và chất dinh dưỡng giữa mẹ và con. Máu mẹ và máu con thường không trộn lẫn; các chất đi qua một lớp màng mỏng của nhau thai.",
        "The placenta is where gases and nutrients pass between mother and baby. The mother's blood and the baby's blood do not normally mix; substances cross a thin membrane in the placenta."⟩,
-      ⟨"Đa thai có hai dạng. Song thai cùng trứng đến từ một hợp tử chia đôi, nên giống nhau về gen. Song thai khác trứng đến từ hai trứng được thụ tinh riêng.",
+      ⟨"Song thai có hai dạng. Song thai cùng trứng đến từ một hợp tử chia đôi, nên giống nhau về gen. Song thai khác trứng đến từ hai trứng được thụ tinh riêng.",
        "Twins come in two kinds. Identical twins come from one zygote that splits, so they share nearly identical genes. Fraternal twins come from two eggs fertilised separately."⟩] },
     { heading := ⟨"Xác suất qua nhiều chu kì", "Chance over many cycles"⟩, paras := [
       ⟨"Mô hình giả định mỗi chu kì có khả năng có thai $20\\,\\%$, cố định và độc lập giữa các chu kì. Mỗi chu kì không có thai với xác suất $0.8$. Sau $n$ chu kì, khả năng có thai ít nhất một lần là:",
@@ -56,7 +56,7 @@ def lesson : Option Lesson := some {
        "For questions about cycles, conception or contraception, a doctor or health professional can assess each person's own situation. This lesson explains mechanisms and probabilities only."⟩] }
   ]
   confusions := [
-    ⟨"Trứng không luôn rụng vào ngày $14$. Ngày rụng trứng dao động nhiều giữa các chu kì và giữa các phụ nữ.", "An egg does not always release on day $14$. The day varies a lot between cycles and between women."⟩,
+    ⟨"Trứng không phải lúc nào cũng rụng vào ngày $14$. Ngày rụng trứng dao động nhiều giữa các chu kì và giữa những người phụ nữ.", "An egg does not always release on day $14$. The day varies a lot between cycles and between women."⟩,
     ⟨"Năm chu kì với mỗi chu kì $20\\,\\%$ cho khoảng $67.2\\,\\%$, không phải $100\\,\\%$. Xác suất không cộng đơn giản.", "Five cycles at $20\\,\\%$ each give about $67.2\\,\\%$, not $100\\,\\%$. Chances do not simply add."⟩,
     ⟨"Máu mẹ và máu con thường không trộn lẫn. Chất dinh dưỡng và khí đi qua nhau thai qua màng, không phải nhờ hai dòng máu hòa vào nhau.", "The mother's blood and the baby's blood do not normally mix. Nutrients and gases cross the placenta through a membrane, not by the two bloods joining."⟩]
   selfCheck := [

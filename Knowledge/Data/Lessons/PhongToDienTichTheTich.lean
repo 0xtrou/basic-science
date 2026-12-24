@@ -52,8 +52,8 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Khối lập phương và tỉ lệ bề mặt", "Cubes and the surface ratio"⟩, paras := [
       ⟨"Xét khối lập phương cạnh $a$ (cm). Diện tích bề mặt là $6a^2$ cm², còn thể tích là $a^3$ cm³. Khi cạnh thành $2a$, diện tích bề mặt thành $24a^2$, gấp $4$ lần, và thể tích thành $8a^3$, gấp $8$ lần.",
        "Take a cube of edge $a$ (cm). Its surface area is $6a^2$ cm² and its volume is $a^3$ cm³. When the edge becomes $2a$, the surface area becomes $24a^2$, $4$ times as large, and the volume becomes $8a^3$, $8$ times as large."⟩,
-      ⟨"Tỉ lệ bề mặt trên thể tích đổi từ $6/a$ thành $3/a$, tức giảm một nửa. Vì vậy vật lớn giữ nhiệt tốt hơn so với thể tích của nó, còn tế bào thường nhỏ để bề mặt đủ trao đổi chất với thể tích bên trong.",
-       "The surface-to-volume ratio changes from $6/a$ to $3/a$, halving. So large objects keep heat better relative to their volume, while cells tend to stay small so their surface can still exchange materials with the volume inside."⟩] }
+      ⟨"Tỉ lệ bề mặt trên thể tích đổi từ $6/a$ thành $3/a$, tức giảm một nửa. Vì vậy vật lớn nguội chậm hơn vật nhỏ cùng hình dạng, còn tế bào thường nhỏ để bề mặt đủ trao đổi chất với thể tích bên trong.",
+       "The surface-to-volume ratio changes from $6/a$ to $3/a$, halving. So a large object cools more slowly than a small one of the same shape, while cells tend to stay small so their surface can still exchange materials with the volume inside."⟩] }
   ]
   confusions := [
     ⟨"Đường kính gấp đôi không làm bánh to gấp đôi: diện tích gấp $4$ lần. Bánh $40$ cm có diện tích gấp $4$ lần bánh $20$ cm.", "Doubling the diameter does not double the pizza: the area is $4$ times larger. A $40$ cm pizza has $4$ times the area of a $20$ cm one."⟩,

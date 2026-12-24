@@ -35,7 +35,7 @@ def lesson : Option Lesson := some {
     ⟨"Giữ vật $5\\,\\mathrm{kg}$ cần lực cơ khoảng $429\\,\\mathrm{N}$, lớn hơn trọng lượng vật nhiều lần.", "Holding a $5\\,\\mathrm{kg}$ load needs a muscle force of about $429\\,\\mathrm{N}$, many times the load's weight."⟩]
   sections := [
     { heading := ⟨"Đòn bẩy: đổi lực lấy tốc độ", "The lever: trading force for speed"⟩, paras := [
-      ⟨"Cẳng tay là một đòn bẩy. Điểm tựa là khuỷu, cơ kéo tại gân bám cách khuỷu $d$, còn vật nặng nằm ở bàn tay, cách khuỷu $L$. Khi cẳng tay nằm ngang và đứng yên, mô men quanh khuỷu cân bằng:",
+      ⟨"Cẳng tay là một đòn bẩy. Điểm tựa là khuỷu, cơ kéo tại gân bám cách khuỷu $d$, còn vật nặng nằm ở bàn tay, cách khuỷu $L$. Khi cẳng tay nằm ngang và đứng yên, mômen quanh khuỷu cân bằng:",
        "The forearm is a lever. The pivot is the elbow, the muscle pulls at the tendon attachment a distance $d$ from the elbow, and the weight sits in the hand a distance $L$ from the elbow. When the forearm is level and still, the moments about the elbow balance:"⟩,
       ⟨"$F \\cdot d = m\\,g \\cdot L \\quad\\Rightarrow\\quad F = \\dfrac{m\\,g\\,L}{d}$", "$F \\cdot d = m\\,g \\cdot L \\quad\\Rightarrow\\quad F = \\dfrac{m\\,g\\,L}{d}$"⟩,
       ⟨"Trong đó $F$ là lực cơ tính bằng $\\mathrm{N}$, $m$ là khối lượng vật tính bằng $\\mathrm{kg}$, $g = 9.8\\,\\mathrm{m/s^2}$ là gia tốc rơi tự do, $L = 35\\,\\mathrm{cm}$ là khoảng cách từ khuỷu đến vật và $d = 4\\,\\mathrm{cm}$ là khoảng cách từ khuỷu đến gân bám. Mô hình bỏ qua trọng lượng cẳng tay và coi lực cơ thẳng đứng.",
@@ -47,10 +47,10 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Cơ chỉ kéo, nên làm việc theo cặp", "Muscles only pull, so they work in pairs"⟩, paras := [
       ⟨"Sợi cơ chỉ co và kéo, không tự đẩy ra. Để duỗi tay, cơ ba đầu co khi cơ hai đầu thả lỏng, và ngược lại. Vì vậy các cơ thường đi thành cặp đối kháng quanh khớp.",
        "A muscle fibre can only contract and pull, not push outward. To straighten the arm, the triceps contracts while the biceps relaxes, and the reverse bends it. So muscles usually come in opposing pairs around a joint."⟩,
-      ⟨"Khớp được phủ bởi sụn, làm giảm ma sát và phân tán lực khi khớp chịu tải. Cơ, gân, xương và sụn cùng làm việc để vận động trơn tru.",
-       "Joints are covered by cartilage, which reduces friction and spreads the load across the joint. Muscle, tendon, bone and cartilage work together for smooth movement."⟩] },
+      ⟨"Đầu xương ở khớp được bọc sụn, làm giảm ma sát và phân tán lực khi khớp chịu tải. Cơ, gân, xương và sụn cùng làm việc để vận động trơn tru.",
+       "The bone ends in a joint are capped with cartilage, which reduces friction and spreads the load across the joint. Muscle, tendon, bone and cartilage work together for smooth movement."⟩] },
     { heading := ⟨"Đau cơ hôm sau và xương thích ứng", "Next-day soreness and bones that adapt"⟩, paras := [
-      ⟨"Đau cơ đến sau vài giờ đến một ngày sau khi tập quen thường liên quan đến các vi tổn thương ở sợi cơ và phản ứng viêm. Nghiên cứu năm $1983$ không tìm thấy mối liên hệ rõ giữa lactat và đau này.",
+      ⟨"Sau một buổi tập mà cơ thể chưa quen, cơn đau cơ xuất hiện chậm vài giờ đến một ngày và thường liên quan đến các vi tổn thương ở sợi cơ và phản ứng viêm. Nghiên cứu năm $1983$ không tìm thấy mối liên hệ rõ giữa lactat và kiểu đau này.",
        "Soreness that appears hours to a day after unfamiliar exercise is linked to microscopic damage in muscle fibres and an inflammatory response. A $1983$ study found no clear link between lactate and this pain."⟩,
       ⟨"Xương cũng thích ứng: khi chịu tải thường xuyên, xương dày lên; khi nằm lâu không vận động, xương mỏng đi.",
        "Bone adapts too: under regular load it thickens, and after long periods without movement it thins."⟩] }
@@ -63,7 +63,7 @@ def lesson : Option Lesson := some {
     { q := ⟨"Vật $2\\,\\mathrm{kg}$, $L = 30\\,\\mathrm{cm}$, $d = 3\\,\\mathrm{cm}$, cẳng tay nằm ngang và đứng yên. Lực cơ cần là bao nhiêu $\\mathrm{N}$? Lấy $g = 9.8\\,\\mathrm{m/s^2}$.", "A $2\\,\\mathrm{kg}$ load, $L = 30\\,\\mathrm{cm}$, $d = 3\\,\\mathrm{cm}$, forearm level and still. What muscle force in $\\mathrm{N}$ is needed? Take $g = 9.8\\,\\mathrm{m/s^2}$."⟩,
       a := ⟨"$F = 2 \\times 9.8 \\times 30 / 3 = 196\\,\\mathrm{N}$.", "$F = 2 \\times 9.8 \\times 30 / 3 = 196\\,\\mathrm{N}$."⟩ },
     { q := ⟨"Với vật $5\\,\\mathrm{kg}$ và $L = 35\\,\\mathrm{cm}$, nếu gân bám xa khuỷu hơn ($d = 8\\,\\mathrm{cm}$), lực cơ cần là bao nhiêu?", "With a $5\\,\\mathrm{kg}$ load and $L = 35\\,\\mathrm{cm}$, what muscle force is needed if the tendon attaches farther from the elbow ($d = 8\\,\\mathrm{cm}$)?"⟩,
-      a := ⟨"$F = 5 \\times 9.8 \\times 35 / 8 \\approx 214\\,\\mathrm{N}$, giảm còn một nửa so với $d = 4\\,\\mathrm{cm}$, vì đòn bẩy dài hơn.", "$F = 5 \\times 9.8 \\times 35 / 8 \\approx 214\\,\\mathrm{N}$, half the value for $d = 4\\,\\mathrm{cm}$, because the lever arm is longer."⟩ },
+      a := ⟨"$F = 5 \\times 9.8 \\times 35 / 8 \\approx 214\\,\\mathrm{N}$, giảm còn một nửa so với $d = 4\\,\\mathrm{cm}$, vì cánh tay đòn của cơ dài hơn.", "$F = 5 \\times 9.8 \\times 35 / 8 \\approx 214\\,\\mathrm{N}$, half the value for $d = 4\\,\\mathrm{cm}$, because the muscle's lever arm is longer."⟩ },
     { q := ⟨"Vì sao cơ hai đầu và cơ ba đầu thường làm việc theo cặp?", "Why do the biceps and triceps usually work in pairs?"⟩,
       a := ⟨"Cơ chỉ kéo chứ không đẩy. Cơ hai đầu co để gập khuỷu, cơ ba đầu co để duỗi, nên mỗi cơ kéo theo một chiều ngược nhau.", "Muscles only pull. The biceps contracts to bend the elbow and the triceps to straighten it, so each pulls in the opposite direction."⟩ }]
   scene := {

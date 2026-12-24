@@ -2,8 +2,8 @@ import { graph } from '../js/diagram.js';
 
 export const evaluate = (T) => 1000 / (T - 10);
 export const key = [
-  "Ba cây cùng loại sau 50 ngày ở cùng nhiệt độ bạn chọn: ấm hơn thì cao hơn và gần chín hơn. Hoa cam hiện khi đã đủ tích nhiệt.",
-  "Three plants of the same kind after 50 days at your chosen temperature: warmer means taller and closer to ripe. Amber flowers appear once enough heat has built up.",
+  "Ba cây cùng loại sau 50 ngày ở cùng nhiệt độ bạn chọn: ấm hơn thì cao hơn và gần chín hơn. Quả cam hiện khi đã đủ tích nhiệt.",
+  "Three plants of the same kind after 50 days at your chosen temperature: warmer means taller and closer to ripe. Amber fruit appears once enough heat has built up.",
 ];
 const draw = (k, { x, y, u, v }) => {
   const g = Math.min(1, (50 * (x - 10)) / 1000), h = 0.4 + 3 * g;

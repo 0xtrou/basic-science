@@ -57,7 +57,7 @@ def lesson : Option Lesson := some {
   ]
   confusions := [
     ⟨"Cứ tăng đều không có nghĩa là tỉ lệ thuận: giá taxi $y = 12 + 15x$ không tỉ lệ thuận, vì có phần mở cửa $12$. Với $20$ km, giá là $312$ nghìn đồng, không phải gấp đôi $162$.", "Steady growth does not mean proportional: the fare $y = 12 + 15x$ is not proportional, because of the $12$ base. At $20$ km the fare is $312$ thousand VND, not double $162$."⟩,
-    ⟨"Đường dốc hơn không luôn nằm trên: đường dốc hơn chỉ vượt lên sau điểm giao nhau. Hãng B dốc hơn nhưng chỉ rẻ hơn khi đi dưới $4$ km.", "A steeper line is not always higher: it only overtakes after the crossing point. Company B is steeper, but it is cheaper only for trips under $4$ km."⟩,
+    ⟨"Đường dốc hơn không phải lúc nào cũng nằm trên: đường dốc hơn chỉ vượt lên sau điểm giao nhau. Hãng B dốc hơn nhưng chỉ rẻ hơn khi đi dưới $4$ km.", "A steeper line is not always higher: it only overtakes after the crossing point. Company B is steeper, but it is cheaper only for trips under $4$ km."⟩,
     ⟨"$b$ không phải là giá của $1$ km đầu: $b$ là giá khi $x = 0$. Đi $1$ km thì tổng là $27$ nghìn đồng, trong đó $12$ là mở cửa và $15$ là phần của quãng đường.", "$b$ is not the price of the first kilometre: $b$ is the price at $x = 0$. A $1$ km trip totals $27$ thousand VND, of which $12$ is the base and $15$ is the distance charge."⟩]
   selfCheck := [
     { q := ⟨"Với $y = 12 + 15x$, đi $7$ km thì trả bao nhiêu nghìn đồng?", "With $y = 12 + 15x$, how many thousand VND does a $7$ km trip cost?"⟩,

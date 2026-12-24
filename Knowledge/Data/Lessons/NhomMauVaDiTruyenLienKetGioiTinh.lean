@@ -61,9 +61,9 @@ def lesson : Option Lesson := some {
     { heading := ⟨"Vì sao nhóm máu quan trọng, và giới hạn của nó", "Why blood groups matter, and their limits"⟩, paras := [
       ⟨"Hồng cầu của người nhóm A có kháng nguyên A, còn huyết tương chứa kháng thể chống B. Nếu máu không tương hợp, kháng thể có thể phá hồng cầu lạ. Vì vậy nhóm máu luôn được kiểm tra trước khi truyền. Đây chỉ là cơ chế, không phải hướng dẫn truyền máu.",
        "Red cells of group A carry antigen A, and the plasma holds antibodies against B. If the blood is incompatible, these antibodies can destroy the foreign red cells, which is why blood groups are always checked before a transfusion. This explains the mechanism only; it is not transfusion advice."⟩,
-      ⟨"Nhóm máu cũng không đủ để chứng minh ai là cha hay mẹ của một đứa trẻ. Nó chỉ có thể loại trừ một số khả năng: con nhóm O không thể có cha mẹ đều nhóm AB. Xét nghiệm ADN mới cho kết luận chắc chắn hơn.",
-       "Blood group alone cannot prove who a child's parents are. It can only sometimes exclude a possibility: a child of group O cannot have two AB parents. DNA tests give a far firmer answer."⟩,
-      ⟨"Mù màu không phải bệnh duy nhất trên $X$. Bệnh máu khó đông (hemophilia) cũng do một gen lặn trên $X$ gây ra và theo cùng kiểu di truyền.",
+      ⟨"Nhóm máu cũng không đủ để chứng minh ai là cha hay mẹ của một đứa trẻ. Nó chỉ có thể loại trừ một số khả năng: theo quy luật thông thường, con nhóm O không thể có cha hoặc mẹ nhóm AB. Xét nghiệm ADN mới cho kết luận chắc chắn hơn.",
+       "Blood group alone cannot prove who a child's parents are. It can only sometimes exclude a possibility: under the usual rules, a child of group O cannot have an AB parent. DNA tests give a far firmer answer."⟩,
+      ⟨"Mù màu không phải tính trạng duy nhất do gen trên $X$ quy định. Bệnh máu khó đông (hemophilia) cũng do một gen lặn trên $X$ gây ra và theo cùng kiểu di truyền.",
        "Colour blindness is not the only X-linked trait. Haemophilia, a bleeding disorder, is also caused by a recessive gene on $X$ and follows the same pattern."⟩] }
   ]
   confusions := [

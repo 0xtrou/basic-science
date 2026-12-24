@@ -57,7 +57,7 @@ def lesson : Option Lesson := some {
   confusions := [
     ⟨"Nước cứng không phải nước độc. Chủ yếu nó gây phiền: tốn xà phòng, bám cặn trong ấm và đường ống.", "Hard water is not poisonous. Its main effects are nuisance ones: it uses up soap and leaves scale in kettles and pipes."⟩,
     ⟨"Đun sôi chỉ bỏ được độ cứng tạm thời. Độ cứng vĩnh cửu do clorua hoặc sunfat không mất khi đun sôi.", "Boiling removes only temporary hardness. Permanent hardness from chlorides or sulphates is not removed by boiling."⟩,
-    ⟨"Cặn trắng trong ấm không phải bụi bẩn. Đó là canxi cacbonat kết tủa từ chính các ion hòa tan trong nước, và giấm mới hòa tan được nó.", "White scale in a kettle is not dirt. It is calcium carbonate precipitated from the ions dissolved in the water, and vinegar is what dissolves it."⟩]
+    ⟨"Cặn trắng trong ấm không phải bụi bẩn. Đó là canxi cacbonat kết tủa từ chính các ion hòa tan trong nước, và một axit yếu như giấm hòa tan được nó.", "White scale in a kettle is not dirt. It is calcium carbonate precipitated from the ions dissolved in the water, and a weak acid such as vinegar dissolves it."⟩]
   selfCheck := [
     { q := ⟨"Đun $250\\,\\mathrm{L}$ nước có độ cứng tạm thời $200\\,\\mathrm{mg/L}$ quy ra $\\mathrm{CaCO_3}$. Cặn tối đa là bao nhiêu gam?", "Water with temporary hardness of $200\\,\\mathrm{mg/L}$ as $\\mathrm{CaCO_3}$ is boiled, $250\\,\\mathrm{L}$ in all. What is the maximum scale in grams?"⟩,
       a := ⟨"$m = 0.2 \\times 250 = 50\\,\\mathrm{g}$.", "$m = 0.2 \\times 250 = 50\\,\\mathrm{g}$."⟩ },

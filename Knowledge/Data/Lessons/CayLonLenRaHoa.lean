@@ -26,14 +26,14 @@ def facts : List Fact := [
 
 def lesson : Option Lesson := some {
   slug := "cay-lon-len-ra-hoa"
-  description := ⟨"Vì sao cây cong về phía sáng, ra hoa theo đêm dài và chín sớm hơn khi trời ấm: auxin, quang chu kì và tích nhiệt.", "Why stems bend to light, flowers follow night length and crops ripen sooner in warmth: auxin, photoperiod and heat totals."⟩
-  lead := ⟨"Vì sao cây trồng ở góc tối nghiêng hẳn về phía cửa sổ, và vì sao cùng một giống cây ở vùng ấm lại thu hoạch sớm hơn? Cây không có mắt hay bộ não, nhưng nó cảm nhận ánh sáng, nhiệt độ và độ dài đêm bằng các chất điều hòa sinh trưởng.", "Why does a plant in a dim corner lean toward the window, and why does the same variety ripen earlier in a warm region? A plant has no eyes or brain, yet it senses light, temperature and night length through growth regulators."⟩
+  description := ⟨"Vì sao cây cong về phía sáng, ra hoa theo độ dài đêm và chín sớm hơn khi trời ấm: auxin, quang chu kì và tích nhiệt.", "Why stems bend to light, flowers follow night length and crops ripen sooner in warmth: auxin, photoperiod and heat totals."⟩
+  lead := ⟨"Vì sao cây trồng ở góc tối nghiêng hẳn về phía cửa sổ, và vì sao cùng một giống cây ở vùng ấm lại thu hoạch sớm hơn? Cây không có mắt hay bộ não, nhưng tế bào của nó vẫn cảm nhận được ánh sáng, nhiệt độ và độ dài đêm, rồi đáp lại, một phần nhờ các chất điều hòa sinh trưởng.", "Why does a plant in a dim corner lean toward the window, and why does the same variety ripen earlier in a warm region? A plant has no eyes or brain, yet its cells sense light, temperature and night length, and respond partly through growth regulators."⟩
   concepts := ["sinh-truong-thuc-vat"]
   core := [
-    ⟨"Cây tăng chiều cao nhờ mô phân sinh ở đầu chồi và đầu rễ, còn tăng bề dày nhờ tầng sinh mạch, tạo nên các vòng gỗ hằng năm.", "Plants gain height from meristems at shoot and root tips, and gain girth from the vascular cambium, which lays down the yearly growth rings."⟩,
+    ⟨"Cây dài ra nhờ mô phân sinh ở đầu chồi và đầu rễ, còn tăng bề dày nhờ tầng sinh mạch, tạo nên các vòng gỗ hằng năm.", "Plants grow longer from meristems at shoot and root tips, and gain girth from the vascular cambium, which lays down the yearly growth rings."⟩,
     ⟨"Auxin dồn về phía tối của thân, làm tế bào phía đó dài ra nhanh hơn, nên thân cong về phía ánh sáng.", "Auxin gathers on the shaded side of a stem, so cells there elongate faster and the stem bends toward light."⟩,
     ⟨"Cây cần một tổng nhiệt nhất định trên một ngưỡng để chín. Ấm hơn thì đạt tổng đó sớm hơn, nên chín sớm hơn.", "A plant needs a fixed total of heat above a threshold to ripen. Warmer weather reaches that total sooner, so it ripens sooner."⟩,
-    ⟨"Hoa thường cần thụ phấn; sau đó noãn thành hạt, bầu nhụy thành quả. Quả chín được thúc bởi etilen, nên chuối để trong túi kín chín nhanh hơn.", "Flowers usually need pollination; afterwards the ovule becomes a seed and the ovary becomes the fruit. Ethylene drives ripening, so bananas in a closed bag ripen faster."⟩]
+    ⟨"Hoa thường cần thụ phấn; sau đó noãn thành hạt, bầu nhụy thành quả. Ở nhiều loại quả, etilen thúc quả chín, nên chuối để trong túi kín chín nhanh hơn.", "Flowers usually need pollination; afterwards the ovule becomes a seed and the ovary becomes the fruit. In many fruits ethylene drives ripening, so bananas in a closed bag ripen faster."⟩]
   sections := [
     { heading := ⟨"Mô hình tích nhiệt: công thức và ví dụ", "The thermal-time model: formula and example"⟩, paras := [
       ⟨"Cây cần một lượng nhiệt tích lũy để chín. Mô hình minh họa dùng nhiệt độ trung bình $T$ (°C) và ngưỡng $10\\,\\mathrm{°C}$, dưới ngưỡng này cây hầu như không lớn. Với một giống giả định cần tổng $1\\,000\\,\\mathrm{°C\\cdot d}$, số ngày $D$ tới khi chín là:",
@@ -43,7 +43,7 @@ def lesson : Option Lesson := some {
        "Here $D$ is days, $T$ is mean temperature, $10$ is the base and $1\\,000$ is the heat total in $\\mathrm{°C\\cdot d}$. The model assumes constant temperature inside the range where the plant grows well. Above the optimum, heat slows real plants and the formula no longer holds."⟩,
       ⟨"Ví dụ: ở $T = 20\\,\\mathrm{°C}$, $D = 1\\,000/(20 - 10) = 100$ ngày. Ở $T = 25\\,\\mathrm{°C}$ thì $D = 1\\,000/15 \\approx 67$ ngày.",
        "Example: at $T = 20\\,\\mathrm{°C}$, $D = 1\\,000/(20 - 10) = 100$ days. At $T = 25\\,\\mathrm{°C}$, $D = 1\\,000/15 \\approx 67$ days."⟩] },
-    { heading := ⟨"Ánh sáng, đêm dài và hoa", "Light, night length and flowers"⟩, paras := [
+    { heading := ⟨"Ánh sáng, độ dài đêm và hoa", "Light, night length and flowers"⟩, paras := [
       ⟨"Bốn yếu tố dưới đây điều khiển phần lớn thời điểm cây lớn, ra hoa và chín. Mỗi yếu tố tác động qua một cơ chế khác nhau.",
        "Four factors steer most of when a plant grows, flowers and ripens. Each acts through a different mechanism."⟩],
       table := some {
@@ -72,7 +72,7 @@ def lesson : Option Lesson := some {
     { q := ⟨"Vì sao đặt chuối vào túi giấy kín thì chín nhanh hơn?", "Why do bananas ripen faster when placed in a closed paper bag?"⟩,
       a := ⟨"Quả chuối tiết etilen, khí thúc quả chín. Túi kín giữ khí này quanh quả, nên quá trình chín nhanh hơn.", "Ripe bananas release ethylene, a gas that speeds ripening. A closed bag keeps this gas around the fruit, so ripening speeds up."⟩ }]
   scene := {
-    alt := ⟨"Ba cây 3D sau 50 ngày: cây càng ấm càng cao và gần chín; hoa cam hiện khi đã đủ tích nhiệt.", "Three 3D plants after 50 days: warmer means taller and closer to ripe; amber flowers appear once enough heat has built up."⟩
+    alt := ⟨"Ba cây 3D sau 50 ngày: cây càng ấm càng cao và gần chín; quả cam hiện khi đã đủ tích nhiệt.", "Three 3D plants after 50 days: warmer means taller and closer to ripe; amber fruit appears once enough heat has built up."⟩
     altLong := ⟨"Ba cây xanh trong không gian 3D, cao thêm và có nhiều lá khi nhiệt độ cao hơn; khi đủ tích nhiệt, quả cam hiện ra. Đồ thị bên cạnh vẽ số ngày tới khi chín giảm khi nhiệt độ tăng.", "Three green plants in 3D grow taller and leafier as temperature rises; amber fruit appears once enough heat has built up. A graph beside them shows days to ripeness falling as temperature rises."⟩
     caption := ⟨"Kéo nhiệt độ $T$ từ $15$ đến $30\\,\\mathrm{°C}$ để thấy số ngày tới khi chín $D = 1\\,000/(T - 10)$ giảm nhanh khi ấm lên. Với $T = 20\\,\\mathrm{°C}$, $D = 100$ ngày. Cây trong hình là sau $50$ ngày; mô hình chỉ đúng trong khoảng nhiệt vừa phải.", "Drag the temperature $T$ from $15$ to $30\\,\\mathrm{°C}$ to see days to ripeness $D = 1\\,000/(T - 10)$ fall quickly as it warms. At $T = 20\\,\\mathrm{°C}$, $D = 100$ days. The plants show the state after $50$ days; the model holds only in a moderate range."⟩
     labels := [⟨"first", ⟨"T (°C)", "T (°C)"⟩⟩, ⟨"result", ⟨"Số ngày tới khi chín", "Days to maturity"⟩⟩]
