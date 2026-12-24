@@ -274,7 +274,8 @@ function sectionsHtml(k, lesson, lang, sections = lesson.sections) {
   }).join('');
   if (lesson.mnemonic && lang === 'vi') out += mnemonicHtml(lesson.mnemonic);
   const sources = checked[lesson.slug]?.sources ?? [];
-  const paper = sources.find((x) => x.type === 'paper');
+  // owner rule: lesson pages name no textbook, so such a paper title shows on the sources page only
+  const paper = sources.find((x) => x.type === 'paper' && !/textbook|sách giáo khoa/i.test(x.title));
   if (paper) {
     out += `<article class="paper gz-card"><cite>${esc(paper.title)}</cite>
       <p>${esc([byline(paper), paper.year].filter(Boolean).join(' · '))}</p>
