@@ -1,0 +1,234 @@
+{
+ "lesson": "da-dang-sinh-hoc",
+ "title": {
+  "vi": "Đa dạng sinh học và bảo tồn",
+  "en": "Biodiversity and conservation"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Đa dạng sinh học có ba tầng: đa dạng nguồn gen, đa dạng loài và đa dạng hệ sinh thái.",
+   "en": "Biodiversity has three levels: genetic diversity, species diversity and ecosystem diversity.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Số loài tăng theo diện tích theo quy luật gần đúng $S = cA^z$, nên khi diện tích giảm, số loài giảm chậm hơn tỉ lệ diện tích.",
+   "en": "Species number rises with area by the approximate law $S = cA^z$, so when area shrinks, species fall more slowly than the area does.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Với $z = 0.25$, còn $10\\%$ diện tích thì còn khoảng $56\\%$ số loài; còn một nửa diện tích thì còn khoảng $84\\%$ số loài.",
+   "en": "With $z = 0.25$, $10\\%$ of the area keeps about $56\\%$ of the species, and half the area keeps about $84\\%$.",
+   "kind": "example"
+  },
+  {
+   "n": 4,
+   "vi": "Mất môi trường sống có thể để lại nợ tuyệt chủng: nhiều loài còn sống nhưng quần thể quá nhỏ để tồn tại lâu dài. Món nợ này lớn đến đâu vẫn còn tranh luận.",
+   "en": "Habitat loss can leave an extinction debt: many species are still alive, but their populations are too small to last. How large this debt is remains debated.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Extinction debt: a challenge for biodiversity conservation",
+   "authors": [
+    "Mikko Kuussaari",
+    "Riccardo Bommarco",
+    "Risto K. Heikkinen",
+    "Aveliina Helm",
+    "Jochen Krauss",
+    "Regina Lindborg",
+    "Erik Öckinger",
+    "Meelis Pärtel",
+    "Joan Pino",
+    "Ferran Rodà",
+    "Constantí Stefanescu",
+    "Tiit Teder",
+    "Martin Zobel",
+    "Ingolf Steffan-Dewenter"
+   ],
+   "year": 2009,
+   "container": "Trends in Ecology & Evolution",
+   "volume": "24",
+   "issue": "10",
+   "pages": "564-571",
+   "url": "https://doi.org/10.1016/j.tree.2009.04.011",
+   "read": "abstract",
+   "sha256": "145817f1f95aecafcde2b42a1d3a40d1288b9114f7b0a635418a791ccb1e9c7e",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "Local extinction of species can occur with a substantial delay following habitat loss or degradation."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Extinction debt on oceanic islands",
+   "authors": [
+    "Kostas A. Triantis",
+    "Paulo A. V. Borges",
+    "Richard J. Ladle",
+    "Joaquín Hortal",
+    "Pedro Cardoso",
+    "Clara Gaspar",
+    "Francisco Dinis",
+    "Enésima Mendonça",
+    "Lúcia M. A. Silveira",
+    "Rosalina Gabriel",
+    "Catarina Melo",
+    "Ana M. C. Santos",
+    "Isabel R. Amorim",
+    "Sérvio P. Ribeiro",
+    "Artur R. M. Serrano",
+    "José A. Quartau",
+    "Robert J. Whittaker"
+   ],
+   "year": 2010,
+   "container": "Ecography",
+   "volume": "33",
+   "issue": "2",
+   "pages": "285-294",
+   "url": "https://doi.org/10.1111/j.1600-0587.2010.06203.x",
+   "read": "abstract",
+   "sha256": "b68cf3c93f450d89031e3dbff76b1650a6f3a4093010e1d610b394972e32b668",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "However, there is typically a time‐lag between the reduction in habitat area and the eventual disappearance of the remnant populations."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Species–area relationships always overestimate extinction rates from habitat loss",
+   "authors": [
+    "Fangliang He",
+    "Stephen P. Hubbell"
+   ],
+   "year": 2011,
+   "container": "Nature",
+   "volume": "473",
+   "issue": "7347",
+   "pages": "368-371",
+   "url": "https://doi.org/10.1038/nature09985",
+   "read": "abstract",
+   "sha256": "4d838c921af6602f871040b1ef6791c914afc9ae1f23653abaca0547117f0a54",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "This discrepancy gave rise to the concept of an 'extinction debt', referring to species 'committed to extinction' owing to habitat loss and reduced population size but not yet extinct during a non-equilibrium period."
+    },
+    {
+     "point": 4,
+     "quote": "Here we show that the extinction debt as currently defined is largely a sampling artefact"
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Species–area relationships and extinction forecasts",
+   "authors": [
+    "John M. Halley",
+    "Vasiliki Sgardeli",
+    "Nikolaos Monokrousos"
+   ],
+   "year": 2013,
+   "container": "Annals of the New York Academy of Sciences",
+   "volume": "1286",
+   "issue": "1",
+   "pages": "50-61",
+   "url": "https://doi.org/10.1111/nyas.12073",
+   "read": "abstract",
+   "sha256": "be261315d7a99069c3d3e11063237b98a66dbf9f5f600460323ad37ea22d9183",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The species-area relationship (SAR) predicts that smaller areas contain fewer species."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Dynamics of extinction debt across five taxonomic groups",
+   "authors": [
+    "John M. Halley",
+    "Nikolaos Monokrousos",
+    "Antonios D. Mazaris",
+    "William D. Newmark",
+    "Despoina Vokou"
+   ],
+   "year": 2016,
+   "container": "Nature Communications",
+   "volume": "7",
+   "issue": "1",
+   "pages": "12283",
+   "url": "https://doi.org/10.1038/ncomms12283",
+   "read": "full text",
+   "textUrl": "https://europepmc.org/articles/PMC4962471",
+   "license": "cc by",
+   "sha256": "74c8a0b247f17c6555206d868fcde000bec7a58ea4ea600a73bd53f1dbc333f4",
+   "copy": "library/papers/10-1038-ncomms12283.xml",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "Species extinction following habitat loss is well documented. However, these extinctions do not happen immediately."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "47.1 The Biodiversity Crisis - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/47-1-the-biodiversity-crisis",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "f1f9dff7ad64eeb47f1d90a38eff4adf17f1d2f0c2cbc813875b1f0b439bc67a",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Studies have shown that the number of species present increases as the size of the island increases."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Species and Area",
+   "authors": [
+    "Olof Arrhenius"
+   ],
+   "year": 1921,
+   "container": "The Journal of Ecology",
+   "volume": "9",
+   "issue": "1",
+   "pages": "95",
+   "url": "https://doi.org/10.2307/2255763",
+   "read": "full text",
+   "textUrl": "https://archive.org/download/crossref-pre-1923-scholarly-works/10.2307%252F2255235.zip/10.2307%252F2255763.pdf",
+   "license": "public-domain",
+   "sha256": "da6b14f2df6e18465d779e69aad8d366ae7e8e016eae4491fb6ab621c2e3370c",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Habitat destruction and the extinction debt",
+   "authors": [
+    "David Tilman",
+    "Robert M. May",
+    "Clarence L. Lehman",
+    "Martin A. Nowak"
+   ],
+   "year": 1994,
+   "container": "Nature",
+   "volume": "371",
+   "issue": "6492",
+   "pages": "65-66",
+   "url": "https://doi.org/10.1038/371065a0",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

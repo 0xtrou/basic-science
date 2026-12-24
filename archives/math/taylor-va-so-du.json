@@ -1,0 +1,57 @@
+{
+ "lesson": "taylor-va-so-du",
+ "title": {
+  "vi": "Taylor và số dư",
+  "en": "Taylor expansion and remainder"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Đa thức Taylor khớp giá trị và các đạo hàm của hàm gốc tại tâm $a$ để tạo bản xấp xỉ cục bộ. Số dư Lagrange đo chính xác phần chênh lệch còn lại nhờ đạo hàm bậc $n+1$ tại một điểm trung gian $\\xi$ nằm giữa $a$ và $x$.",
+   "en": "A Taylor polynomial matches a function and its derivatives at a center $a$ to approximate it locally. The Lagrange remainder quantifies the leftover error using the $(n+1)$-th derivative at some $\\xi$ strictly between $a$ and $x$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$R_n(x)=\\frac{f^{(n+1)}(\\xi)}{(n+1)!}(x-a)^{n+1},\\quad\\min(a,x)<\\xi<\\max(a,x)$",
+   "en": "$R_n(x)=\\frac{f^{(n+1)}(\\xi)}{(n+1)!}(x-a)^{n+1},\\quad\\min(a,x)<\\xi<\\max(a,x)$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Basic Analysis: Introduction to Real Analysis",
+   "authors": [
+    "Jiří Lebl"
+   ],
+   "year": 2026,
+   "url": "https://www.jirka.org/ra/realanal.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "3006fcd8fe7cbbf781e451c1e5260da014ea9a6792d4aea4cf516732defb9e44",
+   "copy": "library/books/jirka-org-ra-realanal.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Therefore, the Taylor polynomial has the same derivatives as f at x0 up to the nth derivative.",
+     "page": 173
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Taylor Series",
+   "url": "https://mathworld.wolfram.com/TaylorSeries.html",
+   "read": "full text",
+   "sha256": "d15b87924e1e9ffc1e38f437ca391b3a409256642ca1c5e8d64ccaa1587f9fca",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The Taylor series of a real function f(x) about x=a is the formal series f(a)+f'(a)(x-a)+(f''(a))/(2!)(x-a)^2+(f((3))(a))/(3!)(x-a)^3+...+(f((n))(a))/(n!)(x-a)^n+...."
+    }
+   ]
+  }
+ ]
+}

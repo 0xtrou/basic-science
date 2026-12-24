@@ -21,11 +21,11 @@ def facts : List Fact := [
 
 def lesson : Option Lesson := some {
   slug := "tinh-dien-va-tu-dien"
-  description := ⟨"Giải thích vì sao cọ xát chỉ chuyển electron, định luật Cu-lông F = kq₁q₂/r² với khoảng cách và cách tụ điện giữ năng lượng W = CU²/2.", "Explain why rubbing only moves electrons, Coulomb's law F = kq₁q₂/r² with distance and how a capacitor stores energy W = CU²/2."⟩
+  description := ⟨"Giải thích vì sao cọ xát chỉ chuyển điện tích, định luật Cu-lông F = kq₁q₂/r² với khoảng cách và cách tụ điện giữ năng lượng W = CU²/2.", "Explain why rubbing only moves charge, Coulomb's law F = kq₁q₂/r² with distance and how a capacitor stores energy W = CU²/2."⟩
   lead := ⟨"Vì sao chiếc lược nhựa chải tóc khô lại hút được những mẩu giấy vụn? Và vì sao chạm tay vào tay nắm cửa kim loại đôi khi bị nhói nhẹ?", "Why does a plastic comb pulled through dry hair pick up tiny bits of paper? And why does touching a metal door handle sometimes give a small jolt?"⟩
   concepts := ["tinh-dien"]
   core := [
-    ⟨"Cọ xát chỉ làm electron chuyển từ vật này sang vật kia; tổng điện tích không đổi. Vật mất electron nhiễm điện dương, vật nhận electron nhiễm điện âm.", "Rubbing only moves electrons from one object to another; the total charge does not change. An object that loses electrons becomes positive, and one that gains them becomes negative."⟩,
+    ⟨"Cọ xát chuyển điện tích từ vật này sang vật kia, chủ yếu được giải thích bằng electron; với chất cách điện, ion và mảnh vật liệu rất nhỏ cũng có thể tham gia. Tổng điện tích không đổi. Vật mất electron nhiễm điện dương, vật nhận electron nhiễm điện âm.", "Rubbing moves charge from one object to another, usually explained by electrons; with insulators, ions and tiny bits of material may also take part. The total charge does not change. An object that loses electrons becomes positive, and one that gains them becomes negative."⟩,
     ⟨"Hai điện tích cùng dấu đẩy nhau, trái dấu hút nhau. Độ lớn lực $F = k\\,\\lvert q_1 q_2\\rvert/r^2$ giảm theo bình phương khoảng cách.", "Like charges repel and opposite charges attract. The size of the force, $F = k\\,\\lvert q_1 q_2\\rvert/r^2$, falls with the square of the distance."⟩,
     ⟨"Tụ điện là linh kiện tích và giữ điện tích: $Q = CU$ và năng lượng $W = CU^2/2$. Đèn flash máy ảnh dùng tụ để giải phóng năng lượng trong thời gian rất ngắn.", "A capacitor stores charge and energy: $Q = CU$ and $W = CU^2/2$. A camera flash uses one to release its energy in a very short time."⟩,
     ⟨"Điện áp cao không tự quyết định mức nguy hiểm: dòng điện đi qua cơ thể và thời gian tiếp xúc mới quyết định. Nhưng đừng coi điện áp cao là an toàn.", "High voltage alone does not decide the danger: the current through the body and the contact time do. But do not treat high voltage as safe."⟩]
@@ -54,7 +54,7 @@ def lesson : Option Lesson := some {
        "A capacitor has two conducting plates close together, insulated from each other. Connected to a supply at voltage $U$, it stores charge $Q = CU$, where $C$ is its capacitance ($\\mathrm{F}$). The stored energy is $W = CU^2/2$. Example: a $100\\,\\mu\\mathrm{F}$ capacitor charged to $300\\,\\mathrm{V}$ stores $W = 100\\times 10^{-6} \\times 300^2 / 2 = 4.5\\,\\mathrm{J}$. The model assumes an ideal capacitor with no leakage."⟩] }
   ]
   confusions := [
-    ⟨"Cọ xát không tạo ra điện tích mới. Nó chỉ chuyển electron từ vật này sang vật khác.", "Rubbing does not create new charge. It only moves electrons from one object to another."⟩,
+    ⟨"Cọ xát không tạo ra điện tích mới. Nó chỉ chuyển điện tích có sẵn từ vật này sang vật khác.", "Rubbing does not create new charge. It only moves existing charge from one object to another."⟩,
     ⟨"Khoảng cách gấp đôi không làm lực còn một nửa. Lực giảm còn một phần tư, vì lực tỉ lệ với $1/r^2$.", "Doubling the distance does not halve the force. The force falls to a quarter, because it is proportional to $1/r^2$."⟩,
     ⟨"Điện áp cao không tự động có nghĩa là chết người: dòng điện qua cơ thể và thời gian tiếp xúc mới quyết định. Nhưng điện áp cao có thể đẩy dòng lớn qua người, nên không được coi là an toàn.", "High voltage does not automatically mean death: the current through the body and the contact time decide. But high voltage can push a large current through a person, so it should not be treated as safe."⟩]
   selfCheck := [

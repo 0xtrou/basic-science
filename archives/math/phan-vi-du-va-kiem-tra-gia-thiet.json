@@ -1,0 +1,41 @@
+{
+ "lesson": "phan-vi-du-va-kiem-tra-gia-thiet",
+ "title": {
+  "vi": "Phản ví dụ và kiểm tra giả thiết",
+  "en": "Testing hypotheses with counterexamples"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Phủ định mệnh đề phổ quát bằng một trường hợp thỏa giả thiết nhưng sai kết luận. Kiểm tra hữu hạn ví dụ đúng chưa đủ.",
+   "en": "Disprove a universal claim with one input satisfying its hypotheses but violating its conclusion. Finite successes alone do not prove it.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\neg(\\forall x:\\ P(x))\\iff\\exists x:\\ \\neg P(x)$",
+   "en": "$\\neg(\\forall x:\\ P(x))\\iff\\exists x:\\ \\neg P(x)$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "Counterexample",
+   "url": "https://mathworld.wolfram.com/Counterexample.html",
+   "read": "full text",
+   "sha256": "18fee04b621afa52176ddf5b10ea545563b7d510f5f5927d28ef743f6f6c6efd",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A counterexample to a proposition is an example that satisfies all its hypotheses but makes its conclusion false."
+    },
+    {
+     "point": 1,
+     "quote": "Confirming examples can strengthen the evidence for a conjecture but cannot prove a universal claim, whereas a single verified counterexample refutes it."
+    }
+   ]
+  }
+ ]
+}

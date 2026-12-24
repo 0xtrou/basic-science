@@ -1,0 +1,112 @@
+{
+ "lesson": "dong-dien-va-dien-tro",
+ "title": {
+  "vi": "Dòng điện, điện trở và định luật Ôm",
+  "en": "Electric current, resistance and Ohm's law"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Dòng điện là dòng các điện tích chuyển dời có hướng (trong dây kim loại, đó là các electron tự do).",
+   "en": "An electric current is a directed flow of charge (in a metal wire, free electrons).",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Định luật Ôm nối ba đại lượng cường độ dòng điện $I$, hiệu điện thế $U$ và điện trở $R$: $I = \\frac{U}{R}$.",
+   "en": "Ohm's law links current $I$, voltage $U$ and resistance $R$: $I = \\frac{U}{R}$.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Điện trở dây dẫn phụ thuộc vật liệu, chiều dài $l$ và tiết diện $S$: $R = \\rho\\frac{l}{S}$ — dây càng dài hoặc càng mảnh thì $R$ càng lớn.",
+   "en": "A wire's resistance depends on material, length $l$ and cross-section $S$: $R = \\rho\\frac{l}{S}$ — longer or thinner wires have larger $R$.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Công suất điện là $P = U I$ (đơn vị $\\mathrm{W}$); electron thực tế chạy ngược chiều dòng điện quy ước.",
+   "en": "Electrical power is $P = U I$ (in $\\mathrm{W}$); electrons actually travel opposite to conventional current.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "9.1 Electrical Current - University Physics Volume 2",
+   "url": "https://openstax.org/books/university-physics-volume-2/pages/9-1-electrical-current",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "0c4fe8b92dd5fc861974153dd0d3daa6992ebd0e38f467ecb762d43c10bba7e4",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "In a conducting metal, the current flow is due primarily to electrons flowing from the negative material to the positive material, but for historical reasons, we consider the positive current flow and the current is shown to flow from the positive terminal of the battery to the negative terminal."
+    },
+    {
+     "point": 4,
+     "quote": "Conventional current is in the direction opposite to the movement of negative charge."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "9.3 Resistivity and Resistance - University Physics Volume 2",
+   "url": "https://openstax.org/books/university-physics-volume-2/pages/9-3-resistivity-and-resistance",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "901eaa6b302f598154d6c3c9157d2feb317bcb219276a60ddb3619223c35b286",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "The longer the cylinder, the greater its resistance. The larger its cross-sectional area A, the smaller its resistance."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "9.4 Ohm's Law - University Physics Volume 2",
+   "url": "https://openstax.org/books/university-physics-volume-2/pages/9-4-ohms-law",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "4b0d947070554f89bd3e2704343b4299049fc86936fd8b19485119509007e09b",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The current can be found using Ohm’s law in the form I=V/R ."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "XXXVIII.\nOn the heat evolved by metallic conductors of electricity, and in the cells of a battery during electrolysis",
+   "authors": [
+    "James Prescott Joule"
+   ],
+   "year": 1841,
+   "container": "The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science",
+   "volume": "19",
+   "issue": "124",
+   "pages": "260-277",
+   "url": "https://doi.org/10.1080/14786444108650416",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Zur Elektronentheorie der Metalle",
+   "authors": [
+    "P. Drude"
+   ],
+   "year": 1900,
+   "container": "Annalen der Physik",
+   "volume": "306",
+   "issue": "3",
+   "pages": "566-613",
+   "url": "https://doi.org/10.1002/andp.19003060312",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

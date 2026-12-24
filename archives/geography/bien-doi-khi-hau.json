@@ -1,0 +1,151 @@
+{
+ "lesson": "bien-doi-khi-hau",
+ "title": {
+  "vi": "Cân bằng năng lượng và biến đổi khí hậu",
+  "en": "Planetary energy balance and climate change"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "**Albedo** $\\alpha$ (suất phản chiếu) là phần ánh sáng Mặt Trời bị mây, băng tuyết và mặt đất hắt ngược ngay vào không gian ($0 \\le \\alpha \\le 1$); Trái Đất có albedo trung bình $\\alpha \\approx 0.30$ (phản xạ $30\\%$, hấp thụ $70\\%$).",
+   "en": "**Albedo** $\\alpha$ is the fraction of sunlight immediately reflected back to space by clouds, snow and land ($0 \\le \\alpha \\le 1$); Earth's average albedo is $\\alpha \\approx 0.30$ ($30\\%$ reflected, $70\\%$ absorbed).",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Khi nhiệt lượng hấp thụ trên tiết diện hình tròn $\\pi R^2$ cân bằng với nhiệt lượng tỏa ra trên toàn mặt cầu $4\\pi R^2$, nhiệt độ phát xạ cân bằng là $T = \\left[\\frac{S_0(1-\\alpha)}{4\\sigma}\\right]^{1/4}$, với $S_0 = 1361\\,\\mathrm{W/m^2}$ và hằng số Stefan–Boltzmann $\\sigma = 5.67 \\times 10^{-8}\\,\\mathrm{W\\,m^{-2}\\,K^{-4}}$.",
+   "en": "Balancing sunlight absorbed across Earth's disk ($\\pi R^2$) against heat radiated from the full sphere ($4\\pi R^2$) yields equilibrium emission temperature $T = \\left[\\frac{S_0(1-\\alpha)}{4\\sigma}\\right]^{1/4}$, with $S_0 = 1361\\,\\mathrm{W/m^2}$ and $\\sigma = 5.67 \\times 10^{-8}\\,\\mathrm{W\\,m^{-2}\\,K^{-4}}$.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Với $\\alpha = 0.30$, công thức cho $T \\approx 255\\,\\mathrm{K} \\approx -18^\\circ\\mathrm{C}$; sở dĩ mặt đất thật ấm ở **$+15^\\circ\\mathrm{C}$** ($288\\,\\mathrm{K}$) là nhờ **hiệu ứng nhà kính tự nhiên** của hơi nước ($\\mathrm{H_2O}$) và $\\mathrm{CO_2}$ giữ lại một phần bức xạ hồng ngoại.",
+   "en": "At $\\alpha = 0.30$, this gives $T \\approx 255\\,\\mathrm{K} \\approx -18^\\circ\\mathrm{C}$; Earth's real surface averages **$+15^\\circ\\mathrm{C}$** ($288\\,\\mathrm{K}$) — **$+33^\\circ\\mathrm{C}$** warmer — because natural greenhouse gases ($\\mathrm{H_2O}$, $\\mathrm{CO_2}$) trap outgoing infrared heat.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Khai thác và đốt tài nguyên **nhiên liệu hóa thạch** (than đá, dầu mỏ, khí đốt) làm tăng nhanh $\\mathrm{CO_2}$, gây nóng lên toàn cầu và làm tan băng trắng (giảm albedo $\\alpha$), khuếch đại thêm đà nóng lên.",
+   "en": "Burning **fossil-fuel resources** (coal, oil, gas) adds extra $\\mathrm{CO_2}$ to the air, driving global warming and melting bright ice (lowering albedo $\\alpha$), which amplifies warming further.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "8.4 Life, Chemical Evolution, and Climate Change - Astronomy 2e",
+   "url": "https://openstax.org/books/astronomy-2e/pages/8-4-life-chemical-evolution-and-climate-change",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "37dd2206a4e6635c042846325dfe87422e4761ac3660ba5deba53ffde34b38a1",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "Sunlight that penetrates to Earth’s lower atmosphere and surface is reradiated as infrared or heat radiation, which is trapped by greenhouse gases such as water vapor, methane, and CO2 in the atmosphere."
+    },
+    {
+     "point": 4,
+     "quote": "Measurements of the isotopic signatures of this added CO2 demonstrate that it is mostly coming from burning fossil fuels. (credit: modification of work by NOAA)"
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "44.5 Climate and the Effects of Global Climate Change - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/44-5-climate-and-the-effects-of-global-climate-change",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "7d515303ccf9787d782ba6bfad8413aa12b203176b0f5b63f676819f7db9c7ca",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "The primary mechanism that releases carbon dioxide is the burning of fossil fuels, such as gasoline, coal, and natural gas (Figure 44.29)."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Climate and Earth’s Energy Budget - NASA Science",
+   "url": "https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/",
+   "read": "full text",
+   "license": "US government work, public domain",
+   "sha256": "21d79ffddf4ea6a6590e58e213089ba7a8a74439ea87152e59c41cafb99f5684",
+   "copy": "library/science-nasa-gov/science-nasa-gov-earth-earth-observatory-climate-and-earths-energy-budget.txt",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "About 29 percent of the solar energy that arrives at the top of the atmosphere is reflected back to space by clouds, atmospheric particles, or bright ground surfaces like sea ice and snow."
+    },
+    {
+     "point": 1,
+     "quote": "Remember that about 29 percent of incoming sunlight is reflected back to space by bright particles in the atmosphere or bright ground surfaces, which leaves about 71 percent to be absorbed by the atmosphere (23 percent) and the land (48 percent)."
+    },
+    {
+     "point": 2,
+     "quote": "Absorbed sunlight is balanced by heat radiated from Earth’s surface and atmosphere."
+    },
+    {
+     "point": 3,
+     "quote": "The natural greenhouse effect raises the Earth’s surface temperature to about 15 degrees Celsius on average—more than 30 degrees warmer than it would be if it didn’t have an atmosphere."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Climate and Earth’s Energy Budget - NASA Science",
+   "url": "https://earthobservatory.nasa.gov/features/EnergyBalance",
+   "read": "full text",
+   "license": "US government work, public domain",
+   "sha256": "21d79ffddf4ea6a6590e58e213089ba7a8a74439ea87152e59c41cafb99f5684",
+   "copy": "library/earthobservatory-nasa-gov/earthobservatory-nasa-gov-features-energybalance.txt",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Of the 340 watts per square meter of solar energy that falls on the Earth, 29% is reflected back into space, primarily by clouds, but also by other bright surfaces and the atmosphere itself."
+    },
+    {
+     "point": 2,
+     "quote": "When the flow of incoming solar energy is balanced by an equal flow of heat to space, Earth is in radiative equilibrium, and global temperature is relatively stable."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "What is the greenhouse effect? - NASA Science",
+   "url": "https://science.nasa.gov/climate-change/faq/what-is-the-greenhouse-effect/",
+   "read": "full text",
+   "license": "US government work, public domain",
+   "sha256": "56353ddd599015e3006b3bbe5d5be06309505567564eab4caa45f69da7db48a8",
+   "copy": "library/science-nasa-gov/science-nasa-gov-climate-change-faq-what-is-the-greenhouse-effect.txt",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "Part of what makes Earth so amenable is its natural greenhouse effect, which maintains an average temperature of 15 °C (59 °F) ."
+    },
+    {
+     "point": 4,
+     "quote": "However, in the last century, human activities, primarily from burning fossil fuels that have led to the release of carbon dioxide and other greenhouse gases into the atmosphere, have disrupted Earth's energy balance."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Earth's Global Energy Budget",
+   "authors": [
+    "Kevin E. Trenberth",
+    "John T. Fasullo",
+    "Jeffrey Kiehl"
+   ],
+   "year": 2009,
+   "container": "Bulletin of the American Meteorological Society",
+   "volume": "90",
+   "issue": "3",
+   "pages": "311-324",
+   "url": "https://doi.org/10.1175/2008bams2634.1",
+   "read": "abstract",
+   "sha256": "c5616a46a784d04c13aef91814f038bac7835cb7ff99588bff292df76d54634b",
+   "evidence": []
+  }
+ ]
+}

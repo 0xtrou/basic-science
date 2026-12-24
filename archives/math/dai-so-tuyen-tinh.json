@@ -1,0 +1,108 @@
+{
+ "lesson": "dai-so-tuyen-tinh",
+ "title": {
+  "vi": "Định thức và biến đổi tuyến tính",
+  "en": "Determinants and linear maps"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Một ma trận $2 \\times 2$ dạng $A = \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}$ biến hình vuông đơn vị thành hình bình hành có hai cạnh là hai cột của ma trận: $\\begin{pmatrix} a \\\\ c \\end{pmatrix}$ và $\\begin{pmatrix} b \\\\ d \\end{pmatrix}$.",
+   "en": "A $2 \\times 2$ matrix $A = \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}$ transforms the unit square into a parallelogram whose sides are its two columns: $\\begin{pmatrix} a \\\\ c \\end{pmatrix}$ and $\\begin{pmatrix} b \\\\ d \\end{pmatrix}$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "**Định thức** tổng quát là $\\det A = ad - bc$: độ lớn $|\\det A|$ cho biết diện tích tăng hay giảm bao nhiêu lần, còn dấu âm ($\\det A < 0$) báo hiệu hình đã bị lật mặt (đảo hướng).",
+   "en": "The general **determinant** is $\\det A = ad - bc$: its magnitude $|\\det A|$ is the area scaling factor, and a minus sign ($\\det A < 0$) means the plane has been flipped (reversed orientation).",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Khi $\\det A = 0$, hai cột nằm đè lên cùng một đường thẳng: cả mặt phẳng bị ép bẹp mất một chiều và phép biến đổi không thể đảo ngược.",
+   "en": "When $\\det A = 0$, both columns line up along the same direction: the whole plane squashes flat onto a line and the transform cannot be undone.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Trong mô phỏng này với $A = \\begin{pmatrix} a & 2 \\\\ 1 & 2 \\end{pmatrix}$, định thức là $\\det A = 2a - 2$ — tăng tuyến tính theo $a$ và bằng $0$ đúng tại $a = 1$.",
+   "en": "In our interactive matrix $A = \\begin{pmatrix} a & 2 \\\\ 1 & 2 \\end{pmatrix}$, the determinant is $\\det A = 2a - 2$ — linear in $a$ and collapsing to $0$ right at $a = 1$.",
+   "kind": "example"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Linear Algebra",
+   "authors": [
+    "Jim Hefferon"
+   ],
+   "year": 2020,
+   "url": "https://jheffero.w3.uvm.edu/linearalgebra/book.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "44893828e0f0abe29b8fe7420a4d08ab7766d22d3ce2a4805aece1344e572907",
+   "copy": "library/books/jheffero-w3-uvm-edu-linearalgebra-book.pdf",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The sign returned by the size function reflects the orientation or sense of the box.",
+     "page": 367
+    },
+    {
+     "point": 2,
+     "quote": "The volume of a box is the absolute value of the determinant of a matrix with those vectors as columns.",
+     "page": 367
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Determinant",
+   "url": "https://mathworld.wolfram.com/Determinant.html",
+   "read": "full text",
+   "sha256": "19ae4231b697d749d5d29df3281756cd136218a54b7250a062833744022d8e0e",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "the sign depends on the \"orientation\" of the column vectors involved. If they agree with the standard orientation, there is a + sign; if not, there is a - sign."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Linear Transformation",
+   "url": "https://mathworld.wolfram.com/LinearTransformation.html",
+   "read": "full text",
+   "sha256": "16c44996b58df211c50b579139d286f30edff1361d1273c22bf63697414477f3",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "For a linear transformation from R^2 to R^2 , put u=T(1,0) and v=T(0,1) . Then T(x,y)=xu+yv . Each unit square of the coordinate grid becomes a translated copy of the same parallelogram with sides u and v when these vectors are linearly independent."
+    },
+    {
+     "point": 3,
+     "quote": "If u and v are linearly dependent vectors, the image grid lies in a line or collapses to the origin"
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Determinant - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Determinant",
+   "read": "full text",
+   "sha256": "53e58be47f93a5ca3c9d7e2afb497630a6df6733b866e4d69ba6875366503327",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "When n=1, det⁡A=a11, when n=2, det⁡A=a11a22−a21a12."
+    },
+    {
+     "point": 3,
+     "quote": "A square matrix over a field is invertible if and only if its determinant is not zero."
+    }
+   ]
+  }
+ ]
+}

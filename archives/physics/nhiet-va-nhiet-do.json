@@ -1,0 +1,110 @@
+{
+ "lesson": "nhiet-va-nhiet-do",
+ "title": {
+  "vi": "Nhiệt và nhiệt độ",
+  "en": "Heat and temperature"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Nhiệt độ đo mức chuyển động trung bình của các phân tử; nhiệt là năng lượng truyền từ vật nóng sang vật lạnh cho đến khi hai vật cân bằng nhiệt.",
+   "en": "Temperature measures the average motion of molecules; heat is energy that flows from a hotter object to a colder one until they reach thermal equilibrium.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Nhiệt lượng làm thay đổi nhiệt độ một vật là $Q = m\\,c\\,\\Delta t$; nước có $c = 4.2\\,\\mathrm{kJ/(kg\\cdot K)}$, lớn nên nước nóng lên chậm và giữ nhiệt lâu.",
+   "en": "The heat that changes an object's temperature is $Q = m\\,c\\,\\Delta t$; water has $c = 4.2\\,\\mathrm{kJ/(kg\\cdot K)}$, which is large, so water heats slowly and holds heat well.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Khi nước đá tan hay nước sôi, nhiệt được dùng để đổi trạng thái: $1\\,\\mathrm{kg}$ nước đá tan cần $334\\,\\mathrm{kJ}$ mà nhiệt độ vẫn đứng yên ở $0\\,^\\circ\\mathrm{C}$.",
+   "en": "When ice melts or water boils, heat changes the state instead of the temperature: melting $1\\,\\mathrm{kg}$ of ice takes $334\\,\\mathrm{kJ}$ with the temperature held at $0\\,^\\circ\\mathrm{C}$.",
+   "kind": "example"
+  },
+  {
+   "n": 4,
+   "vi": "Hóa hơi cần nhiều nhiệt hơn nóng chảy: $1\\,\\mathrm{kg}$ nước sôi thành hơi cần $2260\\,\\mathrm{kJ}$, gần gấp bảy lần lượng để tan.",
+   "en": "Boiling needs far more heat than melting: turning $1\\,\\mathrm{kg}$ of boiling water into steam takes $2260\\,\\mathrm{kJ}$, nearly seven times the melting heat.",
+   "kind": "example"
+  },
+  {
+   "n": 5,
+   "vi": "Vật rắn nở ra khi nóng lên: thanh thép dài $1\\,\\mathrm{m}$ nở thêm khoảng $0.012\\,\\mathrm{mm}$ khi tăng $1\\,^\\circ\\mathrm{C}$.",
+   "en": "Solids expand when heated: a $1\\,\\mathrm{m}$ steel bar grows about $0.012\\,\\mathrm{mm}$ for each $1\\,^\\circ\\mathrm{C}$ rise.",
+   "kind": "example"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "1.1 Temperature and Thermal Equilibrium - University Physics Volume 2",
+   "url": "https://openstax.org/books/university-physics-volume-2/pages/1-1-temperature-and-thermal-equilibrium",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "243b8a92c375823a06431d4e7d5210542ec1d114c2278a9cdaa00ce8b3891e95",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Temperature is proportional to the average kinetic energy of translation, a fact that provides a more physical definition."
+    },
+    {
+     "point": 1,
+     "quote": "Heat transfer is the movement of energy from one place or material to another as a result of a difference in temperature."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "1.3 Thermal Expansion - University Physics Volume 2",
+   "url": "https://openstax.org/books/university-physics-volume-2/pages/1-3-thermal-expansion",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "30854d0eb18177405c6a3dbce3768813a0a51e0d42789f797c718104c6d5a8b8",
+   "evidence": [
+    {
+     "point": 5,
+     "quote": "Solids also undergo thermal expansion."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "1.4 Heat Transfer, Specific Heat, and Calorimetry - University Physics Volume 2",
+   "url": "https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "8e950bc1e28059a1b7d324c11a074e98ac01f9266b8d53accaa89082d44caaa8",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "If two objects at different temperatures are brought into contact with each other, energy is transferred from the hotter to the colder object until the bodies reach thermal equilibrium (that is, they are at the same temperature)."
+    },
+    {
+     "point": 2,
+     "quote": "In fact, water has one of the largest specific heats of any material, which is important for sustaining life on Earth."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Measurements of heat capacity and heat of vaporization of water in the range 0 degrees to 100 degrees C",
+   "authors": [
+    "N.S. Osborne",
+    "H.F. Stimson",
+    "D.C. Ginnings"
+   ],
+   "year": 1939,
+   "container": "Journal of Research of the National Bureau of Standards",
+   "volume": "23",
+   "issue": "2",
+   "pages": "197",
+   "url": "https://doi.org/10.6028/jres.023.008",
+   "read": "abstract",
+   "sha256": "32177bed0b5e6bd07f306f658f461eb5f6b9786ad3aa593a7b03bc549601e947",
+   "evidence": []
+  }
+ ]
+}

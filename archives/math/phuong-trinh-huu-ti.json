@@ -1,0 +1,38 @@
+{
+ "lesson": "phuong-trinh-huu-ti",
+ "title": {
+  "vi": "Phương trình hữu tỉ",
+  "en": "Rational equations"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Loại điểm làm mẫu bằng không trước khi khử mẫu. Rút gọn biểu thức không khôi phục điểm đã loại.",
+   "en": "Exclude denominator zeros before clearing fractions. Cancellation never restores an excluded input.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\frac{x^2-1}{x-1}=x+1\\quad(x\\ne 1)$",
+   "en": "$\\frac{x^2-1}{x-1}=x+1\\quad(x\\ne 1)$",
+   "kind": "example"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "2.2 Linear Equations in One Variable - Algebra and Trigonometry 2e",
+   "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-2-linear-equations-in-one-variable",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "03ff5ddb9769ea887ffeea1d045ea5b60049e2a1ce93ca9b93f89769a1b6ee67",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Any solution that makes a denominator in the original expression equal zero must be excluded from the possibilities."
+    }
+   ]
+  }
+ ]
+}

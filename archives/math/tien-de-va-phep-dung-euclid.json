@@ -1,0 +1,37 @@
+{
+ "lesson": "tien-de-va-phep-dung-euclid",
+ "title": {
+  "vi": "Tiên đề và phép dựng Euclid",
+  "en": "Euclidean constructions"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Dựng hai đường tròn cùng bán kính từ hai đầu đoạn. Hai giao điểm cách đều hai đầu nên xác định trung trực.",
+   "en": "Draw equal circles at the segment endpoints. Both intersections are equidistant from the endpoints and determine the perpendicular bisector.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$A=(-1,0),\\ B=(1,0):\\quad PA=PB\\iff x_P=0$",
+   "en": "$A=(-1,0),\\ B=(1,0):\\quad PA=PB\\iff x_P=0$",
+   "kind": "example"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "Perpendicular Bisector",
+   "url": "https://mathworld.wolfram.com/PerpendicularBisector.html",
+   "read": "full text",
+   "sha256": "edb0b8af9a773c9e4e345f210dd8adf59c3162276308fc4889a0a0a73089bd27",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The perpendicular bisector of a line segment can be constructed using a compass by drawing circles centered at A and B with radius AB and connecting their two intersections."
+    }
+   ]
+  }
+ ]
+}

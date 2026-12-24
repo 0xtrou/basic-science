@@ -1,0 +1,98 @@
+{
+ "lesson": "don-bay-va-momen",
+ "title": {
+  "vi": "Đòn bẩy và mômen lực",
+  "en": "Levers and torque"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Mômen lực là đại lượng đo tác dụng làm quay: $M = F\\,d$, với $d$ là cánh tay đòn, tức khoảng cách từ trục quay đến giá của lực.",
+   "en": "Torque measures a turning effect: $M = F\\,d$, where $d$ is the lever arm, the distance from the pivot to the line of action of the force.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Vật có trục quay cân bằng khi tổng mômen làm quay xuôi bằng tổng mômen làm quay ngược.",
+   "en": "A body with a pivot is in balance when the total clockwise torque equals the total anticlockwise torque.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Với cùng một lực, đặt lực càng xa trục thì mômen càng lớn. Vì vậy tay cầm dài cho phép dùng lực nhỏ hơn.",
+   "en": "For the same force, the farther from the pivot it acts, the larger the torque. So a long handle lets you use a smaller force.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Đòn bẩy không cho lợi về công: lợi bao nhiêu lần về lực thì thiệt bấy nhiêu lần về đường đi.",
+   "en": "A lever gives no gain in work: whatever factor you gain in force, you lose in distance.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Working with simple machines",
+   "authors": [
+    "John W Norbury"
+   ],
+   "year": 2006,
+   "container": "Physics Education",
+   "volume": "41",
+   "issue": "6",
+   "pages": "546-550",
+   "url": "https://doi.org/10.1088/0031-9120/41/6/010",
+   "read": "full text",
+   "textUrl": "https://arxiv.org/pdf/physics/0612109",
+   "license": null,
+   "sha256": "f8324cc3c7e3f4dec94ee177f581d37b4632038f75cbef8a161220d7f64f1729",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "For static equilibrium the torques produced by both forces must be the same, τ1 = τ2 giving mga = F b or a",
+     "page": 6
+    },
+    {
+     "point": 4,
+     "quote": "The theme will be less force, more distance, same work.",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "10.6 Torque - University Physics Volume 1",
+   "url": "https://openstax.org/books/university-physics-volume-1/pages/10-6-torque",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "e119a56c8465bc546ff96b5b8b0915b8ce884eb26ca93c4f1427448aa28c79ad",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Torque is the turning or twisting effectiveness of a force, illustrated here for door rotation on its hinges (as viewed from overhead)."
+    },
+    {
+     "point": 3,
+     "quote": "Note that the greater the lever arm, the greater the magnitude of the torque."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Archimedes' theory of the lever and Mach's critique",
+   "authors": [
+    "George Goe"
+   ],
+   "year": 1972,
+   "container": "Studies in History and Philosophy of Science Part A",
+   "volume": "2",
+   "issue": "4",
+   "pages": "329-345",
+   "url": "https://doi.org/10.1016/0039-3681(72)90002-7",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

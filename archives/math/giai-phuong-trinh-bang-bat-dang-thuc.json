@@ -1,0 +1,41 @@
+{
+ "lesson": "giai-phuong-trinh-bang-bat-dang-thuc",
+ "title": {
+  "vi": "Giải phương trình bằng bất đẳng thức",
+  "en": "Solving equations by inequalities"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Hai căn cùng có nghĩa trên đoạn từ âm một đến năm. Áp dụng Cauchy–Schwarz với vectơ gồm hai số một để chặn tổng. Muốn đạt cận trên, hai căn phải bằng nhau.",
+   "en": "Both radicals exist on the interval from minus one to five. Apply Cauchy–Schwarz with the vector of two ones. Reaching the upper bound requires equal radicals.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\sqrt{x+1}+\\sqrt{5-x}\\le\\sqrt{2[(x+1)+(5-x)]}=2\\sqrt 3\\quad(-1\\le x\\le 5)$",
+   "en": "$\\sqrt{x+1}+\\sqrt{5-x}\\le\\sqrt{2[(x+1)+(5-x)]}=2\\sqrt 3\\quad(-1\\le x\\le 5)$",
+   "kind": "example"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "Cauchy's Inequality",
+   "url": "https://mathworld.wolfram.com/CauchysInequality.html",
+   "read": "full text",
+   "sha256": "9a0b614779685b7b5f03a92483aa58f65756a67e9ebc19858902e4e0f55c4153",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "(sum_(k=1)^na_kb_k)^2<=(sum_(k=1)^na_k^2)(sum_(k=1)^nb_k^2), (1) where equality holds for a_k=cb_k ."
+    },
+    {
+     "point": 2,
+     "quote": "(sum_(k=1)^na_kb_k)^2<=(sum_(k=1)^na_k^2)(sum_(k=1)^nb_k^2), (1) where equality holds for a_k=cb_k ."
+    }
+   ]
+  }
+ ]
+}

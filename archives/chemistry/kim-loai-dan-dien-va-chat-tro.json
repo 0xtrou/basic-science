@@ -1,0 +1,148 @@
+{
+ "lesson": "kim-loai-dan-dien-va-chat-tro",
+ "title": {
+  "vi": "Kim loại dẫn điện và chất trơ",
+  "en": "Conductive metals and inert substances"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Kim loại có biển electron tự do chuyển động trong mạng ion dương, nên dẫn điện rất tốt.",
+   "en": "A metal has a sea of free electrons moving through its lattice of positive ions, so it conducts electricity well.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Điện trở suất $\\rho$ (đơn vị $\\Omega\\cdot\\mathrm{m}$) càng nhỏ thì vật liệu dẫn điện càng tốt; với một dây dẫn, $R = \\rho\\frac{l}{S}$.",
+   "en": "The smaller the resistivity $\\rho$ (in $\\Omega\\cdot\\mathrm{m}$), the better the conductor; for a wire, $R = \\rho\\frac{l}{S}$.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Thứ tự dẫn điện từ tốt đến kém: $\\mathrm{Ag} > \\mathrm{Cu} > \\mathrm{Au} > \\mathrm{Al} > \\mathrm{Fe}$ (bạc, đồng, vàng, nhôm, sắt).",
+   "en": "Conduction from best to worst: $\\mathrm{Ag} > \\mathrm{Cu} > \\mathrm{Au} > \\mathrm{Al} > \\mathrm{Fe}$ (silver, copper, gold, aluminium, iron).",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "“Trơ” nghĩa là khó phản ứng hóa học (không gỉ, không xỉn), không liên quan trực tiếp đến khả năng dẫn điện.",
+   "en": "“Inert” means hard to react chemically (no rust or tarnish); it is separate from electrical conduction.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Anti-friction gold-based stretchable electronics enabled by interfacial diffusion-induced cohesion",
+   "authors": [
+    "Jie Cao",
+    "Xusheng Liu",
+    "Jie Qiu",
+    "Zhifei Yue",
+    "Yang Li",
+    "Qian Xu",
+    "Yan Chen",
+    "Jiewen Chen",
+    "Hongfei Cheng",
+    "Guozhong Xing",
+    "Enming Song",
+    "Ming Wang",
+    "Qi Liu",
+    "Ming Liu"
+   ],
+   "year": 2024,
+   "container": "Nature Communications",
+   "volume": "15",
+   "issue": "1",
+   "pages": "1116",
+   "url": "https://doi.org/10.1038/s41467-024-45393-x",
+   "read": "abstract",
+   "sha256": "86f71df7ac655e1afefa9be34caedcb2388090544838b7462bd1d933bc0f944a",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "Stretchable electronics that prevalently adopt chemically inert metals as sensing layers and interconnect wires have enabled high-fidelity signal acquisition for on-skin applications."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "10.5 The Solid State of Matter - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/10-5-the-solid-state-of-matter",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "0ff49a53d3a12c4beaed020d96e2df4e7b2bb3feacb606341e5cb7d40a5259e1",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The structure of metallic crystals is often described as a uniform distribution of atomic nuclei within a “sea” of delocalized electrons."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "9.3 Resistivity and Resistance - University Physics Volume 2",
+   "url": "https://openstax.org/books/university-physics-volume-2/pages/9-3-resistivity-and-resistance",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "901eaa6b302f598154d6c3c9157d2feb317bcb219276a60ddb3619223c35b286",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Conductors have the smallest resistivity, and insulators have the largest; semiconductors have intermediate resistivity."
+    },
+    {
+     "point": 2,
+     "quote": "The material can resist the flow of the charges, and the measure of how much a material resists the flow of charges is known as the resistivity."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Zur Elektronentheorie der Metalle",
+   "authors": [
+    "P. Drude"
+   ],
+   "year": 1900,
+   "container": "Annalen der Physik",
+   "volume": "306",
+   "issue": "3",
+   "pages": "566-613",
+   "url": "https://doi.org/10.1002/andp.19003060312",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Zur Elektronentheorie der Metalle auf Grund der Fermischen Statistik",
+   "authors": [
+    "A. Sommerfeld"
+   ],
+   "year": 1928,
+   "container": "Zeitschrift f�r Physik",
+   "volume": "47",
+   "issue": "1-2",
+   "pages": "1-32",
+   "url": "https://doi.org/10.1007/bf01391052",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Electrical resistivity of copper, gold, palladium, and silver",
+   "authors": [
+    "R. A. Matula"
+   ],
+   "year": 1979,
+   "container": "Journal of Physical and Chemical Reference Data",
+   "volume": "8",
+   "issue": "4",
+   "pages": "1147-1298",
+   "url": "https://doi.org/10.1063/1.555614",
+   "read": "abstract",
+   "sha256": "6fc2c1e55c567b4fb2b8c42a3b633447287caccb220516315b8b9985759c61bb",
+   "evidence": []
+  }
+ ]
+}

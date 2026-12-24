@@ -1,0 +1,50 @@
+{
+ "lesson": "nguyen-ly-dirichlet",
+ "title": {
+  "vi": "Nguyên lý Dirichlet",
+  "en": "Pigeonhole principle"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Khi phân bổ $N$ vật vào $k$ ngăn sao cho $\\sum_{i=1}^k n_i=N$, chắc chắn có ít nhất một ngăn chứa từ $\\lceil N/k\\rceil$ vật trở lên — nếu mọi ngăn đều ít hơn mức đó thì tổng số vật không thể đạt $N$.",
+   "en": "When $N$ items are placed into $k$ bins so that $\\sum_{i=1}^k n_i=N$, at least one bin must hold at least $\\lceil N/k\\rceil$ items — otherwise the total count could not reach $N$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\sum_{i=1}^k n_i=N\\Rightarrow\\max_i n_i\\ge\\left\\lceil\\frac{N}{k}\\right\\rceil$",
+   "en": "$\\sum_{i=1}^k n_i=N\\Rightarrow\\max_i n_i\\ge\\left\\lceil\\frac{N}{k}\\right\\rceil$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "INTERLEAVING LOGIC AND COUNTING",
+   "authors": [
+    "JOHAN VAN BENTHEM",
+    "THOMAS ICARD"
+   ],
+   "year": 2023,
+   "container": "The Bulletin of Symbolic Logic",
+   "volume": "29",
+   "issue": "4",
+   "pages": "503-587",
+   "url": "https://doi.org/10.1017/bsl.2023.30",
+   "read": "full text",
+   "textUrl": "https://arxiv.org/pdf/2507.05219",
+   "license": "cc-by",
+   "sha256": "843911a8ff1f0c6dd9bdf93f64454b25b7facdd2876ba0c62a2c44b79c74caab",
+   "copy": "library/papers/10-1017-bsl-2023-30.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "If one puts n objects into k boxes, with n > k, then at least one box must contain at least two objects.",
+     "page": 5
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,681 @@
+<?xml version="1.0" encoding="UTF-8"?><article xml:lang="en" article-type="research-article"><front><journal-meta><journal-id journal-id-type="pmc-domain-id">822</journal-id><journal-id journal-id-type="pmc-domain">acssd</journal-id><journal-title-group><journal-title>Journal of the American Chemical Society</journal-title><abbrev-journal-title>J Am Chem Soc</abbrev-journal-title></journal-title-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC10103163</article-id><article-id pub-id-type="pmcaid">10103163</article-id><article-id pub-id-type="pmcaiid">10103163</article-id><article-id pub-id-type="pmid">36996317</article-id><article-id pub-id-type="doi">10.1021/jacs.2c13015</article-id><title-group><article-title>Low-Temperature Ammonia
+Synthesis on Iron Catalyst
+with an Electron Donor</article-title></title-group><contrib-group content-type="author"><contrib><name name-style="western"><surname>Hattori</surname><given-names initials="M">Masashi</given-names></name><xref ref-type="aff" rid="aff1">1</xref></contrib><contrib><name name-style="western"><surname>Okuyama</surname><given-names initials="N">Natsuo</given-names></name><xref ref-type="aff" rid="aff1">1</xref></contrib><contrib><name name-style="western"><surname>Kurosawa</surname><given-names initials="H">Hiyori</given-names></name><xref ref-type="aff" rid="aff1">1</xref></contrib><contrib><name name-style="western"><surname>Hara</surname><given-names initials="M">Michikazu</given-names></name><xref ref-type="aff" rid="aff1">1</xref><xref rid="cor1" ref-type="author-notes">*</xref></contrib></contrib-group><aff id="aff1"><label>1</label>Laboratory for Materials
+and Structures, Tokyo Institute of Technology, 4259 Nagatsuta, Midori-ku, Yokohama 226−8503, Japan</aff><author-notes><fn id="cor1"><label>*</label><p>Email: <email>mhara@msl.titech.ac.jp</email>.</p></fn></author-notes><pub-date><day>30</day><month>3</month><year>2023</year></pub-date><volume>145</volume><issue>14</issue><fpage>7888</fpage><page-range>7888–7897</page-range><pub-history><event event-type="pmc-release"><date><day>15</day><month>4</month><year>2023</year></date></event></pub-history><permissions><copyright-statement>© 2023 The Authors. Published by American Chemical Society</copyright-statement><license><license-p>Permits the broadest form of re-use including for commercial purposes, provided that author attribution and integrity are maintained (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://creativecommons.org/licenses/by/4.0/" ext-link-type="uri">https://creativecommons.org/licenses/by/4.0/</ext-link>).</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ja2c13015.pdf" content-type="pmc-pdf"><?cloudpmc-path 7743/10103163/4a34f6f8b419/ja2c13015.pdf?><?cloudpmc-bucket app?><?size 5814320?></self-uri><abstract id="abstract1"><title>Abstract</title><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="ab-tgr1" xlink:href="ja2c13015_0010.jpg"><?cloudpmc-path blobs/7743/10103163/cfa67b83841e/ja2c13015_0010.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 557?><?original-width 996?><?scaled-height 371?><?scaled-width 664?></graphic><p>Haber–Bosch process produces ammonia to provide
+food for
+over 5 billion people; however, it is currently required to be produced
+without the use of fossil fuels to reduce global CO<sub>2</sub> emissions
+by 3% or more. It is indispensable to devise heterogeneous catalysts
+for the synthesis of ammonia below 100–150 °C to minimize
+the energy consumption of the process. In this paper, we report metallic
+iron particles with an electron-donating material as a catalyst for
+ammonia synthesis. Metallic iron particles combined with a mixture
+of BaO and BaH<sub>2</sub> species in an appropriate manner could
+catalyze ammonia synthesis even at 100 °C. The iron catalyst
+revealed that iron can exhibit a high turnover frequency (∼12
+s<sup>–1</sup>), which is over an order of magnitude higher
+than those of other transition metals used in highly active catalysts
+for ammonia synthesis. This can be attributed to the intrinsic nature
+of iron to desorb adsorbed hydrogen atoms as hydrogen molecules at
+low temperatures.</p></abstract><custom-meta-group><custom-meta><meta-name>status</meta-name><meta-value>released</meta-value></custom-meta><custom-meta><meta-name>display-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>is-in-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>is-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-journal-matter</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-scanned</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>is-retracted</meta-name><meta-value>no</meta-value></custom-meta></custom-meta-group></article-meta><notes notes-type="article-notes"><sec id="historyarticle-meta1" sec-type="history" disp-level="2"><p>Received 2022 Dec 7; Collection date 2023 Apr 12.</p></sec></notes></front><body><sec id="sec1" disp-level="1"><label>1.</label><title>Introduction</title><p>The low ammonia yield
+has been a significant issue in the Haber–Bosch
+(HB) process for over 100 years. The maximum ammonia yield at equilibrium
+decreases with increasing reaction temperature in the HB process (<xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>). The operating
+temperature for the iron-based catalyst used in the present process
+exceeds 400 °C, which requires pressurization of the process
+to ∼20 MPa to obtain a yield of 30–40% at most.<sup><xref rid="ref1" ref-type="bibr">1</xref>−<xref rid="ref6" ref-type="bibr">6</xref></sup> However, any catalyst that could allow the operating temperature
+to be decreased below 100–150 °C would significantly increase
+the ammonia yield. Therefore, this issue has pushed recent research
+toward low-temperature ammonia synthesis.</p><fig id="fig1" position="float"><?disp-level 2?><label>Figure 1</label><caption><p>Correlation of ammonia
+yield with temperature and pressure.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr1" xlink:href="ja2c13015_0002.jpg"><?cloudpmc-path blobs/7743/10103163/7a2b2b67f115/ja2c13015_0002.jpg?><?cloudpmc-bucket cdn?><?image-server-status NEVER_LOAD?><?original-height 552?><?original-width 667?><?scaled-height 552?><?scaled-width 667?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="ja2c13015_0002.gif"><?cloudpmc-path blobs/7743/10103163/244f9c1e3a26/ja2c13015_0002.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>Most of the recently reported highly active catalysts
+use Ru, Co,
+and Ni as reaction sites because these can be easily deposited on
+supports as highly dispersed metal nanoparticles that exhibit high
+catalytic performance.<sup><xref rid="ref7" ref-type="bibr">7</xref>−<xref rid="ref11" ref-type="bibr">11</xref></sup> While we have also discovered a unique Ru-based heterogeneous catalyst
+to synthesize ammonia from H<sub>2</sub> and N<sub>2</sub>, even below
+100 °C,<sup><xref rid="ref12" ref-type="bibr">12</xref></sup> we have questioned whether
+catalysts that use these transition metals have significant potential
+to increase the catalytic activity at the desired reaction temperature
+of ≤100–150 °C from the perspective of the H<sub>2</sub> adsorption/desorption equilibrium. The dissociative adsorption
+of H<sub>2</sub> and H<sub>2</sub> desorption from the resulting adsorbed
+H atoms (H adatoms) are in equilibrium on all transition metal surfaces
+in the synthesis of ammonia as well as N<sub>2</sub> adsorption/desorption.
+It is well known for Ru catalysts that adsorption of H adatoms onto
+the transition metal surfaces is preferential so that the H<sub>2</sub> adsorption/desorption equilibrium shifts toward H<sub>2</sub> adsorption,
+which decreases ammonia formation by the decrease in adsorption sites
+for N adatoms.<sup><xref rid="ref13" ref-type="bibr">13</xref>,<xref rid="ref14" ref-type="bibr">14</xref></sup> Such hydrogen-poisoning can affect
+all transition metals used in the synthesis of ammonia. Attributing
+hydrogen-poisoning to the bond strength between H adatoms and the
+surface transition metal atoms, it is anticipated that this effect
+is enhanced with a decrease in ammonia synthesis temperature because
+a larger amount of H adatoms would be more tightly adsorbed on the
+transition metal surfaces with a decrease in temperature. As a result,
+hydrogen-poisoning would be a major obstacle to the desirable low-temperature
+ammonia synthesis over catalysts that employ transition metals as
+the active sites.</p><p>In the present study, we have again focused
+on iron used as the
+reaction site since the beginning of the HB process. Iron has been
+regarded as a classical transition metal that is inferior to other
+transition metals for ammonia synthesis. Several catalysts that use
+other transition metals exhibit much higher catalytic performance
+for ammonia synthesis than iron-based catalysts used in the present
+HB process.<sup><xref rid="ref8" ref-type="bibr">8</xref>,<xref rid="ref12" ref-type="bibr">12</xref></sup> In addition, no effective ways
+to use iron for ammonia synthesis at low temperatures as low as 100
+°C have been found to date. On the other hand, ammonia synthesis
+over iron-based catalysts has not been reported to be strongly influenced
+by hydrogen-poisoning. This suggests that the H<sub>2</sub> adsorption/desorption
+equilibrium on iron surfaces is shifted more toward H<sub>2</sub> desorption,
+and thus a decrease in the H adatom concentration than with other
+transition metals. Therefore, iron may be used for ammonia synthesis
+while preventing hydrogen-poisoning, even at low temperatures, if
+iron can be combined with an appropriate promoter in an appropriate
+manner. The use of ubiquitous, abundant, and inexpensive iron is also
+a significant advantage with respect to the environment and economy.</p></sec><sec id="sec2" disp-level="1"><label>2.</label><title>Methods</title><sec id="sec2.1" disp-level="2"><label>2.1.</label><title>Preparation of Iron Particles Loaded with
+and without BaH<sub>2</sub>-BaO (BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub>, Fe/CaH<sub>2</sub>)</title><p>BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> and Fe/CaH<sub>2</sub> were typically prepared by heating a mixture
+of Ba(NO<sub>3</sub>)<sub>2</sub>-impregnated α-Fe<sub>2</sub>O<sub>3</sub> and CaH<sub>2</sub> particles and a mixture of Fe<sub>2</sub>O<sub>3</sub> and CaH<sub>2</sub> particles, respectively,
+in a flow of H<sub>2</sub>. 7.0 g of Fe(NO<sub>3</sub>)<sub>3</sub>·9H<sub>2</sub>O (Kanto Chemical) was dissolved in 30 mL of
+distilled water, which was then removed from the solution by rotary
+evaporation at 70 °C. The remaining red solid was heated at 300
+°C for 10 h in air to yield α-Fe<sub>2</sub>O<sub>3</sub> powder. For the preparation of BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub>, 0.20 g of α-Fe<sub>2</sub>O<sub>3</sub> and 0.052 g of Ba(NO<sub>3</sub>)<sub>2</sub> (High Purity Chemicals) were stirred in 10 mL
+of distilled water for 30 min, and the water was then evaporated at
+70 °C. The resultant Ba(NO<sub>3</sub>)<sub>2</sub>-impregnated
+α-Fe<sub>2</sub>O<sub>3</sub> was heated at 300 °C for
+10 h in air. In an Ar-filled glovebox, 0.023 g of Ba(NO<sub>3</sub>)<sub>2</sub>-impregnated α-Fe<sub>2</sub>O<sub>3</sub> and
+0.077 g of CaH<sub>2</sub> were mixed in an alumina mortar and transferred
+into a stainless steel fixed-bed reactor for ammonia synthesis (see <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/jacs.2c13015/suppl_file/ja2c13015_si_001.pdf" ext-link-type="uri">Supporting Information 1.1 and Figure S1</ext-link>). The
+reactor was removed from the Ar-filled glovebox to the atmosphere
+and connected to a flow reaction system without exposure of the mixture
+in the reactor to the atmosphere. The mixture was heated in a flow
+of H<sub>2</sub> (45 mL min<sup>–1</sup>) at 300 °C for
+2 h, which resulted in BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub>. Inductively
+coupled plasma (ICP) spectroscopy analysis indicated that the atomic
+ratio of Fe/Ba/Ca in the catalyst was 12.5:1.0:100.0. Fe/CaH<sub>2</sub>, <italic>i.e.</italic>, metallic iron particles without BaH<sub>2</sub>-BaO were obtained from a mixture of 0.019 g of α-Fe<sub>2</sub>O<sub>3</sub> and 0.081 g of CaH<sub>2</sub> by the same preparation
+procedure as that for BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub>. The
+Fe/Ca atomic ratio in the resultant catalyst was 12.1:100.0. The size
+of the metallic iron particles in the catalysts was 20–40 nm
+(mean particle size: 26 nm).</p></sec><sec id="sec2.2" disp-level="2"><label>2.2.</label><title>Preparation of Ru or Iron Nanoparticles Deposited
+on BaH<sub>2</sub>-BaO (Ru/BaH<sub>2</sub>-BaO, Fe/BaH<sub>2</sub>-BaO)</title><p>According to a previous report,<sup><xref rid="ref15" ref-type="bibr">15</xref></sup> Ru/BaH<sub>2</sub>-BaO and Fe/BaH<sub>2</sub>-BaO were
+prepared from a mixture of 3 mol% BaO (Kojundo Chemical) and 97 mol%
+CaH<sub>2</sub> with Ru(acac)<sub>3</sub> or Fe(acac)<sub>2</sub> corresponding
+to 10 wt % Ru or Fe. The mixture was prepared and transferred into
+the stainless steel fixed-bed reactor in an Ar-filled glovebox. The
+reactor was connected to the flow reaction system, as described in <xref rid="sec2.1" ref-type="sec">Section <xref rid="sec2.1" ref-type="sec">2.1</xref></xref>, and the mixture
+was heated at 260 °C in a flow of H<sub>2</sub> (2.5 mL min<sup>–1</sup>). After 2 h, the samples were heated at 340 °C
+for 10 h in a flow of H<sub>2</sub> (2.5 mL min<sup>–1</sup>). In the resultant materials, transition metal nanoparticles were
+deposited on the BaH<sub>2</sub>-BaO phase formed on large CaH<sub>2</sub> particles (several micrometers).<sup><xref rid="ref15" ref-type="bibr">15</xref></sup> The transition metal particle sizes (Ru: 2–7 nm (mean particle
+size: 4 nm), Fe: 2–8 nm (mean particle size: 4 nm)) in the
+catalysts (Ru/BaH<sub>2</sub>-BaO, Fe/BaH<sub>2</sub>-BaO) were smaller
+than those (Fe: 20–40 nm (mean particle size: 26 nm)) of the
+catalysts (BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub>, Fe particles) prepared
+by the method described in <xref rid="sec2.1" ref-type="sec">Section <xref rid="sec2.1" ref-type="sec">2.1</xref></xref>. ICP analysis indicated that the Ru/Ba/Ca and Fe/Ba/Ca
+atomic ratios for the Ru/BaH<sub>2</sub>-BaO and Fe/BaH<sub>2</sub>-BaO catalysts were 4.9:3.2:100.0 and 8.9:3.1:100.0, respectively.</p></sec><sec id="sec2.3" disp-level="2"><label>2.3.</label><title>Evaluation of Catalytic Performance (See <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/jacs.2c13015/suppl_file/ja2c13015_si_001.pdf" ext-link-type="uri">Supporting Information 1.1 and Figure S1</ext-link>)</title><p>Ammonia synthesis over each catalyst was examined in a stainless
+steel fixed-bed reactor (catalyst; 0.1 g) at 300 °C under a flow
+of N<sub>2</sub>–H<sub>2</sub> (N<sub>2</sub> and H<sub>2</sub> &gt;99.9999%, N<sub>2</sub>/H<sub>2</sub> = 1:3, 60 mL min<sup>–1</sup>, weight hourly space velocity (WHSV): 36 000 mL g cat<sup>–1</sup> h<sup>–1</sup>) at 0.9 MPa. After no increase
+or decrease in activity was observed for over 20 h, the catalyst was
+cooled down to below 20 °C in a flow of N<sub>2</sub> at a flow
+rate of 60 mL min<sup>–1</sup> and then held under this flow
+for 5 h. After no ammonia formation was confirmed, the catalyst was
+heated at specific temperatures in a flow of N<sub>2</sub>–H<sub>2</sub>. The ammonia produced was trapped in 5 mM H<sub>2</sub>SO<sub>4</sub> aqueous solution, and the amount of NH<sub>4</sub><sup>+</sup> generated in the solution was estimated using an ion chromatograph
+(LC-2000 plus, Jasco) equipped with a thermal conductivity detector.
+The rate of ammonia formation was repeatedly measured more than three
+times after the ammonia formation rate remained constant for over
+1 h. It was verified that the measured rate of ammonia formation had
+an error of less than 5%.</p><p>Time of flight (TOF) was calculated
+from the ammonia formation rate, and the number of surface zero-valent
+transition metal atoms (<italic>N</italic><sub>s</sub>) was estimated
+on the basis of CO chemisorption values, assuming spherical metal
+particles. <italic>N</italic><sub>s</sub> for each tested catalyst
+was measured by CO-pulse chemisorption (BELCAT-A, BEL, Japan) at 50
+°C using a He flow of 30 mL min<sup>–1</sup> and pulses
+of 0.09 mL (9.88% CO in He).<sup><xref rid="ref7" ref-type="bibr">7</xref></sup> Prior to
+these measurements, the catalyst after the reaction was heated with
+flowing He (50 mL min<sup>–1</sup>) at 300 °C for 1 h.
+The stoichiometry of the transition metal/CO was assumed to be 1. <italic>N</italic><sub>s</sub> for BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> was estimated to be 7.2 × 10<sup>16</sup> atoms g<sup>–1</sup> from CO-pulse chemisorption experiments. The amount of saturated
+CO adsorption on the iron catalyst was also measured using a closed
+gas circulation and evacuation system. There was no difference in <italic>N</italic><sub>s</sub> between these two methods.</p><p>In the estimation
+of each reaction order in the rate equation (<italic>r</italic> = <italic>kP</italic>H<sub>2</sub><sup>α</sup><italic>P</italic>N<sub>2</sub><sup>β</sup><italic>P</italic>NH<sub>3</sub><sup>γ</sup>), the reaction order of NH<sub>3</sub> (γ)
+is estimated by measuring the NH<sub>3</sub> synthesis rates with
+varying total gas flow at constant H<sub>2</sub> and N<sub>2</sub> partial pressures.<sup><xref rid="ref16" ref-type="bibr">16</xref></sup> The reaction orders
+for H<sub>2</sub> (α) and N<sub>2</sub> (β) were estimated
+by the correlations of log(<italic>r</italic>)−γ log(<italic>P</italic>NH<sub>3</sub>) with log(<italic>P</italic>H<sub>2</sub>) and log(<italic>P</italic>N<sub>2</sub>),<sup><xref rid="ref16" ref-type="bibr">16</xref>,<xref rid="ref17" ref-type="bibr">17</xref></sup> respectively.</p></sec><sec id="sec2.4" disp-level="2"><label>2.4.</label><title><sup>14</sup>N<sub>2</sub>-<sup>15</sup>N<sub>2</sub> Isotropic Exchange Reaction</title><p>N<sub>2</sub> isotopic
+exchange was examined in a U-shaped glass reactor connected with a
+closed gas-circulation system. A mixture of <sup>15</sup>N<sub>2</sub> and <sup>14</sup>N<sub>2</sub> (total pressure: 20.0 kPa, <sup>15</sup>N<sub>2</sub>/<sup>14</sup>N<sub>2</sub> = 1:4) was adsorbed on the
+catalyst without circulation at the reaction temperature until adsorption/desorption
+was in equilibrium. The change in the composition of circulating gas
+was monitored by a quadrupole mass spectrometer (M-101QA-TDM, Canon
+Anelva Co.). The <italic>m</italic>/<italic>z</italic> = 28, 29, and
+30 signals were monitored as a function of time to follow the exchange.</p><p>The formation rates for <sup>15</sup>NH<sub>3</sub> and <sup>14</sup>NH<sub>3</sub> over the tested catalysts were estimated under 0.1
+MPa (H<sub>2</sub>/N<sub>2</sub> = 3:1, WHSV: 36 000 mL g cat<sup>–1</sup> h<sup>–1</sup>), although ammonia synthesis
+over the tested catalysts in this study was typically measured under
+0.9 MPa. After <sup>14</sup>NH<sub>3</sub> synthesis from <sup>14</sup>N<sub>2</sub> at each reaction temperature, <sup>14</sup>N<sub>2</sub> was switched to <sup>15</sup>N<sub>2</sub> (98 atom% <sup>15</sup>N, Sigma-Aldrich), and <sup>15</sup>NH<sub>3</sub> was synthesized
+at each reaction temperature. The <sup>14</sup>NH<sub>3</sub> or <sup>15</sup>NH<sub>3</sub> produced were trapped in a 5 mM H<sub>2</sub>SO<sub>4</sub> aqueous solution, and the solution was then analyzed
+using ion chromatography.</p></sec><sec id="sec2.5" disp-level="2"><label>2.5.</label><title>Characterization</title><p>Powder X-ray diffraction
+(XRD; Miniflex600C, Rigaku) patterns were obtained using Cu Kα
+radiation. Nitrogen adsorption–desorption isotherms were measured
+at −196 °C with a surface-area analyzer (BELSORP-mini
+II, MicrotracBEL) to estimate the Brunauer–Emmett–Teller
+(BET) surface areas. The morphologies of the samples were observed
+using high-angle annular dark-field scanning transmission electron
+microscopy (HAADF-STEM) and energy dispersive X-ray spectroscopy (EDX;
+JEM-ARM 200F, Jeol). H<sub>2</sub> and D<sub>2</sub>-temperature-programmed
+desorption (TPD) profiles were measured by heating (1 °C min<sup>–1</sup>) a sample (ca. 100 mg) in a flow of Ar (30 mL min<sup>–1</sup>), and the concentration of H<sub>2</sub> and D<sub>2</sub> was monitored with a mass spectrometer (BELMass, MicrotracBEL,
+Japan). Fourier transform infrared (FT-IR) spectra were measured using
+a spectrometer (FT/IR-6100, Jasco) equipped with a mercury–cadmium–tellurium
+detector at a resolution of 4 cm<sup>–1</sup>. Samples were
+pressed into self-supported disks. A disk was placed in a sealed and
+Ar-filled silica-glass cell equipped with NaCl windows to a closed
+gas-circulation system. The disk was heated under vacuum at 200 °C
+for 90 min. After the pretreatment, the disk was cooled to 25 °C
+under vacuum to obtain a background spectrum from the spectra of the
+N<sub>2</sub>-adsorbed samples. Pure N<sub>2</sub> (99.99995%) was
+introduced into the system through a liquid nitrogen trap. X-ray photoelectron
+spectroscopy (XPS; ESCA-3200, Shimadzu, Mg Kα, 8 kV, 30 mA)
+was performed in conjunction with an Ar-filled glovebox, where the
+samples were moved to the ultra-high vacuum XPS apparatus through
+the Ar-filled glovebox without exposure to the ambient air. The binding
+energy was corrected with respect to the Au 4f<sub>7/2</sub> peak
+of Au-deposited samples.</p></sec></sec><sec id="sec3" disp-level="1"><label>3.</label><title>Results and Discussion</title><sec id="sec3.1" disp-level="2"><label>3.1.</label><title>Iron Particles Loaded with an Electron-Donating
+Material</title><p>In several tested catalyst designs, metallic iron
+particles loaded with a mixture of BaO and BaH<sub>2</sub> (BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub>) were effective for low-temperature
+ammonia synthesis. Conventional supported iron catalysts, where iron
+nanoparticles are deposited on support particles with an electron-donating
+capability, cannot act as catalysts for ammonia synthesis below 200
+°C. For example, an Fe nanoparticle (∼4 nm)-deposited
+BaH<sub>2</sub>-BaO mixture (Fe/BaH<sub>2</sub>-BaO) did not work
+for ammonia synthesis, even at 300 °C, although a Ru nanoparticle-deposited
+BaH<sub>2</sub>-BaO mixture (Ru/BaH<sub>2</sub>-BaO; see <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/jacs.2c13015/suppl_file/ja2c13015_si_001.pdf" ext-link-type="uri">Supporting Information 1.2</ext-link>), which is similar
+to Fe/BaH<sub>2</sub>-BaO,<sup><xref rid="ref15" ref-type="bibr">15</xref></sup> could synthesize
+ammonia at low temperatures (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/jacs.2c13015/suppl_file/ja2c13015_si_001.pdf" ext-link-type="uri">Table S1</ext-link>).
+BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> was readily prepared by heating
+Ba(NO<sub>3</sub>)<sub>2</sub>-impregnated Fe<sub>2</sub>O<sub>3</sub> particles (20–40 nm) with CaH<sub>2</sub> particles at 300
+°C in a flow of H<sub>2</sub>. <xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>A shows powder XRD profiles for BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> immediately after preparation and after the
+ammonia synthesis reaction for 100 h at 200 °C (see <xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>B). The XRD profiles
+were measured in Ar without exposure of the samples to the atmosphere.
+Diffraction peaks due to CaCO<sub>3</sub> (2θ = 25°), calcium
+nitride species (Ca<sub>3</sub>N<sub>2</sub>, CaNH, and Ca<sub>2</sub>NH), and barium nitride (2θ = 27°) did not appear in the
+XRD pattern for either sample. H<sub>2</sub>O and oxygen species adsorbed
+on these samples, and all catalyst precursors stored in the Ar-filled
+glovebox were below the detection limit of mass spectrometry. Small
+diffraction peaks that could be assigned to BaH<sub>2</sub> (2θ
+= 26.3 and 27.3°, JCPDS01-086-1744) were observed in the XRD
+profiles, together with those for CaH<sub>2</sub>, CaO, and metallic
+iron. On the other hand, there were no clear diffraction peaks for
+BaO or iron oxide species such as FeO, Fe<sub>3</sub>O<sub>4</sub>, and Fe<sub>2</sub>O<sub>3</sub>.</p><fig id="fig2" position="float"><?disp-level 3?><label>Figure 2</label><caption><p>(A) Powder X-ray diffraction (XRD) patterns
+for BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> after preparation and ammonia
+synthesis reaction
+for 100 h at 200 °C (see below). (B) High-angle annular dark-field
+scanning transmission electron microscopy (HAADF-STEM) and energy
+dispersive X-ray spectroscopy (EDX) images for BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub>. (C) Schematic structure of BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub>. (D) H<sub>2</sub> (<italic>m</italic>/<italic>z</italic> = 2)-TPD profiles for metallic iron particles with and without BaH<sub>2</sub>-BaO (BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> and Fe). Fe particles,
+metallic iron particles without BaO-BaH<sub>2</sub>, were obtained
+by heating 0.019 g of α-Fe<sub>2</sub>O<sub>3</sub>, with 0.081
+g of CaH<sub>2</sub> in a flow of H<sub>2</sub> (45 mL min<sup>–1</sup>) at 300 °C for 2 h. After ammonia synthesis at 300 °C
+for over 20 h, the catalyst was cooled down to room temperature in
+a flow of Ar and was then heated at a rate of 1 °C min<sup>–1</sup>. Desorbed H<sub>2</sub> was detected with a quadrupole mass spectrometer.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr2" xlink:href="ja2c13015_0003.jpg"><?cloudpmc-path blobs/7743/10103163/6db0de729b74/ja2c13015_0003.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 1402?><?original-width 1500?><?scaled-height 701?><?scaled-width 750?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="ja2c13015_0003.gif"><?cloudpmc-path blobs/7743/10103163/9e45d149d417/ja2c13015_0003.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><fig id="fig3" position="float"><?disp-level 3?><label>Figure 3</label><caption><p>(A) Catalytic performance (ammonia formation rate and
+TOF) of the
+tested catalysts for ammonia synthesis at low temperatures. WHSV:
+36 000 mL g<sup>–1</sup> h<sup>–1</sup>, 0.9
+MPa. (B) Time course of the ammonia formation rate on BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> at 200 °C.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr3" xlink:href="ja2c13015_0004.jpg"><?cloudpmc-path blobs/7743/10103163/2cdf6a6c1221/ja2c13015_0004.jpg?><?cloudpmc-bucket cdn?><?image-server-status LOAD_COMPLETED?><?original-height 768?><?original-width 1750?><?scaled-height 307?><?scaled-width 700?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="ja2c13015_0004.gif"><?cloudpmc-path blobs/7743/10103163/9898f5122da1/ja2c13015_0004.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>The Ba 3d<sub>5/2</sub> XPS spectrum for BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> is shown in <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/jacs.2c13015/suppl_file/ja2c13015_si_001.pdf" ext-link-type="uri">Figure S2</ext-link>. A Ba 3d<sub>5/2</sub> peak appeared at 781 eV in the XPS
+spectrum. This peak
+is generally insensitive to the electronic states of Ba compounds,
+and the binding energy is below 780 eV for most Ba species, which
+includes metallic Ba and BaO, except for a few rare exceptions.<sup><xref rid="ref18" ref-type="bibr">18</xref>,<xref rid="ref19" ref-type="bibr">19</xref></sup> One such exception is BaH<sub>2</sub>, for which the binding energy
+for the Ba 3d<sub>5/2</sub> peak is 782.9 eV.<sup><xref rid="ref20" ref-type="bibr">20</xref></sup> The Ba 3d<sub>5/2</sub> peak for BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> is located at a larger binding energy than those for most
+Ba species; the binding energy is close to that (781.5 eV) for a BaH<sub>2</sub>-BaO mixture obtained by heating a mixture of BaO and CaH<sub>2</sub>.<sup><xref rid="ref15" ref-type="bibr">15</xref></sup> The Fe 2p XPS spectrum for
+BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/jacs.2c13015/suppl_file/ja2c13015_si_001.pdf" ext-link-type="uri">Figure S3</ext-link>) immediately after preparation showed that the iron particle
+surface consists of Fe<sup>0</sup> (48%), Fe<sup>2+</sup> (26%), and
+Fe<sup>3+</sup> (26%). These XRD and XPS results indicate that BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> is mainly composed of BaH<sub>2</sub>, metallic iron, CaH<sub>2</sub>, and CaO, and the surfaces of BaH<sub>2</sub> and metallic iron are partially oxidized. The BaH<sub>2</sub> content in the Ba species was estimated to be more than 90 mol%
+from XRD patterns for various physical mixtures of BaH<sub>2</sub> and BaO particles.</p><p>The bright-field STEM image (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>B) reveals dark particles (&gt;10–30
+nm) due to
+either or both iron and Ba species on CaH<sub>2</sub>. HAADF-STEM
+and EDX images indicated that Ba species are present together with
+iron particles on CaH<sub>2</sub>; there are BaH<sub>2</sub>-deposited
+metallic iron particles on CaH<sub>2</sub> particles in BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub>, as shown in <xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>C. In the XPS spectrum of BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub>, a Ca 2p peak appeared at 347.0 eV in between
+those of CaH<sub>2</sub> (347.4 eV) and CaO (346.4 eV) (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/jacs.2c13015/suppl_file/ja2c13015_si_001.pdf" ext-link-type="uri">Figure S4</ext-link>). As a result, BaH<sub>2</sub>-deposited
+metallic iron particles come into contact with CaH<sub>2</sub> particles
+through a partially oxidized CaH<sub>2</sub> surface.</p><p>We have
+previously reported that Ru nanoparticles in contact with
+alkaline earth metal hydrides MH<sub>2</sub>, such as CaH<sub>2</sub> and BaH<sub>2</sub>, act as an effective catalyst for ammonia synthesis.<sup><xref rid="ref12" ref-type="bibr">12</xref>,<xref rid="ref15" ref-type="bibr">15</xref>,<xref rid="ref21" ref-type="bibr">21</xref></sup> Ru nanoparticles deposited on
+MH<sub>2</sub> abstract H atoms from the near-surface due to substantial
+interaction between the transition metals and H<sup>–</sup>, and the H atoms move to the metal nanoparticles and are desorbed
+as H<sub>2</sub> molecules to leave electrons in the H<sup>–</sup> vacancies of MH<sub>2</sub> (MH<sub>2</sub> → M<sup>2+</sup>H<sub>(2–<italic>x</italic>)</sub><sup>–</sup>e<sub><italic>x</italic></sub><sup>–</sup> + <italic>x</italic>H).<sup><xref rid="ref21" ref-type="bibr">21</xref></sup> The resultant M<sup>2+</sup>H<sub>(2–<italic>x</italic>)</sub><sup>–</sup>e<sub><italic>x</italic></sub><sup>–</sup> behaves as a stable surface electride with a
+small work function comparable to those of metallic Li, Na, and K.<sup><xref rid="ref12" ref-type="bibr">12</xref>,<xref rid="ref21" ref-type="bibr">21</xref></sup> The strong electron donation from M<sup>2+</sup>H<sub>(2–<italic>x</italic>)</sub><sup>–</sup>e<sub><italic>x</italic></sub><sup>–</sup> to the transition metal nanoparticles enhances
+the cleavage of N<sub>2</sub> molecules, which leads to high catalytic
+performance for ammonia synthesis. For this reason, the temperature
+at which H<sub>2</sub> begins to desorb corresponds to that at which
+NH<sub>3</sub> begins to desorb from the catalyst.<sup><xref rid="ref12" ref-type="bibr">12</xref>,<xref rid="ref15" ref-type="bibr">15</xref></sup> This was confirmed on Ca<sup>2+</sup>H<sub>2</sub><sup>–</sup> (Ru/CaH<sub>2</sub>), a Ba<sup>2+</sup>H<sub>2</sub><sup>–</sup>-BaO mixture (Ru/BaH<sub>2</sub>-BaO), and Ca<sup>2+</sup>F<sup>–</sup>H<sup>–</sup> (Ru/CaFH) loaded with Ru nanoparticles.<sup><xref rid="ref12" ref-type="bibr">12</xref>,<xref rid="ref15" ref-type="bibr">15</xref></sup> A large increase in H adatoms on the metal surface results in the
+spillover of H adatoms to electrons in the H<sup>–</sup> vacancies
+of MH<sub>2</sub>, which forms H<sup>–</sup> anions (M<sup>2+</sup>H<sub>(2–<italic>x</italic>)</sub><sup>–</sup>e<sub><italic>x</italic></sub><sup>–</sup> + <italic>x</italic>H → MH<sub>2</sub>).<sup><xref rid="ref7" ref-type="bibr">7</xref></sup> H<sub>2</sub>-TPD measurements revealed that BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> desorbs H<sub>2</sub> above about 100 °C (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>D), which implies that BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> has strong electron-donating power
+at ≥100 °C. On the other hand, H<sub>2</sub> was desorbed
+above 200 °C from Fe/CaH<sub>2</sub> with metallic iron particles
+and without BaH<sub>2</sub>. The H<sub>2</sub> desorption was due
+to H<sup>–</sup> in CaH<sub>2</sub> (see <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/jacs.2c13015/suppl_file/ja2c13015_si_001.pdf" ext-link-type="uri">Supporting Information 1.3</ext-link>), and no ammonia formation was
+observed over metallic iron particle-deposited CaH<sub>2</sub> (Fe/CaH<sub>2</sub>) at 200 °C (see <xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>A). The XRD profile for Fe/CaH<sub>2</sub> contained
+peaks due to CaH<sub>2</sub>, CaO, and metallic iron and coincided
+with that for BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub>, except that
+the former lacked diffraction peaks due to BaH<sub>2</sub>. From these
+results, H<sub>2</sub> desorption from BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> below 200 °C can be attributed to BaH<sub>2</sub> or/and
+CaH<sub>2</sub> in the presence of BaH<sub>2.</sub> The work function
+for the (001) surfaces of Ba hydride species with hydride defects
+(Ba<sup>2+</sup>H<sub>(2–1/9)</sub><sup>–</sup>e<sub>1/9</sub><sup>–</sup>) was calculated to be 2.6 eV by density
+functional theory (DFT) (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/jacs.2c13015/suppl_file/ja2c13015_si_001.pdf" ext-link-type="uri">Figure S5</ext-link>). This
+value is smaller than that (Φ = 3.3 eV) for Ca hydride species
+with hydride defects (Ca<sup>2+</sup>H<sub>(2–1/9)</sub><sup>–</sup>e<sub>1/9</sub><sup>–</sup>),<sup><xref rid="ref15" ref-type="bibr">15</xref></sup> comparable to those for metallic K and Na (Φ = 2.3
+and 2.4 eV, respectively). Based on the work function, H<sub>2</sub> release from BaH<sub>2</sub>, followed by the formation of Ba hydride
+species with hydride defects, is more effective for strong electron-donating
+power.</p></sec><sec id="sec3.2" disp-level="2"><label>3.2.</label><title>Catalytic Performance of BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> for Ammonia Synthesis</title><p><xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>A shows the catalytic performance for ammonia
+synthesis (100–200 °C, 0.9 MPa) over BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> and Ru/BaH<sub>2</sub>-BaO. In Ru/BaH<sub>2</sub>-BaO, Ru
+metal nanoparticles (2–7 nm) are deposited on BaH<sub>2</sub>-BaO phase formed on CaH<sub>2</sub> large particles (several 30
+μm).<sup><xref rid="ref15" ref-type="bibr">15</xref></sup> The results for a commercial
+promoted iron catalyst (promoted-Fe) that consists of Fe, K<sub>2</sub>O, Al<sub>2</sub>O<sub>3</sub>, and CaO, MgO loaded with Ru nanoparticles
+and Cs oxide species (Cs-Ru/MgO), and Ru nanoparticles deposited on
+[Ca<sub>24</sub>Al<sub>28</sub>O<sub>64</sub>]<sup>4+</sup>(e<sup>–</sup>)<sub>4</sub> (Ru/C12A7:e<sup>–</sup>) as benchmark
+catalysts are also shown. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/jacs.2c13015/suppl_file/ja2c13015_si_001.pdf" ext-link-type="uri">Table S1</ext-link> summarizes
+the ammonia synthesis activities (300 °C, 0.9 MPa) of the tested
+materials and representative catalysts with physicochemical information,
+including metal particle sizes and surface areas. The promoted-Fe
+catalyst, which was first found by Haber, Bosch, and Mittasch more
+than 100 years ago and has been improved since then, is not inferior
+to most of the recently reported catalysts; only a handful of recent
+catalysts surpass the iron catalyst in terms of ammonia synthesis
+activity (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/jacs.2c13015/suppl_file/ja2c13015_si_001.pdf" ext-link-type="uri">Table S1</ext-link>).<sup><xref rid="ref8" ref-type="bibr">8</xref>,<xref rid="ref15" ref-type="bibr">15</xref>,<xref rid="ref22" ref-type="bibr">22</xref>,<xref rid="ref23" ref-type="bibr">23</xref></sup> Nevertheless,
+the rate of ammonia formation for promoted-Fe below 300 °C was
+lower than that estimated by an Arrhenius equation, and the difference
+increased with decreasing temperature.<sup><xref rid="ref12" ref-type="bibr">12</xref></sup> Finally, promoted-Fe could not form ammonia at 200 °C. Cs-Ru/MgO
+and Ru/C12A7:e<sup>–</sup> also did not work for ammonia synthesis
+below 200 °C. In contrast, BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> revealed that iron can catalyze ammonia synthesis even at 100 °C.
+The rate of ammonia formation increased with the reaction temperature.
+Ammonia formation proceeded over BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> without a significant decrease in activity for over 100 h (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>B). The XRD profile
+for the catalyst after the long-term reaction is also shown in <xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>A. There was no large
+difference in the XRD pattern between the catalyst after preparation
+and that after reaction for 100 h, which means that the catalyst structure,
+including CaH<sub>2</sub> and BaH<sub>2</sub>, is stable during the
+reaction. The Fe 2p XPS spectrum for BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> after the reaction showed that the iron particle surfaces
+consist of Fe<sup>0</sup> (53%), Fe<sup>2+</sup> (30%), and Fe<sup>3+</sup> (17%); the Fe<sup>0</sup>:/Fe<sup>2+</sup>/Fe<sup>3+</sup> atomic ratio on the iron surfaces after the reaction was similar
+to that (Fe<sup>0</sup>/Fe<sup>2+</sup>/Fe<sup>3+</sup> = 48:26:26)
+for the catalyst immediately after preparation. Taking into account
+the number of zero-valent Fe atoms on the iron surface of the catalyst,
+the reaction for 100 h was estimated to give a turnover number of
+ca. 600 thousand (6.12 × 10<sup>5</sup>); BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> with a new type of catalyst structure acts as a stable catalyst. <xref rid="tbl1" ref-type="table">Table <xref rid="tbl1" ref-type="table">1</xref></xref> summarizes the outlet
+ammonia concentrations and ammonia spacetime yields for the BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> and commercial promoted-Fe catalysts,
+in addition to the theoretical outlet ammonia concentrations at 100,
+200, and 300 °C. The outlet ammonia concentrations for both iron
+catalysts were considerably smaller than the equilibrium ammonia concentration.
+While the ammonia concentration for the former catalyst increased
+in proportion to the catalyst weight, an increase in catalyst weight
+did not lead to ammonia detection over the latter commercial iron
+catalyst below 200 °C.</p><table-wrap id="tbl1" position="float"><?disp-level 3?><label>Table 1</label><caption><title>Outlet Ammonia Concentrations and
+Spacetime Yields for BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> and Commercial
+Promoted-Fe (0.9 MPa, H<sub>2</sub>/N<sub>2</sub> = 3:1, WHSV: 36 000
+mL g cat<sup>–1</sup> h<sup>–1</sup>)</title></caption><table frame="hsides" rules="groups" border="0"><colgroup span="1"><col align="left" span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/></colgroup><thead><tr><th style="border:none;" align="center" colspan="1" rowspan="1">catalyst</th><th style="border:none;" align="center" colspan="1" rowspan="1">temperature/°C</th><th style="border:none;" align="center" colspan="1" rowspan="1">outlet
+NH<sub>3</sub> conc. (%) (STY/kgNH<sub>3</sub> kg-cat<sup>–1</sup> h<sup>–1</sup>)<xref rid="t1fn1" ref-type="table-fn"><sup>a</sup></xref></th><th style="border:none;" align="center" colspan="1" rowspan="1">theoretical
+outlet NH<sub>3</sub> conc. (%) (STY/kgNH<sub>3</sub> kg-cat<sup>–1</sup> h<sup>–1</sup>)<xref rid="t1fn1" ref-type="table-fn"><sup>a</sup></xref></th></tr></thead><tbody><tr><td rowspan="3" style="border:none;" align="left" colspan="1">BaFL-BaO/Fe/CaH<sub>2</sub></td><td style="border:none;" align="center" colspan="1" rowspan="1">300</td><td style="border:none;" align="center" colspan="1" rowspan="1">0.353 (0.86)</td><td style="border:none;" align="center" colspan="1" rowspan="1">14.5 (35.2)</td></tr><tr><td style="border:none;" align="center" colspan="1" rowspan="1">200</td><td style="border:none;" align="center" colspan="1" rowspan="1">0.050 (0.12)</td><td style="border:none;" align="center" colspan="1" rowspan="1">48.6 (118.0)</td></tr><tr><td style="border:none;" align="center" colspan="1" rowspan="1">100</td><td style="border:none;" align="center" colspan="1" rowspan="1">0.007 (0.02)</td><td style="border:none;" align="center" colspan="1" rowspan="1">93.0
+(225.8)</td></tr><tr><td rowspan="3" style="border:none;" align="left" colspan="1">commercial promoted-Fe<xref rid="t1fn2" ref-type="table-fn"><sup>b</sup></xref></td><td style="border:none;" align="center" colspan="1" rowspan="1">300</td><td style="border:none;" align="center" colspan="1" rowspan="1">0.383 (0.93)</td><td style="border:none;" align="center" colspan="1" rowspan="1">14.5
+(35.2)</td></tr><tr><td style="border:none;" align="center" colspan="1" rowspan="1">200</td><td style="border:none;" align="center" colspan="1" rowspan="1">—</td><td style="border:none;" align="center" colspan="1" rowspan="1">48.6 (118.0)</td></tr><tr><td style="border:none;" align="center" colspan="1" rowspan="1">100</td><td style="border:none;" align="center" colspan="1" rowspan="1">—</td><td style="border:none;" align="center" colspan="1" rowspan="1">93.0 (225.8)</td></tr></tbody></table><table-wrap-foot><fn id="t1fn1"><label>a</label><p>Spacetime yield.</p></fn><fn id="t1fn2"><label>b</label><p>Outlet NH<sub>3</sub> concentration
+of commercial promoted-Fe catalyst reaches 28% at 450 °C under
+10 MPa (STY: 755.5 kgNH<sub>3</sub> kg-cat<sup>–1</sup> h<sup>–1</sup>). This is consistent with the theoretical NH<sub>3</sub> concentration.</p></fn></table-wrap-foot></table-wrap><p>Next, CaH<sub>2</sub>, BaH<sub>2</sub>, Fe/CaH<sub>2</sub>, and
+BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> were examined under ammonia
+synthesis conditions (0.9 MPa, 200 °C). CaH<sub>2</sub> and BaH<sub>2</sub> did not synthesize ammonia at 200 °C, as shown in <xref rid="tbl2" ref-type="table">Table <xref rid="tbl2" ref-type="table">2</xref></xref>. XRD analysis indicated
+that nitrogen-containing species such as metal nitrides, imides, and
+amides were not formed on any of the samples after the experiment.
+Therefore, these alkaline earth metal hydrides themselves cannot react
+with N<sub>2</sub> and are not effective for ammonia synthesis from
+H<sub>2</sub> and N<sub>2</sub> under the present reaction conditions.
+In ammonia synthesis catalytic systems where alkali metal and alkaline
+earth metal hydrides directly form ammonia, XRD diffraction peaks
+due to these metal nitride species are observed on the catalysts after
+reaction because ammonia has a high reactivity with alkali metal and
+alkaline earth metal hydrides, and ammonia formation on the metal
+hydride surfaces readily forms metal nitrides or imides.<sup><xref rid="ref9" ref-type="bibr">9</xref>,<xref rid="ref10" ref-type="bibr">10</xref></sup> On the other hand, nitrogen-containing alkaline earth metal species
+were not detected on BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub>, even
+after an ammonia synthesis reaction for 100 h, as described in <xref rid="sec3.1" ref-type="sec">Section <xref rid="sec3.1" ref-type="sec">3.1</xref></xref>. No formation
+of nitrogen-containing alkaline earth metal species on BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub>, CaH<sub>2</sub>, and BaH<sub>2</sub> under
+ammonia synthesis conditions and the lack of reactivity of alkaline
+earth metal hydrides with N<sub>2</sub> imply that ammonia formation, <italic>i.e.</italic>, N<sub>2</sub> cleavage and the formation of NH<italic><sub>n</sub></italic> species do not proceed on alkaline earth metal
+hydrides in BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub>; metallic iron
+on the catalyst directly synthesizes ammonia, as in the case of conventional
+transition metal catalysts. H<sub>2</sub> desorption from low temperature
+on BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>D) indicates the formation of hydride defect-containing
+alkaline earth metal hydride species with strong electron-donating
+capability that can facilitate N<sub>2</sub> dissociative adsorption
+on transition metal surfaces. The strong electron donation by such
+electron-donating species due to BaH<sub>2</sub> or/and CaH<sub>2</sub> can enhance the catalytic activity of metallic iron.</p><table-wrap id="tbl2" position="float"><?disp-level 3?><label>Table 2</label><caption><title>Ammonia Formation Rates for the Tested
+Samples (0.9 MPa, 200 °C, WHSV: 36 000 mL g<sup>–1</sup> h<sup>–1</sup>, N<sub>2</sub>/H<sub>2</sub> = 1:3)</title></caption><table frame="hsides" rules="groups" border="0"><colgroup span="1"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/></colgroup><thead><tr><th style="border:none;" align="center" colspan="1" rowspan="1">sample</th><th style="border:none;" align="center" colspan="1" rowspan="1">CaH<sub>2</sub></th><th style="border:none;" align="center" colspan="1" rowspan="1">BaH<sub>2</sub></th><th style="border:none;" align="center" colspan="1" rowspan="1">Fe/CaH<sub>2</sub></th><th style="border:none;" align="center" colspan="1" rowspan="1">BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub></th></tr></thead><tbody><tr><td style="border:none;" align="left" colspan="1" rowspan="1">ammonia formation rate/μmol g<sup>–1</sup> h<sup>–1</sup></td><td style="border:none;" align="left" colspan="1" rowspan="1">—</td><td style="border:none;" align="left" colspan="1" rowspan="1">—</td><td style="border:none;" align="left" colspan="1" rowspan="1">—</td><td style="border:none;" align="left" colspan="1" rowspan="1">720</td></tr></tbody></table></table-wrap><p>Although transition metal particles on alkali metal
+and alkaline
+earth metal hydrides such as Co/LiH and Ru/CaH<sub>2</sub> have been
+reported to exhibit higher catalytic performance for ammonia synthesis
+than transition metal particles on metal oxides,<sup><xref rid="ref9" ref-type="bibr">9</xref>,<xref rid="ref21" ref-type="bibr">21</xref></sup> Fe/CaH<sub>2</sub> did not form ammonia at the reaction temperature (<xref rid="tbl2" ref-type="table">Table <xref rid="tbl2" ref-type="table">2</xref></xref>). There is no substantial
+difference in the structures of BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> and Fe/CaH<sub>2</sub>, except that BaH<sub>2</sub> is not deposited
+on the metallic iron particles in the latter. From these results,
+the catalytic activity of metallic iron on BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> is expected to be enhanced by BaH<sub>2</sub> or/and CaH<sub>2</sub> in the presence of BaH<sub>2</sub>. In the latter case, CaH<sub>2</sub> acts as not only a support for metallic iron particles but
+also an electron-donating material and is correlated with metallic
+iron through BaH<sub>2</sub>. We cannot distinguish between the two
+possible mechanisms because we are not able to prepare only BaH<sub>2</sub>-deposited metallic iron particles without using CaH<sub>2</sub> at present.</p><p>A notable feature in <xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>A is the catalytic activity and efficiency
+for ammonia formation
+of Ru/BaH<sub>2</sub>-BaO. Ru/BaH<sub>2</sub>-BaO above 300 °C
+is of the highest standard, as shown in <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/jacs.2c13015/suppl_file/ja2c13015_si_001.pdf" ext-link-type="uri">Table S1</ext-link>.<sup><xref rid="ref15" ref-type="bibr">15</xref></sup> However, Ru/BaH<sub>2</sub>-BaO could not synthesize ammonia at 100 °C, and the ammonia
+formation rate was inferior to BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> below 200 °C, although both catalysts use the same electron-donating
+material. The difference is further emphasized with respect to the
+ammonia formation turnover for the surface zero-valent Fe and Ru atoms
+(turnover frequency; TOF). In <xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>A, BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> exhibits
+TOFs that are several thousand times higher than Ru/BaH<sub>2</sub>-BaO. In heterogeneous catalysts that adopt Ru, Co, and Ni as the
+active sites for ammonia synthesis, the maximum TOF is at most less
+than 0.17 s<sup>–1</sup>, even at 400 °C (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/jacs.2c13015/suppl_file/ja2c13015_si_001.pdf" ext-link-type="uri">Table S2</ext-link>).<sup><xref rid="ref11" ref-type="bibr">11</xref></sup> However,
+the TOF of the iron catalyst was 0.23 s<sup>–1</sup> at 100
+°C and reached 12.3 s<sup>–1</sup> at 300 °C. To
+understand the difference in catalysis between Fe and Ru promoted
+by the same electron-donating material, the correlation of ammonia
+formation rate with total pressure and the reaction orders in the
+rate equation on BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> and Ru/BaH<sub>2</sub>-BaO were measured at 200 °C and are summarized in <xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>. The ammonia formation
+rate for Ru/BaH<sub>2</sub>-BaO did not increase with increasing pressure,
+and the reaction order for H<sub>2</sub> showed a negative value of
+−1.6; an increase in reactant concentration cannot lead to
+an increase in product formation. These results are inconsistent with
+kinetics theory and are clearly due to hydrogen-poisoning,<sup><xref rid="ref13" ref-type="bibr">13</xref>,<xref rid="ref14" ref-type="bibr">14</xref></sup> where the Ru surface on Ru/BaH<sub>2</sub>-BaO is severely poisoned
+by H adatoms and cannot exhibit satisfactory catalytic performance
+for ammonia formation. Such a hydrogen-poisoned Ru surface would not
+show a high TOF. On the other hand, the rate of ammonia formation
+increased in proportion to the pressure over BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> to show a positive value of +1.5 as the reaction order for
+H<sub>2</sub>. As a result, the iron catalyst is not strongly affected
+by hydrogen-poisoning, even at 200 °C, which results in a much
+higher TOF than those of Ru-based catalysts. One possible explanation
+for hydrogen-poisoning due to the H<sub>2</sub> adsorption/desorption
+equilibrium on transition metals is the density and strength of the
+bonds between H adatoms and surface transition metal atoms. A larger
+amount of H atoms is adsorbed on transition metal surfaces with decreasing
+temperature; therefore, we may clarify the effect of hydrogen-poisoning
+by observing H<sub>2</sub> desorption from BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> and Ru/BaH<sub>2</sub>-BaO at low temperatures. <xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref> shows molecular
+deuterium (D<sub>2</sub>)-TPD measurements for both the catalysts.
+The desorption of D adatoms due to gas-phase D<sub>2</sub> can be
+distinguished from the desorption of H adatoms originated from H<sup>–</sup> anions in BaH<sub>2</sub> through transition metals
+by the use of D<sub>2</sub>-TPD. Most D adatoms are desorbed as D<sub>2</sub> from the iron catalyst at 40–100 °C (see <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/jacs.2c13015/suppl_file/ja2c13015_si_001.pdf" ext-link-type="uri">Supporting Information 1.4</ext-link>). It was confirmed
+that D<sub>2</sub> desorption from the iron catalyst is consistent
+with H<sub>2</sub> desorption from a single-crystal iron surface.<sup><xref rid="ref24" ref-type="bibr">24</xref></sup> This suggests that the iron surface provides
+sufficient adsorption sites for N<sub>2</sub> and N adatoms without
+a strong influence of hydrogen-poisoning under ammonia synthesis conditions
+above 100 °C. In the case of Ru/BaH<sub>2</sub>-BaO, a large
+D<sub>2</sub> desorption peak was observed at 125–225 °C;
+Ru binds to H adatoms more tightly than iron, and these H adatoms
+can cause hydrogen-poisoning on Ru over a broad temperature range.
+Co and Ni surfaces have also been found to strongly adsorb H adatoms
+that are desorbed as H<sub>2</sub> at &gt;150–200 °C as
+with
+Ru.<sup><xref rid="ref25" ref-type="bibr">25</xref>−<xref rid="ref27" ref-type="bibr">27</xref></sup> These results imply that many transition metals used
+to synthesize ammonia can be significantly affected by hydrogen-poisoning
+at low temperatures, and iron is an exceptional transition metal that
+prevents hydrogen-poisoning. The difference in hydrogen-poisoning
+may be expressed as the difference in TOF among BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> and the other transition metal-based catalysts.</p><fig id="fig4" position="float"><?disp-level 3?><label>Figure 4</label><caption><p>Correlation
+of the ammonia formation rate with pressure and the
+reaction orders for H<sub>2</sub>, N<sub>2</sub>, and NH<sub>3</sub> over BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> and Ru/BaH<sub>2</sub>-BaO at 200 °C.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr4" xlink:href="ja2c13015_0005.jpg"><?cloudpmc-path blobs/7743/10103163/e50292dbd89f/ja2c13015_0005.jpg?><?cloudpmc-bucket cdn?><?image-server-status NEVER_LOAD?><?original-height 728?><?original-width 667?><?scaled-height 728?><?scaled-width 667?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="ja2c13015_0005.gif"><?cloudpmc-path blobs/7743/10103163/e3a74bd0ca07/ja2c13015_0005.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><fig id="fig5" position="float"><?disp-level 3?><label>Figure 5</label><caption><p>D<sub>2</sub>-TPD (1 °C min<sup>–1</sup>)
+for BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> and Ru/BaH<sub>2</sub>-BaO.
+The catalysts
+were heated at 300 °C in a flow of Ar to remove H adatoms from
+the Fe and Ru surfaces. After they were cooled down to 25 °C,
+D adatoms were adsorbed onto the Fe and Ru surfaces in a flow of D<sub>2</sub> (15 mL min<sup>–1</sup>, 30 min) at 25 °C.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr5" xlink:href="ja2c13015_0006.jpg"><?cloudpmc-path blobs/7743/10103163/e2a44bd83440/ja2c13015_0006.jpg?><?cloudpmc-bucket cdn?><?image-server-status NEVER_LOAD?><?original-height 738?><?original-width 667?><?scaled-height 738?><?scaled-width 667?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="ja2c13015_0006.gif"><?cloudpmc-path blobs/7743/10103163/b2e4fecde11a/ja2c13015_0006.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig></sec><sec id="sec3.3" disp-level="2"><label>3.3.</label><title>Reaction Mechanism of Ammonia Formation over
+BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub></title><p>Ammonia synthesis
+over the iron catalyst was further studied to understand the reaction
+mechanism. <xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref> is an energy diagram estimated from the heat of dissociative adsorption
+of N<sub>2</sub> (Δ<italic>H</italic> N<sub>2</sub> →
+2N) and the activation energy for N<sub>2</sub> desorption from N
+adatoms (Ea 2N → N<sub>2</sub>) on BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub>. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/jacs.2c13015/suppl_file/ja2c13015_si_001.pdf" ext-link-type="uri">Figures S6 and S7</ext-link> are Arrhenius
+plots for ammonia synthesis and the <sup>14</sup>N<sub>2</sub>-<sup>15</sup>N<sub>2</sub> isotropic exchange reaction (<sup>14</sup>N<sub>2</sub> + <sup>15</sup>N<sub>2</sub> ↔ 2<sup>14</sup>N<sup>15</sup>N) over BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub>, respectively.
+From <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/jacs.2c13015/suppl_file/ja2c13015_si_001.pdf" ext-link-type="uri">Figure S7</ext-link>, the <sup>14</sup>N<sub>2</sub>-<sup>15</sup>N<sub>2</sub> isotropic exchange reaction (Ea <sup>14</sup>N<sub>2</sub>-<sup>15</sup>N<sub>2</sub>) was estimated to
+be 86 ± 5 kJ mol<sup>–1</sup>. It has been confirmed that
+the apparent activation energy for the N<sub>2</sub> isotopic exchange
+reaction is equal to the activation energy for N<sub>2</sub> desorption
+(Ea 2N → N<sub>2</sub>) by the recombination of N adatoms on
+ammonia synthesis heterogeneous catalysts.<sup><xref rid="ref28" ref-type="bibr">28</xref>−<xref rid="ref30" ref-type="bibr">30</xref></sup> Therefore,
+the rate-determining step for the N<sub>2</sub> isotopic exchange
+reaction is the same as the activation energy for the recombination
+of N adatoms (Ea <sup>14</sup>N<sub>2</sub>–<sup>15</sup>N<sub>2</sub> = Ea 2N → N<sub>2</sub> = 86 ± 5 (81–91)
+kJ mol<sup>–1</sup>). The dissociative adsorption heat for
+N<sub>2</sub> into N adatoms (Δ<italic>H</italic> N<sub>2</sub> → 2N) on a pure iron surface has been estimated to be −70
+to −100 kJ mol<sup>–1</sup>.<sup><xref rid="ref31" ref-type="bibr">31</xref></sup> Electron donation from BaH<sub>2</sub> to N adatoms stabilizes these
+atoms, which results in larger dissociative adsorption heat on BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> than that on pure Fe.<sup><xref rid="ref28" ref-type="bibr">28</xref>,<xref rid="ref32" ref-type="bibr">32</xref></sup> The dissociative adsorption heat of N<sub>2</sub> on the iron surface
+of BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> (Δ<italic>H</italic> N<sub>2</sub> → 2N) would therefore be less than −70
+to −100 kJ mol<sup>–1</sup> (|Δ<italic>H</italic> N<sub>2</sub> → 2N| ≥ 70–100 kJ mol<sup>–1</sup>). From these results, the activation energy for N<sub>2</sub> cleavage
+(Ea N<sub>2</sub> → 2N) on BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> is estimated to be below 21 kJ mol<sup>–1</sup> from Ea 2N
+→ N<sub>2</sub> and Δ<italic>H</italic> N<sub>2</sub> → 2N (Ea N<sub>2</sub> → 2N = Ea 2N → N<sub>2</sub><bold>–</bold> |Δ<italic>H</italic> N<sub>2</sub> → 2N|). The apparent activation energy (Ea NH<sub>3</sub>) for ammonia synthesis over BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> was estimated to be 40 ± 5 kJ mol<sup>–1</sup> from <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/jacs.2c13015/suppl_file/ja2c13015_si_001.pdf" ext-link-type="uri">Figure S6</ext-link>. Although BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> can therefore be categorized as an ammonia synthesis catalyst
+with a small apparent activation energy, as shown in <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/jacs.2c13015/suppl_file/ja2c13015_si_001.pdf" ext-link-type="uri">Table S2</ext-link>, the apparent activation energy does not directly
+reflect the activation energy for N<sub>2</sub> cleavage (Ea N<sub>2</sub> → 2N).</p><fig id="fig6" position="float"><?disp-level 3?><label>Figure 6</label><caption><p>Potential energy diagram for dissociative N<sub>2</sub> adsorption
+on BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub>.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr6" xlink:href="ja2c13015_0007.jpg"><?cloudpmc-path blobs/7743/10103163/2d2bb194b2ee/ja2c13015_0007.jpg?><?cloudpmc-bucket cdn?><?image-server-status NEVER_LOAD?><?original-height 546?><?original-width 667?><?scaled-height 546?><?scaled-width 667?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="ja2c13015_0007.gif"><?cloudpmc-path blobs/7743/10103163/a03401ecc88e/ja2c13015_0007.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>Next, we examined the isotope effect over the iron
+catalyst through <sup>15</sup>NH<sub>3</sub> and <sup>14</sup>NH<sub>3</sub> formation
+from <sup>15</sup>N<sub>2</sub>-H<sub>2</sub> and <sup>14</sup>N<sub>2</sub>-H<sub>2</sub>, respectively. The ratio of the dissociation
+probability for <sup>15</sup>N<sub>2</sub> to that for <sup>14</sup>N<sub>2</sub> on transition metal surfaces has been reported to be
+0.72–0.79.<sup><xref rid="ref33" ref-type="bibr">33</xref></sup> The results for <sup>15</sup>NH<sub>3</sub> and <sup>14</sup>NH<sub>3</sub> formation
+over BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> in respective flows of <sup>15</sup>N<sub>2</sub>-H<sub>2</sub> and <sup>14</sup>N<sub>2</sub>-H<sub>2</sub> are summarized in <xref rid="tbl3" ref-type="table">Table <xref rid="tbl3" ref-type="table">3</xref></xref>. There was no significant difference in
+the ammonia formation rates between <sup>15</sup>N<sub>2</sub>-H<sub>2</sub> and <sup>14</sup>N<sub>2</sub>-H<sub>2</sub> over the iron
+catalyst at 200–300 °C. Many years of research, including
+microkinetics, iron single-crystal surfaces, and isotope experiments,
+indicate that N<sub>2</sub> dissociation is the dominant process for
+ammonia synthesis over iron catalysts.<sup><xref rid="ref34" ref-type="bibr">34</xref>,<xref rid="ref35" ref-type="bibr">35</xref></sup> On the other
+hand, the results in <xref rid="tbl3" ref-type="table">Table <xref rid="tbl3" ref-type="table">3</xref></xref> suggest that ammonia synthesis over BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> cannot be simply explained only by the reaction mechanism
+for conventional iron catalysts.</p><table-wrap id="tbl3" position="float"><?disp-level 3?><label>Table 3</label><caption><title>Formation Rates of <sup>15</sup>NH<sub>3</sub> and <sup>14</sup>NH<sub>3</sub> over BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> in a Flow of <sup>15</sup>N<sub>2</sub>-H<sub>2</sub> and <sup>14</sup>N<sub>2</sub>-H<sub>2</sub>, Respectively (0.1 MPa, WHSV:
+36 000 mL g<sup>–1</sup> h<sup>–1</sup>, N<sub>2</sub>/H<sub>2</sub> = 1:3)</title></caption><table frame="hsides" rules="groups" border="0"><colgroup span="1"><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/><col align="char" char="." span="1"/></colgroup><thead><tr><th style="border:none;" align="center" colspan="1" rowspan="1"> </th><th colspan="2" align="center" rowspan="1">NH<sub>3</sub> formation rate/mmol g<sup>–1</sup> h<sup>–1</sup><hr/></th><th style="border:none;" align="center" colspan="1" rowspan="1">r<sup>15</sup>NH<sub>3</sub></th></tr><tr><th style="border:none;" align="center" colspan="1" rowspan="1">temperature/°C</th><th style="border:none;" align="center" colspan="1" rowspan="1">r<sup>15</sup>NH<sub>3</sub></th><th style="border:none;" align="center" colspan="1" rowspan="1">r<sup>14</sup>NH<sub>3</sub></th><th style="border:none;" align="center" colspan="1" rowspan="1">r<sup>14</sup>NH<sub>3</sub></th></tr></thead><tbody><tr><td style="border:none;" align="center" colspan="1" rowspan="1">200</td><td style="border:none;" align="center" colspan="1" rowspan="1">0.35</td><td style="border:none;" align="center" colspan="1" rowspan="1">0.38</td><td style="border:none;" align="center" colspan="1" rowspan="1">0.92</td></tr><tr><td style="border:none;" align="center" colspan="1" rowspan="1">250</td><td style="border:none;" align="center" colspan="1" rowspan="1">0.59</td><td style="border:none;" align="center" colspan="1" rowspan="1">0.58</td><td style="border:none;" align="center" colspan="1" rowspan="1">1.02</td></tr><tr><td style="border:none;" align="center" colspan="1" rowspan="1">300</td><td style="border:none;" align="center" colspan="1" rowspan="1">1.25</td><td style="border:none;" align="center" colspan="1" rowspan="1">1.28</td><td style="border:none;" align="center" colspan="1" rowspan="1">0.98</td></tr></tbody></table></table-wrap><p>These results may indicate facile N<sub>2</sub> cleavage
+on BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> by weakening of the strong
+N≡N
+triple bonds. This requires electron donation from electron-donating
+materials to the antibonding π* orbitals of the adsorbed N<sub>2</sub> via transition metal d-orbitals (<italic>i.e.</italic>, back-donation)
+to be boosted. The strong back-donation would weaken the N≡N
+stretching vibration by elongation of the N≡N bond. In this
+study, Fourier transform infrared (FT-IR) spectroscopy measurements
+using <sup>14</sup>N<sub>2</sub> and <sup>15</sup>N<sub>2</sub> as
+probe molecules were used to observe the N≡N stretching of
+N<sub>2</sub> adsorbed on transition metal surfaces. In the FT-IR
+spectrum for <sup>14</sup>N<sub>2</sub> adsorbed on Ru nanoparticles
+deposited on Al<sub>2</sub>O<sub>3</sub> (Ru/Al<sub>2</sub>O<sub>3</sub>) (<xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>), the
+N≡N stretching band (νN<sub>2</sub>) appeared at 2150–2250
+cm<sup>–1</sup> (peak top: 2200 cm<sup>–1</sup>), which
+is much lower than that of gaseous N<sub>2</sub> (2744 cm<sup>–1</sup>). The large red shift indicates that the electron donation from
+Ru to the antibonding π* orbitals of adsorbed N<sub>2</sub> elongates
+the N≡N bond. The νN<sub>2</sub> band was further red-shifted
+to 2100–2200 cm<sup>–1</sup> (peak top: 2175 cm<sup>–1</sup>) in the spectrum for N<sub>2</sub> adsorbed on Ru/C12A7:e<sup>–</sup>, where the energy barriers for N–H species
+formation are larger than that of N<sub>2</sub> cleavage. The stronger
+electron donation from C12A7:e<sup>–</sup> to N<sub>2</sub> molecules adsorbed on Ru facilitates the generation of N adatoms
+and reduces the activation energy for the latter below those for the
+former.<sup><xref rid="ref28" ref-type="bibr">28</xref></sup> The FT-IR spectrum for <sup>14</sup>N<sub>2</sub>-adsorbed BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> in <xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref> shows that a broad
+band is observed in the range of 2000–2175 cm<sup>–1</sup>, which is lower than that of Ru/C12A7:e<sup>–</sup>, and
+disappears after the removal of N adatoms by evacuation. The broad
+band was assigned to νN<sub>2</sub> by the <sup>15</sup>N<sub>2</sub> adsorption experiment (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/jacs.2c13015/suppl_file/ja2c13015_si_001.pdf" ext-link-type="uri">Figure S8</ext-link>). Thus, the iron catalyst is more electron-donating than Ru/C12A7:e<sup>–</sup> and can split adsorbed N<sub>2</sub> molecules more
+easily than the latter. H<sub>2</sub> desorption from low temperatures
+on BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> (<xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>D) indicates the formation of hydride defect-containing
+alkaline earth metal hydride species with strong electron-donating
+capability; the strong electron-donating power of the iron catalyst
+can be attributed to the formation of such hydride species.</p><fig id="fig7" position="float"><?disp-level 3?><label>Figure 7</label><caption><p>FT-IR spectra
+for N<sub>2</sub>-adsorbed BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub>,
+Ru/C12A7:e<sup>–</sup>, and Ru/Al<sub>2</sub>O<sub>3</sub>.
+10 kPa of N<sub>2</sub> at 25 °C.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr7" xlink:href="ja2c13015_0008.jpg"><?cloudpmc-path blobs/7743/10103163/8bf036278f60/ja2c13015_0008.jpg?><?cloudpmc-bucket cdn?><?image-server-status NEVER_LOAD?><?original-height 727?><?original-width 667?><?scaled-height 727?><?scaled-width 667?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="ja2c13015_0008.gif"><?cloudpmc-path blobs/7743/10103163/546182e1a4d7/ja2c13015_0008.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig><p>As a summary of these results, the mechanism postulated
+for ammonia
+synthesis over BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> is shown schematically
+in <xref rid="fig8" ref-type="fig">Figure <xref rid="fig8" ref-type="fig">8</xref></xref>. Only BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub>, BaH<sub>2</sub>-deposited metallic
+iron particles on CaH<sub>2</sub> particles, catalyzed ammonia synthesis
+at low temperatures in the tested catalyst designs that adopted iron
+as the active sites. The catalyst designs based on conventional supported
+metal catalysts, including the iron nanoparticles-deposited BaH<sub>2</sub>-BaO mixture (Fe/BaH<sub>2</sub>-BaO), were not effective
+for low-temperature ammonia synthesis. The experimental results imply
+that ammonia formation, including N<sub>2</sub> cleavage and the formation
+of NHn species, proceeds on the metallic iron surface of BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> as with ammonia synthesis over conventional
+transition metal catalysts. Most H adatoms on the iron surfaces desorb
+as H<sub>2</sub> below 100–150 °C (<xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref>) so that H<sub>2</sub> adsorption/desorption
+equilibrium is shifted toward H<sub>2</sub> desorption at low temperatures
+(<xref rid="fig8" ref-type="fig">Figure <xref rid="fig8" ref-type="fig">8</xref></xref>a). For this
+reason, the H adatom concentration is not so high over the entire
+reaction temperature range above 100–150 °C. The low H
+adatom concentration induces the alkaline earth metal hydride MH<sub>2</sub> to exhibit strong electron-donating capability. The iron
+surface in contact with MH<sub>2</sub> can abstract H atoms from MH<sub>2</sub> and release them as H<sub>2</sub> molecules (MH<sub>2</sub> ↔ M<sup>2+</sup>H<sub>(2–<italic>x</italic>)</sub><sup>–</sup>e<sub><italic>x</italic></sub><sup>–</sup> + <italic>x</italic>/2H<sub>2</sub>). This forms alkaline earth
+metal hydride species with electrons and hydride defects (M<sup>2+</sup>H<sub>(2–<italic>x</italic>)</sub><sup>–</sup>e<sub><italic>x</italic></sub><sup>–</sup>) that exhibit strong
+electron-donating capability. The strong electron donation to metallic
+iron is considered to be due to BaH<sub>2</sub> or/and a combination
+of BaH<sub>2</sub> and CaH<sub>2</sub>. In the latter case, electrons
+derived from CaH<sub>2</sub> would be correlated with the metallic
+iron surface through BaH<sub>2</sub> (<xref rid="fig8" ref-type="fig">Figure <xref rid="fig8" ref-type="fig">8</xref></xref>). In either case, electron donation from
+BaH<sub>2</sub>, as shown in <xref rid="fig8" ref-type="fig">Figure <xref rid="fig8" ref-type="fig">8</xref></xref>b,c, may play an important role in enhancing the catalytic
+activity of metallic iron. The shift of the H<sub>2</sub> adsorption/desorption
+equilibrium toward H<sub>2</sub> desorption on the iron surfaces would
+not only give the strong electron-donating capability to BaH<sub>2</sub> but also provide sufficient adsorption sites for N<sub>2</sub> molecules
+on the iron surface (<xref rid="fig8" ref-type="fig">Figure <xref rid="fig8" ref-type="fig">8</xref></xref>d). Electrons are transferred from the resulting alkaline
+earth metal hydride species with hydride defects to N<sub>2</sub> molecules
+adsorbed on iron surfaces. FT-IR measurements (<xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>) revealed that the antibonding π*
+orbitals of adsorbed N<sub>2</sub> are significantly stimulated by
+the strong electron donation. The strong electron donation can facilitate
+the cleavage of adsorbed N<sub>2</sub> to N adatoms (<xref rid="fig8" ref-type="fig">Figure <xref rid="fig8" ref-type="fig">8</xref></xref>d,e). The generated N adatoms
+react with H adatoms to form ammonia through the formation of N–Hn
+species (<xref rid="fig8" ref-type="fig">Figure <xref rid="fig8" ref-type="fig">8</xref></xref>f).
+These reactions on BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub> proceed
+at more than ca. 100 °C (<xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>A) while hydrogen-poisoning is prevented. On the other
+hand, other transition metals such as Ru have tightly adsorbed H adatoms
+on their surfaces that cannot be easily removed as H<sub>2</sub> below
+150–200 °C. The H adatoms would reduce the number of the
+adsorption sites for N<sub>2</sub> molecules and N adatoms and affect
+the reaction over the entire temperature range.</p><fig id="fig8" position="float"><?disp-level 3?><label>Figure 8</label><caption><p>Schematic of the reaction
+mechanism for ammonia synthesis over
+BaH<sub>2</sub>-BaO/Fe/CaH<sub>2</sub>.</p></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="image" id="gr8" xlink:href="ja2c13015_0009.jpg"><?cloudpmc-path blobs/7743/10103163/a1ede6dacb97/ja2c13015_0009.jpg?><?cloudpmc-bucket cdn?><?image-server-status NEVER_LOAD?><?original-height 471?><?original-width 667?><?scaled-height 471?><?scaled-width 667?></graphic><graphic xmlns:xlink="http://www.w3.org/1999/xlink" content-type="thumb" xlink:href="ja2c13015_0009.gif"><?cloudpmc-path blobs/7743/10103163/f150943ec76d/ja2c13015_0009.gif?><?cloudpmc-bucket cdn?></graphic></alternatives></fig></sec></sec><sec id="sec4" disp-level="1"><label>4.</label><title>Conclusions</title><p>The present study demonstrates
+that metallic iron particles can
+catalyze ammonia synthesis from H<sub>2</sub> and N<sub>2</sub> at
+100 °C in combination with BaH<sub>2</sub>. The iron catalyst
+exhibits a much higher TOF than heterogeneous catalysts with other
+transition metals as the reaction sites. This can be attributed to
+the intrinsic nature of the metallic iron surface to desorb H adatoms
+as H<sub>2</sub> molecules at low temperatures of &lt;100 °C.
+Many transition metals used to synthesize ammonia, such as Ru, Co,
+and Ni, bind to H adatoms more tightly than iron, and these H adatoms
+can cause hydrogen-poisoning on these transition metals over a broad
+temperature range &gt;150–200 °C. As a result, iron is
+considered
+to be an exceptional transition metal that prevents hydrogen-poisoning.
+Strong electron donation to metallic iron particles in the presence
+of BaH<sub>2</sub> also makes a significant contribution to low-temperature
+ammonia formation over the iron catalyst, which indicates that alkaline
+metal hydride can enhance the catalytic performance of iron. Therefore,
+iron, which was first found to catalyze ammonia formation at high
+temperatures by Mittasch over 100 years ago, may also be effective
+for low-temperature ammonia synthesis.</p></sec><sec id="ack1" sec-type="ack" disp-level="1"><title>Acknowledgments</title><p>This work was supported by a fund from
+the Grants-in-Aid for
+Japan Society for the Promotion of Science (JSPS) Fellows and for
+Scientific Research from the Ministry of Education, Culture, Science,
+Sports, and Technology (MEXT) of Japan (18H05251, 21H04630).</p></sec><sec id="notes-1" disp-level="1"><title>Supporting Information Available</title><p>The Supporting Information
+is available free of charge at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/10.1021/jacs.2c13015?goto=supporting-info" ext-link-type="uri">https://pubs.acs.org/doi/10.1021/jacs.2c13015</ext-link>.</p><list list-type="simple" id="silist"><list-item><p>Additional discussion, XPS spectra, DFT calculation,
+and FT-IR spectra (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/jacs.2c13015/suppl_file/ja2c13015_si_001.pdf" ext-link-type="uri">PDF</ext-link>)</p></list-item></list></sec><sec id="NOTES-d14e2509-autogenerated" disp-level="1"><p>The authors declare no
+competing financial interest.</p></sec><sec id="sec13" disp-level="1"><title>Supplementary Material</title><supplementary-material id="sifile1" position="float"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ja2c13015_si_001.pdf" mimetype="application" mime-subtype="pdf"><?cloudpmc-path 7743/10103163/7ec18c0da888/ja2c13015_si_001.pdf?><?cloudpmc-bucket app?><?size 845079?><caption><p>ja2c13015_si_001.pdf</p></caption></media></supplementary-material></sec><sec id="ref-list1" sec-type="ref-list" disp-level="1"><title>References</title><sec id="ref-list1_sec2" disp-level="2"><ref-list><ref id="ref1"><mixed-citation id="cit1"><named-content content-type="citation-string">Song P.; Kang L.; Wang H.; Guo R.; Wang R.
+Nitrogen (N),
+phosphorus (P)-codoped porous carbon as a metal-free electrocatalyst
+for N<sub>2</sub> reduction under ambient conditions. ACS Appl. Mater. Interfaces
+2019, 11, 12408–12414. 10.1021/acsami.8b20472.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acsami.8b20472"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="30859808"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Appl. Mater. Interfaces&amp;title=Nitrogen (N), phosphorus (P)-codoped porous carbon as a metal-free electrocatalyst for N2 reduction under ambient conditions&amp;author=P. Song&amp;author=L. Kang&amp;author=H. Wang&amp;author=R. Guo&amp;author=R. Wang&amp;volume=11&amp;publication_year=2019&amp;pages=12408-12414&amp;pmid=30859808&amp;doi=10.1021/acsami.8b20472&amp;"/></mixed-citation></ref><ref id="ref2"><mixed-citation id="cit2"><named-content content-type="citation-string">Hara M.; Kitano M.; Hosono H.
+Ru-loaded C12A7:e<sup>–</sup> electride as a catalyst for ammonia synthesis. ACS Catal.
+2017, 7, 2312–2324. 10.1021/acscatal.6b03357.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acscatal.6b03357"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Catal.&amp;title=Ru-loaded C12A7:e– electride as a catalyst for ammonia synthesis&amp;author=M. Hara&amp;author=M. Kitano&amp;author=H. Hosono&amp;volume=7&amp;publication_year=2017&amp;pages=2312-2324&amp;doi=10.1021/acscatal.6b03357&amp;"/></mixed-citation></ref><ref id="ref3"><mixed-citation id="cit3"><named-content content-type="citation-string">Smith C.; Hill A. K.; Torrente-Murciano L.
+Current and
+future role of Haber-Bosch
+ammonia in a carbon-free energy landscape. Energy
+Environ. Sci.
+2020, 13, 331–344. 10.1039/C9EE02873K.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/C9EE02873K"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Energy Environ. Sci.&amp;title=Current and future role of Haber-Bosch ammonia in a carbon-free energy landscape&amp;author=C. Smith&amp;author=A. K. Hill&amp;author=L. Torrente-Murciano&amp;volume=13&amp;publication_year=2020&amp;pages=331-344&amp;doi=10.1039/C9EE02873K&amp;"/></mixed-citation></ref><ref id="ref4"><mixed-citation id="cit4"><named-content content-type="citation-string">Rouwenhorst K. H. R.; Van der Ham A. G. J.; Mul G.; Kersten S. R. A.
+Islanded
+ammonia power systems: Technology review &amp; conceptual process
+design. Renewable Sustainable Energy Rev.
+2019, 114, 109339 10.1016/j.rser.2019.109339.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.rser.2019.109339"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Renewable Sustainable Energy Rev.&amp;title=Islanded ammonia power systems: Technology review &amp; conceptual process design&amp;author=K. H. R. Rouwenhorst&amp;author=A. G. J. Van der Ham&amp;author=G. Mul&amp;author=S. R. A. Kersten&amp;volume=114&amp;publication_year=2019&amp;pages=109339&amp;doi=10.1016/j.rser.2019.109339&amp;"/></mixed-citation></ref><ref id="ref5"><mixed-citation id="cit5"><named-content content-type="citation-string">Ghavam S.; Vahdati M.; Wilson I. A. G.; Styring P.
+Sustainable ammonia
+production processes. Front. Energy Res.
+2021, 9, 580808 10.3389/fenrg.2021.580808.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.3389/fenrg.2021.580808"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Front. Energy Res.&amp;title=Sustainable ammonia production processes&amp;author=S. Ghavam&amp;author=M. Vahdati&amp;author=I. A. G. Wilson&amp;author=P. Styring&amp;volume=9&amp;publication_year=2021&amp;pages=580808&amp;doi=10.3389/fenrg.2021.580808&amp;"/></mixed-citation></ref><ref id="ref6"><mixed-citation id="cit6"><named-content content-type="citation-string">NH3 Fuel Association . <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://nh3fuelassociation.org/2013/08/28/ammonia-production-using-wind-energy/" ext-link-type="uri">http://nh3fuelassociation.org/2013/08/28/ammonia-production-using-wind-energy/</ext-link> (accessed December 1, 2022).</named-content></mixed-citation></ref><ref id="ref7"><mixed-citation id="cit7"><named-content content-type="citation-string">Kitano M.; Inoue Y.; Yamazaki Y.; Hayashi F.; Kanbara S.; Matsuishi S.; Yokoyama T.; Kim S. W.; Hara M.; Hosono H.
+Ammonia synthesis using a stable electride as an electron
+donor and reversible hydrogen store. Nat. Chem.
+2012, 4, 934–940. 10.1038/nchem.1476.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/nchem.1476"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="23089869"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Chem.&amp;title=Ammonia synthesis using a stable electride as an electron donor and reversible hydrogen store&amp;author=M. Kitano&amp;author=Y. Inoue&amp;author=Y. Yamazaki&amp;author=F. Hayashi&amp;author=S. Kanbara&amp;volume=4&amp;publication_year=2012&amp;pages=934-940&amp;pmid=23089869&amp;doi=10.1038/nchem.1476&amp;"/></mixed-citation></ref><ref id="ref8"><mixed-citation id="cit8"><named-content content-type="citation-string">Kitano M.; Inoue Y.; Sasase M.; Kishida K.; Kobayashi Y.; Nishiyama K.; Tada T.; Kawamura S.; Yokoyama T.; Hara M.; Hosono H.
+Self-organized ruthenium-barium core-shell
+nanoparticles on a mesoporous calcium amide matrix for efficient low-temperature
+ammonia synthesis. Angew. Chem.
+2018, 130, 2678–2682. 10.1002/ange.201712398.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1002/ange.201712398"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="29356337"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Angew. Chem.&amp;title=Self-organized ruthenium-barium core-shell nanoparticles on a mesoporous calcium amide matrix for efficient low-temperature ammonia synthesis&amp;author=M. Kitano&amp;author=Y. Inoue&amp;author=M. Sasase&amp;author=K. Kishida&amp;author=Y. Kobayashi&amp;volume=130&amp;publication_year=2018&amp;pages=2678-2682&amp;pmid=29356337&amp;doi=10.1002/ange.201712398&amp;"/></mixed-citation></ref><ref id="ref9"><mixed-citation id="cit9"><named-content content-type="citation-string">Wang P. K.; Chang F.; Gao W. B.; Guo J. P.; Wu G. T.; He T.; Chen P.
+Breaking scaling relations
+to achieve low-temperature
+ammonia synthesis through LiH-mediated nitrogen transfer and hydrogenation. Nat. Chem.
+2017, 9, 64–70. 10.1038/nchem.2595.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/nchem.2595"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="27995914"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Chem.&amp;title=Breaking scaling relations to achieve low-temperature ammonia synthesis through LiH-mediated nitrogen transfer and hydrogenation&amp;author=P. K. Wang&amp;author=F. Chang&amp;author=W. B. Gao&amp;author=J. P. Guo&amp;author=G. T. Wu&amp;volume=9&amp;publication_year=2017&amp;pages=64-70&amp;pmid=27995914&amp;doi=10.1038/nchem.2595&amp;"/></mixed-citation></ref><ref id="ref10"><mixed-citation id="cit10"><named-content content-type="citation-string">Gao W. B.; Wang P. K.; Guo J. P.; Chang F.; He T.; Wang Q.; Wu G. T.; Chen P.
+Barium hydride-mediated
+nitrogen transfer and hydrogenation for ammonia synthesis: a case
+study of cobalt. ACS Catal.
+2017, 7, 3654–3661. 10.1021/acscatal.7b00284.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acscatal.7b00284"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Catal.&amp;title=Barium hydride-mediated nitrogen transfer and hydrogenation for ammonia synthesis: a case study of cobalt&amp;author=W. B. Gao&amp;author=P. K. Wang&amp;author=J. P. Guo&amp;author=F. Chang&amp;author=T. He&amp;volume=7&amp;publication_year=2017&amp;pages=3654-3661&amp;doi=10.1021/acscatal.7b00284&amp;"/></mixed-citation></ref><ref id="ref11"><mixed-citation id="cit11"><named-content content-type="citation-string">Ye T.-N.; Park S.-W.; Lu Y.; Li J.; Sasase M.; Kitano M.; Tada T.; Hosono H.
+Vacancy-enabled
+N<sub>2</sub> activation for ammonia synthesis on an Ni-loaded catalyst. Nature
+2020, 583, 391–407. 10.1038/s41586-020-2464-9.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41586-020-2464-9"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32669696"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nature&amp;title=Vacancy-enabled N2 activation for ammonia synthesis on an Ni-loaded catalyst&amp;author=T.-N. Ye&amp;author=S.-W. Park&amp;author=Y. Lu&amp;author=J. Li&amp;author=M. Sasase&amp;volume=583&amp;publication_year=2020&amp;pages=391-407&amp;pmid=32669696&amp;doi=10.1038/s41586-020-2464-9&amp;"/></mixed-citation></ref><ref id="ref12"><mixed-citation id="cit12"><named-content content-type="citation-string">Hattori M.; Iijima S.; Nakao T.; Hosono H.; Hara M.
+Solid solution
+for catalytic ammonia synthesis from nitrogen and hydrogen gases at
+50°C. Nat. Commun.
+2020, 11, 2001 10.1038/s41467-020-15868-8.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41467-020-15868-8"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC7181780"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="32332727"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Commun.&amp;title=Solid solution for catalytic ammonia synthesis from nitrogen and hydrogen gases at 50°C&amp;author=M. Hattori&amp;author=S. Iijima&amp;author=T. Nakao&amp;author=H. Hosono&amp;author=M. Hara&amp;volume=11&amp;publication_year=2020&amp;pages=2001&amp;pmid=32332727&amp;doi=10.1038/s41467-020-15868-8&amp;"/></mixed-citation></ref><ref id="ref13"><mixed-citation id="cit13"><named-content content-type="citation-string">Rosowski F.; Hornung A.; Hinrichsen O.; Herein D.; Muhler M.; Ertl G.
+Ruthenium catalysts
+for ammonia synthesis at high pressures: Preparation,
+characterization, and power-law kinetics. Appl.
+Catal. A
+1997, 151, 443–460. 10.1016/S0926-860X(96)00304-3.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/S0926-860X(96)00304-3"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Appl. Catal. A&amp;title=Ruthenium catalysts for ammonia synthesis at high pressures: Preparation, characterization, and power-law kinetics&amp;author=F. Rosowski&amp;author=A. Hornung&amp;author=O. Hinrichsen&amp;author=D. Herein&amp;author=M. Muhler&amp;volume=151&amp;publication_year=1997&amp;pages=443-460&amp;doi=10.1016/S0926-860X(96)00304-3&amp;"/></mixed-citation></ref><ref id="ref14"><mixed-citation id="cit14"><named-content content-type="citation-string">Siporin S. E.; Davis R. J.
+Use of kinetic models
+to explore the role of base promoters
+on Ru/MgO ammonia synthesis catalysts. J. Catal.
+2004, 225, 359–368. 10.1016/j.jcat.2004.03.046.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.jcat.2004.03.046"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Catal.&amp;title=Use of kinetic models to explore the role of base promoters on Ru/MgO ammonia synthesis catalysts&amp;author=S. E. Siporin&amp;author=R. J. Davis&amp;volume=225&amp;publication_year=2004&amp;pages=359-368&amp;doi=10.1016/j.jcat.2004.03.046&amp;"/></mixed-citation></ref><ref id="ref15"><mixed-citation id="cit15"><named-content content-type="citation-string">Hattori M.; Mori T.; Arai T.; Inoue Y.; Sasase M.; Tada T.; Kitano M.; Yokoyama T.; Hara M.; Hosono H.
+Enhanced catalytic
+ammonia synthesis with transformed
+BaO. ACS Catal.
+2018, 8, 10977–10984. 10.1021/acscatal.8b02839.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acscatal.8b02839"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Catal.&amp;title=Enhanced catalytic ammonia synthesis with transformed BaO&amp;author=M. Hattori&amp;author=T. Mori&amp;author=T. Arai&amp;author=Y. Inoue&amp;author=M. Sasase&amp;volume=8&amp;publication_year=2018&amp;pages=10977-10984&amp;doi=10.1021/acscatal.8b02839&amp;"/></mixed-citation></ref><ref id="ref16"><mixed-citation id="cit16"><named-content content-type="citation-string">Iriawan H.; Andersen S. Z.; Zhang X.; Comer B. M.; Barrio J.; Chen P.; Medford A. J.; Stephens I. E. L.; Chorkendorff I.; Shao-Horn Y.
+Methods for nitrogen activation by
+reduction and oxidation. Nat. Rev. Methods Primers
+2021, 1, 56 10.1038/s43586-021-00053-y.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s43586-021-00053-y"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Rev. Methods Primers&amp;title=Methods for nitrogen activation by reduction and oxidation&amp;author=H. Iriawan&amp;author=S. Z. Andersen&amp;author=X. Zhang&amp;author=B. M. Comer&amp;author=J. Barrio&amp;volume=1&amp;publication_year=2021&amp;pages=56&amp;doi=10.1038/s43586-021-00053-y&amp;"/></mixed-citation></ref><ref id="ref17"><mixed-citation id="cit17"><named-content content-type="citation-string">Cao A.; Bukas V. J.; Shadravan V.; Wang Z.; Li H.; Kibsgaard J.; Chorkendorff I.; Norskov J. K.
+A spin promotion
+effect in catalytic ammonia synthesis. Nat.
+Commun.
+2022, 13, 2382 10.1038/s41467-022-30034-y.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/s41467-022-30034-y"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC9061734"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="35501341"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Commun.&amp;title=A spin promotion effect in catalytic ammonia synthesis&amp;author=A. Cao&amp;author=V. J. Bukas&amp;author=V. Shadravan&amp;author=Z. Wang&amp;author=H. Li&amp;volume=13&amp;publication_year=2022&amp;pages=2382&amp;pmid=35501341&amp;doi=10.1038/s41467-022-30034-y&amp;"/></mixed-citation></ref><ref id="ref18"><mixed-citation id="cit18"><named-content content-type="citation-string">Lampert W. V.; Rachocki K. D.; Lamartine B. C.; Haas T. W.
+Electron-spectroscopic
+investigations of Ba and Ba compounds. J. Electron
+Spectrosc. Relat. Phenom.
+1982, 26, 133–145. 10.1016/0368-2048(82)85061-5.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/0368-2048(82)85061-5"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Electron Spectrosc. Relat. Phenom.&amp;title=Electron-spectroscopic investigations of Ba and Ba compounds&amp;author=W. V. Lampert&amp;author=K. D. Rachocki&amp;author=B. C. Lamartine&amp;author=T. W. Haas&amp;volume=26&amp;publication_year=1982&amp;pages=133-145&amp;doi=10.1016/0368-2048(82)85061-5&amp;"/></mixed-citation></ref><ref id="ref19"><mixed-citation id="cit19"><named-content content-type="citation-string">Koenig M. F.; Grant J. T.
+XPS studies of the
+chemical state of Ba on the surface
+of impregnated tungsten dispenser cathodes. Appl. Surf. Sci.
+1985, 20, 481–496. 10.1016/0378-5963(85)90169-2.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/0378-5963(85)90169-2"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Appl. Surf. Sci.&amp;title=XPS studies of the chemical state of Ba on the surface of impregnated tungsten dispenser cathodes&amp;author=M. F. Koenig&amp;author=J. T. Grant&amp;volume=20&amp;publication_year=1985&amp;pages=481-496&amp;doi=10.1016/0378-5963(85)90169-2&amp;"/></mixed-citation></ref><ref id="ref20"><mixed-citation id="cit20"><named-content content-type="citation-string">Franzen H. F.; Merrick J.; Umana M.; Khan A. S.; Peterson D. T.; et al. XPS spectra and crystalline
+potentials in alkaline-earth chalcogenides
+and hydrides. J. Electron Spectrosc. Relat.
+Phenom.
+1977, 11, 439–443. 10.1016/0368-2048(77)80019-4.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/0368-2048(77)80019-4"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Electron Spectrosc. Relat. Phenom.&amp;title=XPS spectra and crystalline potentials in alkaline-earth chalcogenides and hydrides&amp;author=H. F. Franzen&amp;author=J. Merrick&amp;author=M. Umana&amp;author=A. S. Khan&amp;author=D. T. Peterson&amp;volume=11&amp;publication_year=1977&amp;pages=439-443&amp;doi=10.1016/0368-2048(77)80019-4&amp;"/></mixed-citation></ref><ref id="ref21"><mixed-citation id="cit21"><named-content content-type="citation-string">Kitano M.; Inoue Y.; Ishikawa H.; Yamagata K.; Nakao T.; Tada T.; Matsuishi S.; Yokoyama T.; Hara M.; Hosono H.
+Essential role of hydride
+ion in ruthenium-based ammonia
+synthesis catalysts. Chem. Sci.
+2016, 7, 4036–4043. 10.1039/C6SC00767H.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/C6SC00767H"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC6013784"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="30155046"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Chem. Sci.&amp;title=Essential role of hydride ion in ruthenium-based ammonia synthesis catalysts&amp;author=M. Kitano&amp;author=Y. Inoue&amp;author=H. Ishikawa&amp;author=K. Yamagata&amp;author=T. Nakao&amp;volume=7&amp;publication_year=2016&amp;pages=4036-4043&amp;pmid=30155046&amp;doi=10.1039/C6SC00767H&amp;"/></mixed-citation></ref><ref id="ref22"><mixed-citation id="cit22"><named-content content-type="citation-string">Ogura Y.; Sato K.; Miyahara S.; Kawano Y.; Toriyama T.; Yamamoto T.; Matsumura S.; Hosokawa S.; Nagaoka K.
+Efficient
+ammonia synthesis over a Ru/La<sub>0.5</sub>Ce<sub>0.5</sub>O<sub>1.75</sub> catalyst pre-reduced at high temperature. Chem. Sci.
+2018, 9, 2230–2237. 10.1039/C7SC05343F.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/C7SC05343F"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC5897884"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="29719696"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Chem. Sci.&amp;title=Efficient ammonia synthesis over a Ru/La0.5Ce0.5O1.75 catalyst pre-reduced at high temperature&amp;author=Y. Ogura&amp;author=K. Sato&amp;author=S. Miyahara&amp;author=Y. Kawano&amp;author=T. Toriyama&amp;volume=9&amp;publication_year=2018&amp;pages=2230-2237&amp;pmid=29719696&amp;doi=10.1039/C7SC05343F&amp;"/></mixed-citation></ref><ref id="ref23"><mixed-citation id="cit23"><named-content content-type="citation-string">Ogura Y.; Tsujimura K.; Sato K.; Miyahara S.; Toriyama T.; Yamamoto T.; Matsumura S.; Nagaoka K.
+Ru/La<sub>0.5</sub>Pr<sub>0.5</sub>O<sub>1.75</sub> catalyst for low-temperature ammonia
+synthesis. ACS Sustainable Chem. Eng.
+2018, 6, 17258–17266. 10.1021/acssuschemeng.8b04683.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acssuschemeng.8b04683"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=ACS Sustainable Chem. Eng.&amp;title=Ru/La0.5Pr0.5O1.75 catalyst for low-temperature ammonia synthesis&amp;author=Y. Ogura&amp;author=K. Tsujimura&amp;author=K. Sato&amp;author=S. Miyahara&amp;author=T. Toriyama&amp;volume=6&amp;publication_year=2018&amp;pages=17258-17266&amp;doi=10.1021/acssuschemeng.8b04683&amp;"/></mixed-citation></ref><ref id="ref24"><mixed-citation id="cit24"><named-content content-type="citation-string">Bozso F.; Ertl G.; Grunze M.; Weiss M.
+Chemisorption of hydrogen
+on iron surfaces. Appl. Surf. Sci.
+1977, 1, 103–119. 10.1016/0378-5963(77)90009-5.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/0378-5963(77)90009-5"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Appl. Surf. Sci.&amp;title=Chemisorption of hydrogen on iron surfaces&amp;author=F. Bozso&amp;author=G. Ertl&amp;author=M. Grunze&amp;author=M. Weiss&amp;volume=1&amp;publication_year=1977&amp;pages=103-119&amp;doi=10.1016/0378-5963(77)90009-5&amp;"/></mixed-citation></ref><ref id="ref25"><mixed-citation id="cit25"><named-content content-type="citation-string">Xue X.; Liu J.; Rao D.; Xu S.; Bing W.; Wang B.; He S.; Wei M.
+Double-active site
+synergistic catalysis in Ru-TiO<sub>2</sub> toward benzene hydrogenation
+to cyclohexene with largely
+enhanced selectivity. Catal. Sci. Technol.
+2017, 7, 650–657. 10.1039/C6CY02471H.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/C6CY02471H"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Catal. Sci. Technol.&amp;title=Double-active site synergistic catalysis in Ru-TiO2 toward benzene hydrogenation to cyclohexene with largely enhanced selectivity&amp;author=X. Xue&amp;author=J. Liu&amp;author=D. Rao&amp;author=S. Xu&amp;author=W. Bing&amp;volume=7&amp;publication_year=2017&amp;pages=650-657&amp;doi=10.1039/C6CY02471H&amp;"/></mixed-citation></ref><ref id="ref26"><mixed-citation id="cit26"><named-content content-type="citation-string">Huesges Z.; Christmann K.
+Interaction of hydrogen with a cobalt(0001) surface. Z. Phys. Chem.
+2013, 227, 881–889. 10.1524/zpch.2013.0381.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1524/zpch.2013.0381"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Z. Phys. Chem.&amp;title=Interaction of hydrogen with a cobalt(0001) surface&amp;author=Z. Huesges&amp;author=K. Christmann&amp;volume=227&amp;publication_year=2013&amp;pages=881-889&amp;doi=10.1524/zpch.2013.0381&amp;"/></mixed-citation></ref><ref id="ref27"><mixed-citation id="cit27"><named-content content-type="citation-string">Znak L.; Zielinski J.
+Effects of
+support on hydrogen adsorption/desorption
+on nickel. Appl. Catal. A.
+2008, 334, 268–276. 10.1016/j.apcata.2007.10.015.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/j.apcata.2007.10.015"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Appl. Catal. A.&amp;title=Effects of support on hydrogen adsorption/desorption on nickel&amp;author=L. Znak&amp;author=J. Zielinski&amp;volume=334&amp;publication_year=2008&amp;pages=268-276&amp;doi=10.1016/j.apcata.2007.10.015&amp;"/></mixed-citation></ref><ref id="ref28"><mixed-citation id="cit28"><named-content content-type="citation-string">Kitano M.; Kanbara S.; Inoue Y.; Kuganathan N.; Sushko P. V.; Yokoyama Y.; Hara M.; Hosono H.
+Electride
+support boosts nitrogen dissociation over ruthenium catalyst and shifts
+the bottleneck in ammonia synthesis. Nat. Commun.
+2015, 6, 6731 10.1038/ncomms7731.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1038/ncomms7731"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmcid" xlink:href="PMC4389256"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="25816758"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Nat. Commun.&amp;title=Electride support boosts nitrogen dissociation over ruthenium catalyst and shifts the bottleneck in ammonia synthesis&amp;author=M. Kitano&amp;author=S. Kanbara&amp;author=Y. Inoue&amp;author=N. Kuganathan&amp;author=P. V. Sushko&amp;volume=6&amp;publication_year=2015&amp;pages=6731&amp;pmid=25816758&amp;doi=10.1038/ncomms7731&amp;"/></mixed-citation></ref><ref id="ref29"><mixed-citation id="cit29"><named-content content-type="citation-string">Hinrichsen O.; Rosowski F.; Hornung A.; Muhler M.; Ertl G.
+The kinetics
+of ammonia synthesis over Ru-based catalysts: 1. The dissociative
+chemisorption and associative desorption of N2. J. Catal.
+1997, 165, 33–44. 10.1006/jcat.1997.1447.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1006/jcat.1997.1447"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Catal.&amp;title=The kinetics of ammonia synthesis over Ru-based catalysts: 1. The dissociative chemisorption and associative desorption of N2&amp;author=O. Hinrichsen&amp;author=F. Rosowski&amp;author=A. Hornung&amp;author=M. Muhler&amp;author=G. Ertl&amp;volume=165&amp;publication_year=1997&amp;pages=33-44&amp;doi=10.1006/jcat.1997.1447&amp;"/></mixed-citation></ref><ref id="ref30"><mixed-citation id="cit30"><named-content content-type="citation-string">Hayashi F.; Toda Y.; Kanie Y.; Kitano M.; Inoue Y.; Yokoyama T.; Hara M.; Hosono H.
+Ammonia decomposition
+by ruthenium nanoparticles loaded on inorganic electride C12A7:e<sup>–</sup>. Chem. Sci.
+2013, 4, 3124–3130. 10.1039/c3sc50794g.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1039/c3sc50794g"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=Chem. Sci.&amp;title=Ammonia decomposition by ruthenium nanoparticles loaded on inorganic electride C12A7:e–&amp;author=F. Hayashi&amp;author=Y. Toda&amp;author=Y. Kanie&amp;author=M. Kitano&amp;author=Y. Inoue&amp;volume=4&amp;publication_year=2013&amp;pages=3124-3130&amp;doi=10.1039/c3sc50794g&amp;"/></mixed-citation></ref><ref id="ref31"><mixed-citation id="cit31"><named-content content-type="citation-string">Yeo B. C.; Kong J.; Kim D.; Goddard W. A. III; Park H. S.; Han S. S.
+Electronic structural origin of the
+catalytic activity trend of transition metals for electrochemical
+nitrogen reduction. J. Phys. Chem. C
+2019, 123, 31026–31031. 10.1021/acs.jpcc.9b08729.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/acs.jpcc.9b08729"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Phys. Chem. C&amp;title=Electronic structural origin of the catalytic activity trend of transition metals for electrochemical nitrogen reduction&amp;author=B. C. Yeo&amp;author=J. Kong&amp;author=D. Kim&amp;author=W. A. Goddard&amp;author=H. S. Park&amp;volume=123&amp;publication_year=2019&amp;pages=31026-31031&amp;doi=10.1021/acs.jpcc.9b08729&amp;"/></mixed-citation></ref><ref id="ref32"><mixed-citation id="cit32"><named-content content-type="citation-string">Kuganathan N.; Hosono H.; Shluger A. L.; Sushko P. V.
+Enhanced
+N<sub>2</sub> dissociation on Ru-loaded inorganic electride. J. Am. Chem. Soc.
+2014, 136, 2216–2219. 10.1021/ja410925g.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1021/ja410925g"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="pmid" xlink:href="24483141"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Am. Chem. Soc.&amp;title=Enhanced N2 dissociation on Ru-loaded inorganic electride&amp;author=N. Kuganathan&amp;author=H. Hosono&amp;author=A. L. Shluger&amp;author=P. V. Sushko&amp;volume=136&amp;publication_year=2014&amp;pages=2216-2219&amp;pmid=24483141&amp;doi=10.1021/ja410925g&amp;"/></mixed-citation></ref><ref id="ref33"><mixed-citation id="cit33"><named-content content-type="citation-string">Haase G.; Asscher M.; Kosloff R.
+The dissociative
+chemisorption dynamics
+of N<sub>2</sub> on catalytic metal surfaces: A quantum-mechanical
+tunneling mechanism. J. Chem. Phys.
+1989, 90, 3346–3355. 10.1063/1.456666.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1063/1.456666"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Chem. Phys.&amp;title=The dissociative chemisorption dynamics of N2 on catalytic metal surfaces: A quantum-mechanical tunneling mechanism&amp;author=G. Haase&amp;author=M. Asscher&amp;author=R. Kosloff&amp;volume=90&amp;publication_year=1989&amp;pages=3346-3355&amp;doi=10.1063/1.456666&amp;"/></mixed-citation></ref><ref id="ref34"><mixed-citation id="cit34"><named-content content-type="citation-string">Ertl G.Catalytic Ammonia Synthesis, 1st ed.; Jennings J. R., Ed.; Plenum Press: New York, 1991; p 109.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="title=Catalytic Ammonia Synthesis&amp;publication_year=1991&amp;"/></mixed-citation></ref><ref id="ref35"><mixed-citation id="cit35"><named-content content-type="citation-string">Aika K.; Ozaki A.
+Kinetics and isotope
+effect of ammonia synthesis over an unpromoted
+iron catalyst. J. Catal.
+1969, 13, 232–237. 10.1016/0021-9517(69)90396-0.</named-content><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="10.1016/0021-9517(69)90396-0"/><ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="google-scholar" xlink:href="journal=J. Catal.&amp;title=Kinetics and isotope effect of ammonia synthesis over an unpromoted iron catalyst&amp;author=K. Aika&amp;author=A. Ozaki&amp;volume=13&amp;publication_year=1969&amp;pages=232-237&amp;doi=10.1016/0021-9517(69)90396-0&amp;"/></mixed-citation></ref></ref-list></sec></sec><sec id="_ad93_" xml:lang="en" sec-type="associated-data" disp-level="1"><title>Associated Data</title><sec id="_adsm93_" xml:lang="en" sec-type="supplementary-materials" disp-level="2"><title>Supplementary Materials</title><supplementary-material id="db_ds_supplementary-material1_reqid_" position="float"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ja2c13015_si_001.pdf" mimetype="application" mime-subtype="pdf"><?cloudpmc-path 7743/10103163/7ec18c0da888/ja2c13015_si_001.pdf?><?cloudpmc-bucket app?><?size 845079?><caption><p>ja2c13015_si_001.pdf</p></caption></media></supplementary-material></sec></sec></body></article>

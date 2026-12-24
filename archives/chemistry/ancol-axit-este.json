@@ -1,0 +1,85 @@
+{
+ "lesson": "ancol-axit-este",
+ "title": {
+  "vi": "Ancol, axit hữu cơ và este",
+  "en": "Alcohols, organic acids and esters"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Nhóm chức quyết định tính chất: ancol có nhóm $-\\mathrm{OH}$, axit cacboxylic có nhóm $-\\mathrm{COOH}$, este có nhóm $-\\mathrm{COO}-$.",
+   "en": "Functional groups set the behaviour: alcohols have the $-\\mathrm{OH}$ group, carboxylic acids the $-\\mathrm{COOH}$ group, and esters the $-\\mathrm{COO}-$ group.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Etanol $\\mathrm{C_2H_5OH}$ sôi ở khoảng $78.3\\,^\\circ\\mathrm{C}$, tan tốt trong nước và cháy tỏa nhiệt. Đó là thành phần chính của rượu bia.",
+   "en": "Ethanol $\\mathrm{C_2H_5OH}$ boils at about $78.3\\,^\\circ\\mathrm{C}$, mixes well with water and burns with heat. It is the main component of alcoholic drinks.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Độ rượu là **phần thể tích**: $40^\\circ$ nghĩa là $40\\,\\mathrm{mL}$ etanol trong $100\\,\\mathrm{mL}$ dung dịch. Đổi sang gam cần khối lượng riêng $0.789\\,\\mathrm{g/mL}$.",
+   "en": "Alcohol by volume is a **volume share**: $40^\\circ$ means $40\\,\\mathrm{mL}$ of ethanol in $100\\,\\mathrm{mL}$ of solution. Converting to grams needs the density $0.789\\,\\mathrm{g/mL}$.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Axit $+$ ancol $\\rightleftharpoons$ este $+$ nước là phản ứng thuận nghịch. Với $1$ mol axit và $1$ mol ancol, cân bằng cho tối đa $66.7\\%$ este.",
+   "en": "Acid $+$ alcohol $\\rightleftharpoons$ ester $+$ water is reversible. With $1$ mol of acid and $1$ mol of alcohol, equilibrium gives at most $66.7\\%$ ester.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "20.2 Alcohols and Ethers - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/20-2-alcohols-and-ethers",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "01f406bfc786bc936182b08be00171de2dec23a68e6f6de44d284240bb9c09ba",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Although all alcohols have one or more hydroxyl (–OH) functional groups, they do not behave like bases such as NaOH and KOH."
+    },
+    {
+     "point": 2,
+     "quote": "Ethanol is the alcohol produced by some species of yeast that is found in wine, beer, and distilled drinks."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "20.3 Aldehydes, Ketones, Carboxylic Acids, and Esters - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "58e389862ff42f127e7939c6f2aa5c39f534a348b9ec450162648d798a977719",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "Esters are produced by the reaction of acids with alcohols."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Kinetics of Esterification of Acetic Acid and Ethanol with a Homogeneous Acid Catalyst",
+   "authors": [
+    "C. Beula",
+    "P.S.T. Sai"
+   ],
+   "year": 2014,
+   "container": "Indian Chemical Engineer",
+   "volume": "57",
+   "issue": "2",
+   "pages": "177-196",
+   "url": "https://doi.org/10.1080/00194506.2014.975761",
+   "read": "abstract",
+   "sha256": "788add5a66e8f8ba12476bce7602a400c921f4834bc133070a96e179f66e2bbe",
+   "evidence": []
+  }
+ ]
+}

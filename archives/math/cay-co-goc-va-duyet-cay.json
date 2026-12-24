@@ -1,0 +1,58 @@
+{
+ "lesson": "cay-co-goc-va-duyet-cay",
+ "title": {
+  "vi": "Cây có gốc và duyệt cây",
+  "en": "Rooted trees and traversal"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Cây có gốc tổ chức dữ liệu theo quan hệ cha–con không chu trình. Với cây nhị phân hoàn hảo chiều cao $h$ (mọi nút trong có đúng $2$ con và mọi lá ở cùng độ sâu $h$), tổng số nút thỏa $N(h)=1+2N(h-1)=2^{h+1}-1$.",
+   "en": "A rooted tree organizes data hierarchically without cycles. In a perfect binary tree of height $h$ (every internal node has $2$ children and all leaves lie at depth $h$), the node count satisfies $N(h)=1+2N(h-1)=2^{h+1}-1$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$N(h)=1+2N(h-1),\\quad N(0)=1$",
+   "en": "$N(h)=1+2N(h-1),\\quad N(0)=1$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Discrete Mathematics: An Open Introduction",
+   "authors": [
+    "Oscar Levin"
+   ],
+   "year": 2025,
+   "url": "https://discrete.openmathbooks.org/pdfs/dmoi4.pdf",
+   "read": "full text",
+   "license": "CC BY-NC-SA 4.0",
+   "sha256": "136eb2186bb91d7ecceadf47e6e08fe3b376660dfbbe59ddc989518ad93de37a",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The graph will not have any cycles; it will be a tree, but a tree with a clear hierarchy which is not present if we don’t identify the “book vertex” as the “top”.",
+     "page": 143
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Traversing binary trees simply and cheaply",
+   "authors": [
+    "Joseph M. Morris"
+   ],
+   "year": 1979,
+   "container": "Information Processing Letters",
+   "volume": "9",
+   "issue": "5",
+   "pages": "197-200",
+   "url": "https://doi.org/10.1016/0020-0190(79)90068-1",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

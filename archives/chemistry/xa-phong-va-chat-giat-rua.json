@@ -1,0 +1,101 @@
+{
+ "lesson": "xa-phong-va-chat-giat-rua",
+ "title": {
+  "vi": "Xà phòng và chất giặt rửa",
+  "en": "Soap and detergents"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Phân tử xà phòng có đầu ưa nước, hòa được với nước, và đuôi ưa dầu, không tan trong nước. Đuôi bám vào dầu, đầu hướng ra nước, nên dầu mỡ bị bọc thành giọt nhỏ mà nước cuốn đi được.",
+   "en": "A soap molecule has a water-loving head that dissolves in water and an oil-loving tail that does not. The tail grips the grease and the head faces the water, so the grease is wrapped into droplets that water can carry away.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Trong nước, các phân tử xà phòng tụ thành mixen: đuôi kị nước quay vào trong, đầu ưa nước quay ra ngoài.",
+   "en": "In water, soap molecules cluster into micelles: the water-repelling tails point inward and the water-loving heads point outward.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Xà phòng được làm từ phản ứng chất béo với natri hiđroxit: chất béo phản ứng với $3\\,\\mathrm{NaOH}$ tạo ba muối của axit béo và glixerol.",
+   "en": "Soap is made by reacting fat with sodium hydroxide: the fat reacts with $3\\,\\mathrm{NaOH}$ to give three fatty-acid salts and glycerol.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Xà phòng kết tủa với $\\mathrm{Ca^{2+}}$ và $\\mathrm{Mg^{2+}}$ trong nước cứng nên tốn xà phòng hơn và để lại váng. Nhiều chất giặt rửa tổng hợp không kết tủa như vậy.",
+   "en": "Soap precipitates with $\\mathrm{Ca^{2+}}$ and $\\mathrm{Mg^{2+}}$ in hard water, so it is used up faster and leaves scum. Many synthetic detergents do not precipitate this way.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "11.5 Colloids - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/11-5-colloids",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "54aca71bfaceec9ccc79cb1e34ef42bbf3e2bdc0c93adad056c942496709a4e3",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The hydrocarbon (nonpolar) end of a soap or detergent molecule dissolves in, or is attracted to, nonpolar substances such as oil, grease, or dirt particles."
+    },
+    {
+     "point": 1,
+     "quote": "The ionic end is attracted by water (polar), illustrated in Figure 11.33."
+    },
+    {
+     "point": 1,
+     "quote": "As a consequence, dirt particles become suspended as colloidal particles and are readily washed away."
+    },
+    {
+     "point": 3,
+     "quote": "When animal fats are treated with a base like potassium carbonate or sodium hydroxide, glycerol and salts of fatty acids such as palmitic, oleic, and stearic acid are formed."
+    },
+    {
+     "point": 4,
+     "quote": "Soaps form insoluble calcium and magnesium compounds in hard water; detergents form water-soluble products—a definite advantage for detergents."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Hardness of Water | U.S. Geological Survey",
+   "url": "https://www.usgs.gov/special-topics/water-science-school/science/hardness-water",
+   "read": "full text",
+   "license": "US government work, public domain",
+   "sha256": "7128834241cbe64596bc9cba12a94a84f4f099584b56a55f66ca2cfa1cda8ab3",
+   "copy": "library/www-usgs-gov/usgs-gov-special-topics-water-science-school-science-hardness-water.txt",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "In hard water, soap reacts with the calcium (which is relatively high in hard water) to form \"soap scum\"."
+    },
+    {
+     "point": 4,
+     "quote": "When using hard water, more soap or detergent is needed to get things clean, be it your hands, hair, or your laundry."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "The Hydrophobic Effect and the Organization of Living Matter",
+   "authors": [
+    "Charles Tanford"
+   ],
+   "year": 1978,
+   "container": "Science",
+   "volume": "200",
+   "issue": "4345",
+   "pages": "1012-1018",
+   "url": "https://doi.org/10.1126/science.653353",
+   "read": "abstract",
+   "sha256": "3c52653bde7d295acad30ef974c7feb264822448f20f5356d88c012a31747d53",
+   "evidence": []
+  }
+ ]
+}

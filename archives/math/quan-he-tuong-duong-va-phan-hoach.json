@@ -1,0 +1,138 @@
+{
+ "lesson": "quan-he-tuong-duong-va-phan-hoach",
+ "title": {
+  "vi": "Quan hệ tương đương và phân hoạch",
+  "en": "Equivalence relations and partitions"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Một quan hệ vừa phản xạ, đối xứng vừa bắc cầu sẽ chia toàn bộ tập hợp thành các lớp tương đương rời nhau từng đôi một và phủ kín tập gốc — gọi là một phân hoạch.",
+   "en": "A relation that is reflexive, symmetric and transitive splits the underlying set into pairwise disjoint equivalence classes that cover the entire set — a partition.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$a\\sim b\\iff 3\\mid(a-b)$",
+   "en": "$a\\sim b\\iff 3\\mid(a-b)$",
+   "kind": "example"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Book of Proof",
+   "authors": [
+    "Richard Hammack"
+   ],
+   "year": 2018,
+   "url": "https://richardhammack.github.io/BookOfProof/Main.pdf",
+   "read": "full text",
+   "license": "CC BY-NC-ND 4.0",
+   "sha256": "d36cba06e72a00e8646b7472acb9390a0de71fac2ce2e2582a6871e04d5407c7",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Theorem 11.2 says the equivalence classes of any equivalence relation on a set A form a partition of A .",
+     "page": 229
+    }
+   ]
+  },
+  {
+   "type": "book",
+   "title": "Mathematics for Computer Science",
+   "authors": [
+    "Eric Lehman",
+    "F. Thomson Leighton",
+    "Albert R. Meyer"
+   ],
+   "year": 2018,
+   "url": "https://courses.csail.mit.edu/6.042/spring18/mcs.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "9d830266e4889d9913e6d1d939c0106bd1715adb9280ae987355dcbcbf6312ae",
+   "copy": "library/books/courses-csail-mit-edu-6-042-spring18-mcs.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Theorem 10.10.4. The equivalence classes of an equivalence relation on a set A are the blocks of a partition of A.",
+     "page": 454
+    }
+   ]
+  },
+  {
+   "type": "book",
+   "title": "Discrete Mathematics: An Open Introduction",
+   "authors": [
+    "Oscar Levin"
+   ],
+   "year": 2025,
+   "url": "https://discrete.openmathbooks.org/pdfs/dmoi4.pdf",
+   "read": "full text",
+   "license": "CC BY-NC-SA 4.0",
+   "sha256": "136eb2186bb91d7ecceadf47e6e08fe3b376660dfbbe59ddc989518ad93de37a",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Given any equivalence relation 𝑅 on a set 𝐴, the equivalence classes form a partition of 𝐴.",
+     "page": 197
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Equivalence relation - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Equivalence_relation",
+   "read": "full text",
+   "sha256": "defa2b4596053b0314458a066d4505dee6229599a8b52851f09203939e3f0646",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Any two equivalence classes either are disjoint or coincide, that is, any equivalence relation on X defines a partition (decomposition) of X, and vice versa."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Partition - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Partition",
+   "read": "full text",
+   "sha256": "717611cd125e72097a2f6728811a93b0bf940200cff9961d05ab7d777c401f25",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The classes of an equivalence relation on Y form a partition of Y, as does the kernel of a function; conversely a partition defines an equivalence relation and a function giving rise to that partition."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Equivalence Relation",
+   "url": "https://mathworld.wolfram.com/EquivalenceRelation.html",
+   "read": "full text",
+   "sha256": "65f06da3158b209f1f50c3ad1d36c48927f39e5aefa50b3b13389275a333744c",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The equivalence classes form a set partition of X . Reflexivity puts each element in its own class, and symmetry and transitivity imply that two classes with a common element are equal."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "The Number of Partitions of a Set",
+   "authors": [
+    "Gian-Carlo Rota"
+   ],
+   "year": 1964,
+   "container": "The American Mathematical Monthly",
+   "volume": "71",
+   "issue": "5",
+   "pages": "498-504",
+   "url": "https://doi.org/10.1080/00029890.1964.11992270",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

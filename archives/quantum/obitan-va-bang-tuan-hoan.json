@@ -1,0 +1,95 @@
+{
+ "lesson": "obitan-va-bang-tuan-hoan",
+ "title": {
+  "vi": "Obitan lượng tử, nguyên lý Pauli và bảng tuần hoàn",
+  "en": "Quantum orbitals, Pauli exclusion and the periodic table"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Trong nguyên tử 3D, mỗi trạng thái electron được đánh địa chỉ duy nhất bằng bốn số lượng tử: lớp chính $n$, hình dạng phân lớp $\\ell$, hướng không gian $m_\\ell$, và spin $m_s = \\pm \\tfrac{1}{2}$.",
+   "en": "In a 3D atom, every electron state has a unique four-number address: shell $n$, subshell shape $\\ell$, spatial orientation $m_\\ell$, and spin $m_s = \\pm \\tfrac{1}{2}$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Với mỗi số lượng tử quỹ đạo $\\ell$ ($0 \\le \\ell < n$), có $2\\ell + 1$ obitan khác hướng ($m_\\ell = -\\ell, \\ldots, +\\ell$); theo nguyên lý Pauli, mỗi obitan chứa tối đa $2$ electron ngược spin.",
+   "en": "For each orbital number $\\ell$ ($0 \\le \\ell < n$), there are $2\\ell + 1$ oriented orbitals ($m_\\ell = -\\ell, \\ldots, +\\ell$); by Pauli's rule, each holds at most $2$ opposite-spin electrons.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Sức chứa tối đa của một phân lớp là $N_{\\max}(\\ell) = 2(2\\ell + 1)$: tương ứng phân lớp $s$ ($2e$), $p$ ($6e$), $d$ ($10e$), và $f$ ($14e$).",
+   "en": "A subshell's maximum capacity is $N_{\\max}(\\ell) = 2(2\\ell + 1)$, giving $s$ ($2e$), $p$ ($6e$), $d$ ($10e$), and $f$ ($14e$).",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Khi ghép các phân lớp $s, p, d, f$ theo thứ tự lấp đầy năng lượng, độ dài các chu kỳ trong bảng tuần hoàn xuất hiện đúng bằng $2, 8, 8, 18, 18, 32$.",
+   "en": "Stacking $s, p, d, f$ subshells in energy filling order produces the exact row lengths of the periodic table: $2, 8, 8, 18, 18, 32$.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "8.4 The Exclusion Principle and the Periodic Table - University Physics Volume 3",
+   "url": "https://openstax.org/books/university-physics-volume-3/pages/8-4-the-exclusion-principle-and-the-periodic-table",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "a9e271eb7341b7f949f713b8c4d891296ff3d9a5966a8fd9ffd7fb4ec593f4d6",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Because of Pauli’s exclusion principle, no two electrons in an atom have the same set of four quantum numbers."
+    },
+    {
+     "point": 2,
+     "quote": "Because of Pauli’s exclusion principle, no two electrons in an atom have the same set of four quantum numbers."
+    },
+    {
+     "point": 3,
+     "quote": "In the 2p (l=1 ) subshell, the maximum number of electrons is 6."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "6.4 Electronic Structure of Atoms (Electron Configurations) - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "4c703b8a0c8c041e3e0ad04c78e9cc1b9f6f3e1a1987f67f8036a5ad1f322e08",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "This is in accord with the Pauli exclusion principle: No two electrons in the same atom can have the same set of four quantum numbers."
+    },
+    {
+     "point": 3,
+     "quote": "This subshell is filled to its capacity with 10 electrons (remember that for l = 2 [d orbitals], there are 2l + 1 = 5 values of ml, meaning that there are five d orbitals that have a combined capacity of 10 electrons)."
+    },
+    {
+     "point": 3,
+     "quote": "For two series, lanthanum (La) through lutetium (Lu) and actinium (Ac) through lawrencium (Lr), 14 f electrons (l = 3, 2l + 1 = 7 ml values; thus, seven orbitals with a combined capacity of 14 electrons) are successively added to the (n – 2) shell to bring that shell from 18 electrons to a total of 32 electrons."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Über den Zusammenhang des Abschlusses der Elektronengruppen im Atom mit der Komplexstruktur der Spektren",
+   "authors": [
+    "W. Pauli"
+   ],
+   "year": 1925,
+   "container": "Zeitschrift für Physik",
+   "volume": "31",
+   "issue": "1",
+   "pages": "765-783",
+   "url": "https://doi.org/10.1007/bf02980631",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "lesson": "phuong-trinh-luong-giac",
+ "title": {
+  "vi": "Phương trình lượng giác",
+  "en": "Trigonometric equations"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Một giá trị sin thường cho hai góc trong một chu kỳ. Dùng đối xứng rồi cộng các vòng đầy đủ.",
+   "en": "A sine value usually occurs twice per cycle. Reflect the angle and add complete turns.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\sin x=\\sin a\\iff x=a+2k\\pi\\ \\lor\\ x=\\pi-a+2k\\pi\\quad(k\\in\\mathbb Z)$",
+   "en": "$\\sin x=\\sin a\\iff x=a+2k\\pi\\ \\lor\\ x=\\pi-a+2k\\pi\\quad(k\\in\\mathbb Z)$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "9.5 Solving Trigonometric Equations - Algebra and Trigonometry 2e",
+   "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/9-5-solving-trigonometric-equations",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "d8d922e0786dbb3bcd56c09ba742a323a717051d8a15c5c504e74f54f298d177",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Often we will solve a trigonometric equation over a specified interval. However, just as often, we will be asked to find all possible solutions, and as trigonometric functions are periodic, solutions are repeated within each period."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "lesson": "khong-gian-vecto-va-khong-gian-con",
+ "title": {
+  "vi": "Không gian vectơ và không gian con",
+  "en": "Vector spaces and subspaces"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Một tập không rỗng đóng dưới tổ hợp tuyến tính là không gian con. Đường thẳng lệch gốc không chứa vectơ không.",
+   "en": "A nonempty set closed under linear combinations is a subspace. A shifted line excludes the zero vector.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$W\\ne\\varnothing,\\ \\forall u,v\\in W,\\ \\forall a,b\\in\\mathbb R:\\ au+bv\\in W$",
+   "en": "$W\\ne\\varnothing,\\ \\forall u,v\\in W,\\ \\forall a,b\\in\\mathbb R:\\ au+bv\\in W$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Linear Algebra",
+   "authors": [
+    "Jim Hefferon"
+   ],
+   "year": 2020,
+   "url": "https://jheffero.w3.uvm.edu/linearalgebra/book.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "44893828e0f0abe29b8fe7420a4d08ab7766d22d3ce2a4805aece1344e572907",
+   "copy": "library/books/jheffero-w3-uvm-edu-linearalgebra-book.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Briefly, a subset is a subspace if and only if it is closed under linear combinations.",
+     "page": 108
+    },
+    {
+     "point": 1,
+     "quote": "The formula for projection into a line does not immediately apply because the line doesn’t pass through the origin, and so isn’t the span of any ~s.",
+     "page": 288
+    },
+    {
+     "point": 2,
+     "quote": "S is closed under linear combinations of pairs of vectors: for any vectors ~s1 ,~s2 ∈ S and scalars r1, r2 the vector r1~s1 + r2~s2 is in S",
+     "page": 108
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Subspace",
+   "url": "https://mathworld.wolfram.com/Subspace.html",
+   "read": "full text",
+   "sha256": "c1e10fba35c76389cf661e10e59f562dcca2aae9399bb15109eaa94084ce7541",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Then W is a real subspace of V if W is a nonempty subset of V and, for every w_1 , w_2 in W and t in R (the reals), w_1+w_2 in W and tw_1 in W ."
+    }
+   ]
+  }
+ ]
+}

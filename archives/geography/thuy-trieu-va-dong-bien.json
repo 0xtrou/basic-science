@@ -1,0 +1,125 @@
+{
+ "lesson": "thuy-trieu-va-dong-bien",
+ "title": {
+  "vi": "Thủy triều và dòng biển",
+  "en": "Tides and ocean currents"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "**Thủy triều** là dao động lên xuống có chu kỳ của mực nước biển do lực hút hấp dẫn của **Mặt Trăng** (chủ yếu) và **Mặt Trời** kéo nước đại dương phình ra ở hai phía đối diện của Trái Đất.",
+   "en": "**Tides** are rhythmic rises and falls of sea level caused by the gravitational pull of the **Moon** (dominant) and **Sun**, raising two tidal bulges on opposite sides of Earth.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Thành phần bán nhật triều chính của Mặt Trăng ($M_2$) có chu kỳ $T = 12.42\\,\\mathrm{h}$ ($12$ giờ $25$ phút), mô tả bằng $\\eta(t) = A\\cos\\left(\\frac{2\\pi t}{T}\\right)$ với biên độ ví dụ $A = 1.5\\,\\mathrm{m}$ tính từ mực biển trung bình.",
+   "en": "The main lunar semidiurnal tide ($M_2$) repeats every $T = 12.42\\,\\mathrm{h}$ ($12\\,\\mathrm{h}\\,25\\,\\mathrm{min}$), modelled by $\\eta(t) = A\\cos\\left(\\frac{2\\pi t}{T}\\right)$ with example amplitude $A = 1.5\\,\\mathrm{m}$ relative to mean sea level.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Khi **Mặt Trời** (thành phần $S_2$, chu kỳ $12\\,\\mathrm{h}$) thẳng hàng với Mặt Trăng vào ngày trăng non hoặc trăng tròn, hai sóng triều cộng hưởng thành **triều cường**; khi vuông góc ở trăng khuyết, chúng triệt tiêu bớt thành **triều kém**.",
+   "en": "When the **Sun's** $12\\,\\mathrm{h}$ tide ($S_2$) lines up with the Moon at new or full Moon, they reinforce into **spring tides**; when perpendicular at quarter Moons, they partly cancel into **neap tides**.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "**Dòng biển** là những dòng sông khổng lồ chảy trong đại dương do gió bề mặt và chênh lệch khối lượng riêng (nhiệt độ, độ mặn) tạo ra, mang nhiệt từ Xích đạo lên vĩ độ cao và điều hòa khí hậu ven biển.",
+   "en": "**Ocean currents** are huge rivers within the sea driven by prevailing winds and density (temperature and salinity) contrasts, carrying heat poleward and moderating coastal climates.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "4.6 Ocean Tides and the Moon - Astronomy 2e",
+   "url": "https://openstax.org/books/astronomy-2e/pages/4-6-ocean-tides-and-the-moon",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "04c93f625d084bc8cbd38f571aad29739187cf55d68771fa1bda8abad7944af2",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The Sun also produces tides on Earth, although it is less than half as effective as the Moon at tide raising."
+    },
+    {
+     "point": 3,
+     "quote": "When the Sun and Moon are lined up (at new moon or full moon), the tides produced reinforce each other and so are greater than normal (Figure 4.19)."
+    },
+    {
+     "point": 3,
+     "quote": "Tides Caused by Different Alignments of the Sun and Moon. (a) In spring tides, the Sun’s and Moon’s pulls reinforce each other. (b) In neap tides, the Sun and the Moon pull at right angles to each other and the resulting tides are lower than usual."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "13.6 Tidal Forces - University Physics Volume 1",
+   "url": "https://openstax.org/books/university-physics-volume-1/pages/13-6-tidal-forces",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "8a47f4ee1d4f11effe5b7530f012e0845162985da12ea0b8e5fc0f9657ddc9f4",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "This is caused by a combination of Earth’s rotation about its axis and the gravitational attraction of both the Moon and the Sun."
+    },
+    {
+     "point": 3,
+     "quote": "Spring tides occur during the new or full moon, and neap tides occur at half-moon."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Tidal Datums and Their Applications (NOAA)",
+   "url": "https://www.tidesandcurrents.noaa.gov/publications/tidal_datums_and_their_applications.pdf",
+   "read": "full text",
+   "license": "US government work, public domain",
+   "sha256": "0afb5911f46d8de15777cc58ccc48b93a40af84a2254b2932202803ad60d4362",
+   "copy": "library/www-tidesandcurrents-noaa-gov/tidesandcurrents-noaa-gov-publications-tidal-datums-and-their-applications.pdf",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Together they cover, on an average, a period of 12.42 hours for a semidiurnal tide or a period of 24.84 hours for a diurnal tide.",
+     "page": 102
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "What Causes Tides - Tides and Water Levels: NOAA's National Ocean Service Education",
+   "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html",
+   "read": "full text",
+   "license": "US government work, public domain",
+   "sha256": "d51029543fcb4e1ed4ed29a8039c9a1411c172d14eea72fee85309c36825a412",
+   "copy": "library/oceanservice-noaa-gov/oceanservice-noaa-gov-education-tutorial-tides-tides02-cause-html.txt",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Therefore, the sun&rsquo;s tide-generating force is about half that of the moon, and the moon is the dominant force affecting the Earth&rsquo;s tides."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Versatile Harmonic Tidal Analysis: Improvements and Applications",
+   "authors": [
+    "M. G. G. Foreman",
+    "J. Y. Cherniawsky",
+    "V. A. Ballantyne"
+   ],
+   "year": 2009,
+   "container": "Journal of Atmospheric and Oceanic Technology",
+   "volume": "26",
+   "issue": "4",
+   "pages": "806-817",
+   "url": "https://doi.org/10.1175/2008jtecho615.1",
+   "read": "abstract",
+   "sha256": "4824a3459ac1611b5e0ef57b8c35af6eaf3c738feef9082dffa4523554a028cf",
+   "evidence": []
+  }
+ ]
+}

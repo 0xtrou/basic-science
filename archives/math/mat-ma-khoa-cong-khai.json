@@ -1,0 +1,234 @@
+{
+ "lesson": "mat-ma-khoa-cong-khai",
+ "title": {
+  "vi": "Mật mã khóa công khai RSA",
+  "en": "Public-key cryptography: RSA"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Khóa công khai là cặp $(n, e)$ với $n = pq$ là tích của hai số nguyên tố; ai cũng có thể dùng nó để mã hóa.",
+   "en": "The public key is the pair $(n, e)$, where $n = pq$ is the product of two primes; anyone can use it to encrypt.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Mã hóa là $c = m^{e} \\bmod n$, còn giải mã là $m = c^{d} \\bmod n$ với khóa riêng $d$ chỉ chủ khóa biết.",
+   "en": "Encryption is $c = m^{e} \\bmod n$, and decryption is $m = c^{d} \\bmod n$ using the private $d$, known only to the key owner.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Bí mật nằm ở chỗ: biết $n$ mà không biết $p$ và $q$ thì rất khó tìm được $d$. Khi $p$ và $q$ đủ lớn, phân tích $n$ thành thừa số là quá lâu.",
+   "en": "The secret lies here: knowing $n$ without $p$ and $q$ makes $d$ very hard to find. When $p$ and $q$ are large, factoring $n$ takes far too long.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Ví dụ rất nhỏ $n = 33$, $e = 3$: tin $m = 7$ được mã thành $c = 13$, và $13^{7} \\bmod 33 = 7$ trả lại tin gốc.",
+   "en": "In the tiny example $n = 33$, $e = 3$: the message $m = 7$ becomes $c = 13$, and $13^{7} \\bmod 33 = 7$ returns the original.",
+   "kind": "example"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "A method for obtaining digital signatures and public-key cryptosystems",
+   "authors": [
+    "R. L. Rivest",
+    "A. Shamir",
+    "L. Adleman"
+   ],
+   "year": 1978,
+   "container": "Communications of the ACM",
+   "volume": "21",
+   "issue": "2",
+   "pages": "120-126",
+   "url": "https://doi.org/10.1145/359340.359342",
+   "read": "abstract",
+   "sha256": "eed353d15810d14f13d5e185f67576d4367307836dc3f1e2a1f30bdb07373e18",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A message is encrypted by representing it as a number M, raising M to a publicly specified power e, and then taking the remainder when the result is divided by the publicly specified product, n, of two large secret primer numbers p and q."
+    },
+    {
+     "point": 2,
+     "quote": "Decryption is similar; only a different, secret, power d is used, where e * d ≡ 1(mod (p - 1) * (q - 1))."
+    },
+    {
+     "point": 3,
+     "quote": "The security of the system rests in part on the difficulty of factoring the published divisor, n."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "On the Improvement of Wiener Attack on RSA with Small Private Exponent",
+   "authors": [
+    "Mu-En Wu",
+    "Chien-Ming Chen",
+    "Yue-Hsun Lin",
+    "Hung-Min Sun"
+   ],
+   "year": 2014,
+   "container": "The Scientific World Journal",
+   "volume": "2014",
+   "pages": "1-9",
+   "url": "https://doi.org/10.1155/2014/650537",
+   "read": "full text",
+   "textUrl": "https://europepmc.org/articles/PMC3985315",
+   "license": "cc by",
+   "sha256": "45fe3971899b9640305aa425479973967bfa33fb0a71ef0e6c4f46d2972cae85",
+   "copy": "library/papers/10-1155-2014-650537.xml",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The pair (e, N) is the public key and the pair (d, N) is the private key."
+    },
+    {
+     "point": 3,
+     "quote": "The security of RSA is often based on the hardness of the integer factorization problem (IFP), which remains a well-studied problem."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "RSA Prime Factorization on IBM Qiskit",
+   "authors": [
+    "Matthew Evans Audric Rengkung",
+    "Arya Wicaksana"
+   ],
+   "year": 2023,
+   "container": "Journal of Internet Services and Information Security",
+   "volume": "13",
+   "issue": "2",
+   "pages": "203-210",
+   "url": "https://doi.org/10.58346/jisis.2023.i2.013",
+   "read": "full text",
+   "textUrl": "https://doi.org/10.58346/jisis.2023.i2.013",
+   "license": "cc-by-nc",
+   "sha256": "4b1c0b50811935e8f937107157063064a1d63376b12276638fbc84c99c073501",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The RSA public key is (n, e) and private key is (n, d).",
+     "page": 3
+    },
+    {
+     "point": 2,
+     "quote": "The encryption function is carried out with the mathematical operation plaintexte mod n. The decryption function is carried out with the mathematical operation ciphertextd mod n (Rivest et al., 1978).",
+     "page": 3
+    },
+    {
+     "point": 3,
+     "quote": "The RSA cryptosystem security primarily relies on the difficulty of factoring large integers.",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Quantum Computers and Algorithms: A Threat to Classical Cryptographic Systems",
+   "authors": [
+    "Department of Cyber Security, Elizade University, Ilara Mokin, Nigeria",
+    "Dr. Joshua J. Tom",
+    "Dr. Nlerum P. Anebo",
+    "Department of Computer Science, Federal University Otuoke, Nigeria",
+    "Dr. Bukola A. Onyekwelu",
+    "Department of Cyber Security, Elizade University, Ilara Mokin, Nigeria.",
+    "Adigwe Wilfred",
+    "Department of Computer Science, Delta State University of Science and Technology, Ozoro, Nigeria.",
+    "Richard E. Eyo",
+    "IT/Support Specialist, Riverstrong, Texas, USA."
+   ],
+   "year": 2023,
+   "container": "International Journal of Engineering and Advanced Technology",
+   "volume": "12",
+   "issue": "5",
+   "pages": "25-38",
+   "url": "https://doi.org/10.35940/ijeat.e4153.0612523",
+   "read": "full text",
+   "textUrl": "https://www.ijeat.org/wp-content/uploads/papers/v12i5/E41530612523.pdf",
+   "license": "cc-by-nc-nd",
+   "sha256": "8fff9ce489eb3a0b0e5a1dc58ec02df9c13aee91395cdfd00a1d4389b490af7d",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "The security of RSA therefore depends on the difficulty of solving the integer factorization problem.",
+     "page": 4
+    }
+   ]
+  },
+  {
+   "type": "book",
+   "title": "Mathematics for Computer Science",
+   "authors": [
+    "Eric Lehman",
+    "F. Thomson Leighton",
+    "Albert R. Meyer"
+   ],
+   "year": 2018,
+   "url": "https://courses.csail.mit.edu/6.042/spring18/mcs.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "9d830266e4889d9913e6d1d939c0106bd1715adb9280ae987355dcbcbf6312ae",
+   "copy": "library/books/courses-csail-mit-edu-6-042-spring18-mcs.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The public key is the pair .e; n/. This should be distributed widely.",
+     "page": 388
+    },
+    {
+     "point": 2,
+     "quote": "The Receiver decrypts message m b back to message m using the private key: mDm bd .Zn /:",
+     "page": 388
+    },
+    {
+     "point": 3,
+     "quote": "Since there is a general consensus in the crypto community (enough to persuade many large financial institutions, for example) that factoring numbers with a few hundred digits requires astronomical computing resources, we can therefore be sure it will take the same kind of overwhelming effort to find RSA private keys of a few hundred digits.",
+     "page": 426
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "RSA Encryption",
+   "url": "https://mathworld.wolfram.com/RSAEncryption.html",
+   "read": "full text",
+   "sha256": "95718bdeb566a804726b2b2edb79c206668196fa5aaef8c5a1d7ed94b0f2aa85",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Let the message be converted to a number M . The sender then makes n and e public and sends E=M^e (mod n)."
+    },
+    {
+     "point": 2,
+     "quote": "To decode, the receiver (who knows d ) computes E^d=(M^e)^d=M^(ed)=M^(Nphi(n)+1)=M (mod n),"
+    },
+    {
+     "point": 3,
+     "quote": "In order to crack the code, d must be found. But this requires factorization of n since phi(n)=(p-1)(q-1)."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Cryptanalysis of short RSA secret exponents",
+   "authors": [
+    "M.J. Wiener"
+   ],
+   "year": 1990,
+   "container": "IEEE Transactions on Information Theory",
+   "volume": "36",
+   "issue": "3",
+   "pages": "553-558",
+   "url": "https://doi.org/10.1109/18.54902",
+   "read": "abstract",
+   "sha256": "28d5e6adb1d937e91d3b8277423e91268671a7ddf56b59b85d35a05e2bb693a0",
+   "evidence": []
+  }
+ ]
+}

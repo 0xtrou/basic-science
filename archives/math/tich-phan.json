@@ -1,0 +1,170 @@
+{
+ "lesson": "tich-phan",
+ "title": {
+  "vi": "Tích phân và tổng Riemann",
+  "en": "Integration and Riemann sums"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Tích phân xác định $\\int_a^b f(t)\\,dt$ đo tổng tích lũy (diện tích có dấu bên dưới đường cong $f(t)$) khi đại lượng thay đổi liên tục từ $a$ đến $b$.",
+   "en": "The definite integral $\\int_a^b f(t)\\,dt$ measures total accumulation (signed area under $f(t)$) as a quantity varies smoothly from $a$ to $b$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Ta xấp xỉ diện tích đó bằng **tổng Riemann**: chia đoạn $[0, 1]$ thành $n$ khoảng đều rộng $\\Delta t = \\frac{1}{n}$ và dựng $n$ cột chữ nhật với chiều cao lấy tại đầu phải $t_k = \\frac{k}{n}$.",
+   "en": "We approximate that area with a **Riemann sum**: split $[0, 1]$ into $n$ equal strips of width $\\Delta t = \\frac{1}{n}$ and build $n$ rectangles using right-endpoint heights $t_k = \\frac{k}{n}$.",
+   "kind": "example"
+  },
+  {
+   "n": 3,
+   "vi": "Với đường cong $f(t) = t^2$ trên $[0, 1]$, tổng diện tích $n$ cột là $S_n = \\frac{1}{n}\\sum_{k=1}^n \\left(\\frac{k}{n}\\right)^2 = \\frac{(n + 1)(2n + 1)}{6n^2} = \\frac{1}{3} + \\frac{1}{2n} + \\frac{1}{6n^2}$.",
+   "en": "For $f(t) = t^2$ on $[0, 1]$, the $n$-rectangle sum equals $S_n = \\frac{1}{n}\\sum_{k=1}^n \\left(\\frac{k}{n}\\right)^2 = \\frac{(n + 1)(2n + 1)}{6n^2} = \\frac{1}{3} + \\frac{1}{2n} + \\frac{1}{6n^2}$.",
+   "kind": "example"
+  },
+  {
+   "n": 4,
+   "vi": "Khi chia càng mịn ($n \\to \\infty$), phần diện tích thừa nhô lên khỏi đường cong biến mất dần và tổng hội tụ chính xác về $\\int_0^1 t^2\\,dt = \\frac{1}{3} \\approx 0.3333$.",
+   "en": "As the slices get finer ($n \\to \\infty$), the overhangs above the curve vanish and the sum converges exactly to $\\int_0^1 t^2\\,dt = \\frac{1}{3} \\approx 0.3333$.",
+   "kind": "example"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Basic Analysis: Introduction to Real Analysis",
+   "authors": [
+    "Jiří Lebl"
+   ],
+   "year": 2026,
+   "url": "https://www.jirka.org/ra/realanal.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "3006fcd8fe7cbbf781e451c1e5260da014ea9a6792d4aea4cf516732defb9e44",
+   "copy": "library/books/jirka-org-ra-realanal.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "An integral is a way to “sum” the values of a function. There is sometimes confusion among students of calculus between the integral and the antiderivative.",
+     "page": 181
+    },
+    {
+     "point": 2,
+     "quote": "To compute the integral, we often take a partition 𝑃 and make it finer. That is, we cut intervals in the partition into yet smaller pieces.",
+     "page": 183
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "5.1 Approximating Areas - Calculus Volume 1",
+   "url": "https://openstax.org/books/calculus-volume-1/pages/5-1-approximating-areas",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "da00ea9e6f66d2de0b2be21c0d4972c982e14060f253e54a6f4272641da740d6",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "We begin by dividing the interval [a,b] into n subintervals of equal width, b−an."
+    },
+    {
+     "point": 4,
+     "quote": "Taking a limit allows us to calculate the exact area under the curve."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "5.2 The Definite Integral - Calculus Volume 1",
+   "url": "https://openstax.org/books/calculus-volume-1/pages/5-2-the-definite-integral",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "96e414f49d50170d20e51c78e50de27de9461c242a10dd23417cac4d6d92a4f8",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The quantity A1−A2 is called the net signed area."
+    },
+    {
+     "point": 1,
+     "quote": "One application of the definite integral is finding displacement when given a velocity function."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "5.4 Integration Formulas and the Net Change Theorem - Calculus Volume 1",
+   "url": "https://openstax.org/books/calculus-volume-1/pages/5-4-integration-formulas-and-the-net-change-theorem",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "b368f0b49046a7a7475dd7e86e0ff356d65eaa4a83ec594866e6369cba58f826",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The new value of a changing quantity equals the initial value plus the integral of the rate of change:"
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Riemann integral - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Riemann_integral",
+   "read": "full text",
+   "sha256": "de860b6ecf6cb22ce4aa9b5ef3755384a25cd3dc3255cf65a4f0cc5c06167ec6",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The sum σ=f(ξ1)Δx1+⋯+f(ξxi)Δxi+⋯+f(xn)Δxn,(1), where xi−1≤ξi≤xi, is called the Riemann sum corresponding to the given partition of [a,b] by the points xi and to the sample of points ξi."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Riemann Sum",
+   "url": "https://mathworld.wolfram.com/RiemannSum.html",
+   "read": "full text",
+   "sha256": "a391e0595808b8487213ab497d60a3cc64f9dbf5aceda2982d46cefeee750e2d",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Let x_k^* be an arbitrary point in the k th subinterval. Then the quantity sum_(k=1)^nf(x_k^*)Deltax_k is called a Riemann sum for a given function f(x) and partition"
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Intégrale, Longueur, Aire",
+   "authors": [
+    "H. Lebesgue"
+   ],
+   "year": 1902,
+   "container": "Annali di Matematica Pura ed Applicata",
+   "volume": "7",
+   "issue": "1",
+   "pages": "231-359",
+   "url": "https://doi.org/10.1007/bf02420592",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Automatic integration using asymptotically optimal adaptive Simpson quadrature",
+   "authors": [
+    "Leszek Plaskota"
+   ],
+   "year": 2014,
+   "container": "Numerische Mathematik",
+   "volume": "131",
+   "issue": "1",
+   "pages": "173-198",
+   "url": "https://doi.org/10.1007/s00211-014-0684-3",
+   "read": "full text",
+   "textUrl": "https://europepmc.org/articles/PMC5445539",
+   "license": "cc by",
+   "sha256": "1f151d90ec0fcd0af478c44877f07fa82ae332b2908a5c04b90893ca7c9f7b2a",
+   "evidence": []
+  }
+ ]
+}

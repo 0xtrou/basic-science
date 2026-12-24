@@ -1,0 +1,68 @@
+{
+ "lesson": "chuoi-va-tieu-chuan-hoi-tu",
+ "title": {
+  "vi": "Chuỗi và tiêu chuẩn hội tụ",
+  "en": "Series and convergence tests"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Tổng vô hạn được định nghĩa bằng giới hạn của dãy tổng riêng $S_n$. Chuỗi hình học hội tụ khi $|r|<1$, và tiêu chuẩn tỉ số cho hội tụ tuyệt đối khi giới hạn tỉ số nhỏ hơn $1$ (bằng $1$ chưa kết luận được).",
+   "en": "An infinite series is defined as the limit of its partial sums $S_n$. A geometric series converges when $|r|<1$, and the ratio test proves absolute convergence when the limit ratio is below $1$ (a ratio of $1$ is inconclusive).",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\sum_{k=0}^\\infty r^k=\\frac{1}{1-r},\\quad\\lvert r\\rvert<1$",
+   "en": "$\\sum_{k=0}^\\infty r^k=\\frac{1}{1-r},\\quad\\lvert r\\rvert<1$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "5.6 Ratio and Root Tests - Calculus Volume 2",
+   "url": "https://openstax.org/books/calculus-volume-2/pages/5-6-ratio-and-root-tests",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "b58280ccc48fe817607dd8a444827301d4eccfc702cea37454d00411718e7fa6",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The series ∑n=1∞an converges absolutely if 0≤ρ<1 and the series diverges if ρ≥1. If ρ=1, the test does not provide any information."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Geometric Series",
+   "url": "https://mathworld.wolfram.com/GeometricSeries.html",
+   "read": "full text",
+   "sha256": "2176cdc7f65afd4735531cec4a3c06c71c9d00e8267b9449c42e50f37c980c91",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "For -1<r<1 , the sum converges as n->infty ,in which case S=S_infty=sum_(k=0)^inftyr^k=1/(1-r)"
+    },
+    {
+     "point": 2,
+     "quote": "For -1<r<1 , the sum converges as n->infty ,in which case S=S_infty=sum_(k=0)^inftyr^k=1/(1-r)"
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Ratio Test",
+   "url": "https://mathworld.wolfram.com/RatioTest.html",
+   "read": "full text",
+   "sha256": "1cc26cdf9668def78ec6c56d248ed6d64339f825a141cd69451e12d57df73764",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "If rho<1 , the series converges. 2. If rho>1 or rho=infty , the series diverges. 3. If rho=1 , the series may converge or diverge."
+    }
+   ]
+  }
+ ]
+}

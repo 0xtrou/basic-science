@@ -1,0 +1,113 @@
+{
+ "lesson": "ban-do-va-toa-do",
+ "title": {
+  "vi": "Bản đồ, kinh độ, vĩ độ và tỉ lệ",
+  "en": "Maps, longitude, latitude and scale"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Mọi điểm trên Trái Đất được xác định bởi hai góc: **vĩ độ** $\\varphi$ (Bắc hoặc Nam so với Xích đạo, từ $0^\\circ$ đến $90^\\circ$) và **kinh độ** $\\lambda$ (Đông hoặc Tây so với kinh tuyến gốc đi qua Greenwich).",
+   "en": "Every point on Earth is located by two angles: **latitude** $\\varphi$ (north or south of the Equator, $0^\\circ$ to $90^\\circ$) and **longitude** $\\lambda$ (east or west of the Prime Meridian at Greenwich).",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Đi $1^\\circ$ theo phương Bắc–Nam dọc một **kinh tuyến** luôn dài khoảng $111.2\\,\\mathrm{km}$ ở mọi nơi, vì mọi kinh tuyến đều là nửa vòng tròn lớn quanh Trái Đất.",
+   "en": "Moving $1^\\circ$ north–south along any **meridian** always covers about $111.2\\,\\mathrm{km}$, because every meridian is half of a great circle around Earth.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Ngược lại, các **vĩ tuyến** nhỏ dần khi tiến về cực với bán kính $r = R\\cos\\varphi$, nên độ dài $1^\\circ$ **kinh độ** theo phương Đông–Tây giảm dần: $s = \\frac{\\pi R}{180}\\cos\\varphi$ (với $R = 6371\\,\\mathrm{km}$).",
+   "en": "By contrast, **parallels** shrink toward the poles with radius $r = R\\cos\\varphi$, so $1^\\circ$ of **longitude** heading east–west shortens as $s = \\frac{\\pi R}{180}\\cos\\varphi$ (with $R = 6371\\,\\mathrm{km}$).",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "**Tỉ lệ bản đồ** (như $1:100\\,000$) cho biết bản đồ đã thu nhỏ thực địa bao nhiêu lần: $1\\,\\mathrm{cm}$ trên bản đồ ứng với $100\\,000\\,\\mathrm{cm} = 1\\,\\mathrm{km}$ ngoài thực tế.",
+   "en": "**Map scale** (such as $1:100\\,000$) states how much the ground is shrunk: $1\\,\\mathrm{cm}$ on the map corresponds to $100\\,000\\,\\mathrm{cm} = 1\\,\\mathrm{km}$ on the ground.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "4.1 Earth and Sky - Astronomy 2e",
+   "url": "https://openstax.org/books/astronomy-2e/pages/4-1-earth-and-sky",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "6d87b73735fbd97cee266c8c88c2849538f0d448d12a4b70c88504c8b1d493b7",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Longitudes are measured either to the east or to the west of the Greenwich meridian from 0° to 180°."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Latitude",
+   "url": "https://mathworld.wolfram.com/Latitude.html",
+   "read": "full text",
+   "sha256": "4be5abd215228dab79be742835762f3417f558d6ea8364d9c789e9154256a4d5",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The equator therefore has latitude 0 degrees , and the north and south poles have latitude +/-90 degrees , respectively."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "What is latitude?",
+   "url": "https://oceanservice.noaa.gov/facts/latitude.html",
+   "read": "full text",
+   "license": "US government work, public domain",
+   "sha256": "d4babe5033a9924ec33d2e8232681b285c762c4e84791948492a40f5bedfd4ab",
+   "copy": "library/oceanservice-noaa-gov/oceanservice-noaa-gov-facts-latitude-html.txt",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Each degree of latitude covers about 111 kilometers on the Earth&rsquo;s surface."
+    },
+    {
+     "point": 3,
+     "quote": "Unlike longitude lines, which get closer to each other at the poles, latitude lines are parallel."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "What is longitude?",
+   "url": "https://oceanservice.noaa.gov/facts/longitude.html",
+   "read": "full text",
+   "license": "US government work, public domain",
+   "sha256": "7c918822bab3c37a0c45eb4e56394e36b2e02a2c0bf25ec8a249c1b981d0494e",
+   "copy": "library/oceanservice-noaa-gov/oceanservice-noaa-gov-facts-longitude-html.txt",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "At the equator, longitude lines are the same distance apart as latitude lines — one degree covers about 111 kilometers (69 miles)."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Algorithms for geodesics",
+   "authors": [
+    "Charles F. F. Karney"
+   ],
+   "year": 2012,
+   "container": "Journal of Geodesy",
+   "volume": "87",
+   "issue": "1",
+   "pages": "43-55",
+   "url": "https://doi.org/10.1007/s00190-012-0578-z",
+   "read": "abstract",
+   "sha256": "7c8ae5c77e6bbb4ea91802a57ef3d94d85b9e8c88996ee4d1b32fb8452c75cee",
+   "evidence": []
+  }
+ ]
+}

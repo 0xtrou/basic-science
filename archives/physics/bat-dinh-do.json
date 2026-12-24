@@ -1,0 +1,112 @@
+{
+ "lesson": "bat-dinh-do",
+ "title": {
+  "vi": "Đo lường, đơn vị SI và sai số",
+  "en": "Measurement, SI units and uncertainty"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Mọi phép đo đều cần **đơn vị chuẩn** (như mét $\\mathrm{m}$, kilôgam $\\mathrm{kg}$, giây $\\mathrm{s}$ trong hệ SI) và một **độ không đảm bảo** $u$ cho biết kết quả có thể dao động trong khoảng nào.",
+   "en": "Every measurement needs a **standard unit** (such as metre $\\mathrm{m}$, kilogram $\\mathrm{kg}$ and second $\\mathrm{s}$ in SI) plus an **uncertainty** $u$ showing how much the reading can vary.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Hai nguồn sai số ngẫu nhiên độc lập $u_x$ và $u_y$ không cộng thẳng mà gộp theo định lý Pytago: $u = \\sqrt{u_x^2 + u_y^2}$, vì sai số dương và âm đôi khi bù trừ lẫn nhau.",
+   "en": "Two independent random uncertainties $u_x$ and $u_y$ combine by Pythagoras rather than plain addition: $u = \\sqrt{u_x^2 + u_y^2}$, because positive and negative fluctuations partly cancel.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Trong mô hình tương tác, phép đo thứ hai có $u_y = 3\\,\\mathrm{m}$ cố định, nên độ không đảm bảo tổng hợp của hiệu $Z = X - Y$ là $u = \\sqrt{u_x^2 + 3^2}\\,\\mathrm{m}$.",
+   "en": "In the interactive model the second reading is fixed at $u_y = 3\\,\\mathrm{m}$, so the combined uncertainty of the difference $Z = X - Y$ is $u = \\sqrt{u_x^2 + 3^2}\\,\\mathrm{m}$.",
+   "kind": "example"
+  },
+  {
+   "n": 4,
+   "vi": "Nếu cả hai phép đo $X$ và $Y$ cùng bị lệch một lượng cố định $b$, hiệu $Z = (X + b) - (Y + b) = X - Y$ sẽ tự động triệt tiêu hoàn toàn độ lệch chung $b$ đó.",
+   "en": "If both readings $X$ and $Y$ share a constant offset $b$, their difference $Z = (X + b) - (Y + b) = X - Y$ cancels the shared offset $b$ completely.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "1.2 Units and Standards - University Physics Volume 1",
+   "url": "https://openstax.org/books/university-physics-volume-1/pages/1-2-units-and-standards",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "b39edef6cd516cfd229b7b569fb83a36c1e6d5e711e4057da950216966859d8d",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "To comprehend these vast ranges, we must also have accepted units in which to express them."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "1.6 Significant Figures - University Physics Volume 1",
+   "url": "https://openstax.org/books/university-physics-volume-1/pages/1-6-significant-figures",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "542e945e906d96de04420481efa0909126beb9037c90d36f8f1c38b53de075bb",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Uncertainty is a quantitative measure of how much your measured values deviate from one another."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "SI Units | NIST",
+   "url": "https://www.nist.gov/pml/owm/metric-si/si-units",
+   "read": "full text",
+   "sha256": "669a9173f89690bc1dda4113549e7406ac6965badb3ca99fd02c70d829d55352",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A unit is a particular physical quantity, defined and adopted by convention, with which other particular quantities of the same kind are compared to express their value."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Evolution of the ‘Guide to the Expression of Uncertainty in Measurement’",
+   "authors": [
+    "Walter Bich",
+    "Maurice G Cox",
+    "Peter M Harris"
+   ],
+   "year": 2006,
+   "container": "Metrologia",
+   "volume": "43",
+   "issue": "4",
+   "pages": "S161-S166",
+   "url": "https://doi.org/10.1088/0026-1394/43/4/s01",
+   "read": "abstract",
+   "sha256": "2e592e2c0e484736bdb910d8293dd5af562b8540485af733369ced18eec8ab3d",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Assessment of measurement uncertainty via observation equations",
+   "authors": [
+    "Antonio Possolo",
+    "Blaza Toman"
+   ],
+   "year": 2007,
+   "container": "Metrologia",
+   "volume": "44",
+   "issue": "6",
+   "pages": "464-475",
+   "url": "https://doi.org/10.1088/0026-1394/44/6/005",
+   "read": "abstract",
+   "sha256": "8a0c2ee4c6390af0273474becc4e275c127f0b92986c0f190e664dd715b3fafb",
+   "evidence": []
+  }
+ ]
+}

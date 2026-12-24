@@ -1,0 +1,146 @@
+{
+ "lesson": "hinh-dang-phan-tu-va-lien-ket-hidro",
+ "title": {
+  "vi": "Hình dạng phân tử và liên kết hiđro",
+  "en": "Molecular shape and hydrogen bonds"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Phân tử nước gấp khúc, góc $\\mathrm{H{-}O{-}H}$ khoảng $104.5^\\circ$, nên điện tích không đều: phía oxi mang điện âm một phần ($\\delta^-$), hai hiđro mang điện dương một phần ($\\delta^+$).",
+   "en": "The water molecule is bent, with an $\\mathrm{H{-}O{-}H}$ angle of about $104.5^\\circ$, so its charge is uneven: the oxygen end carries a partial negative charge ($\\delta^-$) and the hydrogens a partial positive charge ($\\delta^+$).",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Các phân tử nước hút nhau bằng liên kết hiđro: hiđro mang điện dương của phân tử này hướng về oxi mang điện âm của phân tử bên cạnh. Liên kết này yếu hơn nhiều so với liên kết cộng hóa trị $\\mathrm{O{-}H}$ bên trong phân tử.",
+   "en": "Water molecules attract each other through hydrogen bonds: a positive hydrogen of one molecule points at a negative oxygen of its neighbour. These bonds are much weaker than the covalent $\\mathrm{O{-}H}$ bonds inside each molecule.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Ở $0\\,^\\circ\\mathrm{C}$, các phân tử nước đá xếp thành mạng mở có nhiều khoảng trống, nên nước đá có khối lượng riêng $917\\,\\mathrm{kg/m^3}$, nhỏ hơn nước lỏng $1000\\,\\mathrm{kg/m^3}$.",
+   "en": "At $0\\,^\\circ\\mathrm{C}$, ice molecules form an open lattice with many gaps, so ice has a density of $917\\,\\mathrm{kg/m^3}$, below the $1000\\,\\mathrm{kg/m^3}$ of liquid water.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Nước phân cực nên hòa tan tốt các muối ion như $\\mathrm{NaCl}$, còn dầu không phân cực thì không trộn lẫn với nước: “giống tan trong giống”.",
+   "en": "Water is polar, so it dissolves ionic salts such as $\\mathrm{NaCl}$, while nonpolar oil does not mix with it: “like dissolves like”.",
+   "kind": "general"
+  },
+  {
+   "n": 5,
+   "vi": "Phân tử thẳng như $\\mathrm{CO_2}$ có hai liên kết phân cực triệt tiêu nhau nên không phân cực, và không có hiđro nên không tạo được liên kết hiđro.",
+   "en": "A straight molecule such as $\\mathrm{CO_2}$ has two polar bonds that cancel, so it is nonpolar, and it has no hydrogen to form hydrogen bonds.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Density and Phonon-Stiffness Anomalies of Water and Ice in the Full Temperature Range",
+   "authors": [
+    "Chang Q. Sun",
+    "Xi Zhang",
+    "Xiaojian Fu",
+    "Weitao Zheng",
+    "Jer-lai Kuo",
+    "Yichun Zhou",
+    "Zexiang Shen",
+    "Ji Zhou"
+   ],
+   "year": 2013,
+   "container": "The Journal of Physical Chemistry Letters",
+   "volume": "4",
+   "issue": "19",
+   "pages": "3238-3244",
+   "url": "https://doi.org/10.1021/jz401380p",
+   "read": "abstract",
+   "sha256": "3b7b84d649b09d440adc6f6433df82581800313bcd739c7bf7b9e74c975eee43",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "In ice, the O-O distance is longer than it is in water, resulting in a lower density, so that ice floats."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "7.6 Molecular Structure and Polarity - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "2289ebe83ffa634dad45ed0bad9567e14789961bf9c51d2829e396436d85fac2",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "In this case, however, the molecular structure is bent because of the lone pairs on O, and the two bond moments do not cancel."
+    },
+    {
+     "point": 1,
+     "quote": "Therefore, water does have a net dipole moment and is a polar molecule (dipole)."
+    },
+    {
+     "point": 5,
+     "quote": "If the bonds in a molecule are arranged such that their bond moments cancel (vector sum equals zero), then the molecule is nonpolar."
+    },
+    {
+     "point": 4,
+     "quote": "Also, polar solvents are better at dissolving polar substances, and nonpolar solvents are better at dissolving nonpolar substances."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "10.1 Intermolecular Forces - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/10-1-intermolecular-forces",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "52c86a638afa72dd06b7bf0a20133999a8fb47bdf84f60a3f58fbd68e4b3d767",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Molecules with F-H, O-H, or N-H moieties are very strongly attracted to similar moieties in nearby molecules, a particularly strong type of dipole-dipole attraction called hydrogen bonding."
+    },
+    {
+     "point": 2,
+     "quote": "Hydrogen bonds are much weaker than covalent bonds, only about 5 to 10% as strong, but are generally much stronger than other dipole-dipole attractions and dispersion forces."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "A Theory of Water and Ionic Solution, with Particular Reference to Hydrogen and Hydroxyl Ions",
+   "authors": [
+    "J. D. Bernal",
+    "R. H. Fowler"
+   ],
+   "year": 1933,
+   "container": "The Journal of Chemical Physics",
+   "volume": "1",
+   "issue": "8",
+   "pages": "515-548",
+   "url": "https://doi.org/10.1063/1.1749327",
+   "read": "abstract",
+   "sha256": "ef3fc01dbe30fe66c55160a4a3fcb1dfb2852e724dfafbeda9927c7eb5a29eca",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "The Structure and Entropy of Ice and of Other Crystals with Some Randomness of Atomic Arrangement",
+   "authors": [
+    "Linus Pauling"
+   ],
+   "year": 1935,
+   "container": "Journal of the American Chemical Society",
+   "volume": "57",
+   "issue": "12",
+   "pages": "2680-2684",
+   "url": "https://doi.org/10.1021/ja01315a102",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

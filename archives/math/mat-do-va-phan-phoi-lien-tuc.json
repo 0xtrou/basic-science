@@ -1,0 +1,71 @@
+{
+ "lesson": "mat-do-va-phan-phoi-lien-tuc",
+ "title": {
+  "vi": "Mật độ và phân phối liên tục",
+  "en": "Densities and continuous distributions"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Với biến ngẫu nhiên liên tục, xác suất rơi vào một khoảng là diện tích dưới đường mật độ $f(t)$, còn hàm phân phối tích lũy $F(x)$ tích phân mật độ từ $-\\infty$ đến $x$.",
+   "en": "For a continuous random variable, the probability of falling in an interval is the area under the density curve $f(t)$, and the cumulative distribution function $F(x)$ integrates $f$ from $-\\infty$ to $x$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$F(x)=\\int_{-\\infty}^x f(t)\\,dt,\\quad P(a<X<b)=F(b)-F(a)$",
+   "en": "$F(x)=\\int_{-\\infty}^x f(t)\\,dt,\\quad P(a<X<b)=F(b)-F(a)$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Introduction to Probability",
+   "authors": [
+    "Charles M. Grinstead",
+    "J. Laurie Snell"
+   ],
+   "year": 2006,
+   "url": "https://math.dartmouth.edu/~prob/prob/prob.pdf",
+   "read": "full text",
+   "license": "GNU FDL",
+   "sha256": "ab7b082968e2771925b2c1339c87c75677a2a1368fc7db8cc62f5304035bb2be",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A density function for X is a real-valued function f which satisfies Z b P (a ≤ X ≤ b) = f (x) dx a",
+     "page": 67
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "5.1 Continuous Probability Functions - Introductory Statistics 2e",
+   "url": "https://openstax.org/books/introductory-statistics-2e/pages/5-1-continuous-probability-functions",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "9f86064bf772c1e44fc895235295a4c80907bc71bdc0e32963db9ad33d7dc9aa",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "We define the function f(x) so that the area between it and the x-axis is equal to a probability."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Probability Density Function",
+   "url": "https://mathworld.wolfram.com/ProbabilityDensityFunction.html",
+   "read": "full text",
+   "sha256": "5f1bc9db609572cb754226d94a53149ba1d3fcc68592e2705458eb62ff2c92c0",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "For every Borel set B , a probability density function satisfies P(X in B)=int_BP(x)dx"
+    }
+   ]
+  }
+ ]
+}

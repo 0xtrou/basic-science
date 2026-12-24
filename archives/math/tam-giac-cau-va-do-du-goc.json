@@ -1,0 +1,61 @@
+{
+ "lesson": "tam-giac-cau-va-do-du-goc",
+ "title": {
+  "vi": "Tam giác cầu và độ dư góc",
+  "en": "Spherical excess"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Các cạnh là cung đường tròn lớn. Trên mặt cầu, tổng góc vượt hai góc vuông một lượng tỉ lệ diện tích.",
+   "en": "Sides are great-circle arcs. On a sphere the angle sum exceeds a straight angle by an amount proportional to area.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$S=R^2(A+B+C-\\pi)$",
+   "en": "$S=R^2(A+B+C-\\pi)$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "Spherical Triangle",
+   "url": "https://mathworld.wolfram.com/SphericalTriangle.html",
+   "read": "full text",
+   "sha256": "1331b18afd0074d41cd63563fcb09c3a7ec8c9ffd668f3b0aa53befdaea6e5e3",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A spherical triangle is a figure formed on the surface of a sphere by three great circular arcs intersecting pairwise in three vertices."
+    },
+    {
+     "point": 1,
+     "quote": "The sum of the angles of a spherical triangle is between pi and 3pi radians ( 180 degrees and 540 degrees ; Zwillinger 1995, p. 469)."
+    },
+    {
+     "point": 2,
+     "quote": "Then the surface area Delta of the spherical triangle is Delta=R^2[(A+B+C)-pi]=R^2E,"
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "On the Measure of Solid Angles",
+   "authors": [
+    "Folke Eriksson"
+   ],
+   "year": 1990,
+   "container": "Mathematics Magazine",
+   "volume": "63",
+   "issue": "3",
+   "pages": "184-187",
+   "url": "https://doi.org/10.1080/0025570x.1990.11977515",
+   "read": "abstract",
+   "sha256": "ea6a62db7ca3d92c8c6defb0bb589432b9fb9aa1b6ea3d1acf2f4c200cf77bb0",
+   "evidence": []
+  }
+ ]
+}

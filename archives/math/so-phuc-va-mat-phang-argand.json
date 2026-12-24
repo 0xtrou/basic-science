@@ -1,0 +1,68 @@
+{
+ "lesson": "so-phuc-va-mat-phang-argand",
+ "title": {
+  "vi": "Số phức và mặt phẳng Argand",
+  "en": "Complex numbers and the Argand plane"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Biểu diễn phần thực và ảo trên hai trục vuông góc. Nhân với đơn vị ảo quay một phần tư vòng.",
+   "en": "Plot real and imaginary parts on perpendicular axes. Multiplication by the imaginary unit rotates a quarter turn.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$i(a+bi)=-b+ai,\\quad \\lvert a+bi\\rvert=\\sqrt{a^2+b^2}$",
+   "en": "$i(a+bi)=-b+ai,\\quad \\lvert a+bi\\rvert=\\sqrt{a^2+b^2}$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "2.4 Complex Numbers - Algebra and Trigonometry 2e",
+   "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-4-complex-numbers",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "120c81274ad99510c7c26424c3aeb4842fec39946a90621aa1dca1458b1c4289",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "We use the complex plane, which is a coordinate system in which the horizontal axis represents the real component and the vertical axis represents the imaginary component."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Complex Number",
+   "url": "https://mathworld.wolfram.com/ComplexNumber.html",
+   "read": "full text",
+   "sha256": "5c8e9d957af23af4566ac4f21e2af1db5d92f5891aa0679f420283c706697535",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The representation z=x+iy is called rectangular form, where x is the real part and y is the imaginary part."
+    },
+    {
+     "point": 2,
+     "quote": "complex multiplication (a+bi)(c+di)=(ac-bd)+i(ad+bc),"
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Complex number - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Complex_number",
+   "read": "full text",
+   "sha256": "1a062d46fd8bf6f0fc26e9e1018b05658cbdcfc5ea682e337dd42f6357cab853",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Geometrically, multiplication of a complex number z by a complex number z′=r′eiφ′ reduces to rotating the vector z over the angle φ′ (anti-clockwise if φ′>0) and subsequently multiplying its length by |z′|=r′;"
+    }
+   ]
+  }
+ ]
+}

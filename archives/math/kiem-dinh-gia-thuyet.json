@@ -1,0 +1,112 @@
+{
+ "lesson": "kiem-dinh-gia-thuyet",
+ "title": {
+  "vi": "Kiểm định giả thuyết",
+  "en": "Hypothesis testing"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Giả sử giả thuyết gốc $H_0$ đúng, giá trị $p$ là xác suất quan sát được dữ liệu cực đoan ít nhất bằng kết quả thực tế theo hướng đối thuyết đã định trước. Nếu $p$ nhỏ hơn ngưỡng $\\alpha$, ta có bằng chứng bác bỏ $H_0$.",
+   "en": "Assuming the null hypothesis $H_0$ is true, the p-value is the probability of observing a result at least as extreme as the data in the prespecified alternative direction. A p-value below threshold $\\alpha$ is evidence to reject $H_0$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$H_0:p=\\frac{1}{2},\\quad H_1:p>\\frac{1}{2}$",
+   "en": "$H_0:p=\\frac{1}{2},\\quad H_1:p>\\frac{1}{2}$",
+   "kind": "example"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations",
+   "authors": [
+    "Sander Greenland",
+    "Stephen J. Senn",
+    "Kenneth J. Rothman",
+    "John B. Carlin",
+    "Charles Poole",
+    "Steven N. Goodman",
+    "Douglas G. Altman"
+   ],
+   "year": 2016,
+   "container": "European Journal of Epidemiology",
+   "volume": "31",
+   "issue": "4",
+   "pages": "337-350",
+   "url": "https://doi.org/10.1007/s10654-016-0149-3",
+   "read": "full text",
+   "textUrl": "https://europepmc.org/articles/PMC4877414",
+   "license": "cc by",
+   "sha256": "9bd758da6b4403004e2aeecf63ba8ba1784042a2f958162af8c39b476cc64623",
+   "copy": "library/papers/10-1007-s10654-016-0149-3.xml",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The P value is then the probability that the chosen test statistic would have been at least as large as its observed value if every model assumption were correct, including the test hypothesis."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Differentially Private Inference for Binomial Data",
+   "authors": [
+    "Jordan Alexander Awan",
+    "Aleksandra Slavkovic"
+   ],
+   "year": 2020,
+   "container": "Journal of Privacy and Confidentiality",
+   "volume": "10",
+   "issue": "1",
+   "url": "https://doi.org/10.29012/jpc.725",
+   "read": "full text",
+   "textUrl": "https://journalprivacyconfidentiality.org/index.php/jpc/article/download/725/695",
+   "license": "cc-by-nc-nd",
+   "sha256": "a9a632aa4d4bbcdad3b7e6d41216e4bcaacc8ed312b2fbce1045cb746d6067a9",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Intuitively, a p-value is the smallest level α, for which a test outputs ‘Reject’.",
+     "page": 10
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "P-Value",
+   "url": "https://mathworld.wolfram.com/P-Value.html",
+   "read": "full text",
+   "sha256": "740292f12134b217959deb24e659c099bdbc2a2087ac4b2ad6fce253547c978b",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A P -value is the probability, under a specified null hypothesis and its statistical model, of obtaining a test statistic at least as extreme as the observed value."
+    },
+    {
+     "point": 1,
+     "quote": "The meaning of extreme is fixed by the test and its alternative hypothesis (Orloff and Bloom 2022, pp. 1-4)."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "IX. On the problem of the most efficient tests of statistical hypotheses",
+   "authors": [
+    "Jerzy Neyman",
+    "Egon Sharpe Pearson"
+   ],
+   "year": 1933,
+   "container": "Philosophical Transactions of the Royal Society of London. Series A, Containing Papers of a Mathematical or Physical Character",
+   "volume": "231",
+   "issue": "694-706",
+   "pages": "289-337",
+   "url": "https://doi.org/10.1098/rsta.1933.0009",
+   "read": "abstract",
+   "sha256": "ddbe6a6779ff2ab22f4f2957ec1b440a2e43776c3a4d8a4411b9aa9bb3e56215",
+   "evidence": []
+  }
+ ]
+}

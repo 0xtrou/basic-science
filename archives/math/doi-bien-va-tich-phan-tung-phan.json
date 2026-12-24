@@ -1,0 +1,104 @@
+{
+ "lesson": "doi-bien-va-tich-phan-tung-phan",
+ "title": {
+  "vi": "Đổi biến và tích phân từng phần",
+  "en": "Substitution and integration by parts"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Đổi biến là phép đảo ngược quy tắc dây chuyền cho hàm hợp, còn tích phân từng phần đảo ngược quy tắc đạo hàm tích bằng cách chuyển đạo hàm từ thừa số này sang thừa số dễ tích phân hơn.",
+   "en": "Substitution reverses the chain rule for composite functions, while integration by parts reverses the product rule by shifting differentiation onto the simpler factor.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\int u\\,dv=uv-\\int v\\,du$",
+   "en": "$\\int u\\,dv=uv-\\int v\\,du$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Basic Analysis: Introduction to Real Analysis",
+   "authors": [
+    "Jiří Lebl"
+   ],
+   "year": 2026,
+   "url": "https://www.jirka.org/ra/realanal.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "3006fcd8fe7cbbf781e451c1e5260da014ea9a6792d4aea4cf516732defb9e44",
+   "copy": "library/books/jirka-org-ra-realanal.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "More complicated functions are often obtained by composition, which is differentiated via the chain rule.",
+     "page": 159
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "1.5 Substitution - Calculus Volume 2",
+   "url": "https://openstax.org/books/calculus-volume-2/pages/1-5-substitution",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "fcc8d02edd40c823ecbdd7f17e7bf5719aa39a76a3582c6cc582c7d443858bf3",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Specifically, this method helps us find antiderivatives when the integrand is the result of a chain-rule derivative."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "3.1 Integration by Parts - Calculus Volume 2",
+   "url": "https://openstax.org/books/calculus-volume-2/pages/3-1-integration-by-parts",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "c53a3ec2000d40b6b1ee8ef40a09e2922221b2d93f7b26328ca254e4f4f6b990",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "There isn’t, but there is a technique based on the product rule for differentiation that allows us to exchange one integral for another."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Integration by Parts",
+   "url": "https://mathworld.wolfram.com/IntegrationbyParts.html",
+   "read": "full text",
+   "sha256": "5bc976ae8899485b793eb20a35630a9a2c3254ac8013eb48913b521e1bf178e6",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A single integration by parts starts with d(uv)=udv+vdu, (1) and integrates both sides, intd(uv)=uv=intudv+intvdu."
+    },
+    {
+     "point": 2,
+     "quote": "Rearranging gives intudv=uv-intvdu."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "A Technique for Integration by Parts",
+   "authors": [
+    "Herbert E. Kasube"
+   ],
+   "year": 1983,
+   "container": "The American Mathematical Monthly",
+   "volume": "90",
+   "issue": "3",
+   "pages": "210-211",
+   "url": "https://doi.org/10.1080/00029890.1983.11971195",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

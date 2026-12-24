@@ -1,0 +1,80 @@
+{
+ "lesson": "oxi-khong-khi-su-chay",
+ "title": {
+  "vi": "Oxi, không khí và sự cháy",
+  "en": "Oxygen, air and combustion"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Không khí chứa khoảng $21\\%$ oxi và $78\\%$ nitơ theo thể tích. Oxi là khí duy trì sự cháy và sự sống; nitơ khá trơ.",
+   "en": "Air is about $21\\%$ oxygen and $78\\%$ nitrogen by volume. Oxygen sustains burning and life; nitrogen is fairly inert.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Sự cháy là phản ứng của chất với oxi, tỏa nhiệt và thường phát sáng. Cháy cần **ba điều kiện**: có chất cháy, có oxi, và nhiệt độ đạt tới nhiệt độ cháy.",
+   "en": "Burning is a reaction of a substance with oxygen that releases heat and often light. It needs **three conditions**: a fuel, oxygen, and a temperature that reaches the ignition point.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Với khí, cùng nhiệt độ và áp suất thì tỉ lệ thể tích bằng tỉ lệ số mol. Metan cần $2$ lít oxi cho mỗi lít: $\\mathrm{CH_4} + 2\\mathrm{O_2} \\rightarrow \\mathrm{CO_2} + 2\\mathrm{H_2O}$.",
+   "en": "For gases at the same temperature and pressure, volume ratios equal mole ratios. Methane needs $2$ litres of oxygen per litre: $\\mathrm{CH_4} + 2\\mathrm{O_2} \\rightarrow \\mathrm{CO_2} + 2\\mathrm{H_2O}$.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Dập lửa là bỏ một trong ba điều kiện: cắt chất cháy, ngăn oxi, hoặc hạ nhiệt độ dưới nhiệt độ cháy.",
+   "en": "Putting out a fire means removing one of the three conditions: cut off the fuel, block the oxygen, or cool it below the ignition point.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "9.3 Stoichiometry of Gaseous Substances, Mixtures, and Reactions - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/9-3-stoichiometry-of-gaseous-substances-mixtures-and-reactions",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "8a52c3c15626817fba2fcce92c1973c884fd5a326e46768bbcd2f19afb75e92b",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "Thus, the ratios of volumes of gases involved in a chemical reaction are given by the coefficients in the equation for the reaction, provided that the gas volumes are measured at the same temperature and pressure."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "18.9 Occurrence, Preparation, and Compounds of Oxygen - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/18-9-occurrence-preparation-and-compounds-of-oxygen",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "26ff1bb54dfbc7e1ebe455c2e12a94e46f5e0bb4ef9a534af9ad287e2e5330a7",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Oxygen is essential in combustion processes such as the burning of fuels."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Seasonal and interannual variations in atmospheric oxygen and implications for the global carbon cycle",
+   "authors": [
+    "Ralph F. Keeling",
+    "Stephen R. Shertz"
+   ],
+   "year": 1992,
+   "container": "Nature",
+   "volume": "358",
+   "issue": "6389",
+   "pages": "723-727",
+   "url": "https://doi.org/10.1038/358723a0",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

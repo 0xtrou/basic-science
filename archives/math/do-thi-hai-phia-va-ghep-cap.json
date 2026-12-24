@@ -1,0 +1,103 @@
+{
+ "lesson": "do-thi-hai-phia-va-ghep-cap",
+ "title": {
+  "vi": "Đồ thị hai phía và ghép cặp",
+  "en": "Bipartite matching"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Trong đồ thị hai phía chia thành tập trái $L$ và tập phải $R$, định lý Hall khẳng định tồn tại ghép cặp phủ trọn $L$ khi và chỉ khi mọi tập con $S\\subseteq L$ đều nối tới ít nhất $\\#S$ hàng xóm bên $R$.",
+   "en": "In a bipartite graph with sides $L$ and $R$, Hall’s marriage theorem states that a matching covering all of $L$ exists if and only if every subset $S\\subseteq L$ has at least $\\#S$ neighbors in $R$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\forall S\\subseteq L:\\quad\\#N(S)\\ge\\#S$",
+   "en": "$\\forall S\\subseteq L:\\quad\\#N(S)\\ge\\#S$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Mathematics for Computer Science",
+   "authors": [
+    "Eric Lehman",
+    "F. Thomson Leighton",
+    "Albert R. Meyer"
+   ],
+   "year": 2018,
+   "url": "https://courses.csail.mit.edu/6.042/spring18/mcs.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "9d830266e4889d9913e6d1d939c0106bd1715adb9280ae987355dcbcbf6312ae",
+   "copy": "library/books/courses-csail-mit-edu-6-042-spring18-mcs.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Theorem 12.5.4 (Hall’s Theorem). Let G be a bipartite graph. There is a matching in G that covers L(G) iff no subset of L(G) is a bottleneck.",
+     "page": 521
+    },
+    {
+     "point": 2,
+     "quote": "The Matching Condition: every subset of men likes at least as large a set of women.",
+     "page": 519
+    }
+   ]
+  },
+  {
+   "type": "book",
+   "title": "Discrete Mathematics: An Open Introduction",
+   "authors": [
+    "Oscar Levin"
+   ],
+   "year": 2025,
+   "url": "https://discrete.openmathbooks.org/pdfs/dmoi4.pdf",
+   "read": "full text",
+   "license": "CC BY-NC-SA 4.0",
+   "sha256": "136eb2186bb91d7ecceadf47e6e08fe3b376660dfbbe59ddc989518ad93de37a",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Theorem 2.7.2 Hall’s Marriage Theorem. Let 𝐺 be a bipartite graph with sets 𝐴 and 𝐵. Then 𝐺 has a matching of 𝐴 if and only if |𝑁(𝑆)| ≥ |𝑆|",
+     "page": 202
+    },
+    {
+     "point": 2,
+     "quote": "Our discussion above can be summarized as follows: Matching Condition. If a bipartite graph 𝐺 = {𝐴, 𝐵} has a matching of 𝐴, then |𝑁(𝑆)| ≥ |𝑆| for all 𝑆 ⊆ 𝐴.",
+     "page": 202
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Marriage Theorem",
+   "url": "https://mathworld.wolfram.com/MarriageTheorem.html",
+   "read": "full text",
+   "sha256": "8dd13d96f21d6ac43fa9055c040374da5a083325a6f052404780877721bd9395",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The marriage theorem states that if a group of men and women may date only if they have previously been introduced, then a complete set of dates is possible iff every subset of men has collectively been introduced to at least as many women, and vice versa."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "On Representatives of Subsets",
+   "authors": [
+    "P. Hall"
+   ],
+   "year": 1935,
+   "container": "Journal of the London Mathematical Society",
+   "volume": "s1-10",
+   "issue": "1",
+   "pages": "26-30",
+   "url": "https://doi.org/10.1112/jlms/s1-10.37.26",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "lesson": "ho-hap-te-bao",
+ "title": {
+  "vi": "Hô hấp tế bào",
+  "en": "Cellular respiration"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Hô hấp tế bào đốt glucôzơ với oxi: $\\mathrm{C_6H_{12}O_6} + 6\\,\\mathrm{O_2} \\rightarrow 6\\,\\mathrm{CO_2} + 6\\,\\mathrm{H_2O}$, và một phần năng lượng được chuyển sang ATP.",
+   "en": "Cellular respiration burns glucose with oxygen: $\\mathrm{C_6H_{12}O_6} + 6\\,\\mathrm{O_2} \\rightarrow 6\\,\\mathrm{CO_2} + 6\\,\\mathrm{H_2O}$, and part of the energy goes into ATP.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Có ba chặng: đường phân ở tế bào chất (2 ATP, không cần oxi), chu trình Crep và chuỗi chuyền electron ở ti thể; phần lớn ATP đến từ chuỗi chuyền electron và cần oxi.",
+   "en": "There are three stages: glycolysis in the cytoplasm ($2$ ATP, no oxygen), the Krebs cycle and the electron transport chain in mitochondria; most ATP comes from the chain, which needs oxygen.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Hiệu suất chỉ khoảng một phần ba: $31$ ATP giữ khoảng $33\\,\\%$ năng lượng của $686\\,\\mathrm{kcal}$, phần còn lại thành nhiệt giữ ấm cơ thể.",
+   "en": "Efficiency is only about one-third: $31$ ATP capture about $33\\,\\%$ of the $686\\,\\mathrm{kcal}$, and the rest becomes heat that keeps the body warm.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Không có oxi, lên men chỉ thu $2$ ATP mỗi glucôzơ, ít hơn khoảng $15.5$ lần; vì vậy thiếu oxi làm năng lượng tụt mạnh.",
+   "en": "Without oxygen, fermentation yields only $2$ ATP per glucose, about $15.5$ times fewer, so a lack of oxygen cuts energy sharply.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "7.2 Glycolysis - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "1b7620cfa210933323c1b942eb87694f5c73b6a9a57d7d2748ce0630250c305c",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Mature mammalian red blood cells do not have mitochondria and thus are not capable of aerobic respiration—the process in which organisms convert energy in the presence of oxygen—and glycolysis is their sole source of ATP."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "7.4 Oxidative Phosphorylation - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "9647d5e041aaaa43e236cfe00813058644b5a6e16b282cd837acbd04b0aee888",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The electron transport chain is a series of electron transporters embedded in the inner mitochondrial membrane that shuttles electrons from NADH and FADH2 to molecular oxygen."
+    },
+    {
+     "point": 3,
+     "quote": "Overall, in living systems, these pathways of glucose catabolism extract about 34 percent of the energy contained in glucose, with the remainder being released as heat."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "7.3 Oxidation of Pyruvate and the Citric Acid Cycle - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "a67f17c2c382f9ba63872056a8f6384b7f3da2cb984f23058caa3c71d0c134e9",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Note that during the second stage of glucose metabolism, whenever a carbon atom is removed, it is bound to two oxygen atoms, producing carbon dioxide, one of the major end products of cellular respiration."
+    },
+    {
+     "point": 2,
+     "quote": "In eukaryotic cells, the pyruvate molecules produced at the end of glycolysis are transported into the mitochondria, which are the sites of cellular respiration."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Mechanistic stoichiometry of mitochondrial oxidative phosphorylation",
+   "authors": [
+    "Peter C. Hinkle",
+    "M. Arun Kumar",
+    "Andrea Resetar",
+    "David L. Harris"
+   ],
+   "year": 1991,
+   "container": "Biochemistry",
+   "volume": "30",
+   "issue": "14",
+   "pages": "3576-3582",
+   "url": "https://doi.org/10.1021/bi00228a031",
+   "read": "abstract",
+   "sha256": "0a584a58952ebadfc5c3e361bbb2ac7410748f87bc2822a2c20eebe29a8ef776",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "The efficiency and plasticity of mitochondrial energy transduction",
+   "authors": [
+    "M.D. Brand"
+   ],
+   "year": 2005,
+   "container": "Biochemical Society Transactions",
+   "volume": "33",
+   "issue": "5",
+   "pages": "897-904",
+   "url": "https://doi.org/10.1042/bst0330897",
+   "read": "abstract",
+   "sha256": "20cb608c909a8ce35bf574246c5aea62106e369c9c4753ac787917bcea11e168",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "P/O ratios of mitochondrial oxidative phosphorylation",
+   "authors": [
+    "Peter C. Hinkle"
+   ],
+   "year": 2005,
+   "container": "Biochimica et Biophysica Acta (BBA) - Bioenergetics",
+   "volume": "1706",
+   "issue": "1-2",
+   "pages": "1-11",
+   "url": "https://doi.org/10.1016/j.bbabio.2004.09.004",
+   "read": "abstract",
+   "sha256": "025a7043aaa25c58232c01f4a0833e5deec0d4020d4c6c8c3fed919e8ac1be67",
+   "evidence": []
+  }
+ ]
+}

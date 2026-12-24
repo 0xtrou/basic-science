@@ -1,0 +1,75 @@
+{
+ "lesson": "vecto-va-tich-vo-huong",
+ "title": {
+  "vi": "Vectơ và tích vô hướng",
+  "en": "Vectors and dot products"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Tích vô hướng đo thành phần cùng hướng sau khi nhân độ dài. Hai vectơ khác không vuông góc khi tích bằng không.",
+   "en": "The dot product scales a signed projection by length. Two nonzero vectors are perpendicular exactly when it vanishes.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$u\\cdot v=\\Vert u\\Vert\\Vert v\\Vert\\cos\\theta$",
+   "en": "$u\\cdot v=\\Vert u\\Vert\\Vert v\\Vert\\cos\\theta$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Linear Algebra",
+   "authors": [
+    "Jim Hefferon"
+   ],
+   "year": 2020,
+   "url": "https://jheffero.w3.uvm.edu/linearalgebra/book.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "44893828e0f0abe29b8fe7420a4d08ab7766d22d3ce2a4805aece1344e572907",
+   "copy": "library/books/jheffero-w3-uvm-edu-linearalgebra-book.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Vectors from Rn are orthogonal, that is, perpendicular, if and only if their dot product is zero.",
+     "page": 56
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "2.3 The Dot Product - Calculus Volume 3",
+   "url": "https://openstax.org/books/calculus-volume-3/pages/2-3-the-dot-product",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "69a99b7a34222fc9bd2fd7589a5cc5774e7a0950f50cc2e9d5dadb244504fb7d",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The nonzero vectors u and v are orthogonal vectors if and only if u·v=0."
+    },
+    {
+     "point": 2,
+     "quote": "The dot product of two vectors is the product of the magnitude of each vector and the cosine of the angle between them:"
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Dot Product",
+   "url": "https://mathworld.wolfram.com/DotProduct.html",
+   "read": "full text",
+   "sha256": "3f3b1738975c0681d286f7804f03ab3439f0f167e4eac071714d42716707589d",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The dot product of two nonzero real vectors X and Y is the scalar X·Y=||X||||Y||costheta,"
+    }
+   ]
+  }
+ ]
+}

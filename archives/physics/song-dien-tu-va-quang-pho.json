@@ -1,0 +1,121 @@
+{
+ "lesson": "song-dien-tu-va-quang-pho",
+ "title": {
+  "vi": "Sóng điện từ và quang phổ",
+  "en": "Electromagnetic waves and the spectrum"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Sóng điện từ là điện trường và từ trường biến thiên, tự lan truyền trong không gian kể cả chân không, với tốc độ ánh sáng $c$. Không cần môi trường như âm thanh.",
+   "en": "An electromagnetic wave is a changing electric and magnetic field that propagates through space, including a vacuum, at the speed of light $c$. Unlike sound, it needs no medium.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Với mọi sóng điện từ, $c = \\lambda f$: tần số càng cao thì bước sóng càng ngắn.",
+   "en": "For every electromagnetic wave, $c = \\lambda f$: the higher the frequency, the shorter the wavelength.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Từ sóng vô tuyến đến tia gamma chỉ khác nhau ở bước sóng và cách chúng tương tác với vật chất; ánh sáng nhìn thấy chỉ là một dải hẹp từ khoảng $380$ đến $760\\,\\mathrm{nm}$.",
+   "en": "From radio waves to gamma rays, the only differences are wavelength and how they interact with matter; visible light is a narrow band from about $380$ to $760\\,\\mathrm{nm}$.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Chiết suất thủy tinh phụ thuộc bước sóng, nên lăng kính tán sắc ánh sáng trắng: tím lệch nhiều nhất, đỏ lệch ít nhất.",
+   "en": "Glass has a refractive index that depends on wavelength, so a prism spreads white light into colours: violet bends the most and red the least.",
+   "kind": "general"
+  },
+  {
+   "n": 5,
+   "vi": "Quang phổ liên tục, vạch phát xạ và vạch hấp thụ cho biết thành phần của nguồn sáng, kể cả nguồn ở xa như các ngôi sao.",
+   "en": "Continuous, emission and absorption spectra reveal what a light source is made of, including distant sources such as stars.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "VIII. A dynamical theory of the electromagnetic field",
+   "authors": [
+    "James Clerk Maxwell"
+   ],
+   "year": 1865,
+   "container": "Philosophical Transactions of the Royal Society of London",
+   "issue": "155",
+   "pages": "459-512",
+   "url": "https://doi.org/10.1098/rstl.1865.0008",
+   "read": "full text",
+   "textUrl": "https://archive.org/download/dynamicaltheoryo00maxw/dynamicaltheoryo00maxw.pdf",
+   "license": "public-domain",
+   "sha256": "b5bad0eb4fe953c3f870f42fa25d975f0ad2cb4c4c439526ff9b30b5e2994390",
+   "copy": "library/papers/10-1098-rstl-1865-0008.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "This velocity is so nearly that of light, that it seems we have strong reason to conclude that light itself (including radiant heat, and other radiations if any) is an electro- magnetic disturbance in the form of waves propagated through the electromagnetic field according to electromagnetic laws.",
+     "page": 14
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "16.1 Maxwell’s Equations and Electromagnetic Waves - University Physics Volume 2",
+   "url": "https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "710e5158a34748960526f55a35a76e0a9417f0ad7e6994385ee2329331f0ec4c",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "In the next section, we show in more precise mathematical terms how Maxwell’s equations lead to the prediction of electromagnetic waves that can travel through space without a material medium, implying a speed of electromagnetic waves equal to the speed of light."
+    },
+    {
+     "point": 2,
+     "quote": "He was able to determine the wavelengths from the interference patterns, and knowing their frequencies, he could calculate the propagation speed using the equation v=fλ , where v is the speed of a wave, f is its frequency, and λ is its wavelength."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "16.5 The Electromagnetic Spectrum - University Physics Volume 2",
+   "url": "https://openstax.org/books/university-physics-volume-2/pages/16-5-the-electromagnetic-spectrum",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "56cdc51b8836f9be45bef0b229d5646ffc2e56df04f2df10a67f2cafa3997568",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "Visible light is the narrow segment of the electromagnetic spectrum between about 400 nm and about 750 nm to which the normal human eye responds."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "The Electromagnetic Spectrum Video Series & Companion Book - NASA Science",
+   "url": "https://science.nasa.gov/ems/",
+   "read": "full text",
+   "license": "US government work, public domain",
+   "sha256": "0be1dd7bcd82841d2921b3d8ef9ab223e6ae33caa71ab72798126872718b1916",
+   "copy": "library/science-nasa-gov/science-nasa-gov-ems.txt",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Anatomy of an Electromagnetic Wave: An electromagnetic wave is made up of changing electric and magnetic fields and is important way that energy is transported in the world around us. anatomy-thumb.png"
+    },
+    {
+     "point": 3,
+     "quote": "Introduction to the Electromagnetic Spectrum: Electromagnetic energy travels in waves and spans a broad spectrum from very long radio waves to very short gamma rays."
+    },
+    {
+     "point": 4,
+     "quote": "This photo of a prism show white light bending (or refracting) as it travels through the glass prism forming a rainbow."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "lesson": "chuan-do-va-dung-dich-dem",
+ "title": {
+  "vi": "Chuẩn độ và dung dịch đệm",
+  "en": "Titration and buffers"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Khi nhỏ bazơ mạnh vào axit mạnh, $\\mathrm{H^+}$ bị trung hòa dần: pH tăng chậm lúc đầu rồi nhảy vọt quanh điểm tương đương.",
+   "en": "When a strong base is added to a strong acid, $\\mathrm{H^+}$ is neutralised bit by bit: the pH rises slowly, then leaps near the equivalence point.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Điểm tương đương là lúc số mol $\\mathrm{H^+}$ và $\\mathrm{OH^-}$ bằng nhau; với axit mạnh và bazơ mạnh, pH ở đó bằng $7$.",
+   "en": "The equivalence point is where the moles of $\\mathrm{H^+}$ and $\\mathrm{OH^-}$ are equal; for a strong acid and strong base, the pH there is $7$.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Chất chỉ thị đổi màu trong khoảng nhảy vọt của pH, nên chọn đúng chỉ thị giúp nhận ra điểm kết thúc.",
+   "en": "An indicator changes colour inside the pH jump, so choosing the right one shows the end point.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Với axit yếu như axit axetic, điểm tương đương có $\\mathrm{pH}$ lớn hơn $7$, khoảng $8.7$ khi hai dung dịch ban đầu đều $0.1\\,\\mathrm{M}$.",
+   "en": "With a weak acid such as acetic acid, the equivalence point has $\\mathrm{pH}$ above $7$, about $8.7$ when both solutions start at $0.1\\,\\mathrm{M}$.",
+   "kind": "example"
+  },
+  {
+   "n": 5,
+   "vi": "Dung dịch đệm, như hệ hiđrocacbonat trong máu, giữ pH gần như không đổi nhờ cặp axit yếu với bazơ liên hợp; máu người giữ pH khoảng $7.35$ đến $7.45$.",
+   "en": "A buffer, such as the hydrogencarbonate system in blood, keeps pH almost constant through a weak acid and its conjugate base; human blood stays at pH $7.35$ to $7.45$.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Study of acid-base indicator property of flowers of Ipomoea biloba",
+   "authors": [
+    "Sajin Kattuvilakam Abbas"
+   ],
+   "year": 2012,
+   "container": "International Current Pharmaceutical Journal",
+   "volume": "1",
+   "issue": "12",
+   "pages": "420-422",
+   "url": "https://doi.org/10.3329/icpj.v1i12.12452",
+   "read": "abstract",
+   "sha256": "b765510f221ec8c741b77fab697e8b05a90c68efc89ee6fade594062fedf9361",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "They show sharp color change with respect to change in pH."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "14.6 Buffers - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/14-6-buffers",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "64b6e6f3959442f4f39a6785051f8b787d2d148d855aeb7845601cc698bbff0f",
+   "evidence": [
+    {
+     "point": 5,
+     "quote": "A solution containing appreciable amounts of a weak conjugate acid-base pair is called a buffer solution, or a buffer."
+    },
+    {
+     "point": 5,
+     "quote": "Buffer solutions resist a change in pH when small amounts of a strong acid or a strong base are added."
+    },
+    {
+     "point": 5,
+     "quote": "The pH of human blood thus remains very near the value determined by the buffer pairs pKa, in this case, 7.35."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "14.7 Acid-Base Titrations - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/14-7-acid-base-titrations",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "d86372099efe236d284f31ce9818031283a9e5bb63c2468df78cb92e5a630254",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "pre-equivalence point (0 mL < V < 25 mL): solution pH increases gradually and the acid is consumed by reaction with added titrant; composition includes unreacted acid and the reaction product, its conjugate base"
+    },
+    {
+     "point": 1,
+     "quote": "equivalence point (V = 25 mL): a drastic rise in pH is observed as the solution composition transitions from acidic to either neutral (for the strong acid sample) or basic (for the weak acid sample), with pH determined by ionization of the conjugate base of the acid"
+    },
+    {
+     "point": 2,
+     "quote": "The titration curve for the titration of 25.00 mL of 0.100 M HCl (strong acid) with 0.100 M NaOH (strong base) has an equivalence point of 7.00 pH."
+    },
+    {
+     "point": 3,
+     "quote": "The color change interval (or pH interval) for an acid-base indicator is defined as the range of pH values over which a change in color is observed, and for most indicators this range is approximately pKa ± 1."
+    },
+    {
+     "point": 4,
+     "quote": "The titration curve for the titration of 25.00 mL of 0.100 M acetic acid (weak acid) with 0.100 M NaOH (strong base) has an equivalence point of 8.72 pH."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "THE THEORY OF NEUTRALITY REGULATION IN THE ANIMAL ORGANISM",
+   "authors": [
+    "Lawrence J. Henderson"
+   ],
+   "year": 1908,
+   "container": "American Journal of Physiology-Legacy Content",
+   "volume": "21",
+   "issue": "4",
+   "pages": "427-448",
+   "url": "https://doi.org/10.1152/ajplegacy.1908.21.4.427",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "CONCERNING THE RELATIONSHIP BETWEEN THE STRENGTH OF ACIDS AND THEIR CAPACITY TO PRESERVE NEUTRALITY",
+   "authors": [
+    "Lawrence J. Henderson"
+   ],
+   "year": 1908,
+   "container": "American Journal of Physiology-Legacy Content",
+   "volume": "21",
+   "issue": "2",
+   "pages": "173-179",
+   "url": "https://doi.org/10.1152/ajplegacy.1908.21.2.173",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "ON THE MEASUREMENT OF BUFFER VALUES AND ON THE RELATIONSHIP OF BUFFER VALUE TO THE DISSOCIATION CONSTANT OF THE BUFFER AND THE CONCENTRATION AND REACTION OF THE BUFFER SOLUTION",
+   "authors": [
+    "Donald D. Van Slyke"
+   ],
+   "year": 1922,
+   "container": "Journal of Biological Chemistry",
+   "volume": "52",
+   "issue": "2",
+   "pages": "525-570",
+   "url": "https://doi.org/10.1016/s0021-9258(18)85845-8",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

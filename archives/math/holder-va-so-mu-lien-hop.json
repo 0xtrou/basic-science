@@ -1,0 +1,37 @@
+{
+ "lesson": "holder-va-so-mu-lien-hop",
+ "title": {
+  "vi": "Hölder và số mũ liên hợp",
+  "en": "Hölder and conjugate exponents"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Chuẩn hóa từng dãy về chuẩn một theo số mũ tương ứng rồi áp dụng Young từng cặp. Xử lý riêng dãy không.",
+   "en": "Normalize each sequence to unit norm in its exponent and apply Young term by term. Handle a zero sequence separately.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\frac{1}{p}+\\frac{1}{q}=1,\\ p,q>1\\Rightarrow\\sum_{i=1}^n\\lvert a_ib_i\\rvert\\le\\Vert a\\Vert_p\\Vert b\\Vert_q$",
+   "en": "$\\frac{1}{p}+\\frac{1}{q}=1,\\ p,q>1\\Rightarrow\\sum_{i=1}^n\\lvert a_ib_i\\rvert\\le\\Vert a\\Vert_p\\Vert b\\Vert_q$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "Hölder inequality - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/H%C3%B6lder_inequality",
+   "read": "full text",
+   "sha256": "93939da1288b8f01e88f34e85ab68a3e0fbbf22097a80dafff6f4de32a6e1e82",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The following inequality of Hölder is valid: |∑s∈Sasbs|≤(∑s∈S|as|p)1p(∑s∈S|bs|q)1q,(1), where p>1 and 1p+1q=1;"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "lesson": "khoang-cach-giua-hai-duong-cheo-nhau",
+ "title": {
+  "vi": "Khoảng cách giữa hai đường chéo nhau",
+  "en": "Distance between skew lines"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Chiếu đoạn nối hai đường lên pháp tuyến chung. Đổi điểm trên mỗi đường không làm đổi hình chiếu đó.",
+   "en": "Project a joining segment onto the common normal. Moving the endpoints along their lines leaves this projection unchanged.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$u\\times v\\ne 0\\Rightarrow d=\\frac{\\lvert(B-A)\\cdot(u\\times v)\\rvert}{\\Vert u\\times v\\Vert}$",
+   "en": "$u\\times v\\ne 0\\Rightarrow d=\\frac{\\lvert(B-A)\\cdot(u\\times v)\\rvert}{\\Vert u\\times v\\Vert}$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "2.5 Equations of Lines and Planes in Space - Calculus Volume 3",
+   "url": "https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "d3641c357916ca3c645b1b98cffc7dda6fd1391df74b01e2c94d52bb4390c3d2",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "This projection is perpendicular to both lines, and hence its length must be the perpendicular distance d between them."
+    }
+   ]
+  }
+ ]
+}

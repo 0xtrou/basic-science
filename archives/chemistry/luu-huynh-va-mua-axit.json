@@ -1,0 +1,204 @@
+{
+ "lesson": "luu-huynh-va-mua-axit",
+ "title": {
+  "vi": "Lưu huỳnh và mưa axit",
+  "en": "Sulfur and acid rain"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Nước mưa sạch có $\\mathrm{pH}$ khoảng $5.6$ vì hòa tan $\\mathrm{CO_2}$ trong không khí. Đó là mức nền tự nhiên, chưa phải mưa axit.",
+   "en": "Clean rain has $\\mathrm{pH}$ about $5.6$ because it dissolves $\\mathrm{CO_2}$ from air. That is the natural baseline, not acid rain.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Đốt than và dầu có lưu huỳnh tạo $\\mathrm{SO_2}$; trong không khí $\\mathrm{SO_2}$ thành axit sunfuric và đẩy pH mưa thấp hơn nhiều.",
+   "en": "Burning coal and oil that contain sulfur makes $\\mathrm{SO_2}$; in air it becomes sulfuric acid, which pushes rain pH far lower.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Một đơn vị pH là một bậc mười: mưa có $\\mathrm{pH}$ $4.6$ có nồng độ $\\mathrm{H^+}$ gấp $10$ lần mưa có $\\mathrm{pH}$ $5.6$.",
+   "en": "One pH unit is a factor of ten: rain at $\\mathrm{pH}$ $4.6$ has ten times the $\\mathrm{H^+}$ of rain at $\\mathrm{pH}$ $5.6$.",
+   "kind": "example"
+  },
+  {
+   "n": 4,
+   "vi": "Axit làm hại hồ, đất rừng và đá vôi, vì $\\mathrm{CaCO_3}$ trong đá vôi và cẩm thạch phản ứng với axit.",
+   "en": "Acid harms lakes, forest soil and limestone, because $\\mathrm{CaCO_3}$ in limestone and marble reacts with acid.",
+   "kind": "general"
+  },
+  {
+   "n": 5,
+   "vi": "Khói từ lò có thể qua máy lọc dùng đá vôi để giữ lại $\\mathrm{SO_2}$ trước khi thải ra.",
+   "en": "Flue gas can pass through a scrubber that uses limestone to remove $\\mathrm{SO_2}$ before release.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Effects of Acid Rain on Freshwater Ecosystems",
+   "authors": [
+    "D. W. Schindler"
+   ],
+   "year": 1988,
+   "container": "Science",
+   "volume": "239",
+   "issue": "4836",
+   "pages": "149-157",
+   "url": "https://doi.org/10.1126/science.239.4836.149",
+   "read": "abstract",
+   "sha256": "f894d2a6b6d16b4fa8220717c7cc7b49ed0bf928137cfe30cd9c556e16a3ef26",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "Lakes and streams in acid-vulnerable areas of northeastern North America have suffered substantial declines in acid-neutralizing capacity, the worst cases resulting in biological damage."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Global Trends of Acidity in Rainfall and Its Impact on Plants and Soil",
+   "authors": [
+    "Jigyasa Prakash",
+    "Shashi Bhushan Agrawal",
+    "Madhoolika Agrawal"
+   ],
+   "year": 2022,
+   "container": "Journal of Soil Science and Plant Nutrition",
+   "volume": "23",
+   "issue": "1",
+   "pages": "398-419",
+   "url": "https://doi.org/10.1007/s42729-022-01051-z",
+   "read": "full text",
+   "textUrl": "https://europepmc.org/articles/PMC9672585",
+   "sha256": "2ce015b241de8e5e576fcae12e617dda63ccfc0511593d8374ad28c63967186f",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The emitted pollutants dissolve in atmospheric water vapor and turn into acids like H2SO4 and HNO3."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "14.2 pH and pOH - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "7cffc7757777307bd5dc90f79d8ba71bab7d067f1904830e37d9dd65672c4d46",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Normal rainwater has a pH between 5 and 6 due to the presence of dissolved CO2 which forms carbonic acid:"
+    },
+    {
+     "point": 4,
+     "quote": "Acid rain also corrodes statuary and building facades that are made of marble and limestone (Figure 14.3)."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "What is Acid Rain? | US EPA",
+   "url": "https://www.epa.gov/acidrain/what-acid-rain",
+   "read": "full text",
+   "license": "US government work, public domain",
+   "sha256": "1e6ae9128b0b6dd3367da7c88131ad0651ed7c67482ae8afb04f31bd787042e2",
+   "copy": "library/www-epa-gov/epa-gov-acidrain-what-acid-rain.txt",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Normal rain has a pH of about 5.6; it is slightly acidic because carbon dioxide (CO2) dissolves into it forming weak carbonic acid."
+    },
+    {
+     "point": 2,
+     "quote": "The SO2 and NOX react with water, oxygen and other chemicals to form sulfuric and nitric acids."
+    },
+    {
+     "point": 2,
+     "quote": "While a small portion of the SO2 and NOX that cause acid rain is from natural sources such as volcanoes, most of it comes from the burning of fossil fuels."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Effects of Acid Rain | US EPA",
+   "url": "https://www.epa.gov/acidrain/effects-acid-rain",
+   "read": "full text",
+   "license": "US government work, public domain",
+   "sha256": "665dc6904aaeec46d04999c386181cce45d1f300f49ff35ef6a4410009975e89",
+   "copy": "library/www-epa-gov/epa-gov-acidrain-effects-acid-rain.txt",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "The ecological effects of acid rain are most clearly seen in aquatic environments, such as streams, lakes, and marshes where it can be harmful to fish and other wildlife."
+    },
+    {
+     "point": 4,
+     "quote": "The acidic particles corrode metal and cause paint and stone to deteriorate more quickly."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Acid Rain: A Serious Regional Environmental Problem",
+   "authors": [
+    "Gene E. Likens",
+    "F. Herbert Bormann"
+   ],
+   "year": 1974,
+   "container": "Science",
+   "volume": "184",
+   "issue": "4142",
+   "pages": "1176-1179",
+   "url": "https://doi.org/10.1126/science.184.4142.1176",
+   "read": "abstract",
+   "sha256": "71ecf5eec0297773458bbc868d927aa71700de5fccef1804d1b24727036be66d",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Acidification of the World: Natural and Anthropogenic",
+   "authors": [
+    "James N. Galloway"
+   ],
+   "year": 2001,
+   "container": "Water, Air, and Soil Pollution",
+   "volume": "130",
+   "issue": "1-4",
+   "pages": "17-24",
+   "url": "https://doi.org/10.1023/a:1012272431583",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Acidic Deposition in the Northeastern United States: Sources and Inputs, Ecosystem Effects, and Management Strategies",
+   "authors": [
+    "CHARLES T. DRISCOLL",
+    "GREGORY B. LAWRENCE",
+    "ARTHUR J. BULGER",
+    "THOMAS J. BUTLER",
+    "CHRISTOPHER S. CRONAN",
+    "CHRISTOPHER EAGAR",
+    "KATHLEEN F. LAMBERT",
+    "GENE E. LIKENS",
+    "JOHN L. STODDARD",
+    "KATHLEEN C. WEATHERS"
+   ],
+   "year": 2001,
+   "container": "BioScience",
+   "volume": "51",
+   "issue": "3",
+   "pages": "180",
+   "url": "https://doi.org/10.1641/0006-3568(2001)051[0180:aditnu]2.0.co;2",
+   "read": "abstract",
+   "sha256": "9b170fcb18870c8f604f6a74b22b1483b6671bf4cdb442be3476f058866f6c4a",
+   "evidence": []
+  }
+ ]
+}

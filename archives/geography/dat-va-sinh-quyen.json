@@ -1,0 +1,84 @@
+{
+ "lesson": "dat-va-sinh-quyen",
+ "title": {
+  "vi": "Đất, độ ẩm giữ nước và sinh quyển",
+  "en": "Soil moisture and the biosphere"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "**Đất (thổ nhưỡng)** là hỗn hợp gồm hạt khoáng, chất hữu cơ (mùn), không khí và nước. Tỉ lệ thể tích các khe hở giữa hạt đất gọi là **độ rỗng** $\\phi$ — trong mô hình, ta xét loại đất tơi xốp có độ rỗng $\\phi = 0.5$ ($50\\%$ là khe rỗng).",
+   "en": "**Soil** is a porous mix of mineral grains, organic humus, air and water. The fraction of total volume taken up by empty spaces is **porosity** $\\phi$ — our model uses a loamy soil with $\\phi = 0.5$ ($50\\%$ pore space).",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "**Độ ẩm thể tích** $\\theta = \\frac{V_w}{V_{\\mathrm{bulk}}}$ là tỉ số giữa thể tích nước $V_w$ và tổng thể tích đất khối $V_{\\mathrm{bulk}}$; vì nước chỉ chứa được trong khe rỗng nên $\\theta$ nằm trong đoạn $[0, \\phi] = [0, 0.5]$.",
+   "en": "**Volumetric water content** $\\theta = \\frac{V_w}{V_{\\mathrm{bulk}}}$ is the ratio of water volume $V_w$ to bulk soil volume $V_{\\mathrm{bulk}}$; since water fills only pores, $\\theta$ stays within $[0, \\phi] = [0, 0.5]$.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Với tầng đất chứa rễ dày đều $L = 500\\,\\mathrm{mm}$ ($0.5\\,\\mathrm{m}$), tổng lượng nước giữ trong đất quy đổi thành độ sâu tương đương là $W = L\\theta$ (ví dụ $\\theta = 0.30 \\Rightarrow W = 150\\,\\mathrm{mm}$).",
+   "en": "Across a uniform root zone of depth $L = 500\\,\\mathrm{mm}$ ($0.5\\,\\mathrm{m}$), equivalent stored water depth is $W = L\\theta$ (for example, $\\theta = 0.30 \\Rightarrow W = 150\\,\\mathrm{mm}$).",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Nhiệt độ cùng nguồn nước trong đất định hình các **quần xã sinh vật** lớn của sinh quyển: đủ ẩm và ấm tạo **rừng mưa nhiệt đới**, ẩm vừa theo mùa tạo **đồng cỏ / xavan**, còn thiếu nước kéo dài tạo **hoang mạc**.",
+   "en": "Temperature and soil water together govern Earth's major **biomes**: warm and wet yields **tropical rainforest**, seasonal moderate moisture favours **grasslands**, and persistent scarcity produces **deserts**.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "31.2 The Soil - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/31-2-the-soil",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "fd66350bd636659d4235e29a826167141027af3de1c466fa510e471ff62e5263",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Soil consists of these major components (Figure 31.6): inorganic mineral matter, about 40 to 45 percent of the soil volume organic matter, about 5 percent of the soil volume water and air, about 50 percent of the soil volume"
+    },
+    {
+     "point": 1,
+     "quote": "About one-half of the pore space should contain water, and the other half should contain air."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "44.5 Climate and the Effects of Global Climate Change - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/44-5-climate-and-the-effects-of-global-climate-change",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "7d515303ccf9787d782ba6bfad8413aa12b203176b0f5b63f676819f7db9c7ca",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "The climate of a biome is characterized by having consistent seasonal temperature and rainfall ranges."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "A Closed‐form Equation for Predicting the Hydraulic Conductivity of Unsaturated Soils",
+   "authors": [
+    "M. Th. van Genuchten"
+   ],
+   "year": 1980,
+   "container": "Soil Science Society of America Journal",
+   "volume": "44",
+   "issue": "5",
+   "pages": "892-898",
+   "url": "https://doi.org/10.2136/sssaj1980.03615995004400050002x",
+   "read": "abstract",
+   "sha256": "c354329a8bc53854cef39f72abc1fb2e4bbbce5b571bc720e388b01248b27dfa",
+   "evidence": []
+  }
+ ]
+}

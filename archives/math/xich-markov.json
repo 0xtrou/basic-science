@@ -1,0 +1,72 @@
+{
+ "lesson": "xich-markov",
+ "title": {
+  "vi": "Xích Markov",
+  "en": "Markov chains"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Xích Markov là dãy trạng thái mà xác suất của trạng thái kế tiếp chỉ phụ thuộc vào trạng thái hiện tại, không phụ thuộc các ngày trước đó.",
+   "en": "A Markov chain is a sequence of states in which the chance of the next state depends only on the current state, not on earlier days.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Mỗi bước, phân phối xác suất hiện tại được nhân với **ma trận chuyển**; mỗi hàng của ma trận có tổng bằng $1$.",
+   "en": "Each step multiplies the current distribution by the **transition matrix**; every row of that matrix sums to $1$.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Với xác suất nắng là $0.8$ sau một ngày nắng và $0.4$ sau một ngày mưa, nếu hôm nay nắng thì sau $3$ ngày xác suất nắng là $0.688$.",
+   "en": "With a sunny-after-sunny chance of $0.8$ and a sunny-after-rainy chance of $0.4$, a sunny today gives a sunny chance of $0.688$ after $3$ days.",
+   "kind": "example"
+  },
+  {
+   "n": 4,
+   "vi": "Sau nhiều bước, xác suất nắng tiến về $\\frac{2}{3}$ dù bắt đầu từ nắng hay mưa, vì phần lệch đi theo $0.4^n$ giảm rất nhanh.",
+   "en": "After many steps the chance of sun approaches $\\frac{2}{3}$ whether you start sunny or rainy, because the gap shrinks like $0.4^n$.",
+   "kind": "general"
+  },
+  {
+   "n": 5,
+   "vi": "Mức $\\frac{2}{3}$ là **phân phối dừng**: đó là tỉ lệ các ngày nắng về lâu dài, không phải dấu hiệu thời tiết đã ngừng thay đổi.",
+   "en": "The level $\\frac{2}{3}$ is the **stationary distribution**: the long-run share of sunny days, not a sign that the weather has stopped changing.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "Markov Chain",
+   "url": "https://mathworld.wolfram.com/MarkovChain.html",
+   "read": "full text",
+   "sha256": "bc92d9c018c456936de29008193dd82d8373dcce793b813102765b00d5843838",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A Markov chain is a collection of random variables {X_t} (where the index t runs through 0, 1, ...) having the property that, given the present, the future is conditionally independent of the past."
+    },
+    {
+     "point": 2,
+     "quote": "For an initial distribution written as a row vector pi_0 , the distribution after n steps is pi_0P^n , and (P^n)_(ij) is the n -step transition probability from i to j (Grinstead and Snell 1997, pp. 406–408)."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Transition Matrix",
+   "url": "https://mathworld.wolfram.com/TransitionMatrix.html",
+   "read": "full text",
+   "sha256": "4507efb0288976bc980590ebefde1436bd43e2f6cc694acd053969a1b8965f2e",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Under the row convention, p_(ij) is the probability of moving from state i to state j , so each row sums to 1 and P is a stochastic matrix."
+    }
+   ]
+  }
+ ]
+}

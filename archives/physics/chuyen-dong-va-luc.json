@@ -1,0 +1,158 @@
+{
+ "lesson": "chuyen-dong-va-luc",
+ "title": {
+  "vi": "Chuyển động, lực và ma sát",
+  "en": "Motion, force and friction"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Tốc độ trung bình là quãng đường chia cho thời gian: $v = \\frac{s}{t}$. Lực không cần để duy trì chuyển động thẳng đều; lực làm **thay đổi** vận tốc.",
+   "en": "Average speed is distance divided by time: $v = \\frac{s}{t}$. No force is needed to keep moving straight at steady speed; a force **changes** velocity.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Định luật II Niutơn: $a = \\frac{F}{m}$ (hay $F = m a$), với $F$ là hợp lực. Hợp lực càng lớn thì gia tốc càng lớn; khối lượng càng lớn thì vận tốc càng khó đổi.",
+   "en": "Newton's second law: $a = \\frac{F}{m}$ (or $F = m a$), where $F$ is the net force. A bigger net force produces a larger acceleration; a larger mass resists velocity change more.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Ma sát nghỉ bằng $0$ khi chưa có lực kéo và tự tăng bằng đúng lực kéo cho tới mức cực đại $f_s \\le \\mu_s N$; khi vật đã trượt, ma sát trượt là $f_k = \\mu N$.",
+   "en": "Static friction is $0$ when no pull acts and matches the pull up to a maximum $f_s \\le \\mu_s N$; once sliding, kinetic friction is $f_k = \\mu N$.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Khối lượng ($\\mathrm{kg}$) khác trọng lượng ($P = m g$, đơn vị $\\mathrm{N}$). Rơi tự do gần mặt đất có cùng gia tốc $g \\approx$ {q:luc-g}.",
+   "en": "Mass ($\\mathrm{kg}$) differs from weight ($P = m g$, in $\\mathrm{N}$). Near the ground, all objects in free fall share the same acceleration $g \\approx$ {q:luc-g}.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Friction of ice on ice",
+   "authors": [
+    "Erland M. Schulson",
+    "Andrew L. Fortt"
+   ],
+   "year": 2012,
+   "container": "Journal of Geophysical Research: Solid Earth",
+   "volume": "117",
+   "issue": "B12",
+   "pages": "2012JB009219",
+   "url": "https://doi.org/10.1029/2012jb009219",
+   "read": "abstract",
+   "sha256": "ca11154dc14998bd74a268c494e14ea3b9a0fec0af3e6461918bd7dbb65e310b",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "Sliding obeys Coulomb’s law: the shear stress is directly proportional to the normal stress across the interface, while cohesion offers little contribution to frictional resistance."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "3.2 Instantaneous Velocity and Speed - University Physics Volume 1",
+   "url": "https://openstax.org/books/university-physics-volume-1/pages/3-2-instantaneous-velocity-and-speed",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "7b92df10fe7b161c6296fe02ce2b46fb7831c9ce8a7d19de3f8e105f577382df",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "We can calculate the average speed by finding the total distance traveled divided by the elapsed time:"
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "3.5 Free Fall - University Physics Volume 1",
+   "url": "https://openstax.org/books/university-physics-volume-1/pages/3-5-free-fall",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "58fe2f773c8bea739b8bee0fca92afd5ac6c071112f49707c98b6b0b44be7fb6",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "The most remarkable and unexpected fact about falling objects is that if air resistance and friction are negligible, then in a given location all objects fall toward the center of Earth with the same constant acceleration, independent of their mass."
+    },
+    {
+     "point": 4,
+     "quote": "Although g varies from 9.78 m/s2 to 9.83 m/s2, depending on latitude, altitude, underlying geological formations, and local topography, let’s use an average value of 9.8 m/s2 rounded to two significant figures in this text unless specified otherwise."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "5.2 Newton's First Law - University Physics Volume 1",
+   "url": "https://openstax.org/books/university-physics-volume-1/pages/5-2-newtons-first-law",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "fb7e9f2a1c1210f233e7b5bc9beabc1afae255a615afde35eb989738f78d999f",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Rather than contradicting our experience, Newton’s first law says that there must be a cause for any change in velocity (a change in either magnitude or direction) to occur."
+    },
+    {
+     "point": 1,
+     "quote": "This cause is a net external force, which we defined earlier in the chapter."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "5.3 Newton's Second Law - University Physics Volume 1",
+   "url": "https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "1cb1f2ee8bceb59b06a5d65a4ebfa4084a5f63d40817a905a81002b41204973c",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The acceleration of a system is directly proportional to and in the same direction as the net external force acting on the system and is inversely proportional to its mass."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "5.4 Mass and Weight - University Physics Volume 1",
+   "url": "https://openstax.org/books/university-physics-volume-1/pages/5-4-mass-and-weight",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "1af29cb5c217455a1bd159992a6c5c77598f20540b4c659a7ae9b1d0dc6c2d42",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "In scalar form, we can write w=mg."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "6.2 Friction - University Physics Volume 1",
+   "url": "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "653a9c2fbd78794ae73234b3ce4671072b5640dc162da89c65cb530179e01dc5",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "Static friction is a responsive force that increases to be equal and opposite to whatever force is exerted, up to its maximum limit."
+    },
+    {
+     "point": 3,
+     "quote": "In the interval from 0 to when the magnitude of f equals f sub s max, the graph is a straight line described by f sub s equals F."
+    },
+    {
+     "point": 3,
+     "quote": "This is the kinetic region in which the magnitude of f is f sub k which is also equal to mu sub k times N."
+    }
+   ]
+  }
+ ]
+}

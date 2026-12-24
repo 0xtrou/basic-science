@@ -1,0 +1,69 @@
+{
+ "lesson": "euler-rungekutta-va-sai-so",
+ "title": {
+  "vi": "Euler, Runge–Kutta và sai số",
+  "en": "Euler and Runge–Kutta errors"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Phương pháp Euler bước thẳng theo độ dốc đầu bước nên sai số cục bộ cỡ $O(h^2)$. Phương pháp Runge–Kutta trung điểm dự đoán độ dốc ở giữa bước nên triệt tiêu hạng $h^2$, đẩy sai số cục bộ xuống $O(h^3)$ với nghiệm trơn.",
+   "en": "Euler’s method steps using only the starting slope, incurring $O(h^2)$ local error. Midpoint Runge–Kutta samples the slope halfway across the step, canceling the $h^2$ term and shrinking local error to $O(h^3)$ for smooth solutions.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$y'=y,\\ y(0)=1:\\quad y_E(h)=1+h,\\quad y_M(h)=1+h+\\frac{h^2}{2}$",
+   "en": "$y'=y,\\ y(0)=1:\\quad y_E(h)=1+h,\\quad y_M(h)=1+h+\\frac{h^2}{2}$",
+   "kind": "example"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "Runge-Kutta Method",
+   "url": "https://mathworld.wolfram.com/Runge-KuttaMethod.html",
+   "read": "full text",
+   "sha256": "bd38fca741f6c802e0c05689dfd45fb8dac9c5d1d246d0af2887a8145a8337a3",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "One second-order formula uses a trial step at the midpoint of an interval to cancel out lower-order error terms:"
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Convergence and stability in the numerical integration of ordinary differential equations",
+   "authors": [
+    "Germund Dahlquist"
+   ],
+   "year": 1956,
+   "container": "MATHEMATICA SCANDINAVICA",
+   "volume": "4",
+   "pages": "33",
+   "url": "https://doi.org/10.7146/math.scand.a-10454",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Coefficients for the study of Runge-Kutta integration processes",
+   "authors": [
+    "J. C. Butcher"
+   ],
+   "year": 1963,
+   "container": "Journal of the Australian Mathematical Society",
+   "volume": "3",
+   "issue": "2",
+   "pages": "185-201",
+   "url": "https://doi.org/10.1017/s1446788700027932",
+   "read": "full text",
+   "textUrl": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/457E8B0413C29B9D7BBCD7D2A45A23D5/S1446788700027932a.pdf/div-class-title-coefficients-for-the-study-of-runge-kutta-integration-processes-div.pdf",
+   "license": null,
+   "sha256": "d43f0ff019f3594399636a16f487c054ea1dfda2a40b1719b7948ed7703b7d5b",
+   "evidence": []
+  }
+ ]
+}

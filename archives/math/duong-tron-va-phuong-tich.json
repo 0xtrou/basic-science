@@ -1,0 +1,41 @@
+{
+ "lesson": "duong-tron-va-phuong-tich",
+ "title": {
+  "vi": "Đường tròn và phương tích",
+  "en": "Power of a point"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Từ điểm ngoài đường tròn, hai tam giác tạo bởi tiếp tuyến và cát tuyến đồng dạng nên tích hai đoạn không đổi.",
+   "en": "From an exterior point the tangent and secant form similar triangles, giving a constant product.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$PO\\ge r\\Rightarrow PT^2=PA\\cdot PB=PO^2-r^2$",
+   "en": "$PO\\ge r\\Rightarrow PT^2=PA\\cdot PB=PO^2-r^2$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "Circle Power",
+   "url": "https://mathworld.wolfram.com/CirclePower.html",
+   "read": "full text",
+   "sha256": "194e06bef3c72bf598fb2c7498b89b456f57d9dfd7b5cebeddf5afdabaa5546b",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Amazingly, p (sometimes written k^2 ) is independent of the choice of the line APQ (Coxeter 1969, p. 81)."
+    },
+    {
+     "point": 2,
+     "quote": "If P is outside the circle, its power is positive and equal to the square of the length of the segment PQ from P to the tangent Q to the circle through P , p=PQ^2=d^2-r^2."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "lesson": "he-sinh-thai",
+ "title": {
+  "vi": "Hệ sinh thái và quần thể",
+  "en": "Ecosystems and populations"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Hệ sinh thái gồm quần xã sinh vật và môi trường vô sinh: thực vật quang hợp, động vật tiêu thụ, vi khuẩn và nấm phân giải.",
+   "en": "An ecosystem is a community of organisms plus its non-living surroundings: plants photosynthesise, animals consume, and bacteria and fungi decompose.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Năng lượng đi một chiều qua chuỗi thức ăn và hao hụt lớn ở mỗi bậc: chỉ khoảng $10\\%$ được truyền lên, nên tháp năng lượng thu hẹp dần.",
+   "en": "Energy flows one way through a food chain and is largely lost at each level: only about $10\\%$ passes up, so the pyramid narrows.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Vì vậy chuỗi thức ăn thường chỉ có $4$ đến $5$ bậc; vật chất thì quay vòng còn năng lượng thì không.",
+   "en": "Because of this, food chains usually have only $4$ to $5$ levels; matter cycles, but energy does not.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Quần thể tăng theo đường chữ S: nhanh lúc đầu rồi chững lại ở sức chứa $K$ của môi trường.",
+   "en": "Populations grow in an S-shaped curve: fast at first, then levelling off at the environment's carrying capacity $K$.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "45.3 Environmental Limits to Population Growth - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/45-3-environmental-limits-to-population-growth",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "97fb4f4c64d64e4d4fff7cdbee58547396f68f86711129de13d28e5004c7db74",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "In logistic growth, population expansion decreases as resources become scarce, and it levels off when the carrying capacity of the environment is reached, resulting in an S-shaped curve."
+    },
+    {
+     "point": 4,
+     "quote": "Finally, growth levels off at the carrying capacity of the environment, with little change in population size over time."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "46.1 Ecology of Ecosystems - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/46-1-ecology-of-ecosystems",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "accac20a0ab38767101428ef106ebb2fae8728db45b81e38fbef090d53098143",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "For example, in a meadow ecosystem, plants may support a grazing food web of different organisms, primary and other levels of consumers, while at the same time supporting a detrital food web of bacteria, fungi, and detrivorous invertebrates feeding off dead plants and animals."
+    },
+    {
+     "point": 1,
+     "quote": "An ecosystem is a community of living organisms and their interactions with their abiotic (nonliving) environment."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "46.2 Energy Flow through Ecosystems - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "5fd810178ae9eb0ec39d3a49c93239c830c8bd79c44f3463a7bae8ae54bebbb9",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "The low efficiency of energy transfer between trophic levels is usually the major factor that limits the length of food chains observed in a food web."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "The Trophic‐Dynamic Aspect of Ecology",
+   "authors": [
+    "Raymond L. Lindeman"
+   ],
+   "year": 1942,
+   "container": "Ecology",
+   "volume": "23",
+   "issue": "4",
+   "pages": "399-417",
+   "url": "https://doi.org/10.2307/1930126",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

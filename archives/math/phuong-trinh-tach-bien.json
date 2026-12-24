@@ -1,0 +1,57 @@
+{
+ "lesson": "phuong-trinh-tach-bien",
+ "title": {
+  "vi": "Phương trình tách biến",
+  "en": "Separable equations"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Khi $y'=g(t)h(y)$, ta tách mọi biểu thức chứa $y$ sang một vế và $t$ sang vế kia rồi tích phân cả hai vế. Luôn kiểm tra riêng các nghiệm hằng làm $h(y)=0$ trước khi chia.",
+   "en": "When $y'=g(t)h(y)$, gather all $y$-terms on one side and $t$-terms on the other, then integrate both sides. Always check constant equilibrium solutions where $h(y)=0$ before dividing.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$y'=-ky,\\quad y(0)=y_0\\Rightarrow y(t)=y_0e^{-kt}$",
+   "en": "$y'=-ky,\\quad y(0)=y_0\\Rightarrow y(t)=y_0e^{-kt}$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Notes on Diffy Qs: Differential Equations for Engineers",
+   "authors": [
+    "Jiří Lebl"
+   ],
+   "year": 2026,
+   "url": "https://www.jirka.org/diffyqs/diffyqs.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "82110f69bacf50e48075fa04f7cdd8ac5cdd1bc3960c1d4f4038419b37ac81d9",
+   "copy": "library/books/jirka-org-diffyqs-diffyqs.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Both sides now look like something we can integrate. We obtain",
+     "page": 33
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Separable Differential Equation",
+   "url": "https://mathworld.wolfram.com/SeparableDifferentialEquation.html",
+   "read": "full text",
+   "sha256": "d4055fed7f56dca0a48e0101b55b14e68d94b254d14bdc8f57ab5282dde4b74b",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Solutions for which h(y)=0 must be checked separately because division by h(y) can remove constant solutions."
+    }
+   ]
+  }
+ ]
+}

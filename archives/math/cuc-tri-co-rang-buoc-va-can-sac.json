@@ -1,0 +1,44 @@
+{
+ "lesson": "cuc-tri-co-rang-buoc-va-can-sac",
+ "title": {
+  "vi": "Cực trị có ràng buộc và cận sắc",
+  "en": "Sharp bounds under constraints"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Một cận chỉ cho cực trị khi có điểm khả thi đạt cận. Dùng Cauchy–Schwarz trên đường tròn đơn vị.",
+   "en": "A bound yields a maximum only when a feasible point attains it. Apply Cauchy–Schwarz on the unit circle.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$x^2+y^2=1\\Rightarrow \\lvert 3x+4y\\rvert\\le\\sqrt{3^2+4^2}=5$",
+   "en": "$x^2+y^2=1\\Rightarrow \\lvert 3x+4y\\rvert\\le\\sqrt{3^2+4^2}=5$",
+   "kind": "example"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Linear Algebra",
+   "authors": [
+    "Jim Hefferon"
+   ],
+   "year": 2020,
+   "url": "https://jheffero.w3.uvm.edu/linearalgebra/book.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "44893828e0f0abe29b8fe7420a4d08ab7766d22d3ce2a4805aece1344e572907",
+   "copy": "library/books/jheffero-w3-uvm-edu-linearalgebra-book.pdf",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "For any ~u,~v ∈ Rn , | ~u • ~v | ⩽ | ~u | |~v | with equality if and only if one vector is a scalar multiple of the other.",
+     "page": 55
+    }
+   ]
+  }
+ ]
+}

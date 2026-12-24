@@ -1,0 +1,260 @@
+{
+ "lesson": "sinh-san-nguoi",
+ "title": {
+  "vi": "Sinh sản và phát triển ở người",
+  "en": "Human reproduction and development"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Thụ tinh thường xảy ra ở ống dẫn trứng. Một tinh trùng mang $23$ nhiễm sắc thể kết hợp với trứng mang $23$, thành hợp tử có $46$.",
+   "en": "Fertilisation usually happens in the fallopian tube. One sperm carrying $23$ chromosomes joins an egg carrying $23$, forming a zygote with $46$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Phôi làm tổ ở tử cung khoảng $8$ đến $10$ ngày sau rụng trứng. Thai phát triển khoảng $38$ tuần kể từ thụ tinh, tương đương $40$ tuần tính từ kì kinh cuối.",
+   "en": "The embryo implants in the uterus about $8$ to $10$ days after ovulation. The pregnancy develops for about $38$ weeks from fertilisation, which is $40$ weeks counted from the last period.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "FSH giúp nang trứng phát triển, LH kích thích rụng trứng, còn estrogen và progesterone làm niêm mạc tử cung dày lên để đón phôi.",
+   "en": "FSH helps the egg follicle develop, LH triggers ovulation, and oestrogen and progesterone thicken the uterine lining to receive an embryo.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Ngày rụng trứng thay đổi nhiều giữa các chu kì, nên thụ thai là chuyện của xác suất trong một khoảng thời gian, không phải một ngày cố định.",
+   "en": "The day of ovulation changes a lot between cycles, so conception is a matter of probability over a span of time, not a fixed day.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Timing of Sexual Intercourse in Relation to Ovulation — Effects on the Probability of Conception, Survival of the Pregnancy, and Sex of the Baby",
+   "authors": [
+    "Allen J. Wilcox",
+    "Clarice R. Weinberg",
+    "Donna D. Baird"
+   ],
+   "year": 1995,
+   "container": "New England Journal of Medicine",
+   "volume": "333",
+   "issue": "23",
+   "pages": "1517-1521",
+   "url": "https://doi.org/10.1056/nejm199512073332301",
+   "read": "abstract",
+   "sha256": "c50713d32ccbfd2d9f613eece37a212bb2f69c052ed18c018b132709852fb3c4",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "The probability of conception ranged from 0.10 when intercourse occurred five days before ovulation to 0.33 when it occurred on the day of ovulation itself."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Time of Implantation of the Conceptus and Loss of Pregnancy",
+   "authors": [
+    "Allen J. Wilcox",
+    "Donna Day Baird",
+    "Clarice R. Weinberg"
+   ],
+   "year": 1999,
+   "container": "New England Journal of Medicine",
+   "volume": "340",
+   "issue": "23",
+   "pages": "1796-1799",
+   "url": "https://doi.org/10.1056/nejm199906103402304",
+   "read": "abstract",
+   "sha256": "baed0934c41a5ffbda609ddda6eb40c2b452fad9f12539dcedfc8d52de94e9ad",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "In most successful human pregnancies, the conceptus implants 8 to 10 days after ovulation."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "The timing of the \"fertile window\" in the menstrual cycle: day specific estimates from a prospective study",
+   "authors": [
+    "A. J Wilcox"
+   ],
+   "year": 2000,
+   "container": "BMJ",
+   "volume": "321",
+   "issue": "7271",
+   "pages": "1259-1262",
+   "url": "https://doi.org/10.1136/bmj.321.7271.1259",
+   "read": "abstract",
+   "sha256": "e578b4f5e9a6da26bfc148e8d43d5546e3497dff7ba069d41031c5f76f9dfbeb",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "Women should be advised that the timing of their fertile window can be highly unpredictable, even if their cycles are usually regular."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Periconception window: advising the pregnancy-planning couple",
+   "authors": [
+    "Germaine M.B. Louis",
+    "Maureen A. Cooney",
+    "Courtney D. Lynch",
+    "Alexis Handal"
+   ],
+   "year": 2008,
+   "container": "Fertility and Sterility",
+   "volume": "89",
+   "issue": "2",
+   "pages": "e119-e121",
+   "url": "https://doi.org/10.1016/j.fertnstert.2007.12.043",
+   "read": "abstract",
+   "sha256": "212d69b9d41765d8c7db212a494c0abef5a12c797f5cdd2cb2f608442a13be93",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "In advising the pregnancy-planning couple, it is of paramount importance that couples have knowledge of the timing of the fertile window to ensure that intercourse occurs on days with the maximum probability of pregnancy."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "A survival analysis approach to modeling human fecundity",
+   "authors": [
+    "Rajeshwari Sundaram",
+    "Alexander C. McLain",
+    "Germaine M. Buck Louis"
+   ],
+   "year": 2011,
+   "container": "Biostatistics",
+   "volume": "13",
+   "issue": "1",
+   "pages": "4-17",
+   "url": "https://doi.org/10.1093/biostatistics/kxr015",
+   "read": "abstract",
+   "sha256": "b6d9ea270b7aa839e2a7b7da25fe22f5d340bb29c9106982803b22078099afdd",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "This approach combines both the survival and the hierarchical models allowing investigators to obtain the distribution of TTP and day-specific probabilities during the fertile window in a single model."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "When the Embryo Meets the Endometrium: Identifying the Features Required for Successful Embryo Implantation",
+   "authors": [
+    "Valentina Lacconi",
+    "Micol Massimiani",
+    "Ilenia Carriero",
+    "Claudia Bianco",
+    "Carlo Ticconi",
+    "Valentina Pavone",
+    "Alessandra Alteri",
+    "Ludovico Muzii",
+    "Rocco Rago",
+    "Valerio Pisaturo",
+    "Luisa Campagnolo"
+   ],
+   "year": 2024,
+   "container": "International Journal of Molecular Sciences",
+   "volume": "25",
+   "issue": "5",
+   "pages": "2834",
+   "url": "https://doi.org/10.3390/ijms25052834",
+   "read": "full text",
+   "textUrl": "https://europepmc.org/articles/PMC10931638",
+   "license": "cc by",
+   "sha256": "60ce11d150610c8b9334b1e7a5294dd45fdb3c7510692d305e17655d0721a6dd",
+   "copy": "library/papers/10-3390-ijms25052834.xml",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "During the secretory phase, high levels of P4 drive the endometrium into a receptive state ready to receive the blastocyst [119], and the endometrial thickness reaches its maximum of about 16–18 mm."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "43.3 Human Reproductive Anatomy and Gametogenesis - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/43-3-human-reproductive-anatomy-and-gametogenesis",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "2256eb09a38bc32ccad9649fadc497320c93620e1301a3127e720341d47ffd86",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Fertilization usually takes place within the oviducts and the developing embryo is moved toward the uterus for development."
+    },
+    {
+     "point": 1,
+     "quote": "If the secondary oocyte is fertilized, the cell continues through the meiosis II, producing a second polar body and a fertilized egg containing all 46 chromosomes of a human being, half of them coming from the sperm."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "43.4 Hormonal Control of Human Reproduction - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/43-4-hormonal-control-of-human-reproduction",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "37795f9c232cbe1a62c9e5ff3b160ecc4a5b836780ed3118fb23721ff5e02b22",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "In females, FSH stimulates development of egg cells, called ova, which develop in structures called follicles."
+    },
+    {
+     "point": 3,
+     "quote": "The spike in LH causes ovulation: the most mature follicle, like that shown in Figure 43.16, ruptures and releases its egg."
+    },
+    {
+     "point": 3,
+     "quote": "Estradiol and progesterone secreted from the corpus luteum cause the endometrium to thicken."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "43.5 Human Pregnancy and Birth - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/43-5-human-pregnancy-and-birth",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "cea059713373ef466fb0f0fe97dfc6feff00428dea2b767e2275ea1bbc499c26",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The length of time of gestation varies among animals, but is very similar among the great apes: human gestation is 266 days, while chimpanzee gestation is 237 days, a gorilla’s is 257 days, and orangutan gestation is 260 days long."
+    },
+    {
+     "point": 2,
+     "quote": "Around day eight or nine the blastocyst implants in the wall of the uterus, with the inner cell mass facing the wall."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "43.6 Fertilization and Early Embryonic Development - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/43-6-fertilization-and-early-embryonic-development",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "b5f2dfa9a9e4728de8b405df45b1414b1f12486602e487554c044ccdd4c994f2",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The egg and sperm each contain one set of chromosomes."
+    },
+    {
+     "point": 1,
+     "quote": "The nuclear membranes of the egg and sperm break down and the two haploid genomes condense to form a diploid genome."
+    }
+   ]
+  }
+ ]
+}

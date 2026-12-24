@@ -1,0 +1,85 @@
+{
+ "lesson": "dinh-ly-pytago",
+ "title": {
+  "vi": "Định lý Pytago",
+  "en": "The Pythagorean theorem"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Trong tam giác vuông, bình phương cạnh huyền bằng tổng bình phương hai cạnh góc vuông: $c^2 = a^2 + b^2$.",
+   "en": "In a right triangle, the square of the hypotenuse equals the sum of the squares of the two legs: $c^2 = a^2 + b^2$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Định lý đảo cũng đúng: nếu ba cạnh thỏa $c^2 = a^2 + b^2$ thì góc đối diện cạnh $c$ là góc vuông. Nhờ vậy ba số đo đủ để kiểm tra một góc.",
+   "en": "The converse also holds: if three sides satisfy $c^2 = a^2 + b^2$, the angle opposite $c$ is a right angle. So three measurements are enough to test a corner.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Bộ ba $3$, $4$, $5$ thỏa $3^2 + 4^2 = 5^2$, nên góc giữa hai cạnh $3$ và $4$ là góc vuông.",
+   "en": "The triple $3$, $4$, $5$ satisfies $3^2 + 4^2 = 5^2$, so the angle between the sides $3$ and $4$ is a right angle.",
+   "kind": "example"
+  },
+  {
+   "n": 4,
+   "vi": "Cạnh huyền luôn là cạnh dài nhất, đối diện góc vuông. Không cạnh nào được chọn làm $c$ tùy ý.",
+   "en": "The hypotenuse is always the longest side, opposite the right angle. The letter $c$ cannot be assigned to any side at will.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "9.3 Use Properties of Angles, Triangles, and the Pythagorean Theorem - Prealgebra 2e",
+   "url": "https://openstax.org/books/prealgebra-2e/pages/9-3-use-properties-of-angles-triangles-and-the-pythagorean-theorem",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "3a4761ad040a224324c9cecc9534610cf11a1a023d6675bb9a7346bbe201c14e",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "This image demonstrates the Pythagorean triple (3,4,5) with a step-by-step verification that 3^2 + 4^2 = 5^2, resulting in 9 + 16 = 25 and finally 25 = 25."
+    },
+    {
+     "point": 4,
+     "quote": "The side of the triangle opposite the 90° angle is called the hypotenuse, and the other two sides are called the legs."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "10.8 Right Triangle Trigonometry - Contemporary Mathematics",
+   "url": "https://openstax.org/books/contemporary-mathematics/pages/10-8-right-triangle-trigonometry",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "e190d30be5f8d884fe4004a175b1893172cd42a4fb09b0457a8c97eacd2a7045",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "We see that the shortest side is opposite the smallest angle, and the longest side, the hypotenuse, will always be opposite the right angle."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Pythagorean theorem - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Pythagorean_theorem",
+   "read": "full text",
+   "sha256": "f9fc9874c5317fa1203dd337c41b91b2b5fa63e151b7ee97f9232e5b41c41738",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The square of the hypotenuse of a right-angled triangle is equal to the sum of the squares of the catheti."
+    },
+    {
+     "point": 2,
+     "quote": "The theorem converse to the Pythagorean theorem is also true: If the square of a side of a triangle is equal to the sum of the squares of the other two sides, then that triangle is right-angled."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "lesson": "khi-quyen",
+ "title": {
+  "vi": "Khí quyển: áp suất và nhiệt độ theo độ cao",
+  "en": "The atmosphere: pressure and temperature with height"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Khí quyển là lớp khí bao quanh Trái Đất gồm nhiều tầng; mọi thời tiết (mây, mưa, gió) diễn ra ở **tầng đối lưu** sát mặt đất (cao khoảng $8$–$16\\,\\mathrm{km}$), còn **tầng bình lưu** phía trên chứa lớp ôzôn chắn tia cực tím.",
+   "en": "Earth's atmosphere is layered: nearly all weather happens in the lowest layer, the **troposphere** ($8$–$16\\,\\mathrm{km}$ thick), while the **stratosphere** above holds the protective ozone layer.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Áp suất khí quyển tại độ cao $z$ là trọng lượng cột khí phía trên đè xuống; càng lên cao không khí càng loãng nên áp suất giảm theo hàm mũ: $p(z) = p_0 e^{-z/H}$.",
+   "en": "Air pressure at altitude $z$ is the weight of overlying air; because air thins out as pressure drops, pressure decays exponentially: $p(z) = p_0 e^{-z/H}$.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Với áp suất chuẩn mực nước biển $p_0 = 1013\\,\\mathrm{hPa}$ và **độ cao đặc trưng** $H = 8\\,\\mathrm{km}$, cứ lên cao $8\\,\\mathrm{km}$ thì áp suất chỉ còn $e^{-1} \\approx 37\\%$ (khoảng $372.66\\,\\mathrm{hPa}$).",
+   "en": "With sea-level pressure $p_0 = 1013\\,\\mathrm{hPa}$ and **scale height** $H = 8\\,\\mathrm{km}$, every $8\\,\\mathrm{km}$ of climb cuts pressure to $e^{-1} \\approx 37\\%$ (about $372.66\\,\\mathrm{hPa}$).",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Trong tầng đối lưu, nhiệt độ giảm trung bình **$6.5^\\circ\\mathrm{C}$ mỗi $1\\,\\mathrm{km}$** (suất giảm nhiệt độ theo độ cao), vì không khí nhận nhiệt chủ yếu từ mặt đất ấm và nguội đi khi giãn nở ở áp suất thấp.",
+   "en": "In the troposphere, temperature drops by about **$6.5^\\circ\\mathrm{C}$ per $1\\,\\mathrm{km}$** (the environmental lapse rate), because air is warmed mostly from the ground below and cools as it expands into lower pressure.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "8.3 Earth’s Atmosphere - Astronomy 2e",
+   "url": "https://openstax.org/books/astronomy-2e/pages/8-3-earths-atmosphere",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "e881c87b3d6d546b234334a7458e5832f1c0b5b3f9326c4412e6a23c376fd8ce",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "Within this region—called the troposphere—warm air, heated by the surface, rises and is replaced by descending currents of cooler air; this is an example of convection."
+    },
+    {
+     "point": 4,
+     "quote": "Within the troposphere, temperature decreases rapidly with increasing elevation to values near 50 °C below freezing at its upper boundary, where the stratosphere begins."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "14.1 Fluids, Density, and Pressure - University Physics Volume 1",
+   "url": "https://openstax.org/books/university-physics-volume-1/pages/14-1-fluids-density-and-pressure",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "e215f656aa839f059729d21c1f7cdf0d66edbbdde20bb51040c598fa5d78301d",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Thus, atmospheric pressure drops exponentially with height, since the y-axis is pointed up from the ground and y has positive values in the atmosphere above sea level."
+    },
+    {
+     "point": 3,
+     "quote": "The pressure drops by a factor of 1e when the height is 1α, which gives us a physical interpretation for α : The constant 1α is a length scale that characterizes how pressure varies with height and is often referred to as the pressure scale height."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Earth Atmosphere Model - Metric Units",
+   "url": "https://www.grc.nasa.gov/www/k-12/airplane/atmosmet.html",
+   "read": "full text",
+   "license": "US government work, public domain",
+   "sha256": "41ba7b0971d1f90bdc6731a571408bcee4f88ec8639eb7b35cfa2bb6ac393fe8",
+   "copy": "library/www-grc-nasa-gov/grc-nasa-gov-www-k-12-airplane-atmosmet-html.txt",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Therefore, air pressure decreases as we increase altitude."
+    },
+    {
+     "point": 2,
+     "quote": "The pressure of the air can be related to the weight of the air over a given location."
+    },
+    {
+     "point": 4,
+     "quote": "In the troposphere, the temperature decreases linearly and the pressure decreases exponentially."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Barometric Pressure at High Altitude: Revisiting West's Prediction Equation, and More",
+   "authors": [
+    "Chandrashekhar V. Apte"
+   ],
+   "year": 2023,
+   "container": "High Altitude Medicine & Biology",
+   "volume": "24",
+   "issue": "2",
+   "pages": "85-93",
+   "url": "https://doi.org/10.1089/ham.2022.0049",
+   "read": "abstract",
+   "sha256": "180990c5cad6ce07a869ee4b0214e8df71da3ad84b7a979a224f492d4be10a9b",
+   "evidence": []
+  }
+ ]
+}

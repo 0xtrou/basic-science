@@ -1,0 +1,78 @@
+{
+ "lesson": "phuong-trinh-chua-can-va-nghiem-ngoai-lai",
+ "title": {
+  "vi": "Phương trình chứa căn và nghiệm ngoại lai",
+  "en": "Radicals and extraneous solutions"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Trước khi bình phương phải buộc vế đối diện căn chính không âm. Bình phương xóa thông tin về dấu.",
+   "en": "Require the side opposite a principal square root to be nonnegative. Squaring loses sign information.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\sqrt{x+2}=x\\iff (x\\ge 0\\ \\land\\ x+2=x^2)$",
+   "en": "$\\sqrt{x+2}=x\\iff (x\\ge 0\\ \\land\\ x+2=x^2)$",
+   "kind": "example"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "2.6 Other Types of Equations - Algebra and Trigonometry 2e",
+   "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-6-other-types-of-equations",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "23efdcf4a39459cdb3224ac031be15d584b4b40a16407a20e1017293f0f3fabf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "These solutions are not due to a mistake in the solving method, but result from the process of raising both sides of an equation to a power."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "1.3 Radicals and Rational Exponents - Algebra and Trigonometry 2e",
+   "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/1-3-radicals-and-rational-exponents",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "d12e3ce1f2de2a0ea51c58d5c8733ad0b9db37e96a70d09780b47e1d5cdb7cdd",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The principal square root is the nonnegative number that when multiplied by itself equals"
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Square Root",
+   "url": "https://mathworld.wolfram.com/SquareRoot.html",
+   "read": "full text",
+   "sha256": "1aff47c60478e539684c4ed1f7e73c7bbfac3cd4443acd5f4286ad0935fa2115",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Any nonnegative real number x has a unique nonnegative square root r ; this is called the principal square root and is written r=x^(1/2) or r=sqrt(x) ."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Principal Square Root",
+   "url": "https://mathworld.wolfram.com/PrincipalSquareRoot.html",
+   "read": "full text",
+   "sha256": "48ac94607c8b0e064e259454b09a309e8e424d87300329fd6ce4011f0368e563",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "For a nonnegative real number, this is the unique nonnegative square root."
+    }
+   ]
+  }
+ ]
+}

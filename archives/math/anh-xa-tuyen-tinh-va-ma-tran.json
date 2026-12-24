@@ -1,0 +1,41 @@
+{
+ "lesson": "anh-xa-tuyen-tinh-va-ma-tran",
+ "title": {
+  "vi": "Ánh xạ tuyến tính và ma trận",
+  "en": "Linear maps and matrices"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Ảnh các vectơ cơ sở là các cột của ma trận. Tính tuyến tính mở rộng quy tắc ra mọi vectơ.",
+   "en": "Basis images form the matrix columns. Linearity extends this rule to every vector.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$T(x,y)=xT(e_1)+yT(e_2)$",
+   "en": "$T(x,y)=xT(e_1)+yT(e_2)$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "Linear Transformation",
+   "url": "https://mathworld.wolfram.com/LinearTransformation.html",
+   "read": "full text",
+   "sha256": "16c44996b58df211c50b579139d286f30edff1361d1273c22bf63697414477f3",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Note that when using the standard basis for R^n and R^m , the j th column corresponds to the image of the j th standard basis vector."
+    },
+    {
+     "point": 2,
+     "quote": "For a linear transformation from R^2 to R^2 , put u=T(1,0) and v=T(0,1) . Then T(x,y)=xu+yv ."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "lesson": "phuong-phap-newton-va-hoi-tu-dia-phuong",
+ "title": {
+  "vi": "Phương pháp Newton và hội tụ địa phương",
+  "en": "Newton iteration and local convergence"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Giao điểm của tiếp tuyến với trục hoành cho bước lặp mới. Gần nghiệm đơn của hàm trơn sai số thường giảm bậc hai.",
+   "en": "The tangent intercept gives the next iterate. Near a simple root of a sufficiently smooth function convergence is locally quadratic.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$x_{k+1}=x_k-\\frac{f(x_k)}{f'(x_k)}\\quad(f'(x_k)\\ne 0)$",
+   "en": "$x_{k+1}=x_k-\\frac{f(x_k)}{f'(x_k)}\\quad(f'(x_k)\\ne 0)$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "Newton's Method",
+   "url": "https://mathworld.wolfram.com/NewtonsMethod.html",
+   "read": "full text",
+   "sha256": "68a2ce7fce12554d2d6f4d3bcdb32fc4134296969f883eff83f16b04a03cf6a0",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Thus convergence is locally at least quadratic at a simple root under these hypotheses."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "DLMF: §3.8 Nonlinear Equations ‣ Areas ‣ Chapter 3 Numerical Methods",
+   "url": "https://dlmf.nist.gov/3.8",
+   "read": "full text",
+   "sha256": "52805d9de98ac34b939a00a9a7db0706507a25ac7277f840fc09b9dce7139b36",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "If ζ is a simple zero, then the iteration converges locally and quadratically."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Newton method - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Newton_method",
+   "read": "full text",
+   "sha256": "1dd615954e814d50a21167945c9b11c0bcb6af58c1cbc12670f6459ed976d3b6",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "If f is twice continuously differentiable, x∗ is a simple root of (1) and the initial approximation x0 lies sufficiently close to x∗, then Newton's method has quadratic convergence, that is, |xk+1−x∗|≤ c|xk−x∗|2, where c is a constant depending only on f and the initial approximation x0."
+    },
+    {
+     "point": 2,
+     "quote": "The successive approximations of Newton's method are computed by the formulas xk+1= xk−[f′(xk)]−1f(xk), k=0,1,….(2)"
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "The Newton-Kantorovich Theorem",
+   "authors": [
+    "J. M. Ortega"
+   ],
+   "year": 1968,
+   "container": "The American Mathematical Monthly",
+   "volume": "75",
+   "issue": "6",
+   "pages": "658",
+   "url": "https://doi.org/10.2307/2313800",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Historical Development of the Newton–Raphson Method",
+   "authors": [
+    "Tjalling J. Ypma"
+   ],
+   "year": 1995,
+   "container": "SIAM Review",
+   "volume": "37",
+   "issue": "4",
+   "pages": "531-551",
+   "url": "https://doi.org/10.1137/1037125",
+   "read": "abstract",
+   "sha256": "89305e24b23faafc00aa70b15d255413447fbf9accd64d67d160d8b3a85ba8b1",
+   "evidence": []
+  }
+ ]
+}

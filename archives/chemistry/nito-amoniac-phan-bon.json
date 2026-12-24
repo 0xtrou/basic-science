@@ -1,0 +1,243 @@
+{
+ "lesson": "nito-amoniac-phan-bon",
+ "title": {
+  "vi": "Nitơ, amoniac và phân bón",
+  "en": "Nitrogen, ammonia and fertiliser"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Nitơ trong không khí chưa dùng được ngay vì liên kết ba $\\mathrm{N \\equiv N}$ rất bền; cây hút đạm dưới dạng ion, thường là nitrat hoặc amoni.",
+   "en": "Nitrogen in air cannot be used directly because its triple bond $\\mathrm{N \\equiv N}$ is very strong; plants take up nitrogen as ions, usually nitrate or ammonium.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Quá trình Haber biến nitơ thành amoniac ở áp suất cao, nhiệt độ vừa phải và có chất xúc tác sắt; từ amoniac sản xuất được phân đạm.",
+   "en": "The Haber process turns nitrogen into ammonia at high pressure, moderate temperature and with an iron catalyst; ammonia is then used to make nitrogen fertiliser.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Urê $\\mathrm{CO(NH_2)_2}$ chứa khoảng $46.7\\%$ nitơ theo khối lượng, là một loại phân đạm phổ biến.",
+   "en": "Urea $\\mathrm{CO(NH_2)_2}$ is about $46.7\\%$ nitrogen by mass and is a common nitrogen fertiliser.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Bón quá nhiều đạm làm rễ cây mất nước do thẩm thấu, còn nitrat thừa trôi xuống hồ làm tảo phát triển quá mức.",
+   "en": "Too much fertiliser draws water out of roots by osmosis, and excess nitrate washed into lakes lets algae bloom.",
+   "kind": "general"
+  },
+  {
+   "n": 5,
+   "vi": "Vi khuẩn sống trong nốt sần rễ cây họ đậu cố định được nitơ mà không cần lò nung công nghiệp.",
+   "en": "Bacteria in root nodules of legumes fix nitrogen without any industrial furnace.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Low-Temperature Ammonia Synthesis on Iron Catalyst with an Electron Donor",
+   "authors": [
+    "Masashi Hattori",
+    "Natsuo Okuyama",
+    "Hiyori Kurosawa",
+    "Michikazu Hara"
+   ],
+   "year": 2023,
+   "container": "Journal of the American Chemical Society",
+   "volume": "145",
+   "issue": "14",
+   "pages": "7888-7897",
+   "url": "https://doi.org/10.1021/jacs.2c13015",
+   "read": "full text",
+   "textUrl": "https://europepmc.org/articles/PMC10103163",
+   "license": "cc by",
+   "sha256": "fe1b2242467601865fc9671d328bbee75134df5468bf75ba3e4014feab6c619d",
+   "copy": "library/papers/10-1021-jacs-2c13015.xml",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The operating temperature for the iron-based catalyst used in the present process exceeds 400 °C, which requires pressurization of the process to ∼20 MPa to obtain a yield of 30–40% at most."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Agritech to Tame the Nitrogen Cycle",
+   "authors": [
+    "Lisa Y. Stein"
+   ],
+   "year": 2023,
+   "container": "Cold Spring Harbor Perspectives in Biology",
+   "volume": "16",
+   "issue": "3",
+   "pages": "a041668",
+   "url": "https://doi.org/10.1101/cshperspect.a041668",
+   "read": "abstract",
+   "sha256": "09dbd605dd788ff17e008310389193baf756a02c7360858256d1a433827f6bad",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "The resulting increases in nitrate production and greenhouse gas (GHG) emissions have contributed to eutrophication of both ground and surface waters, the growth of oxygen minimum zones in coastal regions, ozone depletion, and rising global temperatures."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "18.7 Occurrence, Preparation, and Properties of Nitrogen - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/18-7-occurrence-preparation-and-properties-of-nitrogen",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "d3152178ff53d62d66d2f1126045f222fe968961fcfbe77cc840a38466a9dea2",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Nitrogen is very unreactive because of the very strong triple bond between the nitrogen atoms."
+    },
+    {
+     "point": 5,
+     "quote": "Many of these microorganisms live in a symbiotic relationship with plants, with the best-known example being the presence of rhizobia in the root nodules of legumes."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "13.3 Shifting Equilibria: Le Châtelier’s Principle - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "8b39734d6424b007ba8743c4125af27bb2c84f7b82c56ff67ae20c05f0ce25bf",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "A catalyst is used to accelerate the reaction to reasonable rates at relatively moderate temperatures (400−500 °C)."
+    },
+    {
+     "point": 2,
+     "quote": "High pressures (concentrations) of reactants are used, ~150−250 atm, to shift the equilibrium right, favoring product formation."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Sources and Solutions: Agriculture | US EPA",
+   "url": "https://www.epa.gov/nutrientpollution/sources-and-solutions-agriculture",
+   "read": "full text",
+   "license": "US government work, public domain",
+   "sha256": "6055985410099c96dad45b9a9dc9e11a6e86645fbb4ca81e1761f156c7d78545",
+   "copy": "library/www-epa-gov/epa-gov-nutrientpollution-sources-and-solutions-agriculture.txt",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "This excess nitrogen and phosphorus can be washed from farm fields and into waterways during rain events and when snow melts, and can also leach through the soil and into groundwater over time."
+    },
+    {
+     "point": 4,
+     "quote": "Excess nutrients can cause harmful algal blooms (HABs) in freshwater systems, which not only disrupt wildlife but can also produce toxins harmful to humans."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "HUMAN ALTERATION OF THE GLOBAL NITROGEN CYCLE: SOURCES AND CONSEQUENCES",
+   "authors": [
+    "Peter M. Vitousek",
+    "John D. Aber",
+    "Robert W. Howarth",
+    "Gene E. Likens",
+    "Pamela A. Matson",
+    "David W. Schindler",
+    "William H. Schlesinger",
+    "David G. Tilman"
+   ],
+   "year": 1997,
+   "container": "Ecological Applications",
+   "volume": "7",
+   "issue": "3",
+   "pages": "737-750",
+   "url": "https://doi.org/10.1890/1051-0761(1997)007[0737:haotgn]2.0.co;2",
+   "read": "abstract",
+   "sha256": "c83dd228f0a38c51d5242468e9b399ac26873a0a0636254d1eda2b935c11fdfb",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Detonator of the population explosion",
+   "authors": [
+    "Vaclav Smil"
+   ],
+   "year": 1999,
+   "container": "Nature",
+   "volume": "400",
+   "issue": "6743",
+   "pages": "415-415",
+   "url": "https://doi.org/10.1038/22672",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "How a century of ammonia synthesis changed the world",
+   "authors": [
+    "Jan Willem Erisman",
+    "Mark A. Sutton",
+    "James Galloway",
+    "Zbigniew Klimont",
+    "Wilfried Winiwarter"
+   ],
+   "year": 2008,
+   "container": "Nature Geoscience",
+   "volume": "1",
+   "issue": "10",
+   "pages": "636-639",
+   "url": "https://doi.org/10.1038/ngeo325",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Transformation of the Nitrogen Cycle: Recent Trends, Questions, and Potential Solutions",
+   "authors": [
+    "James N. Galloway",
+    "Alan R. Townsend",
+    "Jan Willem Erisman",
+    "Mateete Bekunda",
+    "Zucong Cai",
+    "John R. Freney",
+    "Luiz A. Martinelli",
+    "Sybil P. Seitzinger",
+    "Mark A. Sutton"
+   ],
+   "year": 2008,
+   "container": "Science",
+   "volume": "320",
+   "issue": "5878",
+   "pages": "889-892",
+   "url": "https://doi.org/10.1126/science.1136674",
+   "read": "abstract",
+   "sha256": "e86bcc64b2c6833475287562647099f1abae6ace21a59c234f3a2bdc22e98eb5",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Global inputs of biological nitrogen fixation in agricultural systems",
+   "authors": [
+    "David F. Herridge",
+    "Mark B. Peoples",
+    "Robert M. Boddey"
+   ],
+   "year": 2008,
+   "container": "Plant and Soil",
+   "volume": "311",
+   "issue": "1-2",
+   "pages": "1-18",
+   "url": "https://doi.org/10.1007/s11104-008-9668-3",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

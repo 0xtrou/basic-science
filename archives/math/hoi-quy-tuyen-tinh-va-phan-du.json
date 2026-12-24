@@ -1,0 +1,68 @@
+{
+ "lesson": "hoi-quy-tuyen-tinh-va-phan-du",
+ "title": {
+  "vi": "Hồi quy tuyến tính và phần dư",
+  "en": "Linear regression and residuals"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Hồi quy tuyến tính chọn đường thẳng $\\hat y=b_0+b_1x$ sao cho tổng bình phương các phần dư $e_i=y_i-\\hat y_i$ là nhỏ nhất. Khi mô hình có hệ số chặn $b_0$, các phần dư dương và âm cân bằng để có tổng đúng bằng $0$.",
+   "en": "Linear regression fits the line $\\hat y=b_0+b_1x$ minimizing the sum of squared residuals $e_i=y_i-\\hat y_i$. Whenever an intercept $b_0$ is included, positive and negative residuals balance to sum to exactly $0$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\hat y=b_0+b_1x,\\quad e=y-\\hat y$",
+   "en": "$\\hat y=b_0+b_1x,\\quad e=y-\\hat y$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "12.3 The Regression Equation - Introductory Statistics 2e",
+   "url": "https://openstax.org/books/introductory-statistics-2e/pages/12-3-the-regression-equation",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "ee6fd54f8917d8f4abe7936eb03aafaa13332a5ea9dcce224a1e8cef72460554",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The criteria for the best fit line is that the sum of the squared errors (SSE) is minimized, that is, made as small as possible."
+    },
+    {
+     "point": 2,
+     "quote": "For each data point, you can calculate the residuals or errors, yi - ŷi = εi for i = 1, 2, 3, ..., 11."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Least Squares Fitting",
+   "url": "https://mathworld.wolfram.com/LeastSquaresFitting.html",
+   "read": "full text",
+   "sha256": "541333201f3706bd3d075bddeb4efbdf4338892652b8673201e70aa67cfcfea2",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "(partial(R^2))/(partiala)=-2sum_(i=1)^n[y_i-(a+bx_i)]=0"
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "4.1.4.1. Linear Least Squares Regression",
+   "url": "https://www.itl.nist.gov/div898/handbook/pmd/section1/pmd141.htm",
+   "read": "full text",
+   "sha256": "4c8d5b56fd189d26f08f0d71169ccff4a6ba75fbbc28f913ca398a9ae0a63217",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "In the least squares method the unknown parameters are estimated by minimizing the sum of the squared deviations between the data and the model."
+    }
+   ]
+  }
+ ]
+}

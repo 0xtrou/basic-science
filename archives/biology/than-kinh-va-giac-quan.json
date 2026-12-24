@@ -1,0 +1,137 @@
+{
+ "lesson": "than-kinh-va-giac-quan",
+ "title": {
+  "vi": "Thần kinh và giác quan",
+  "en": "Nerves and the senses"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Nơron là tế bào dài truyền tín hiệu điện: thân và sợi nhánh nhận tin, sợi trục dẫn xung đi, và sợi trục có thể được bọc bao miêlin.",
+   "en": "A neuron is a long cell that carries electrical signals: the cell body and dendrites receive them, and the axon carries them on, often wrapped in myelin.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Khi nghỉ, điện thế màng khoảng $-70\\,\\mathrm{mV}$; kích thích đủ mạnh vượt ngưỡng $-55\\,\\mathrm{mV}$ làm điện thế vọt lên khoảng $+30\\,\\mathrm{mV}$ rồi trở về, thành một xung dài khoảng $1\\,\\mathrm{ms}$.",
+   "en": "At rest the membrane sits near $-70\\,\\mathrm{mV}$; a strong enough stimulus pushes it past the threshold near $-55\\,\\mathrm{mV}$, the voltage spikes to about $+30\\,\\mathrm{mV}$ and returns, forming an impulse about $1\\,\\mathrm{ms}$ long.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Xung theo quy luật “tất cả hoặc không có gì”: kích thích yếu không tạo xung; kích thích mạnh hơn không làm xung to hơn mà làm xung phát ra dồn dập hơn.",
+   "en": "Impulses follow an all-or-none rule: a weak stimulus makes none, and a stronger one does not make a bigger spike but more spikes per second.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Bao miêlin làm xung nhảy giữa các đoạn hở của bao, nên nhanh hơn: khoảng $100\\,\\mathrm{m/s}$, so với khoảng $1\\,\\mathrm{m/s}$ ở sợi không có bao.",
+   "en": "Myelin lets the impulse jump between the gaps in the sheath, so it moves at about $100\\,\\mathrm{m/s}$, compared with about $1\\,\\mathrm{m/s}$ in a fibre without myelin.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "35.1 Neurons and Glial Cells - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/35-1-neurons-and-glial-cells",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "34fdacefa78fb3fb618eb74edb4a2cc4111b8475ba07973fb2f7dd27bece259e",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Dendrites are tree-like structures that extend away from the cell body to receive messages from other neurons at specialized junctions called synapses."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "35.2 How Neurons Communicate - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/35-2-how-neurons-communicate",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "b328e8d6c7d660f2e2a939560c143f29a1cdc2fc1208212a28275573ef5ef78e",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The membrane remains at the resting potential of negative 70 millivolts until a nerve impulse occurs in step 1."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "12.4 The Action Potential - Anatomy and Physiology 2e",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "97bf6e372b93dfb426a1534f03dbf6baca7362fcb5af55d13c354d5036870a3a",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The change in the membrane voltage from -70 mV at rest to +30 mV at the end of depolarization is a 100 mV change."
+    },
+    {
+     "point": 2,
+     "quote": "The channels that start depolarizing the membrane because of a stimulus help the cell to depolarize from -70 mV to -55 mV."
+    },
+    {
+     "point": 3,
+     "quote": "A stronger stimulus, which might depolarize the membrane well past threshold, will not make a “bigger” action potential."
+    },
+    {
+     "point": 3,
+     "quote": "Stronger stimuli will initiate multiple action potentials more quickly, but the individual signals are not bigger."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "12.2 Nervous Tissue - Anatomy and Physiology 2e",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-2-nervous-tissue",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "b5e0177993da3536f055867b78da78393340a3f950d7cd6d61501e07218f4928",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Many axons are wrapped by an insulating substance called myelin, which is actually made from glial cells."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "A quantitative description of membrane current and its application to conduction and excitation in nerve",
+   "authors": [
+    "A. L. Hodgkin",
+    "A. F. Huxley"
+   ],
+   "year": 1952,
+   "container": "The Journal of Physiology",
+   "volume": "117",
+   "issue": "4",
+   "pages": "500-544",
+   "url": "https://doi.org/10.1113/jphysiol.1952.sp004764",
+   "read": "abstract",
+   "sha256": "eda203e0b7a73e72d568a2a17d846be04a6c0d36e597fd33615ead5e088ae007",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Determinants of conduction velocity in myelinated nerve fibers",
+   "authors": [
+    "Stephen G. Waxman"
+   ],
+   "year": 1980,
+   "container": "Muscle & Nerve",
+   "volume": "3",
+   "issue": "2",
+   "pages": "141-150",
+   "url": "https://doi.org/10.1002/mus.880030207",
+   "read": "abstract",
+   "sha256": "1d36057032c12252c706ce1151be10e7d9fc958a85c7bdad93b62f6d227a5d5c",
+   "evidence": []
+  }
+ ]
+}

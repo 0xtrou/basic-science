@@ -1,0 +1,233 @@
+{
+ "lesson": "co-xuong-va-van-dong",
+ "title": {
+  "vi": "Cơ, xương và vận động",
+  "en": "Muscles, bones and movement"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Bộ xương người lớn có khoảng $206$ xương. Xương là mô sống: nó dày lên khi chịu tải thường xuyên và mỏng đi khi ít vận động.",
+   "en": "An adult skeleton has about $206$ bones. Bone is living tissue: it thickens under regular load and thins with too little movement.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Cơ co khi các sợi actin trượt vào giữa các sợi miôzin, dùng năng lượng từ $\\mathrm{ATP}$ và ion $\\mathrm{Ca^{2+}}$. Cơ chỉ kéo chứ không đẩy, nên thường làm việc theo cặp đối kháng.",
+   "en": "A muscle contracts when actin filaments slide between myosin filaments, using energy from $\\mathrm{ATP}$ and $\\mathrm{Ca^{2+}}$ ions. Muscles only pull, so they usually work in opposing pairs.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Đòn bẩy đổi lực lấy tốc độ: bắp tay bám gần khuỷu nên cơ phải tạo lực lớn, còn bàn tay di chuyển xa hơn gân $8.75$ lần.",
+   "en": "The lever trades force for speed: the biceps attaches close to the elbow, so the muscle must produce a large force, while the hand moves $8.75$ times farther than the tendon.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Giữ vật $5\\,\\mathrm{kg}$ cần lực cơ khoảng $429\\,\\mathrm{N}$, lớn hơn trọng lượng vật nhiều lần.",
+   "en": "Holding a $5\\,\\mathrm{kg}$ load needs a muscle force of about $429\\,\\mathrm{N}$, many times the load's weight.",
+   "kind": "example"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Bone “mass” and the “mechanostat”: A proposal",
+   "authors": [
+    "H. M. Frost"
+   ],
+   "year": 1987,
+   "container": "The Anatomical Record",
+   "volume": "219",
+   "issue": "1",
+   "pages": "1-9",
+   "url": "https://doi.org/10.1002/ar.1092190104",
+   "read": "abstract",
+   "sha256": "64f91c7e659a9e00d232ae6ea56ec24735f82415c65c3bd66d081f41d8131abb",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "In vivo studies have shown that bone strains in or above the 1500-3000 microstrain range cause bone modelling to increase cortical bone mass, while strains below the 100-300 microstrain range release BMU-based remodeling which then removes existing cortical-endosteal and trabecular bone."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Regulation of Contraction by the Thick Filaments in Skeletal Muscle",
+   "authors": [
+    "Malcolm Irving"
+   ],
+   "year": 2017,
+   "container": "Biophysical Journal",
+   "volume": "113",
+   "issue": "12",
+   "pages": "2579-2594",
+   "url": "https://doi.org/10.1016/j.bpj.2017.09.037",
+   "read": "abstract",
+   "sha256": "31ec4dc8f8b96c97bb8a3cd59bb950b60a0c3078a898e0c7865a709801ce7718",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "A transient increase of intracellular calcium concentration, binding of calcium to troponin in the actin-containing thin filaments, and a structural change in the thin filaments that allows myosin motors from the thick filaments to bind to actin and generate force."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "38.2 Bone - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/38-2-bone",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "31ca7ff9980937a8b0a7180cf32feb4804c35e2f7eee4982e0fe45a819b5115d",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Osteocytes, the living cells of bone tissue, form the mineral matrix of bones."
+    },
+    {
+     "point": 1,
+     "quote": "Bone remodeling allows bones to adapt to stresses by becoming thicker and stronger when subjected to stress."
+    },
+    {
+     "point": 1,
+     "quote": "Bones that are not subject to normal stress, for example when a limb is in a cast, will begin to lose mass."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "38.4 Muscle Contraction and Locomotion - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/38-4-muscle-contraction-and-locomotion",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "a9dbe98039e9b3b51bcb7d509119dae267e5d4f72062b8160c98e4f5edca16fe",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Instead, they slide by one another, causing the sarcomere to shorten while the filaments remain the same length."
+    },
+    {
+     "point": 2,
+     "quote": "The motion of muscle shortening occurs as myosin heads bind to actin and pull the actin inwards."
+    },
+    {
+     "point": 2,
+     "quote": "This action requires energy, which is provided by ATP."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "10.3 Muscle Fiber Contraction and Relaxation - Anatomy and Physiology 2e",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "04b23ff254e383d0157b5e0debc7aa621fbbabce89602e46e7d272defe6e7efd",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The first step in the process of contraction is for Ca++ to bind to troponin so that tropomyosin can slide away from the binding sites on the actin strands."
+    },
+    {
+     "point": 2,
+     "quote": "Each cycle requires energy, and the action of the myosin heads in the sarcomeres repetitively pulling on the thin filaments also requires energy, which is provided by ATP."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "11.1 Interactions of Skeletal Muscles, Their Fascicle Arrangement, and Their Lever Systems - Anatomy and Physiology 2e",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-1-interactions-of-skeletal-muscles-their-fascicle-arrangement-and-their-lever-systems",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "7dc7974adb5c4b573e25f595adeddea4ff5c78ed832d2e89713a425ad75a5cc3",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "A muscle with the opposite action of the prime mover is called an antagonist."
+    },
+    {
+     "point": 2,
+     "quote": "The biceps brachii flexes the forearm, whereas the triceps brachii extends it."
+    },
+    {
+     "point": 3,
+     "quote": "For muscles attached to the bones of the skeleton, the connection determines the force, speed, and range of movement."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Structural Changes in Muscle During Contraction: Interference Microscopy of Living Muscle Fibres",
+   "authors": [
+    "A. F. HUXLEY",
+    "R. NIEDERGERKE"
+   ],
+   "year": 1954,
+   "container": "Nature",
+   "volume": "173",
+   "issue": "4412",
+   "pages": "971-973",
+   "url": "https://doi.org/10.1038/173971a0",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "The variation in isometric tension with sarcomere length in vertebrate muscle fibres",
+   "authors": [
+    "A. M. Gordon",
+    "A. F. Huxley",
+    "F. J. Julian"
+   ],
+   "year": 1966,
+   "container": "The Journal of Physiology",
+   "volume": "184",
+   "issue": "1",
+   "pages": "170-192",
+   "url": "https://doi.org/10.1113/jphysiol.1966.sp007909",
+   "read": "abstract",
+   "sha256": "447753a3e185f30f2d1f969a801b440c3a7c61c6041adfde781393fab2c2edea",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Is Lactic Acid Related to Delayed-Onset Muscle Soreness?",
+   "authors": [
+    "James A. Schwane",
+    "Bruce G. Watrous",
+    "Scarlet R. Johnson",
+    "Robert B. Armstrong"
+   ],
+   "year": 1983,
+   "container": "The Physician and Sportsmedicine",
+   "volume": "11",
+   "issue": "3",
+   "pages": "124-131",
+   "url": "https://doi.org/10.1080/00913847.1983.11708485",
+   "read": "abstract",
+   "sha256": "899a813bad7b8956489e1f3859ff2afc2da73db266ac0778a1faa4a779f2c34d",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Biochemistry of exercise-induced metabolic acidosis",
+   "authors": [
+    "Robert A. Robergs",
+    "Farzenah Ghiasvand",
+    "Daryl Parker"
+   ],
+   "year": 2004,
+   "container": "American Journal of Physiology-Regulatory, Integrative and Comparative Physiology",
+   "volume": "287",
+   "issue": "3",
+   "pages": "R502-R516",
+   "url": "https://doi.org/10.1152/ajpregu.00114.2004",
+   "read": "abstract",
+   "sha256": "186d01c3100abc37d5c6f7311ee8275e6b0e36a80c63ce8d7f14366b94690fe5",
+   "evidence": []
+  }
+ ]
+}

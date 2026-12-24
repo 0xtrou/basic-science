@@ -1,0 +1,71 @@
+{
+ "lesson": "hat-trong-hop",
+ "title": {
+  "vi": "Hạt trong hộp và năng lượng lượng tử hóa",
+  "en": "Particle in a box and quantised energy"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Sóng lượng tử của hạt bị nhốt giữa hai bức tường cứng tại $x = 0$ và $x = L$ phải bằng $0$ ở hai đầu, nên chỉ các sóng dừng vừa khít mới tồn tại: $\\lambda_n = \\frac{2L}{n}$ ($n = 1, 2, 3, \\ldots$).",
+   "en": "A trapped particle's wave must vanish at both rigid walls ($x = 0$ and $x = L$), so only fitting standing waves survive: $\\lambda_n = \\frac{2L}{n}$ ($n = 1, 2, 3, \\ldots$).",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Từ động lượng de Broglie $p_n = h/\\lambda_n = nh/(2L)$, năng lượng của từng bậc là $E_n = \\frac{p_n^2}{2m} = n^2 E_1$, với năng lượng bậc cơ bản $E_1 = \\frac{h^2}{8mL^2}$.",
+   "en": "Using de Broglie momentum $p_n = h/\\lambda_n = nh/(2L)$, the allowed energies are $E_n = \\frac{p_n^2}{2m} = n^2 E_1$, where the ground energy is $E_1 = \\frac{h^2}{8mL^2}$.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Khoảng cách giữa các mức năng lượng ngày càng rộng khi $n$ tăng ($E_n/E_1 = 1, 4, 9, 16, \\ldots$), và hộp càng nhỏ ($L$ nhỏ) thì $E_1$ càng lớn mạnh theo $1/L^2$.",
+   "en": "Energy gaps widen rapidly as $n$ grows ($E_n/E_1 = 1, 4, 9, 16, \\ldots$), and shrinking the box width $L$ boosts $E_1$ sharply as $1/L^2$.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Mật độ xác suất tìm thấy hạt tại vị trí $x$ tỉ lệ với bình phương biên độ sóng $|\\psi_n(x)|^2 = \\frac{2}{L}\\sin^2\\!\\left(\\frac{n\\pi x}{L}\\right)$.",
+   "en": "The probability density of finding the particle at position $x$ is the squared wave amplitude: $|\\psi_n(x)|^2 = \\frac{2}{L}\\sin^2\\!\\left(\\frac{n\\pi x}{L}\\right)$.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "7.4 The Quantum Particle in a Box - University Physics Volume 3",
+   "url": "https://openstax.org/books/university-physics-volume-3/pages/7-4-the-quantum-particle-in-a-box",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "3ac70948326ff196f0ba4536041545e95cc1bbae9f27aeb214c3f764e032dce5",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "However, in this case, only certain energies (E1,4E1,9E1, …) are allowed."
+    },
+    {
+     "point": 4,
+     "quote": "In particular, the square |ψ(x)|2 represents the probability density of finding the particle at a particular location x."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Quantum confinement effect in silicon quantum-well layers",
+   "authors": [
+    "Jian-Bai Xia",
+    "K. W. Cheah"
+   ],
+   "year": 1997,
+   "container": "Physical Review B",
+   "volume": "56",
+   "issue": "23",
+   "pages": "14925-14928",
+   "url": "https://doi.org/10.1103/physrevb.56.14925",
+   "read": "abstract",
+   "sha256": "ed807f2c00782c522ce0636460ffd769cb42c86d32889593382c773d907041c3",
+   "evidence": []
+  }
+ ]
+}

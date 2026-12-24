@@ -1,0 +1,51 @@
+{
+ "lesson": "mat-bac-hai",
+ "title": {
+  "vi": "Mặt bậc hai",
+  "en": "Quadric surfaces"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Cắt mặt bậc hai bằng các mặt phẳng tọa độ để nhận ra loại đường cong và dấu độ cong.",
+   "en": "Slice a quadric with coordinate planes to identify curve types and curvature directions.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$z=x^2-y^2$",
+   "en": "$z=x^2-y^2$",
+   "kind": "example"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "2.6 Quadric Surfaces - Calculus Volume 3",
+   "url": "https://openstax.org/books/calculus-volume-3/pages/2-6-quadric-surfaces",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "4f6bc84c1c1b8297dd9e90dba109f668ec54a89c3ce506a9120f1278e6c5032b",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "When a quadric surface intersects a coordinate plane, the trace is a conic section."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Hyperbolic paraboloid - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Hyperbolic_paraboloid",
+   "read": "full text",
+   "sha256": "220ff1596cec2023281b658e08d081acc09c024fc7a9e01347846fbb58da215b",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Sections of a hyperbolic paraboloid by planes parallel to the planes xOz and yOz are parabolas, while sections by planes parallel to the plane xOy are hyperbolas (the section by the plane xOy consists of two straight lines)."
+    }
+   ]
+  }
+ ]
+}

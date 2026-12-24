@@ -1,0 +1,128 @@
+{
+ "lesson": "thau-kinh-va-mat",
+ "title": {
+  "vi": "Thấu kính và con mắt",
+  "en": "Lenses and the eye"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Thấu kính hội tụ làm chùm tia song song chụm lại tại tiêu điểm; thấu kính phân kì làm chùm tia tỏa ra.",
+   "en": "A converging lens brings a parallel beam to a focus; a diverging lens spreads the beam out.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Với thấu kính mỏng: $\\dfrac{1}{f} = \\dfrac{1}{d} + \\dfrac{1}{d'}$ và độ phóng đại $k = -\\dfrac{d'}{d}$.",
+   "en": "For a thin lens, $\\dfrac{1}{f} = \\dfrac{1}{d} + \\dfrac{1}{d'}$ and the magnification is $k = -\\dfrac{d'}{d}$.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Vật xa hơn tiêu cự cho ảnh thật, ngược chiều, hứng được trên màn; vật gần hơn tiêu cự cho ảnh ảo, cùng chiều và lớn hơn, như kính lúp.",
+   "en": "An object beyond the focal length gives a real, inverted image that can be caught on a screen; an object inside the focal length gives an upright, enlarged virtual image, as in a magnifier.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Mắt là một thấu kính có tiêu cự thay đổi (điều tiết) để ảnh luôn rơi đúng võng mạc; điểm cực cận của mắt bình thường khoảng $25\\,\\mathrm{cm}$.",
+   "en": "The eye is a lens whose focal length changes (accommodation) so the image always lands on the retina; a normal eye's near point is about $25\\,\\mathrm{cm}$.",
+   "kind": "general"
+  },
+  {
+   "n": 5,
+   "vi": "Cận thị: ảnh rơi trước võng mạc, cần kính phân kì. Viễn thị: ảnh rơi sau võng mạc, cần kính hội tụ; lão thị cũng được sửa bằng kính hội tụ.",
+   "en": "Myopia: the image falls in front of the retina, corrected with a diverging lens. Hypermetropia: the image falls behind the retina, corrected with a converging lens; presbyopia is also corrected with a converging lens.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "2.4 Thin Lenses - University Physics Volume 3",
+   "url": "https://openstax.org/books/university-physics-volume-3/pages/2-4-thin-lenses",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "5c9b068bf58947eb34b91fb922abeeeca786486104330a0231ae4f328e09466b",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "In the case of a diverging lens, they come out in a direction such that they appear to be coming from the focal point on the opposite side of the lens (i.e., the side from which parallel rays enter the lens)."
+    },
+    {
+     "point": 2,
+     "quote": "We start with the thin-lens equation 1di+1do=1f ."
+    },
+    {
+     "point": 3,
+     "quote": "When the object is closer than the focal length from the lens, the image distance becomes negative, which means that the image is virtual, on the same side of the lens as the object, and upright."
+    },
+    {
+     "point": 3,
+     "quote": "When the object is farther than the focal length from the lens, the image distance is positive, so the image is real, on the opposite side of the lens from the object, and inverted (because m=−di/do )."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "2.5 The Eye - University Physics Volume 3",
+   "url": "https://openstax.org/books/university-physics-volume-3/pages/2-5-the-eye",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "15a641b86743feffd4565891d2597b5ec12fbb9a77a5383b96c177fe37a2c5b3",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "By changing the shape of the eye lens, the eye changes the focal length of the lens."
+    },
+    {
+     "point": 4,
+     "quote": "The near point is 25 cm from the eye, so the object distance is do=25cm ."
+    },
+    {
+     "point": 5,
+     "quote": "2.31 (a) The nearsighted (myopic) eye converges rays from a distant object in front of the retina, so they have diverged when they strike the retina, producing a blurry image."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "2.7 The Simple Magnifier - University Physics Volume 3",
+   "url": "https://openstax.org/books/university-physics-volume-3/pages/2-7-the-simple-magnifier",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "1f48f94c97db7dfbaed1599cc24140bfb98e87f6bd0124757f6a0a4d0c241a24",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "We have seen that, when an object is placed within a focal length of a convex lens, its image is virtual, upright, and larger than the object (see part (b) of Figure 2.26)."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Global Prevalence of Myopia and High Myopia and Temporal Trends from 2000 through 2050",
+   "authors": [
+    "Brien A. Holden",
+    "Timothy R. Fricke",
+    "David A. Wilson",
+    "Monica Jong",
+    "Kovin S. Naidoo",
+    "Padmaja Sankaridurg",
+    "Tien Y. Wong",
+    "Thomas J. Naduvilath",
+    "Serge Resnikoff"
+   ],
+   "year": 2016,
+   "container": "Ophthalmology",
+   "volume": "123",
+   "issue": "5",
+   "pages": "1036-1042",
+   "url": "https://doi.org/10.1016/j.ophtha.2016.01.006",
+   "read": "abstract",
+   "sha256": "554871400769fb098957f8c5614f7f9628344a4d1f6049e809ceb929deff1592",
+   "evidence": []
+  }
+ ]
+}

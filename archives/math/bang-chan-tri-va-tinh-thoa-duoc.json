@@ -1,0 +1,102 @@
+{
+ "lesson": "bang-chan-tri-va-tinh-thoa-duoc",
+ "title": {
+  "vi": "Bảng chân trị và tính thỏa được",
+  "en": "Truth tables and satisfiability"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Bảng chân trị liệt kê mọi tổ hợp đúng–sai của $n$ biến mệnh đề (gồm đúng $2^n$ hàng). Một công thức là thỏa được nếu có ít nhất một hàng ra đúng, còn hằng đúng nếu mọi hàng đều đúng.",
+   "en": "A truth table enumerates all $2^n$ true–false assignments to $n$ propositional variables. A formula is satisfiable if at least one row evaluates to true, and a tautology if every row is true.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$F=(P\\lor Q)\\land\\neg P\\equiv\\neg P\\land Q$",
+   "en": "$F=(P\\lor Q)\\land\\neg P\\equiv\\neg P\\land Q$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Foundations of Computation",
+   "authors": [
+    "Carol Critchlow",
+    "David Eck"
+   ],
+   "year": 2011,
+   "url": "https://math.hws.edu/FoundationsOfComputation/FoundationsOfComputation_2.3.2_6x9.pdf",
+   "read": "full text",
+   "license": "CC BY-NC-SA 4.0",
+   "sha256": "72173edd3ae34a1f7587a6cbc294e8b29d13ff4d8fa031a7ce50fe457c6cfd45",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A compound proposition is said to be a tautology if and only if it is true for all possible combinations of truth values of the propositional variables which it contains.",
+     "page": 12
+    }
+   ]
+  },
+  {
+   "type": "book",
+   "title": "Mathematics for Computer Science",
+   "authors": [
+    "Eric Lehman",
+    "F. Thomson Leighton",
+    "Albert R. Meyer"
+   ],
+   "year": 2018,
+   "url": "https://courses.csail.mit.edu/6.042/spring18/mcs.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "9d830266e4889d9913e6d1d939c0106bd1715adb9280ae987355dcbcbf6312ae",
+   "copy": "library/books/courses-csail-mit-edu-6-042-spring18-mcs.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "In general, a truth table indicates the true/false value of a proposition for each possible set of truth values for the variables.",
+     "page": 56
+    },
+    {
+     "point": 1,
+     "quote": "A propositional formula is satisfiable iff there is an assignment of truth values to its variables—an environment—that makes it true.",
+     "page": 89
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "2.3 Constructing Truth Tables - Contemporary Mathematics",
+   "url": "https://openstax.org/books/contemporary-mathematics/pages/2-3-constructing-truth-tables",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "04d8f12fdb1263ac2ce584a8d39db4b01d735d9b5f71d25ce6f7c75a51d50cf8",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Because each basic statement has two possible truth values, true or false, the multiplication principal indicates there are 2(2)(2)=8 possible outcomes."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "A machine program for theorem-proving",
+   "authors": [
+    "Martin Davis",
+    "George Logemann",
+    "Donald Loveland"
+   ],
+   "year": 1962,
+   "container": "Communications of the ACM",
+   "volume": "5",
+   "issue": "7",
+   "pages": "394-397",
+   "url": "https://doi.org/10.1145/368273.368557",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

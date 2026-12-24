@@ -1,0 +1,104 @@
+{
+ "lesson": "tach-chat",
+ "title": {
+  "vi": "Tách chất: chưng cất, chiết, sắc ký",
+  "en": "Separating mixtures: distillation, extraction, chromatography"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Mỗi cách tách dựa vào một khác biệt: chưng cất dựa vào nhiệt độ sôi, chiết dựa vào độ tan trong hai chất lỏng không trộn lẫn, sắc ký dựa vào mức bám khác nhau vào pha tĩnh khi dung môi chảy qua.",
+   "en": "Each method uses one difference: distillation uses boiling points, extraction uses solubility in two immiscible liquids, and chromatography uses different sticking to a stationary phase as a solvent flows past.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Chiết nhiều lần bằng lượng dung môi nhỏ lấy được nhiều chất hơn một lần bằng lượng dung môi lớn: mỗi lần lấy đi một phần chất tan, nên lượng còn lại giảm theo cấp số nhân.",
+   "en": "Several extractions with small volumes remove more than one extraction with a large volume: each pass takes out part of the dissolved substance, so the amount left falls geometrically.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Chưng cất tách được các chất có nhiệt độ sôi khác nhau. Etanol sôi ở $78.3\\,^\\circ\\mathrm{C}$ dưới $1\\,\\mathrm{atm}$, thấp hơn nước, nên hơi bốc lên giàu etanol hơn chất lỏng.",
+   "en": "Distillation separates substances with different boiling points. Ethanol boils at $78.3\\,^\\circ\\mathrm{C}$ at $1\\,\\mathrm{atm}$, below water, so the vapour is richer in ethanol than the liquid.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Lọc chỉ tách được chất rắn không tan trong chất lỏng. Muốn lấy muối ăn từ nước biển phải làm bay hơi nước, còn chất tan ở lại.",
+   "en": "Filtration separates only solids that do not dissolve. To recover salt from sea water the water must evaporate, while the dissolved salt stays behind.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Separation Tecniques: CHROMATOGRAPHY",
+   "authors": [
+    "Ozlem Coskun"
+   ],
+   "year": 2016,
+   "container": "Northern Clinics of Istanbul",
+   "url": "https://doi.org/10.14744/nci.2016.32757",
+   "read": "full text",
+   "textUrl": "https://europepmc.org/articles/PMC5206469",
+   "license": "cc by-nc-sa",
+   "sha256": "848ef3c553bf998c7b0314cc9252e1bf012dd7458fbbb3ab12e5fe379a90276a",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Because of these differences, some components of the mixture stay longer in the stationary phase, and they move slowly in the chromatography system, while others pass rapidly into mobile phase, and leave the system faster [3]."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "4: Extraction - Chemistry LibreTexts",
+   "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/04%3A_Extraction",
+   "read": "full text",
+   "license": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+   "sha256": "0bfc278e4712cb745e3e40bc6f86babbd80f1d262b971f140de522297205fb20",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "When a solution is placed in a separatory funnel and shaken with an immiscible solvent, solutes often dissolve in part into both layers."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "5: Distillation - Chemistry LibreTexts",
+   "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Organic_Chemistry_Lab_Techniques_(Nichols)/05%3A_Distillation",
+   "read": "full text",
+   "license": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+   "sha256": "0e796539a0b2bb0dda4fc58e71d84451743a8925634452128be29b2cfe4d81c6",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Distillation is a purification method for liquids, and can separate components of a mixture if they have significantly different boiling points."
+    },
+    {
+     "point": 3,
+     "quote": "Distillation is a purification method for liquids, and can separate components of a mixture if they have significantly different boiling points."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Graphical Design of Fractionating Columns",
+   "authors": [
+    "W. L. Mccabe",
+    "E. W. Thiele"
+   ],
+   "year": 1925,
+   "container": "Industrial & Engineering Chemistry",
+   "volume": "17",
+   "issue": "6",
+   "pages": "605-611",
+   "url": "https://doi.org/10.1021/ie50186a023",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

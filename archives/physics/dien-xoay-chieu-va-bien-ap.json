@@ -1,0 +1,87 @@
+{
+ "lesson": "dien-xoay-chieu-va-bien-ap",
+ "title": {
+  "vi": "Điện xoay chiều và máy biến áp",
+  "en": "Alternating current and transformers"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Dòng xoay chiều đổi chiều $100$ lần mỗi giây khi tần số là $50\\,\\mathrm{Hz}$. Điện áp hiệu dụng $U = U_0/\\sqrt{2}$ là giá trị tương đương một chiều khi tính công suất.",
+   "en": "Alternating current reverses $100$ times a second at $50\\,\\mathrm{Hz}$. The effective voltage $U = U_0/\\sqrt{2}$ is the DC value that gives the same power.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Máy biến áp đổi điện áp theo tỉ số số vòng dây, $U_1/U_2 = N_1/N_2$, và chỉ làm việc với dòng xoay chiều hoặc dòng biến thiên.",
+   "en": "A transformer changes voltage by the ratio of turns, $U_1/U_2 = N_1/N_2$, and works only with alternating or changing current.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Với cùng công suất $P$ truyền đi, điện áp $U$ càng cao thì dòng $I = P/U$ càng nhỏ, nên hao phí $RI^2$ giảm rất nhanh.",
+   "en": "For the same power $P$, a higher voltage $U$ means a smaller current $I = P/U$, so the loss $RI^2$ falls very fast.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Hao phí trên dây là $P_{\\mathrm{hp}} = R\\,P^2/U^2$: tăng điện áp $10$ lần thì hao phí giảm $100$ lần.",
+   "en": "The loss in the line is $P_{\\mathrm{hp}} = R\\,P^2/U^2$: raising the voltage tenfold cuts the loss a hundredfold.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "15.1 AC Sources - University Physics Volume 2",
+   "url": "https://openstax.org/books/university-physics-volume-2/pages/15-1-ac-sources",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "c5eccca4bf8920861bb7d9752c7c56fa59ba048540e3cccead9c53a3afcdac3a",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "In a typical house, the potential difference between the two sides of an electrical outlet alternates sinusoidally with a frequency of 60 or 50 Hz and an amplitude of 170 or 311 V, depending on whether you live in the United States or Europe, respectively."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "15.6 Transformers - University Physics Volume 2",
+   "url": "https://openstax.org/books/university-physics-volume-2/pages/15-6-transformers",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "a31dae3753b2d346573dac779ea1730864883fab3e40c0d3a9aaa2578da93e10",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The device that transforms voltages from one value to another using induction is the transformer."
+    },
+    {
+     "point": 3,
+     "quote": "The same power can be transmitted at different voltages because power is the product IrmsVrms."
+    },
+    {
+     "point": 3,
+     "quote": "The advantage of the high-voltage/low-current choice is that it results in lower Irms2R ohmic losses in the transmission lines, which can be significant in lines that are many kilometers long."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "A New System of Alternate Current Motors and Transformers",
+   "authors": [
+    "Nikola Tesla"
+   ],
+   "year": 1888,
+   "container": "Transactions of the American Institute of Electrical Engineers",
+   "volume": "V",
+   "issue": "10",
+   "pages": "308-327",
+   "url": "https://doi.org/10.1109/t-aiee.1888.5570379",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

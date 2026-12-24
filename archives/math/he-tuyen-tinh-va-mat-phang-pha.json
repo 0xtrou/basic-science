@@ -1,0 +1,44 @@
+{
+ "lesson": "he-tuyen-tinh-va-mat-phang-pha",
+ "title": {
+  "vi": "Hệ tuyến tính và mặt phẳng pha",
+  "en": "Linear systems and phase planes"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Bằng cách coi vị trí $x$ và vận tốc $v=x'$ là hai tọa độ của một điểm trạng thái, phương trình cấp hai trở thành hệ cấp một trên mặt phẳng pha $(x,v)$, nơi các đường quỹ đạo cho thấy rõ chiều chuyển động và đại lượng bảo toàn.",
+   "en": "Treating position $x$ and velocity $v=x'$ as a two-dimensional state converts a second-order equation into a first-order system on the $(x,v)$ phase plane, where trajectories reveal both direction of motion and conserved quantities.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$x'=v,\\quad v'=-x\\Rightarrow\\frac{d}{dt}(x^2+v^2)=2xx'+2vv'=0$",
+   "en": "$x'=v,\\quad v'=-x\\Rightarrow\\frac{d}{dt}(x^2+v^2)=2xx'+2vv'=0$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Notes on Diffy Qs: Differential Equations for Engineers",
+   "authors": [
+    "Jiří Lebl"
+   ],
+   "year": 2026,
+   "url": "https://www.jirka.org/diffyqs/diffyqs.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "82110f69bacf50e48075fa04f7cdd8ac5cdd1bc3960c1d4f4038419b37ac81d9",
+   "copy": "library/books/jirka-org-diffyqs-diffyqs.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "As in § 3.1, we draw the phase portrait (or phase diagram), where each point (𝑥, 𝑦) corresponds to a specific state of the system.",
+     "page": 352
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "lesson": "nuoc-va-dung-dich",
+ "title": {
+  "vi": "Nước và dung dịch",
+  "en": "Water and solutions"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Nước gồm hiđro và oxi theo tỉ lệ khối lượng $1 : 8$. Phân tử gấp khúc, góc khoảng $104.5^\\circ$, nên có cực và hòa tan được nhiều chất.",
+   "en": "Water is hydrogen and oxygen in a mass ratio of $1 : 8$. The molecule is bent, at about $104.5^\\circ$, so it is polar and dissolves many substances.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Dung dịch gồm chất tan và dung môi (ở đây là nước). Dung dịch bão hòa là dung dịch đã hòa tan tối đa ở nhiệt độ đó.",
+   "en": "A solution is a solute dissolved in a solvent (here, water). A saturated solution holds the maximum amount of solute at that temperature.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Độ tan là số gam chất tan trong $100\\,\\mathrm{g}$ nước ở trạng thái bão hòa. Với $\\mathrm{KNO_3}$ và đường, độ tan tăng mạnh theo nhiệt độ; với NaCl thì gần như không đổi.",
+   "en": "Solubility is the grams of solute in $100\\,\\mathrm{g}$ of water when the solution is saturated. For $\\mathrm{KNO_3}$ and sugar it rises strongly with temperature; for NaCl it barely changes.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Nồng độ phần trăm $C\\% = \\dfrac{m_{\\mathrm{ct}}}{m_{\\mathrm{dd}}} \\times 100\\%$ cho biết có bao nhiêu gam chất tan trong $100\\,\\mathrm{g}$ dung dịch.",
+   "en": "The percentage concentration $C\\% = \\dfrac{m_{\\mathrm{ct}}}{m_{\\mathrm{dd}}} \\times 100\\%$ gives the grams of solute in $100\\,\\mathrm{g}$ of solution.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "7.6 Molecular Structure and Polarity - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "2289ebe83ffa634dad45ed0bad9567e14789961bf9c51d2829e396436d85fac2",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Therefore, water does have a net dipole moment and is a polar molecule (dipole)."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "11.3 Solubility - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/11-3-solubility",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "0f01e20c053c83e84f6cf1f8405a94e5f5a1d34b6782204cff8f3acda4633d01",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The solubility of a solute in a particular solvent is the maximum concentration that may be achieved under given conditions when the dissolution process is at equilibrium."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "3.4 Other Units for Solution Concentrations - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/3-4-other-units-for-solution-concentrations",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "0e7582801da50a58f3b7e0927fe9093fd049c369780b004ce23e7eceb9e121f5",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "The mass percentage of a solution component is defined as the ratio of the component’s mass to the solution’s mass, expressed as a percentage"
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Water Revisited",
+   "authors": [
+    "Frank H. Stillinger"
+   ],
+   "year": 1980,
+   "container": "Science",
+   "volume": "209",
+   "issue": "4455",
+   "pages": "451-457",
+   "url": "https://doi.org/10.1126/science.209.4455.451",
+   "read": "abstract",
+   "sha256": "5efad88fb0f03f7b515e48dc564f47f023a36922aeb46ca14c25decd4f8081dc",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Solubility of NaCl, NaBr, and KCl in Water, Methanol, Ethanol, and Their Mixed Solvents",
+   "authors": [
+    "Simão P. Pinho",
+    "Eugénia A. Macedo"
+   ],
+   "year": 2004,
+   "container": "Journal of Chemical & Engineering Data",
+   "volume": "50",
+   "issue": "1",
+   "pages": "29-32",
+   "url": "https://doi.org/10.1021/je049922y",
+   "read": "abstract",
+   "sha256": "0a28140b5ef7537ca82828174a0f1b4b182dad9d04cf8b500f7805e646600fed",
+   "evidence": []
+  }
+ ]
+}

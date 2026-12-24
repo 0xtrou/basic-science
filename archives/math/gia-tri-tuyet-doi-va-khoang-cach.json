@@ -1,0 +1,71 @@
+{
+ "lesson": "gia-tri-tuyet-doi-va-khoang-cach",
+ "title": {
+  "vi": "Giá trị tuyệt đối và khoảng cách",
+  "en": "Absolute value and distance"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Trên trục số khoảng cách không phụ thuộc hướng. Cận trên của khoảng cách xác định một đoạn quanh tâm.",
+   "en": "Distance on a line ignores direction. Bounding distance selects an interval around a centre.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\lvert x-a\\rvert\\le r\\iff a-r\\le x\\le a+r\\quad(r\\ge 0)$",
+   "en": "$\\lvert x-a\\rvert\\le r\\iff a-r\\le x\\le a+r\\quad(r\\ge 0)$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Book of Proof",
+   "authors": [
+    "Richard Hammack"
+   ],
+   "year": 2018,
+   "url": "https://richardhammack.github.io/BookOfProof/Main.pdf",
+   "read": "full text",
+   "license": "CC BY-NC-ND 4.0",
+   "sha256": "d36cba06e72a00e8646b7472acb9390a0de71fac2ce2e2582a6871e04d5407c7",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "So for any real number δ > 0 (no matter how small) the statement | x − c| < δ means that x is within δ units from c.",
+     "page": 259
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "2.7 Linear Inequalities and Absolute Value Inequalities - Algebra and Trigonometry 2e",
+   "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-7-linear-inequalities-and-absolute-value-inequalities",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "51970c0f82b8e20f2c0d9c634ee5551f9e4d90d6b2b40c54dd805d494865fdd0",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Regardless of direction, positive or negative, the distance between the two points is represented as a positive number or zero."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "1.6 Absolute Value Functions - Precalculus 2e",
+   "url": "https://openstax.org/books/precalculus-2e/pages/1-6-absolute-value-functions",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "81e8ee4396038ec29c1ecb6a7e862d9e81f36a599c8aae33a4d8d13ec58f101b",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The absolute value function is commonly thought of as providing the distance the number is from zero on a number line."
+    }
+   ]
+  }
+ ]
+}

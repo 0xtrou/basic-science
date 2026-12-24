@@ -1,0 +1,67 @@
+The Electromagnetic Spectrum Video Series & Companion Book - NASA Science
+https://science.nasa.gov/ems/
+Licence: US government work, public domain
+Text of the page as read on 2026-12-24
+
+Explore This Section
+Video Series and Companion Book
+The Electromagnetic Spectrum
+This unique NASA resource on the web, in print, and with companion videos introduces electromagnetic waves, their behaviors, and how scientists visualize these data. Each region of the electromagnetic spectrum (EMS) is described and illustrated with engaging examples of NASA science. Come and explore the amazing world beyond the visible!
+Introduction to the Electromagnetic Spectrum
+Anatomy of an Electromagnetic Wave
+Wave Behaviors
+Visualization: From Energy to Image
+Radio Waves
+Microwaves
+Infrared Waves
+Reflected Near-Infrared Waves
+Visible Light
+Ultraviolet Waves
+X-Rays
+Gamma Rays
+Earth's Radiation Budget
+Introduction to the Electromagnetic Spectrum: Electromagnetic energy travels in waves and spans a broad spectrum from very long radio waves to very short gamma rays. You depend on electromagnetic energy every hour of every day. Without it, the world you know could not exist.
+intro-thumb2.png
+Anatomy of an Electromagnetic Wave: An electromagnetic wave is made up of changing electric and magnetic fields and is important way that energy is transported in the world around us.
+anatomy-thumb.png
+Wave Behaviors: Light waves across the electromagnetic spectrum behave in similar ways and can be transmitted, reflected, absorbed, refracted, polarized, diffracted, or scattered depending on the composition of an object the wave encounters.
+This photo of a prism show white light bending (or refracting) as it travels through the glass prism forming a rainbow.
+Visualization: From Energy to Image: Electromagnetic energy is observed and recorded by satellites and then transmitted to Earth. These data, including data from beyond the visible spectrum, are processed into images.
+visualization-thumb.png
+Radio Waves: The longest wavelengths in the spectrum, Radio waves can carry tunes from a radio station or be emitted from astronomical objects like from the Sun’s corona.
+radio-thumb.png
+Microwaves: Microwaves penetrate through clouds, dust, smoke, snow, and rain making them ideal for communications satellites. They are also used in active and passive science instruments to study the Earth and the night sky.
+microwave-thumb.png
+Infrared Waves: Light waves just beyond the visible spectrum of light are infrared light waves. They range from near-infrared like what are used in remote controls, to far-infrared which can be sensed as heat.
+infrared-thumb.png
+Reflected Near-Infrared Waves: Scientists can study how objects reflect, transmit, and absorb the Sun's near-infrared radiation to observe health of vegetation and soil composition.
+near-infrared-thumb.png
+Visible Light: All electromagnetic radiation is light, but we can only see a small portion of this radiation—the portion we call visible light.
+visible-thumb.png
+Ultraviolet Waves: The Sun is a source of the full spectrum of ultraviolet radiation and most of this radiation is blocked by the atmosphere. Scientists study stars and galaxies in the ultraviolet as well as the composition of Earth’s atmosphere.
+ultraviolet-thumb.png
+X-Rays: X-rays have much higher energy and the Earth’s atmosphere protects us from these harmful rays. Scientists use satellites to observe x-ray radiation coming from galaxies and stars like our Sun.
+xray-thumb.png
+Gamma Rays: Gamma rays have the most energy of any wave in the electromagnetic spectrum and are produced by the hottest and most energetic objects in the universe.
+gamma-thumb.png
+Earth's Radiation Budget: The energy entering, reflected, absorbed, and emitted by the Earth system are the components of the Earth's radiation budget.
+radiation-budget-thumb.png
+Electromagnetic Spectrum Resources
+A collage of colorful imagery from different spectrums.
+Download the EMS Book
+Download the book
+Activity: Exploring Remote Sensing
+Download the activity
+A detailed diagram of the electromagnetic spectrum showing how the atmosphere blocks certain harmful wavelengths of light. The atmosphere protects Earth from a majority of ultraviolet, x-rays, and gamma rays. Visible light is shown with a rainbow coming down from the Sun at the center, top of the diagram. Circles below the spectrum include examples of each type of light.
+Diagram of the Electromagnetic Spectrum
+View diagram
+Keep Exploring
+Discover More Topics From NASA
+James Webb Space Telescope
+Webb is the premier observatory of the next decade, serving thousands of astronomers worldwide. It studies every phase in the&hellip;
+Perseverance Rover
+This rover and its aerial sidekick were assigned to study the geology of Mars and seek signs of ancient microbial&hellip;
+Parker Solar Probe
+On a mission to “touch the Sun,” NASA's Parker Solar Probe became the first spacecraft to fly through the corona&hellip;
+Juno
+NASA’s Juno spacecraft entered orbit around Jupiter in 2016, the first explorer to peer below the planet's dense clouds to&hellip;

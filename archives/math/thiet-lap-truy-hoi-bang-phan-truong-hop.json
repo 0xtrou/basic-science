@@ -1,0 +1,59 @@
+{
+ "lesson": "thiet-lap-truy-hoi-bang-phan-truong-hop",
+ "title": {
+  "vi": "Thiết lập truy hồi bằng phân trường hợp",
+  "en": "Recurrences by cases"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Để lập hệ thức truy hồi cho một bài toán đếm cỡ $n$, ta chia mọi cấu hình theo lựa chọn ở bước cuối thành các trường hợp rời nhau và phủ hết, đưa về cùng bài toán ở cỡ nhỏ hơn.",
+   "en": "To set up a recurrence for a size-$n$ counting problem, partition all valid configurations by their last step into disjoint, exhaustive cases that reduce to smaller instances of the same problem.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$a_n=a_{n-1}+a_{n-2},\\quad a_0=1,\\ a_1=1$",
+   "en": "$a_n=a_{n-1}+a_{n-2},\\quad a_0=1,\\ a_1=1$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Mathematics for Computer Science",
+   "authors": [
+    "Eric Lehman",
+    "F. Thomson Leighton",
+    "Albert R. Meyer"
+   ],
+   "year": 2018,
+   "url": "https://courses.csail.mit.edu/6.042/spring18/mcs.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "9d830266e4889d9913e6d1d939c0106bd1715adb9280ae987355dcbcbf6312ae",
+   "copy": "library/books/courses-csail-mit-edu-6-042-spring18-mcs.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Recurrences are one aspect of a broad theme in computer science: reducing a big problem to progressively smaller problems until easy base cases are reached.",
+     "page": 1002
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Recurrence relation - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Recurrence_relation",
+   "read": "full text",
+   "sha256": "92d91f88e07a334ffcdf6b5ba35695af753c3d1fb52b91d3b9d82db4c5807a60",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Examples of recurrence relations are: 1) an+1=q⋅an (q≠0), a geometric progression; 2) an+1=an+d, an arithmetic progression; 3) an+2=an+1+an, the sequence of Fibonacci numbers."
+    }
+   ]
+  }
+ ]
+}

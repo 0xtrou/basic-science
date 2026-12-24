@@ -1,0 +1,88 @@
+{
+ "lesson": "tich-co-huong-va-the-tich",
+ "title": {
+  "vi": "Tích có hướng và thể tích",
+  "en": "Cross products and volume"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Độ dài tích có hướng cho diện tích đáy. Chiếu cạnh thứ ba lên pháp tuyến để lấy chiều cao có dấu.",
+   "en": "Cross product magnitude gives base area. Project the third edge onto the normal for signed height.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$V=\\lvert(u\\times v)\\cdot w\\rvert$",
+   "en": "$V=\\lvert(u\\times v)\\cdot w\\rvert$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Linear Algebra",
+   "authors": [
+    "Jim Hefferon"
+   ],
+   "year": 2020,
+   "url": "https://jheffero.w3.uvm.edu/linearalgebra/book.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "44893828e0f0abe29b8fe7420a4d08ab7766d22d3ce2a4805aece1344e572907",
+   "copy": "library/books/jheffero-w3-uvm-edu-linearalgebra-book.pdf",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The volume of a box is the absolute value of the determinant of a matrix with those vectors as columns.",
+     "page": 367
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "2.4 The Cross Product - Calculus Volume 3",
+   "url": "https://openstax.org/books/calculus-volume-3/pages/2-4-the-cross-product",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "c9edcb4e158d2de840a4700ecabf4fb867e5188cf642c16b5672f3400533af12",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Area of a parallelogram=base×height=‖u‖(‖v‖sinθ)=‖u×v‖"
+    },
+    {
+     "point": 2,
+     "quote": "The volume of a parallelepiped with adjacent edges given by the vectors u,v,andw is the absolute value of the triple scalar product:"
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Scalar Triple Product",
+   "url": "https://mathworld.wolfram.com/ScalarTripleProduct.html",
+   "read": "full text",
+   "sha256": "913bbb2b152bdf275ad4cd611150d4c7e092d5e349a7a519fc5cf6fb37949d7d",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The volume of a parallelepiped whose sides are given by the vectors A , B , and C is given by the absolute value of the scalar triple product"
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Parallelepiped",
+   "url": "https://mathworld.wolfram.com/Parallelepiped.html",
+   "read": "full text",
+   "sha256": "69ec7c9c57a76dac52764215ede5019687078fb09d0f8f02583726dbcf409130",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Let A , B , and C be the basis vectors defining a three-dimensional parallelepiped. Then the parallelepiped has volume given by the scalar triple product"
+    }
+   ]
+  }
+ ]
+}

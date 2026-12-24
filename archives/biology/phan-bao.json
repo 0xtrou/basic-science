@@ -1,0 +1,160 @@
+{
+ "lesson": "phan-bao",
+ "title": {
+  "vi": "Nguyên phân và giảm phân",
+  "en": "Mitosis and meiosis"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Nhiễm sắc thể là ADN cuộn cùng prôtêin; mỗi loài có bộ $2n$ riêng, như người $2n = 46$ và ruồi giấm $2n = 8$. Số nhiễm sắc thể không cho biết loài nào tiến hóa hơn.",
+   "en": "Chromosomes are DNA wound around protein; each species has its own $2n$, such as $2n = 46$ in humans and $2n = 8$ in fruit flies. The chromosome count does not show which species is more evolved.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "**Nguyên phân**: $1$ tế bào $2n$ cho $2$ tế bào $2n$ giống hệt, dùng để lớn lên và thay thế tế bào cũ. Sau $n$ lần, số tế bào là $2^n$.",
+   "en": "**Mitosis**: $1$ cell ($2n$) gives $2$ identical cells ($2n$), used for growth and replacement. After $n$ rounds the count is $2^n$.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "**Giảm phân**: $1$ tế bào $2n$ cho $4$ tế bào con $n$ (ở nam thành $4$ tinh trùng; ở nữ chỉ $1$ thành trứng); thụ tinh ghép hai giao tử $n$ lại thành $2n$.",
+   "en": "**Meiosis**: $1$ cell ($2n$) gives $4$ cells with $n$ (in males four sperm; in females only one becomes an egg); fertilisation joins two gametes ($n$) back into $2n$.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Mỗi cặp nhiễm sắc thể phân li độc lập, nên một người có thể tạo khoảng $2^{23} \\approx 8.4$ triệu loại giao tử, chưa kể trao đổi chéo.",
+   "en": "Each chromosome pair segregates independently, so one person can make about $2^{23} \\approx 8.4$ million kinds of gamete, before counting crossing over.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "The Consequences of Chromosome Segregation Errors in Mitosis and Meiosis",
+   "authors": [
+    "Tamara Potapova",
+    "Gary Gorbsky"
+   ],
+   "year": 2017,
+   "container": "Biology",
+   "volume": "6",
+   "issue": "1",
+   "pages": "12",
+   "url": "https://doi.org/10.3390/biology6010012",
+   "read": "full text",
+   "textUrl": "https://europepmc.org/articles/PMC5372005",
+   "license": "cc by",
+   "sha256": "442eff554e285d957fa2a6ccf944eebe333baf8f35d1766ff4219187a91630fd",
+   "copy": "library/papers/10-3390-biology6010012.xml",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Euploid denotes the normal chromosome number in a species, usually an exact multiple of the haploid number (i.e.; human euploid genome contains 46 chromosomes – 2× the haploid number)."
+    },
+    {
+     "point": 3,
+     "quote": "The final product is four haploid (1N) cells; (B) Defects in meiosis result in aneuploidy."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "10.1 Cell Division - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/10-1-cell-division",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "7ae7a0dbf23afa327e3f8771529445c81cdd116b5e2c2844c297cafe84b28a8a",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Human body (somatic) cells have 46 chromosomes, while human gametes (sperm or eggs) have 23 chromosomes each."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "11.1 The Process of Meiosis - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "5b88be032a443ec88da385798e987310029cf7e7f8bee8dcabe048977b5395dd",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "An animal cell with a diploid number of four (2n = 4) proceeds through the stages of meiosis to form four haploid daughter cells."
+    },
+    {
+     "point": 3,
+     "quote": "During meiosis II, the sister chromatids within the two daughter cells separate, forming four new haploid gametes."
+    },
+    {
+     "point": 4,
+     "quote": "Humans have 23 chromosome pairs, which results in over eight million (223) possible genetically-distinct gametes just from the random alignment of chromosomes at the metaphase plate."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "The Chromosome Number of Man",
+   "authors": [
+    "Joe Hin Tjio",
+    "Albert Levan"
+   ],
+   "year": 1956,
+   "container": "Problems of Birth Defects",
+   "pages": "112-118",
+   "url": "https://doi.org/10.1007/978-94-011-6621-8_13",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Meiosis: cell-cycle controls shuffle and deal",
+   "authors": [
+    "Adèle L. Marston",
+    "Angelika Amon"
+   ],
+   "year": 2004,
+   "container": "Nature Reviews Molecular Cell Biology",
+   "volume": "5",
+   "issue": "12",
+   "pages": "983-997",
+   "url": "https://doi.org/10.1038/nrm1526",
+   "read": "abstract",
+   "sha256": "5dcc03a42c55a9c0f4650c8fb04943cbcdf50f910c9e4d35e09550c5d534a365",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "An estimation of the number of cells in the human body",
+   "authors": [
+    "Eva Bianconi",
+    "Allison Piovesan",
+    "Federica Facchin",
+    "Alina Beraudi",
+    "Raffaella Casadei",
+    "Flavia Frabetti",
+    "Lorenza Vitale",
+    "Maria Chiara Pelleri",
+    "Simone Tassani",
+    "Francesco Piva",
+    "Soledad Perez-Amodio",
+    "Pierluigi Strippoli",
+    "Silvia Canaider"
+   ],
+   "year": 2013,
+   "container": "Annals of Human Biology",
+   "volume": "40",
+   "issue": "6",
+   "pages": "463-471",
+   "url": "https://doi.org/10.3109/03014460.2013.807878",
+   "read": "abstract",
+   "sha256": "62ed5c847ae2d426e9b31a540273a41a621c3802726dfafad698df2ecb089c7f",
+   "evidence": []
+  }
+ ]
+}

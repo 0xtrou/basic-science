@@ -1,0 +1,38 @@
+{
+ "lesson": "phuong-trinh-co-tham-so",
+ "title": {
+  "vi": "Phương trình có tham số",
+  "en": "Equations with parameters"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Hoàn thành bình phương để theo dõi số nghiệm thực khi đường ngang đi qua điểm cực tiểu.",
+   "en": "Complete the square to count real intersections as a horizontal line passes a minimum.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$x^2-4x+m=0\\iff (x-2)^2=4-m$",
+   "en": "$x^2-4x+m=0\\iff (x-2)^2=4-m$",
+   "kind": "example"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "2.5 Quadratic Equations - Algebra and Trigonometry 2e",
+   "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-5-quadratic-equations",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "f60315930105c08d00735abce5940c47a67e7aa4d68616ccea1bfc249d557f28",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The discriminant tells us whether the solutions are real numbers or complex numbers, and how many solutions of each type to expect."
+    }
+   ]
+  }
+ ]
+}

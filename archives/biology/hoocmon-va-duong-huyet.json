@@ -1,0 +1,346 @@
+{
+ "lesson": "hoocmon-va-duong-huyet",
+ "title": {
+  "vi": "Hoocmôn và đường huyết",
+  "en": "Hormones and blood sugar"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Hoocmôn là chất truyền tin do tuyến nội tiết tiết vào máu, chỉ tác động lên tế bào có thụ thể phù hợp.",
+   "en": "A hormone is a messenger that an endocrine gland releases into the blood, acting only on cells with a matching receptor.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Insulin do tụy tiết ra làm giảm đường huyết; glucagon, cũng từ tụy, làm tăng đường huyết. Hai hoocmôn này tác động ngược nhau, như hai chiều của một bộ điều nhiệt.",
+   "en": "Insulin, made by the pancreas, lowers blood sugar; glucagon, also from the pancreas, raises it. The two act in opposite directions, like the two sides of a thermostat.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Đây là phản hồi âm: khi đường huyết lệch khỏi mức chuẩn, cơ thể phản ứng để kéo nó trở lại.",
+   "en": "This is negative feedback: when blood sugar moves away from its set point, the body responds to pull it back.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Tiểu đường type $1$ xảy ra khi hệ miễn dịch phá các tế bào tiết insulin; type $2$ xảy ra khi tế bào đáp ứng kém với insulin. Cả hai đều cần bác sĩ theo dõi.",
+   "en": "Type $1$ diabetes happens when the immune system destroys insulin-making cells; type $2$ happens when cells respond poorly to insulin. Both need a doctor's follow-up.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Physiology of the pancreatic α-cell and glucagon secretion: role in glucose homeostasis and diabetes",
+   "authors": [
+    "Ivan Quesada",
+    "Eva Tudurí",
+    "Cristina Ripoll",
+    "Ángel Nadal"
+   ],
+   "year": 2008,
+   "container": "Journal of Endocrinology",
+   "volume": "199",
+   "issue": "1",
+   "pages": "5-19",
+   "url": "https://doi.org/10.1677/joe-08-0290",
+   "read": "abstract",
+   "sha256": "1c5ea7fc4b9a9a04096d8e77f7bd363254114cf9a39829082fc5c6fb49b105be",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "This hormone counteracts hypoglycaemia and opposes insulin actions by stimulating hepatic glucose synthesis and mobilization, thereby increasing blood glucose concentrations."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Type 2 Diabetes in Youth: Epidemiology and Pathophysiology",
+   "authors": [
+    "Ebe D’Adamo",
+    "Sonia Caprio"
+   ],
+   "year": 2011,
+   "container": "Diabetes Care",
+   "volume": "34",
+   "issue": "Supplement_2",
+   "pages": "S161-S165",
+   "url": "https://doi.org/10.2337/dc11-s212",
+   "read": "full text",
+   "textUrl": "https://europepmc.org/articles/PMC3632155",
+   "license": "cc by-nc-nd",
+   "sha256": "1d130198eb33a1abfcf42ce9f701849b5d917906d54ccc5accb818a40866f5dc",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "Obese children and adolescents affected by IGT and type 2 diabetes are characterized by severe insulin resistance, which is associated with an increased lipid accumulation in visceral compartments, liver and muscle tissues and by reduced sensitivity of β-cell of first and second-phase insulin secretion."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "The pathogenesis and pathophysiology of type 1 and type 2 diabetes mellitus",
+   "authors": [
+    "Ozougwu Ozougwu"
+   ],
+   "year": 2013,
+   "container": "Journal of Physiology and Pathophysiology",
+   "volume": "4",
+   "issue": "4",
+   "pages": "46-57",
+   "url": "https://doi.org/10.5897/jpap2013.0001",
+   "read": "full text",
+   "textUrl": "https://academicjournals.org/journal/JPAP/article-full-text-pdf/974E7B515872.pdf",
+   "license": "cc-by",
+   "sha256": "b43c7142cf1f6034848567eaa7170d97f5dcab262f4dd92547e090be994afc1c",
+   "copy": "library/papers/10-5897-jpap2013-0001.pdf",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "Type 2 diabetes, also called non-insulin dependent diabetes mellitus (NIDDM), is caused by decreased sensitivity of target tissues to insulin.",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Pancreatic regulation of glucose homeostasis",
+   "authors": [
+    "Pia V Röder",
+    "Bingbing Wu",
+    "Yixian Liu",
+    "Weiping Han"
+   ],
+   "year": 2016,
+   "container": "Experimental & Molecular Medicine",
+   "volume": "48",
+   "issue": "3",
+   "pages": "e219-e219",
+   "url": "https://doi.org/10.1038/emm.2016.6",
+   "read": "full text",
+   "textUrl": "https://europepmc.org/articles/PMC4892884",
+   "license": "cc by-nc-nd",
+   "sha256": "a8c101dc3e9b22c4992f2cee051680ccb6c59e96de4d9e9ff35a973570537057",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Within this network, the pancreas represents a key player by secreting the blood sugar-lowering hormone insulin and its opponent glucagon."
+    },
+    {
+     "point": 2,
+     "quote": "Glucagon increases blood glucose levels, whereas insulin decreases them."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Autophagy-lysosome pathway in insulin & glucagon homeostasis",
+   "authors": [
+    "Yi Wu",
+    "Hui Wang",
+    "Huoyan Xu"
+   ],
+   "year": 2025,
+   "container": "Frontiers in Endocrinology",
+   "volume": "16",
+   "pages": "1541794",
+   "url": "https://doi.org/10.3389/fendo.2025.1541794",
+   "read": "full text",
+   "textUrl": "https://europepmc.org/articles/PMC11847700",
+   "license": "cc by",
+   "sha256": "abd9a9f1d0a4dcbaadf1da6906e548f6a528dbc272a63a27d07f211de9ee14a1",
+   "copy": "library/papers/10-3389-fendo-2025-1541794.xml",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Insulin and glucagon, released by β and α cells of the pancreas respectively, work together to regulate blood sugar levels, ensuring a constant energy supply for the body."
+    },
+    {
+     "point": 2,
+     "quote": "Glucagon, a catabolic hormone, promotes glycogenolysis and gluconeogenesis to increase the circulating glucose concentration upon blood glucose falls."
+    },
+    {
+     "point": 2,
+     "quote": "Conversely, insulin, an anabolic hormone, reduces the plasma glucose concentration by promoting glucose uptake by cells, increasing glycogenesis, suppressing postprandial glucagon secretion and promoting protein and fat synthesis upon blood glucose is high"
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "37.1 Types of Hormones - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/37-1-types-of-hormones",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "522bb0f9804ea5eaa9ccf0db92f464b53311c373093f09a4d5f5e97d9631d3f0",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Hormones are released into body fluids (usually blood) that carry these chemicals to their target cells."
+    },
+    {
+     "point": 1,
+     "quote": "At the target cells, which are cells that have a receptor for a signal or ligand from a signal cell, the hormones elicit a response."
+    },
+    {
+     "point": 1,
+     "quote": "The cells, tissues, and organs that secrete hormones make up the endocrine system."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "37.3 Regulation of Body Processes - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/37-3-regulation-of-body-processes",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "e74844cc8d072bc50c330d2e23d4cacc9940a5bdf541e2f7457b8f33fe54a098",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Insulin is produced by the beta cells of the pancreas, which are stimulated to release insulin as blood glucose levels rise (for example, after a meal is consumed)."
+    },
+    {
+     "point": 2,
+     "quote": "When blood glucose levels decline below normal levels, for example between meals or when glucose is utilized rapidly during exercise, the hormone glucagon is released from the alpha cells of the pancreas."
+    },
+    {
+     "point": 3,
+     "quote": "These actions mediated by glucagon result in an increase in blood glucose levels to normal homeostatic levels."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "17.9 The Endocrine Pancreas - Anatomy and Physiology 2e",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "4a76175c5a1a7d61f6c59bab1d9b1f2b3cb3cbfaed559146c5795f63691e56b6",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Its pancreatic islets—clusters of cells formerly known as the islets of Langerhans—secrete the hormones glucagon, insulin, somatostatin, and pancreatic polypeptide (PP)."
+    },
+    {
+     "point": 3,
+     "quote": "The activity of glucagon is regulated through a negative feedback mechanism; rising blood glucose levels inhibit further glucagon production and secretion."
+    },
+    {
+     "point": 4,
+     "quote": "Type 1 diabetes is an autoimmune disease affecting the beta cells of the pancreas."
+    },
+    {
+     "point": 4,
+     "quote": "In type 2 diabetes, cells become resistant to the effects of insulin."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Quantitative estimation of insulin sensitivity.",
+   "authors": [
+    "R N Bergman",
+    "Y Z Ider",
+    "C R Bowden",
+    "C Cobelli"
+   ],
+   "year": 1979,
+   "container": "American Journal of Physiology-Endocrinology and Metabolism",
+   "volume": "236",
+   "issue": "6",
+   "pages": "E667",
+   "url": "https://doi.org/10.1152/ajpendo.1979.236.6.e667",
+   "read": "abstract",
+   "sha256": "8c6065a3ea92c6c59aca4558267cd9a92c722348065cdbb1b454631567d56359",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Type 1 diabetes",
+   "authors": [
+    "Mark A Atkinson",
+    "George S Eisenbarth",
+    "Aaron W Michels"
+   ],
+   "year": 2014,
+   "container": "The Lancet",
+   "volume": "383",
+   "issue": "9911",
+   "pages": "69-82",
+   "url": "https://doi.org/10.1016/s0140-6736(13)60591-7",
+   "read": "abstract",
+   "sha256": "9ca222d89cfdfdb2307038051383c936276faa27440c5812202c22113abab24b",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Type 2 diabetes mellitus",
+   "authors": [
+    "Ralph A. DeFronzo",
+    "Ele Ferrannini",
+    "Leif Groop",
+    "Robert R. Henry",
+    "William H. Herman",
+    "Jens Juul Holst",
+    "Frank B. Hu",
+    "C. Ronald Kahn",
+    "Itamar Raz",
+    "Gerald I. Shulman",
+    "Donald C. Simonson",
+    "Marcia A. Testa",
+    "Ram Weiss"
+   ],
+   "year": 2015,
+   "container": "Nature Reviews Disease Primers",
+   "volume": "1",
+   "issue": "1",
+   "pages": "15019",
+   "url": "https://doi.org/10.1038/nrdp.2015.19",
+   "read": "abstract",
+   "sha256": "50afd88ecbc39a282e4761d9692e48567c02deac5035cefb8147432d0d1e8f0c",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "2. Diagnosis and Classification of Diabetes:\nStandards of Care in Diabetes—2024",
+   "authors": [
+    "American Diabetes Association Professional Practice Committee",
+    "Nuha A. ElSayed",
+    "Grazia Aleppo",
+    "Raveendhara R. Bannuru",
+    "Dennis Bruemmer",
+    "Billy S. Collins",
+    "Laya Ekhlaspour",
+    "Jason L. Gaglia",
+    "Marisa E. Hilliard",
+    "Eric L. Johnson",
+    "Kamlesh Khunti",
+    "Ildiko Lingvay",
+    "Glenn Matfin",
+    "Rozalina G. McCoy",
+    "Mary Lou Perry",
+    "Scott J. Pilla",
+    "Sarit Polsky",
+    "Priya Prahalad",
+    "Richard E. Pratley",
+    "Alissa R. Segal",
+    "Jane Jeffrie Seley",
+    "Elizabeth Selvin",
+    "Robert C. Stanton",
+    "Robert A. Gabbay"
+   ],
+   "year": 2023,
+   "container": "Diabetes Care",
+   "volume": "47",
+   "issue": "Supplement_1",
+   "pages": "S20-S42",
+   "url": "https://doi.org/10.2337/dc24-s002",
+   "read": "abstract",
+   "sha256": "eb155abcf32cfe6344c63f014f867486d74b67fcbd02747944e00541e3495ad4",
+   "evidence": []
+  }
+ ]
+}

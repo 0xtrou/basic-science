@@ -1,0 +1,121 @@
+{
+ "lesson": "dinh-ly-co-ban-cua-giai-tich",
+ "title": {
+  "vi": "Định lý cơ bản của giải tích",
+  "en": "Fundamental theorem of calculus"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Đạo hàm và tích phân là hai phép toán ngược nhau: lấy đạo hàm phần tích lũy của một tốc độ liên tục sẽ trả lại đúng tốc độ tức thời, còn hiệu nguyên hàm ở hai đầu mút cho tổng lượng tích lũy.",
+   "en": "Differentiation and integration are inverses: differentiating the accumulated total of a continuous rate recovers that instantaneous rate, and subtracting an antiderivative at the endpoints gives the net accumulation.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\frac d{dx}\\int_a^x f(t)\\,dt=f(x),\\quad\\int_a^b f(t)\\,dt=F(b)-F(a)$",
+   "en": "$\\frac d{dx}\\int_a^x f(t)\\,dt=f(x),\\quad\\int_a^b f(t)\\,dt=F(b)-F(a)$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Fundamental Theorem of Calculus",
+   "authors": [
+    "Garret Sobczyk",
+    "Omar León Sánchez"
+   ],
+   "year": 2010,
+   "container": "Advances in Applied Clifford Algebras",
+   "volume": "21",
+   "issue": "1",
+   "pages": "221-231",
+   "url": "https://doi.org/10.1007/s00006-010-0242-8",
+   "read": "full text",
+   "textUrl": "https://arxiv.org/pdf/0809.4526",
+   "license": null,
+   "sha256": "5a8f3142b7c0969864a8dbbd11e4ce1055cbc31b798ddb1530a3e20a26279a30",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Every student of calculus knows that integration is the inverse operation to differentiation.",
+     "page": 1
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "5.3 The Fundamental Theorem of Calculus - Calculus Volume 1",
+   "url": "https://openstax.org/books/calculus-volume-1/pages/5-3-the-fundamental-theorem-of-calculus",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "ca09134d9b7f29c6dde022c37a7043b976a03ec3d4db0a4aa72534aa7ecf0434",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The Fundamental Theorem of Calculus, Part 2 (also known as the evaluation theorem) states that if we can find an antiderivative for the integrand, then we can evaluate the definite integral by evaluating the antiderivative at the endpoints of the interval and subtracting."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Newton-Leibniz formula - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Newton-Leibniz_formula",
+   "read": "full text",
+   "sha256": "926fbf42c0501797b70dd954da0c9741372db039e5e0677a126c5b5464437d89",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The formula expressing the value of a definite integral of a given integrable function f over an interval as the difference of the values at the endpoints of the interval of any primitive (cf. Integral calculus) F of the function f:"
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "5.3: The Fundamental Theorem of Calculus - Mathematics LibreTexts",
+   "url": "https://math.libretexts.org/Bookshelves/Calculus/Calculus_(OpenStax)/05%3A_Integration/5.03%3A_The_Fundamental_Theorem_of_Calculus",
+   "read": "full text",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "b1a2db69bb0bc6cd02b02925c0c9b4d91cb8cdaf39f7ac38c04b0e11702ba278",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The Fundamental Theorem of Calculus, Part 2 is a formula for evaluating a definite integral in terms of an antiderivative of its integrand."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Images of rate and operational understanding of the fundamental theorem of calculus",
+   "authors": [
+    "Patrick W. Thompson"
+   ],
+   "year": 1994,
+   "container": "Educational Studies in Mathematics",
+   "volume": "26",
+   "issue": "2-3",
+   "pages": "229-274",
+   "url": "https://doi.org/10.1007/bf01273664",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Historical Reflections on Teaching the Fundamental Theorem of Integral Calculus",
+   "authors": [
+    "David M. Bressoud"
+   ],
+   "year": 2011,
+   "container": "The American Mathematical Monthly",
+   "volume": "118",
+   "issue": "2",
+   "pages": "99-115",
+   "url": "https://doi.org/10.4169/amer.math.monthly.118.02.099",
+   "read": "abstract",
+   "sha256": "b8828b130efe8e19b3a9310c1c122996c0b4caa6bf2633c634d7eb5e9b298296",
+   "evidence": []
+  }
+ ]
+}

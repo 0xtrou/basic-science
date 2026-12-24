@@ -1,0 +1,92 @@
+{
+ "lesson": "chat-ban-dan-va-chip",
+ "title": {
+  "vi": "Chất bán dẫn, transistor và chip",
+  "en": "Semiconductors, transistors and chips"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Chất bán dẫn có điện trở suất $\\rho$ nằm giữa kim loại ($\\sim 10^{-8}\\,\\Omega\\cdot\\mathrm{m}$) và chất cách điện ($\\ge 10^{10}\\,\\Omega\\cdot\\mathrm{m}$); bán dẫn tinh khiết dẫn điện tốt hơn khi nóng lên.",
+   "en": "A semiconductor's resistivity $\\rho$ sits between metals ($\\sim 10^{-8}\\,\\Omega\\cdot\\mathrm{m}$) and insulators ($\\ge 10^{10}\\,\\Omega\\cdot\\mathrm{m}$); pure semiconductors conduct better when warmed.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Pha tạp lượng cực nhỏ nguyên tử khác vào silic ($\\mathrm{Si}$, $Z = 14$) tạo bán dẫn loại n (pha $\\mathrm{P}$, dư electron tự do) hoặc loại p (pha $\\mathrm{B}$, tạo lỗ trống).",
+   "en": "Doping silicon ($\\mathrm{Si}$, $Z = 14$) with trace impurities produces n-type (with $\\mathrm{P}$, extra free electrons) or p-type (with $\\mathrm{B}$, mobile holes).",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Ghép vùng p và vùng n tạo đi-ốt (chỉ cho dòng qua một chiều); ghép tiếp thành tranzito — công tắc điện tử tí hon xây nên con chip hàng tỉ tranzito.",
+   "en": "Joining p-type and n-type creates a diode (one-way current valve); combining junctions builds transistors — microscopic switches packed by the billions into chips.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Vàng ($\\mathrm{Au}$) trong chip không phải chất bán dẫn mà là dây nối mảnh và lớp mạ chân tiếp xúc vì dẫn điện tốt và không bị gỉ.",
+   "en": "Gold ($\\mathrm{Au}$) inside a chip is not a semiconductor — it serves as ultra-fine bonding wire and contact plating because it conducts well and never corrodes.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "9.6 Semiconductors and Doping - University Physics Volume 3",
+   "url": "https://openstax.org/books/university-physics-volume-3/pages/9-6-semiconductors-and-doping",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "16146a3db6c2dd41f4b5053ab6df7168be3dab5afc71e9b069be15f1da559c49",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "An impurity with an extra electron is known as a donor impurity, and the doped semiconductor is called an n-type semiconductor because the primary carriers of charge (electrons) are negative."
+    },
+    {
+     "point": 2,
+     "quote": "Such an impurity is known as an acceptor impurity, and the doped semiconductor is called a p-type semiconductor, because the primary carriers of charge (holes) are positive."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "9.7 Semiconductor Devices - University Physics Volume 3",
+   "url": "https://openstax.org/books/university-physics-volume-3/pages/9-7-semiconductor-devices",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "77a7d6233aa602f1b30a4ceb1872580efa37d5ec799523bb82f47096c1ad5c90",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "A diode is created by joining a p-type semiconductor to an n-type semiconductor (Figure 9.23)."
+    },
+    {
+     "point": 3,
+     "quote": "A junction transistor has three parts: emitter, base, and collector. Voltage applied to the base acts as a valve to control electric current from the emitter to the collector."
+    },
+    {
+     "point": 3,
+     "quote": "Integrated circuits contain vast collections of transistors on a single piece of silicon."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "The Transistor, A Semi-Conductor Triode",
+   "authors": [
+    "J. Bardeen",
+    "W. H. Brattain"
+   ],
+   "year": 1948,
+   "container": "Physical Review",
+   "volume": "74",
+   "issue": "2",
+   "pages": "230-231",
+   "url": "https://doi.org/10.1103/physrev.74.230",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "lesson": "minkowski-va-chuan",
+ "title": {
+  "vi": "Minkowski và chuẩn",
+  "en": "Minkowski and norms"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Với số mũ lớn hơn một, tách tổng lũy thừa của chuẩn tổng rồi dùng Hölder hai lần. Nếu chuẩn tổng bằng không thì kết luận hiển nhiên.",
+   "en": "For exponents above one, split the power sum for the combined norm and apply Hölder twice. A zero combined norm is immediate.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\Vert u+v\\Vert_p\\le\\Vert u\\Vert_p+\\Vert v\\Vert_p\\quad(p\\ge 1)$",
+   "en": "$\\Vert u+v\\Vert_p\\le\\Vert u\\Vert_p+\\Vert v\\Vert_p\\quad(p\\ge 1)$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "Minkowski inequality - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Minkowski_inequality",
+   "read": "full text",
+   "sha256": "e1529758dd82a2db6168f8530f89bb75ece20317cedbd6d4a762d4da9e835e45",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "For real numbers xi,yi≥0, i=1…n, and for p>1, (∑i=1n(xi+yi))1/p≤ (∑i=1nxip)1/p+(∑i=1nyip)1/p.(1)"
+    }
+   ]
+  }
+ ]
+}

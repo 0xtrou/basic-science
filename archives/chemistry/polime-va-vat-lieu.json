@@ -1,0 +1,88 @@
+{
+ "lesson": "polime-va-vat-lieu",
+ "title": {
+  "vi": "Polime và vật liệu",
+  "en": "Polymers and materials"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Polime là phân tử khổng lồ gồm $n$ mắt xích giống nhau nối lại, nên khối lượng phân tử $M = n \\times M_{\\mathrm{mx}}$.",
+   "en": "A polymer is a giant molecule of $n$ identical repeat units joined together, so its molecular mass is $M = n \\times M_{\\mathrm{mx}}$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Polietilen (PE) có mắt xích $\\mathrm{CH_2CH_2}$ nặng $28\\,\\mathrm{g/mol}$. Với $n$ cỡ vài nghìn, $M$ đã lên tới cỡ chục nghìn $\\mathrm{g/mol}$.",
+   "en": "Polyethylene (PE) has a $\\mathrm{CH_2CH_2}$ unit of $28\\,\\mathrm{g/mol}$. With $n$ in the thousands, $M$ reaches tens of thousands of $\\mathrm{g/mol}$.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Mạch thẳng cho **nhựa nhiệt dẻo** (nóng chảy được, tái chế được). Mạch **nối ngang** cho cao su đàn hồi; nối ngang càng nhiều thì vật liệu càng cứng và không nóng chảy.",
+   "en": "Straight chains give **thermoplastics** (they melt and can be recycled). **Cross-linked** chains give elastic rubber; more cross-links make the material harder and unable to melt.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Tính đến năm $2015$, trong toàn bộ rác nhựa đã thải ra, chỉ khoảng $9\\%$ được tái chế. Năm $2015$ thế giới sản xuất khoảng $381$ triệu tấn nhựa.",
+   "en": "Of all the plastic waste generated up to $2015$, only about $9\\%$ had been recycled. In $2015$ the world produced about $381$ million tonnes of plastic.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Production, use, and fate of all plastics ever made",
+   "authors": [
+    "Roland Geyer",
+    "Jenna R. Jambeck",
+    "Kara Lavender Law"
+   ],
+   "year": 2017,
+   "container": "Science Advances",
+   "volume": "3",
+   "issue": "7",
+   "pages": "e1700782",
+   "url": "https://doi.org/10.1126/sciadv.1700782",
+   "read": "abstract",
+   "sha256": "88db8f4dc14de983ace78d4aec4f393635dfb1b4dd30b1bd550434893b1a9765",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "As of 2015, approximately 6300 Mt of plastic waste had been generated, around 9% of which had been recycled, 12% was incinerated, and 79% was accumulated in landfills or the natural environment."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "20.1 Hydrocarbons - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "ca079569e9868b53b61b6d31e7e69081b99ebf65d3f76191672ba0f11d753a4c",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The monomer ethylene (C2H4) is a gas at room temperature, but when polymerized, using a transition metal catalyst, it is transformed into a solid material made up of long chains of –CH2– units called polyethylene."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Molecular Size Distribution in Three Dimensional Polymers. I. Gelation\n1",
+   "authors": [
+    "Paul J. Flory"
+   ],
+   "year": 1941,
+   "container": "Journal of the American Chemical Society",
+   "volume": "63",
+   "issue": "11",
+   "pages": "3083-3090",
+   "url": "https://doi.org/10.1021/ja01856a061",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

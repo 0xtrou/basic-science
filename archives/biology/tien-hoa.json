@@ -1,0 +1,105 @@
+{
+ "lesson": "tien-hoa",
+ "title": {
+  "vi": "Tiến hóa và chọn lọc tự nhiên",
+  "en": "Evolution and natural selection"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Biến dị di truyền do đột biến và tổ hợp gen cung cấp nguyên liệu; chọn lọc tự nhiên giữ lại kiểu hình thích nghi hơn và làm thay đổi tần số alen.",
+   "en": "Heritable variation from mutation and gene shuffling supplies raw material; natural selection keeps better-adapted types and shifts allele frequencies.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Tiến hóa là sự thay đổi tần số alen trong quần thể qua các thế hệ, không phải sự biến đổi của từng cá thể.",
+   "en": "Evolution is a change in allele frequencies in a population over generations, not a change within one individual.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Nếu không có lực tác động, định luật Hácđi–Vanbéc giữ tần số alen không đổi, nên đó là mốc để đo tiến hóa.",
+   "en": "With no forces acting, Hardy–Weinberg keeps allele frequencies constant, which makes it a baseline for measuring evolution.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Bằng chứng tiến hóa gồm hóa thạch, so sánh ADN (người và tinh tinh giống nhau khoảng $98.7\\%$ ở những đoạn so sánh được từng chữ) và thang thời gian: Trái Đất khoảng $4.54$ tỉ năm, sự sống khoảng $3.5$ tỉ năm.",
+   "en": "Evidence includes fossils, DNA comparison (humans and chimpanzees are about $98.7\\%$ identical in stretches comparable letter by letter) and a timescale: Earth about $4.54$ billion years, life about $3.5$ billion years.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "18.1 Understanding Evolution - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "10314efbfcc608764a81fa52266851ae8a0763aa01a1bf043b8efb54d31bdc97",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Evolution is the change in a population's genetic composition over time, specifically over generations, resulting from differential reproduction of individuals with certain alleles."
+    },
+    {
+     "point": 4,
+     "quote": "DNA's universality reflects evidence of a common ancestor for all of life."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "19.3 Adaptive Evolution - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/19-3-adaptive-evolution",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "a1c6bde5e173bb6bde9452bf5a2f762adc7388c48dcdd5e8badb59a487c5c029",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Natural selection is a driving force in evolution and can generate populations that are better adapted to survive and successfully reproduce in their environments."
+    },
+    {
+     "point": 1,
+     "quote": "As natural selection influences the allele frequencies in a population, individuals can either become more or less genetically similar and the phenotypes can become more similar or more disparate."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Geologic Time: Age of the Earth",
+   "url": "https://pubs.usgs.gov/gip/geotime/age.html",
+   "read": "full text",
+   "license": "US government work, public domain",
+   "sha256": "5b77fa8e2c23e943bf1f1a2a6bf7a47d5b9695ffd65091e75935b505ab86b1b4",
+   "copy": "library/pubs-usgs-gov/pubs-usgs-gov-gip-geotime-age-html.txt",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "These calculations result in an age for the Earth and meteorites, and hence the Solar System, of 4.54 billion years with an uncertainty of less than 1 percent."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Mendelian Proportions in a Mixed Population",
+   "authors": [
+    "G. H. Hardy"
+   ],
+   "year": 1908,
+   "container": "Science",
+   "volume": "28",
+   "issue": "706",
+   "pages": "49-50",
+   "url": "https://doi.org/10.1126/science.28.706.49",
+   "read": "full text",
+   "textUrl": "https://archive.org/download/crossref-pre-1909-scholarly-works/10.1126%252Fscience.27.685.275.zip/10.1126%252Fscience.28.706.49.pdf",
+   "license": "public-domain",
+   "sha256": "9dd835168e5629b7eafd26e8845f88a1c46755c096691eb7f876f3509ba6dd71",
+   "evidence": []
+  }
+ ]
+}

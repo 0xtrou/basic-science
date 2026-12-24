@@ -1,0 +1,37 @@
+{
+ "lesson": "hat-nhan-anh-va-dinh-ly-hang",
+ "title": {
+  "vi": "Hạt nhân, ảnh và định lý hạng",
+  "en": "Kernel, image and rank"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Mở rộng cơ sở hạt nhân thành cơ sở miền xác định. Ảnh các vectơ bổ sung tạo cơ sở ảnh.",
+   "en": "Extend a kernel basis to a domain basis. The added vectors map to a basis of the image.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\dim V<\\infty\\Rightarrow \\dim\\ker T+\\operatorname{rank}T=\\dim V$",
+   "en": "$\\dim V<\\infty\\Rightarrow \\dim\\ker T+\\operatorname{rank}T=\\dim V$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "Rank-Nullity Theorem",
+   "url": "https://mathworld.wolfram.com/Rank-NullityTheorem.html",
+   "read": "full text",
+   "sha256": "c5e77a7f4211753d35b1f7c513fdcece342326ac1aa33e368fb578783a8ddd6b",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Assuming the dimension of V is finite, then dim(V)=dim(Ker(T))+dim(Im(T)), where dim(V) is the dimension of V, Ker is the kernel, and Im is the image."
+    }
+   ]
+  }
+ ]
+}

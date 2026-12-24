@@ -1,0 +1,115 @@
+{
+ "lesson": "duong-tron-va-so-pi",
+ "title": {
+  "vi": "Đường tròn và số π",
+  "en": "The circle and π"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Với mọi đường tròn, chu vi $C$ chia cho đường kính $d$ luôn ra cùng một số $\\pi \\approx 3.14159$: $C = \\pi d$.",
+   "en": "For every circle, the circumference $C$ divided by the diameter $d$ always gives the same number $\\pi \\approx 3.14159$: $C = \\pi d$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Lục giác đều nội tiếp có chu vi đúng bằng $3$ lần đường kính, nên $\\pi$ lớn hơn $3$ một chút. Đa giác có nhiều cạnh hơn sẽ sát đường tròn hơn.",
+   "en": "A regular hexagon inscribed in a circle has a perimeter of exactly $3$ diameters, so $\\pi$ is a little larger than $3$. Polygons with more sides hug the circle more closely.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Diện tích hình tròn bằng $\\pi r^2$, với $r$ là bán kính. Có thể hình dung đĩa tròn được cắt thành những hình quạt rất mỏng rồi xếp lại.",
+   "en": "The area of a circle is $\\pi r^2$, with $r$ the radius. Picture the disc cut into very thin sectors and rearranged.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "$\\pi$ là số vô tỉ, không viết được dưới dạng phân số đúng, nên trong thực tế ta chỉ dùng giá trị xấp xỉ.",
+   "en": "$\\pi$ is irrational, so it cannot be written as an exact fraction, and in practice we use an approximation.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "10.4 Polygons, Perimeter, and Circumference - Contemporary Mathematics",
+   "url": "https://openstax.org/books/contemporary-mathematics/pages/10-4-polygons-perimeter-and-circumference",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "1407cd188cb9f4ff747da49da9087b2d753bfaea9ed83e89424ee393c5dc5ddc",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The radius is ½ of the diameter of a circle. The symbol π=3.141592654… is the ratio of the circumference to the diameter."
+    },
+    {
+     "point": 4,
+     "quote": "Because pi is an irrational number, it cannot be written exactly. However, the capability of the supercomputer can compute pi to billions of decimal digits."
+    },
+    {
+     "point": 2,
+     "quote": "He knew that the perimeter of the inscribed polygon was smaller than the circumference of the circle, and the perimeter of the circumscribed polygon was larger than the circumference of the circle."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "10.6 Area - Contemporary Mathematics",
+   "url": "https://openstax.org/books/contemporary-mathematics/pages/10-6-area",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "1b4a21ea1e4041832d9fc73cf9bb9b13fa2d82989ab61a9395ddd75e1cc772e1",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "The area of a circle is given as A=πr2, where r is the radius."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Circle",
+   "url": "https://mathworld.wolfram.com/Circle.html",
+   "read": "full text",
+   "sha256": "33a77eed6bead334545dead2b4ba9eb3f6d8feac78766fceb537efde8fc3ec43",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "A=int_0^(2pi)dthetaint_0^rrdr=(2pi)(1/2r^2)=pir^2,"
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Pi",
+   "url": "https://mathworld.wolfram.com/Pi.html",
+   "read": "full text",
+   "sha256": "24dde8eb3a37a37faa3d1ceefbdcb72d6a867b0d1f344206420e5be51551c459",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "number defined as the ratio of a circle's circumference C to its diameter d=2r ,"
+    },
+    {
+     "point": 2,
+     "quote": "In third-century China, Liu Hui's exhaustion method successively doubled inscribed regular polygons to bound pi and recommend the pi approximation 3927/1250=3.1416 (Dauben 2007)."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Irrational number - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Irrational_number",
+   "read": "full text",
+   "sha256": "fd1af0e7239bd50207ee3363f41c4a640d548d301507070c8cb97ddcde331d93",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "The numbers e, π, eπ are known to be irrational (even transcendental, cf. Transcendental number)."
+    }
+   ]
+  }
+ ]
+}

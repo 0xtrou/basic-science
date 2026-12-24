@@ -1,0 +1,37 @@
+{
+ "lesson": "phuong-trinh-mu-va-logarit",
+ "title": {
+  "vi": "Phương trình mũ và logarit",
+  "en": "Exponential and logarithmic equations"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Logarit đảo phép lũy thừa khi cơ số dương khác một. Đối số phải dương.",
+   "en": "Logarithms invert powers for positive bases other than one. The argument must be positive.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$a>0,\\ a\\ne 1,\\ b>0:\\quad a^x=b\\iff x=\\frac{\\ln b}{\\ln a}$",
+   "en": "$a>0,\\ a\\ne 1,\\ b>0:\\quad a^x=b\\iff x=\\frac{\\ln b}{\\ln a}$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "Logarithm",
+   "url": "https://mathworld.wolfram.com/Logarithm.html",
+   "read": "full text",
+   "sha256": "4b8c3f27b1ffd777fec9fdb9947d5d74b2730e8ac4128ee6fc4e197d65f9026c",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The logarithm log_bx of a positive real number x to a positive base b!=1 is the exponent y for which b^y=x ."
+    }
+   ]
+  }
+ ]
+}

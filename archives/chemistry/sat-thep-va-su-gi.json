@@ -1,0 +1,143 @@
+{
+ "lesson": "sat-thep-va-su-gi",
+ "title": {
+  "vi": "Sắt, thép và sự gỉ",
+  "en": "Iron, steel and rust"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Quặng sắt chứa $\\mathrm{Fe_2O_3}$. Trong lò cao, khí $\\mathrm{CO}$ lấy oxi ra khỏi sắt: $\\mathrm{Fe_2O_3} + 3\\mathrm{CO} \\rightarrow 2\\mathrm{Fe} + 3\\mathrm{CO_2}$.",
+   "en": "Iron ore contains $\\mathrm{Fe_2O_3}$. In the blast furnace, $\\mathrm{CO}$ gas takes the oxygen away from the iron: $\\mathrm{Fe_2O_3} + 3\\mathrm{CO} \\rightarrow 2\\mathrm{Fe} + 3\\mathrm{CO_2}$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Gang là hợp kim sắt chứa từ $2$ đến $5\\%$ cacbon; thép chứa dưới $2\\%$ cacbon. Hàm lượng cacbon quyết định tính chất: gang cứng nhưng giòn, thép dẻo hơn.",
+   "en": "Cast iron is an iron alloy with $2$ to $5\\%$ carbon; steel has less than $2\\%$ carbon. The carbon content decides the properties: cast iron is hard but brittle, steel is more ductile.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Sắt gỉ khi có cả nước và oxi, và muối làm gỉ nhanh hơn. Gỉ sắt là oxit xốp, bong ra và để lộ sắt mới bên dưới, nên không bảo vệ được sắt.",
+   "en": "Iron rusts when both water and oxygen are present, and salt makes it faster. Rust is a porous oxide that flakes off and exposes fresh iron beneath, so it does not protect the metal.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Muốn chống gỉ, ta cắt nước hoặc oxi: sơn và dầu mỡ tạo màng ngăn, mạ kẽm dùng kẽm hoạt động hơn để bảo vệ sắt, còn inox có crom tạo màng oxit mỏng bền.",
+   "en": "To stop rust, cut off water or oxygen: paint and grease form a barrier, zinc plating uses a more active metal to protect the iron, and stainless steel with chromium forms a thin, durable oxide film.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Hydrogen Reduction of Iron Oxide Powder in Thin Layers",
+   "authors": [
+    "Antonio D’Angelo",
+    "Emiliano Salucci",
+    "Vincenzo Russo",
+    "Henrik Grénman",
+    "Henrik Saxén"
+   ],
+   "year": 2024,
+   "container": "Industrial & Engineering Chemistry Research",
+   "volume": "64",
+   "issue": "1",
+   "pages": "158-170",
+   "url": "https://doi.org/10.1021/acs.iecr.4c03138",
+   "read": "full text",
+   "textUrl": "https://research.abo.fi/ws/files/73655783/Angelo_etal_2024_IECR_parallel.pdf",
+   "license": "other-oa",
+   "sha256": "43c7f13d8e985fb8e8d20371b873c6d82d524e080b799046917d11d9ae69ef9b",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The carbon monoxide in the gas gradually removes oxygen from the iron oxides (reactions (1.a-d)), and the reduced oxides finally melt under the hightemperature atmosphere in the furnace forming liquid iron (called hot metal) and slag (as a byproduct).",
+     "page": 5
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "17.6 Corrosion - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/17-6-corrosion",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "a83fca5b59c7f17f9617063caefc95c8c21b061ced2cdd972db31c4e9faf6551",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "Iron will rust when it is exposed to oxygen and water."
+    },
+    {
+     "point": 3,
+     "quote": "Unlike the patina on copper, the formation of rust does not create a protective layer and so corrosion of the iron continues as the rust flakes off and exposes fresh iron to the atmosphere."
+    },
+    {
+     "point": 4,
+     "quote": "The layer of paint prevents the water and oxygen necessary for rust formation from coming into contact with the iron."
+    },
+    {
+     "point": 4,
+     "quote": "The chromium tends to collect near the surface, where it corrodes and forms a passivating an oxide layer that protects the iron."
+    },
+    {
+     "point": 4,
+     "quote": "Iron and other metals may also be protected from corrosion by galvanization, a process in which the metal to be protected is coated with a layer of a more readily oxidized metal, usually zinc."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "19.1 Occurrence, Preparation, and Properties of Transition Metals and Their Compounds - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/19-1-occurrence-preparation-and-properties-of-transition-metals-and-their-compounds",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "32a20bb836cded3fe918a04c52b410c450fc9a9c2a88911c95df93ffd4cdd272",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Carbon monoxide is generated in the hotter bottom regions and rises upward to reduce the iron oxides to pure iron through a series of reactions that take place in the upper regions."
+    },
+    {
+     "point": 2,
+     "quote": "However, a large part of the carbon contained in iron must be removed in the manufacture of steel; otherwise, the excess carbon would make the iron brittle."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Iron Ore Statistics and Information | U.S. Geological Survey",
+   "url": "https://www.usgs.gov/centers/national-minerals-information-center/iron-ore-statistics-and-information",
+   "read": "full text",
+   "license": "US government work, public domain",
+   "sha256": "167866e41a37f453270d1f618550e067c0eb1a645fee6359969720f20db326f5",
+   "copy": "library/www-usgs-gov/usgs-gov-centers-national-minerals-information-center-iron-ore-statistics-and-information.txt",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "It almost always consists of iron oxides, the primary forms of which are magnetite (Fe3O4) and hematite (Fe2O3)."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Passive films on stainless steels—chemistry, structure and growth",
+   "authors": [
+    "C.-O.A Olsson",
+    "D Landolt"
+   ],
+   "year": 2003,
+   "container": "Electrochimica Acta",
+   "volume": "48",
+   "issue": "9",
+   "pages": "1093-1104",
+   "url": "https://doi.org/10.1016/s0013-4686(02)00841-1",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

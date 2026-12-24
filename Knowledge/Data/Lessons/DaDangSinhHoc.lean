@@ -34,7 +34,7 @@ def lesson : Option Lesson := some {
     ⟨"Đa dạng sinh học có ba tầng: đa dạng nguồn gen, đa dạng loài và đa dạng hệ sinh thái.", "Biodiversity has three levels: genetic diversity, species diversity and ecosystem diversity."⟩,
     ⟨"Số loài tăng theo diện tích theo quy luật gần đúng $S = cA^z$, nên khi diện tích giảm, số loài giảm chậm hơn tỉ lệ diện tích.", "Species number rises with area by the approximate law $S = cA^z$, so when area shrinks, species fall more slowly than the area does."⟩,
     ⟨"Với $z = 0.25$, còn $10\\%$ diện tích thì còn khoảng $56\\%$ số loài; còn một nửa diện tích thì còn khoảng $84\\%$ số loài.", "With $z = 0.25$, $10\\%$ of the area keeps about $56\\%$ of the species, and half the area keeps about $84\\%$."⟩,
-    ⟨"Mất môi trường sống có thể để lại nợ tuyệt chủng: nhiều loài còn sống nhưng quần thể quá nhỏ để tồn tại lâu dài.", "Habitat loss can leave an extinction debt: many species are still alive, but their populations are too small to last."⟩]
+    ⟨"Mất môi trường sống có thể để lại nợ tuyệt chủng: nhiều loài còn sống nhưng quần thể quá nhỏ để tồn tại lâu dài. Món nợ này lớn đến đâu vẫn còn tranh luận.", "Habitat loss can leave an extinction debt: many species are still alive, but their populations are too small to last. How large this debt is remains debated."⟩]
   sections := [
     { heading := ⟨"Quy luật loài và diện tích", "The species-area rule"⟩, paras := [
       ⟨"Số loài ở một vùng thường tăng khi diện tích tăng, theo dạng gần đúng của quy luật lũy thừa. Khi rừng còn lại một phần, mô hình dùng dạng sau, với phần trăm diện tích và phần trăm số loài:",

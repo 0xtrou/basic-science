@@ -1,0 +1,97 @@
+{
+ "lesson": "phan-tram-va-ti-le",
+ "title": {
+  "vi": "Phần trăm và tỉ lệ",
+  "en": "Percentages and ratios"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Phần trăm là một phần của một gốc: $p\\%$ của $A$ là $A\\cdot p/100$. Gốc quyết định kết quả, nên cùng một $p$ nhưng gốc khác thì kết quả khác.",
+   "en": "A percentage is a part of a base: $p\\%$ of $A$ is $A\\cdot p/100$. The base decides the result, so the same $p$ on a different base gives a different amount.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Giảm $x\\%$ rồi tăng $x\\%$ không đưa giá về chỗ cũ. Với giá gốc $100$, sau hai bước giá là $100 - x^2/100$; khi $x = 20$ thì còn $96$, tức $96\\%$ giá gốc.",
+   "en": "A cut of $x\\%$ followed by a rise of $x\\%$ does not restore the price. From a base of $100$, two steps leave $100 - x^2/100$; at $x = 20$ it is $96$, that is $96\\%$ of the original.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Muốn về giá cũ sau khi giảm $20\\%$ thì phải tăng $25\\%$, vì $1/0.8 = 1.25$. Tăng và giảm theo phần trăm không đối xứng.",
+   "en": "To get back to the old price after a $20\\%$ cut you must rise $25\\%$, because $1/0.8 = 1.25$. Rises and cuts in percent are not symmetric.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Tỉ lệ thuận giải được bằng quy tắc tam suất: đi từ một đơn vị rồi nhân lên. Ba kilôgam có giá $90$ nghìn đồng thì năm kilôgam có giá $150$ nghìn đồng.",
+   "en": "Proportion is solved by the rule of three: go through one unit, then multiply. If $3$ kg costs $90$ thousand VND, then $5$ kg costs $150$ thousand VND.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "6.1 Understanding Percent - Contemporary Mathematics",
+   "url": "https://openstax.org/books/contemporary-mathematics/pages/6-1-understanding-percent",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "76c8d2e1517b9eb5ce1969beb9bab571cb1971a3a6e7412f00e3f2e51adbe9b9",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The mathematical formula relating the total (base), the percent in decimal form, and the part (amount) is part=percent×total , or, amount=percent×base ."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "6.2 Solve General Applications of Percent - Prealgebra 2e",
+   "url": "https://openstax.org/books/prealgebra-2e/pages/6-2-solve-general-applications-of-percent",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "6d0a53975782f0643fa1b6e8c301c58d6d61cc2d10a2ef17b83c696515f47d94",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "To find the amount of the tip, we multiplied the percent by the base."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Proportional reasoning: A review of the literature",
+   "authors": [
+    "Francoise Tourniaire",
+    "Steven Pulos"
+   ],
+   "year": 1985,
+   "container": "Educational Studies in Mathematics",
+   "volume": "16",
+   "issue": "2",
+   "pages": "181-204",
+   "url": "https://doi.org/10.1007/pl00020739",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Percent: A Privileged Proportion",
+   "authors": [
+    "Melanie Parker",
+    "Gaea Leinhardt"
+   ],
+   "year": 1995,
+   "container": "Review of Educational Research",
+   "volume": "65",
+   "issue": "4",
+   "pages": "421-481",
+   "url": "https://doi.org/10.3102/00346543065004421",
+   "read": "abstract",
+   "sha256": "ef264f1e1b35d2a0ed20bda0be3e6cd6fa7f864c40c9f446c632199f7cd1d16e",
+   "evidence": []
+  }
+ ]
+}

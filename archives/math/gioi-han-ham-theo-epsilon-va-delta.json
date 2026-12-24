@@ -1,0 +1,150 @@
+{
+ "lesson": "gioi-han-ham-theo-epsilon-va-delta",
+ "title": {
+  "vi": "Giới hạn hàm theo epsilon và delta",
+  "en": "Epsilon and delta limits"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Chọn độ gần của đầu vào sau khi biết dung sai đầu ra. Điều kiện giới hạn loại chính điểm đang xét.",
+   "en": "Choose input closeness after the output tolerance is given. The limit condition excludes the point itself.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\forall\\varepsilon>0\\ \\exists\\delta>0:\\ 0<\\lvert x-a\\rvert<\\delta\\Rightarrow\\lvert f(x)-L\\rvert<\\varepsilon$",
+   "en": "$\\forall\\varepsilon>0\\ \\exists\\delta>0:\\ 0<\\lvert x-a\\rvert<\\delta\\Rightarrow\\lvert f(x)-L\\rvert<\\varepsilon$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "HOW DOES PRE-SERVICE MATHEMATICS TEACHER PROVE THE LIMIT OF A FUNCTION BY FORMAL DEFINITION?",
+   "authors": [
+    "Rina Oktaviyanthi",
+    "Tatang Herman",
+    "Jarnawi Afgani Dahlan"
+   ],
+   "year": 2018,
+   "container": "Journal on Mathematics Education",
+   "volume": "9",
+   "issue": "2",
+   "pages": "195-212",
+   "url": "https://doi.org/10.22342/jme.9.2.5684.195-212",
+   "read": "abstract",
+   "sha256": "8dd58fd02f823272e03563efe521ff0c5deff515e7fa95b576831adabf007942",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The stage of proving consisted of (1) stating positive epsilon, (2) defining delta, (3) stating positive delta, (4) substituting the constants and delta values in the initial statement of formal definition"
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "2.5 The Precise Definition of a Limit - Calculus Volume 1",
+   "url": "https://openstax.org/books/calculus-volume-1/pages/2-5-the-precise-definition-of-a-limit",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "74d97e1eb1584b78600e1eb6b3ffa54a1c85d42dddfb96a20132a6e6c847159b",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The statement itself involves something called a universal quantifier (for every ε>0), an existential quantifier (there exists a δ>0), and, last, a conditional statement (if 0<|x−a|<δ, then |f(x)−L|<ε)."
+    },
+    {
+     "point": 2,
+     "quote": "The statement itself involves something called a universal quantifier (for every ε>0), an existential quantifier (there exists a δ>0), and, last, a conditional statement (if 0<|x−a|<δ, then |f(x)−L|<ε)."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "2.2 The Limit of a Function - Calculus Volume 1",
+   "url": "https://openstax.org/books/calculus-volume-1/pages/2-2-the-limit-of-a-function",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "3379e37fc462a1028649a2783cd6de5010b14b04813b4fe9dbbdc1de12e0d727",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Let f(x) be a function defined at all values in an open interval containing a, with the possible exception of a itself, and let L be a real number."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "2.5: The Precise Definition of a Limit - Mathematics LibreTexts",
+   "url": "https://math.libretexts.org/Bookshelves/Calculus/Calculus_(OpenStax)/02%3A_Limits/2.05%3A_The_Precise_Definition_of_a_Limit",
+   "read": "full text",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "08026c2bf9d9a4e0eacfd0031a38cd7773d3dac6e13ad7b8dc4bdbaa06583936",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The statement itself involves something called a universal quantifier (for every (&epsilon;>0)), an existential quantifier (there exists a (&delta;>0)), and, last, a conditional statement (if (0<|x&minus;a|<&delta;), then (|f(x)&minus;L|<&epsilon;))."
+    },
+    {
+     "point": 2,
+     "quote": "The statement itself involves something called a universal quantifier (for every (&epsilon;>0)), an existential quantifier (there exists a (&delta;>0)), and, last, a conditional statement (if (0<|x&minus;a|<&delta;), then (|f(x)&minus;L|<&epsilon;))."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Concept image and concept definition in mathematics with particular reference to limits and continuity",
+   "authors": [
+    "David Tall",
+    "Shlomo Vinner"
+   ],
+   "year": 1981,
+   "container": "Educational Studies in Mathematics",
+   "volume": "12",
+   "issue": "2",
+   "pages": "151-169",
+   "url": "https://doi.org/10.1007/bf00305619",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Understanding the limit concept: Beginning with a coordinated process scheme",
+   "authors": [
+    "Jim Cottrill",
+    "Ed Dubinsky",
+    "Devilyna Nichols",
+    "Keith Schwingendorf",
+    "Karen Thomas",
+    "Draga Vidakovic"
+   ],
+   "year": 1996,
+   "container": "The Journal of Mathematical Behavior",
+   "volume": "15",
+   "issue": "2",
+   "pages": "167-192",
+   "url": "https://doi.org/10.1016/s0732-3123(96)90015-2",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Coming to Understand the Formal Definition of Limit: Insights Gained From Engaging Students in Reinvention",
+   "authors": [
+    "Craig Swinyard",
+    "Sean Larsen"
+   ],
+   "year": 2012,
+   "container": "Journal for Research in Mathematics Education",
+   "volume": "43",
+   "issue": "4",
+   "pages": "465-493",
+   "url": "https://doi.org/10.5951/jresematheduc.43.4.0465",
+   "read": "abstract",
+   "sha256": "545413ac3f6beb31bb173a0506be3a413515ee5fe57fa1cc97da869056468521",
+   "evidence": []
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "lesson": "duong-thang-va-mat-phang",
+ "title": {
+  "vi": "Đường thẳng và mặt phẳng",
+  "en": "Lines and planes"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Thay tham số đường thẳng vào phương trình mặt phẳng. Tích hướng với pháp tuyến khác không cho giao điểm duy nhất.",
+   "en": "Insert the line parametrization into the plane equation. A nonzero dot product with the normal gives a unique crossing.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$n\\cdot v\\ne 0,\\ n\\cdot(P+tv)=d\\Rightarrow t=\\frac{d-n\\cdot P}{n\\cdot v}$",
+   "en": "$n\\cdot v\\ne 0,\\ n\\cdot(P+tv)=d\\Rightarrow t=\\frac{d-n\\cdot P}{n\\cdot v}$",
+   "kind": "general"
+  }
+ ],
+ "sources": []
+}

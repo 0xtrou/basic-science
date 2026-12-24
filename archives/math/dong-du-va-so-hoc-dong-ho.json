@@ -1,0 +1,118 @@
+{
+ "lesson": "dong-du-va-so-hoc-dong-ho",
+ "title": {
+  "vi": "Đồng dư và số học đồng hồ",
+  "en": "Congruences and clock arithmetic"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Hai số nguyên đồng dư theo môđun $m$ khi hiệu của chúng chia hết cho $m$ (tức cho cùng số dư khi chia $m$). Các phép cộng, trừ, nhân đều tương thích với quan hệ đồng dư nên có thể rút gọn số dư ở mọi bước trung gian.",
+   "en": "Two integers are congruent modulo $m$ when $m$ divides their difference (they share the same remainder mod $m$). Addition, subtraction and multiplication preserve congruence, allowing remainder reduction at every step.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$a\\equiv b\\pmod m\\iff m\\mid(a-b)$",
+   "en": "$a\\equiv b\\pmod m\\iff m\\mid(a-b)$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Mathematics for Computer Science",
+   "authors": [
+    "Eric Lehman",
+    "F. Thomson Leighton",
+    "Albert R. Meyer"
+   ],
+   "year": 2018,
+   "url": "https://courses.csail.mit.edu/6.042/spring18/mcs.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "9d830266e4889d9913e6d1d939c0106bd1715adb9280ae987355dcbcbf6312ae",
+   "copy": "library/books/courses-csail-mit-edu-6-042-spring18-mcs.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The next most useful fact about congruences is that they are preserved by addition and multiplication: Lemma 9.6.4 (Congruence).",
+     "page": 372
+    }
+   ]
+  },
+  {
+   "type": "book",
+   "title": "Discrete Mathematics: An Open Introduction",
+   "authors": [
+    "Oscar Levin"
+   ],
+   "year": 2025,
+   "url": "https://discrete.openmathbooks.org/pdfs/dmoi4.pdf",
+   "read": "full text",
+   "license": "CC BY-NC-SA 4.0",
+   "sha256": "136eb2186bb91d7ecceadf47e6e08fe3b376660dfbbe59ddc989518ad93de37a",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Suppose 𝑎 ≡ 𝑏 (mod 𝑛) and 𝑐 ≡ 𝑑 (mod 𝑛). Then the following hold: 1. 𝑎 + 𝑐 ≡ 𝑏 + 𝑑 (mod 𝑛).",
+     "page": 458
+    },
+    {
+     "point": 2,
+     "quote": "Many books define congruence modulo 𝑛 slightly differently. They say that 𝑎 ≡ 𝑏 (mod 𝑛) if and only if 𝑛 | 𝑎 − 𝑏.",
+     "page": 456
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "3.7 Clock Arithmetic - Contemporary Mathematics",
+   "url": "https://openstax.org/books/contemporary-mathematics/pages/3-7-clock-arithmetic",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "f397819543ba9cf22ebcfd83068c59b4f17a56ca9fa87574bd3cfcd97ae890d3",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "To multiply modulo 12 is just to multiply the two numbers, and then determine the remainder when divided by 12."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Modular Arithmetic",
+   "url": "https://mathworld.wolfram.com/ModularArithmetic.html",
+   "read": "full text",
+   "sha256": "528d9d9f41cea49ac6220d7aca8a42f86d02cd04ec9236088e82950338b6909c",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The addition in the ring Z_n is determined from addition in Z by computing the remainder, upon division by n, of the sum a+b of two integers a and b."
+    },
+    {
+     "point": 1,
+     "quote": "Similarly, for multiplication in the ring Z_n, one multiplies two integers a and b, and computes the remainder upon division of ab by n."
+    },
+    {
+     "point": 2,
+     "quote": "For each positive integer n, the ring Z_n has n elements, namely the equivalence classes of each of the nonnegative integers less than n, under the equivalence relation R that is defined according to the rule aRb iff n divides b-a."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Congruence - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Congruence",
+   "read": "full text",
+   "sha256": "516c446c36c0360c16d11d259e8217dedc01d22b9d6df11155235486743c1b7e",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Congruences modulo one and the same number can be added, subtracted and multiplied in the same way as normal equalities."
+    }
+   ]
+  }
+ ]
+}

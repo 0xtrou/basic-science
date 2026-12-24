@@ -1,0 +1,87 @@
+{
+ "lesson": "ti-so-luong-giac",
+ "title": {
+  "vi": "Sin, cos, tan trong tam giác vuông",
+  "en": "Sine, cosine and tangent in a right triangle"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Với góc nhọn $\\alpha$ trong tam giác vuông: $\\sin\\alpha$ là cạnh đối chia cạnh huyền, $\\cos\\alpha$ là cạnh kề chia cạnh huyền, $\\tan\\alpha$ là cạnh đối chia cạnh kề.",
+   "en": "For an acute angle $\\alpha$ in a right triangle: $\\sin\\alpha$ is the opposite side over the hypotenuse, $\\cos\\alpha$ the adjacent side over the hypotenuse, and $\\tan\\alpha$ the opposite side over the adjacent side.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Ba tỉ số chỉ phụ thuộc vào góc, không phụ thuộc vào kích thước tam giác, vì hai tam giác vuông có cùng góc nhọn thì đồng dạng.",
+   "en": "The three ratios depend only on the angle, not on the size of the triangle, because two right triangles with the same acute angle are similar.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Khi đứng cách gốc cây $20$ m, chiều cao phần cây trên tầm mắt là $h = 20\\tan\\alpha$.",
+   "en": "Standing $20$ m from the tree, the height of the part above eye level is $h = 20\\tan\\alpha$.",
+   "kind": "example"
+  },
+  {
+   "n": 4,
+   "vi": "Vài giá trị nên nhớ: $\\tan 45^\\circ = 1$, $\\sin 30^\\circ = 0.5$, $\\tan 60^\\circ = \\sqrt{3} \\approx 1.7321$.",
+   "en": "Some values worth knowing: $\\tan 45^\\circ = 1$, $\\sin 30^\\circ = 0.5$, $\\tan 60^\\circ = \\sqrt{3} \\approx 1.7321$.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "7.2 Right Triangle Trigonometry - Algebra and Trigonometry 2e",
+   "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/7-2-right-triangle-trigonometry",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "1982cbce6ae993ce7ba0096a9aa3f0a03a1628bd902ee731fef83e65aa050f74",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Find the sine as the ratio of the opposite side to the hypotenuse."
+    },
+    {
+     "point": 1,
+     "quote": "Find the cosine as the ratio of the adjacent side to the hypotenuse."
+    },
+    {
+     "point": 1,
+     "quote": "Find the tangent as the ratio of the opposite side to the adjacent side."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "10.8 Right Triangle Trigonometry - Contemporary Mathematics",
+   "url": "https://openstax.org/books/contemporary-mathematics/pages/10-8-right-triangle-trigonometry",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "e190d30be5f8d884fe4004a175b1893172cd42a4fb09b0457a8c97eacd2a7045",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "Table 10.2 is a list of common angles, which you should find helpful. sin0∘=0 cos0∘=1 sin30∘=12 cos30∘=32 sin45∘=22 cos45∘=22 sin60∘=32 cos60∘=12 sin90∘=1 cos90∘=0"
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Students’ understanding of trigonometric functions",
+   "authors": [
+    "Keith Weber"
+   ],
+   "year": 2005,
+   "container": "Mathematics Education Research Journal",
+   "volume": "17",
+   "issue": "3",
+   "pages": "91-112",
+   "url": "https://doi.org/10.1007/bf03217423",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

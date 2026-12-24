@@ -1,0 +1,84 @@
+{
+ "lesson": "do-thi-phang-va-cong-thuc-euler",
+ "title": {
+  "vi": "Đồ thị phẳng và công thức Euler",
+  "en": "Planar graphs and Euler’s formula"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Mọi hình vẽ phẳng không cắt cạnh của một đồ thị liên thông đều thỏa đẳng thức Euler $V-E+F=2$, trong đó $V$ là số đỉnh, $E$ là số cạnh và $F$ là số mặt tính cả miền vô hạn bên ngoài.",
+   "en": "Every noncrossing planar drawing of a connected graph obeys Euler’s formula $V-E+F=2$, where $V$ is vertices, $E$ is edges and $F$ counts faces including the unbounded exterior region.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$V-E+F=2$",
+   "en": "$V-E+F=2$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Discrete Mathematics: An Open Introduction",
+   "authors": [
+    "Oscar Levin"
+   ],
+   "year": 2025,
+   "url": "https://discrete.openmathbooks.org/pdfs/dmoi4.pdf",
+   "read": "full text",
+   "license": "CC BY-NC-SA 4.0",
+   "sha256": "136eb2186bb91d7ecceadf47e6e08fe3b376660dfbbe59ddc989518ad93de37a",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Euler’s Formula for Planar Graphs. For any connected planar graph with 𝑣 vertices, 𝑒 edges, and 𝑓 faces, we have 𝑣 − 𝑒 + 𝑓 = 2.",
+     "page": 151
+    },
+    {
+     "point": 1,
+     "quote": "The graph above has 3 faces (yes, we do include the “outside” region as a face).",
+     "page": 150
+    },
+    {
+     "point": 2,
+     "quote": "Euler’s Formula for Planar Graphs. For any connected planar graph with 𝑣 vertices, 𝑒 edges, and 𝑓 faces, we have 𝑣 − 𝑒 + 𝑓 = 2.",
+     "page": 151
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Euler characteristic - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Euler_characteristic",
+   "read": "full text",
+   "sha256": "16a2e57d5b12c25ab69ac677f037e0c94c696c623626dfaccf1fc1b2119721f1",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Euler, who proved in 1758 that the number V of vertices, the number E of edges and the number F of faces of a convex polyhedron are connected by the formula V−E+F=2."
+    },
+    {
+     "point": 2,
+     "quote": "Euler, who proved in 1758 that the number V of vertices, the number E of edges and the number F of faces of a convex polyhedron are connected by the formula V−E+F=2."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Sur le problème des courbes gauches en Topologie",
+   "authors": [
+    "Casimir Kuratowski"
+   ],
+   "year": 1930,
+   "container": "Fundamenta Mathematicae",
+   "volume": "15",
+   "pages": "271-283",
+   "url": "https://doi.org/10.4064/fm-15-1-271-283",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

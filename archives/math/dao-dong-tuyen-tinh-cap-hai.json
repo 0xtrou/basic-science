@@ -1,0 +1,38 @@
+{
+ "lesson": "dao-dong-tuyen-tinh-cap-hai",
+ "title": {
+  "vi": "Dao động tuyến tính cấp hai",
+  "en": "Second-order oscillators"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Thử nghiệm $y=e^{rt}$ biến phương trình tuyến tính hệ số hằng thành phương trình đặc trưng bậc hai. Khi nghiệm là cặp số thuần ảo $\\pm i\\omega$, tổ hợp thực cho dao động điều hòa không tắt với tần số góc $\\omega$.",
+   "en": "Substituting $y=e^{rt}$ turns a constant-coefficient linear ODE into a quadratic characteristic equation. Pure imaginary roots $\\pm i\\omega$ produce undamped harmonic oscillations at angular frequency $\\omega$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$y''+\\omega^2 y=0\\Rightarrow r=\\pm i\\omega\\Rightarrow y(t)=c_1\\cos(\\omega t)+c_2\\sin(\\omega t)$",
+   "en": "$y''+\\omega^2 y=0\\Rightarrow r=\\pm i\\omega\\Rightarrow y(t)=c_1\\cos(\\omega t)+c_2\\sin(\\omega t)$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "7.1 Second-Order Linear Equations - Calculus Volume 3",
+   "url": "https://openstax.org/books/calculus-volume-3/pages/7-1-second-order-linear-equations",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "3d4f9883fea87b1452cbc429ee2e55602d9afaf74c8f7d353d929ee5274e39f4",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "We can solve second-order, linear, homogeneous differential equations with constant coefficients by finding the roots of the associated characteristic equation."
+    }
+   ]
+  }
+ ]
+}

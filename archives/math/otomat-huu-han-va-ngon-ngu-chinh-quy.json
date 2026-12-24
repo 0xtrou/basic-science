@@ -1,0 +1,88 @@
+{
+ "lesson": "otomat-huu-han-va-ngon-ngu-chinh-quy",
+ "title": {
+  "vi": "Ôtômát hữu hạn và ngôn ngữ chính quy",
+  "en": "Finite automata and regular languages"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Ôtômát hữu hạn đơn định (DFA) đọc từng ký tự đầu vào và chuyển trạng thái theo hàm chuyển $\\delta$ trong một tập hữu hạn trạng thái. Nhờ bộ nhớ hữu hạn cố định, DFA nhận diện chính xác lớp ngôn ngữ chính quy.",
+   "en": "A deterministic finite automaton (DFA) reads input symbols one by one and updates its state via a transition function $\\delta$ over finitely many states. With fixed finite memory, DFAs recognize exactly the regular languages.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\delta(q,b)=(q+b)\\bmod 2,\\quad q,b\\in\\{0,1\\}$",
+   "en": "$\\delta(q,b)=(q+b)\\bmod 2,\\quad q,b\\in\\{0,1\\}$",
+   "kind": "example"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Foundations of Computation",
+   "authors": [
+    "Carol Critchlow",
+    "David Eck"
+   ],
+   "year": 2011,
+   "url": "https://math.hws.edu/FoundationsOfComputation/FoundationsOfComputation_2.3.2_6x9.pdf",
+   "read": "full text",
+   "license": "CC BY-NC-SA 4.0",
+   "sha256": "72173edd3ae34a1f7587a6cbc294e8b29d13ff4d8fa031a7ce50fe457c6cfd45",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The actual functioning of the machine is described by something called a transition function, which specifies what happens if the machine is in a particular state and looking at a particular input symbol.",
+     "page": 155
+    },
+    {
+     "point": 1,
+     "quote": "In these machines, the current state of the machine and the current input symbol together determine exactly which state the machine ends up in: for every <current state, current input symbol> pair, there is exactly one possible next state for the machine.",
+     "page": 155
+    },
+    {
+     "point": 1,
+     "quote": "Formally, a deterministic finite-state automaton M is specified by 5 components: M = (Q, Σ, q0 , δ, F ) where • Q is a finite set of states;",
+     "page": 155
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Finite Automaton",
+   "url": "https://mathworld.wolfram.com/FiniteAutomaton.html",
+   "read": "full text",
+   "sha256": "cbf7627ed247be7f09ee36e16d56810ffd0b3fe0f00a68ef0fd1753493591f78",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A finite automaton is an abstract machine with finitely many internal states which reads an input string one symbol at a time."
+    },
+    {
+     "point": 1,
+     "quote": "Nondeterministic finite automata allow more than one possible next state, but recognize the same class of languages as deterministic finite automata, namely the regular languages (Hopcroft and Ullman 1979)."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Finite Automata and Their Decision Problems",
+   "authors": [
+    "M. O. Rabin",
+    "D. Scott"
+   ],
+   "year": 1959,
+   "container": "IBM Journal of Research and Development",
+   "volume": "3",
+   "issue": "2",
+   "pages": "114-125",
+   "url": "https://doi.org/10.1147/rd.32.0114",
+   "read": "abstract",
+   "sha256": "33aef04cbbb61810f33269b9449491321e3c285b9eb2497df80c0189268fdacd",
+   "evidence": []
+  }
+ ]
+}

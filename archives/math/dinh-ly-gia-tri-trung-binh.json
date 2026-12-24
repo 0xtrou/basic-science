@@ -1,0 +1,63 @@
+{
+ "lesson": "dinh-ly-gia-tri-trung-binh",
+ "title": {
+  "vi": "Định lý giá trị trung bình",
+  "en": "Mean value theorem"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Nếu hàm liên tục trên đoạn $[a,b]$ và có đạo hàm tại mọi điểm trong khoảng $(a,b)$, sẽ tồn tại ít nhất một điểm $c\\in(a,b)$ nơi độ dốc tiếp tuyến $f'(c)$ đúng bằng độ dốc trung bình nối hai đầu mút.",
+   "en": "If a function is continuous on $[a,b]$ and differentiable at every point in $(a,b)$, there is at least one interior point $c\\in(a,b)$ whose tangent slope $f'(c)$ equals the average secant slope.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$f\\in C([a,b]),\\ \\forall t\\in(a,b)\\,\\exists f'(t)\\Rightarrow\\exists c\\in(a,b):f'(c)=\\frac{f(b)-f(a)}{b-a}$",
+   "en": "$f\\in C([a,b]),\\ \\forall t\\in(a,b)\\,\\exists f'(t)\\Rightarrow\\exists c\\in(a,b):f'(c)=\\frac{f(b)-f(a)}{b-a}$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Basic Analysis: Introduction to Real Analysis",
+   "authors": [
+    "Jiří Lebl"
+   ],
+   "year": 2026,
+   "url": "https://www.jirka.org/ra/realanal.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "3006fcd8fe7cbbf781e451c1e5260da014ea9a6792d4aea4cf516732defb9e44",
+   "copy": "library/books/jirka-org-ra-realanal.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "We extend Rolle’s theorem to functions that attain different values at the endpoints. Theorem 4.2.4 (Mean value theorem). Let 𝑓 : [𝑎, 𝑏] → ℝ be a continuous function differentiable on (𝑎, 𝑏). Then there exists a point 𝑐 ∈ (𝑎, 𝑏) such that 𝑓 (𝑏) − 𝑓 (𝑎) = 𝑓 ′ (𝑐)(𝑏 − 𝑎).",
+     "page": 164
+    },
+    {
+     "point": 2,
+     "quote": "Theorem 4.2.4 (Mean value theorem). Let 𝑓 : [𝑎, 𝑏] → ℝ be a continuous function differentiable on (𝑎, 𝑏). Then there exists a point 𝑐 ∈ (𝑎, 𝑏) such that 𝑓 (𝑏) − 𝑓 (𝑎) = 𝑓 ′ (𝑐)(𝑏 − 𝑎).",
+     "page": 164
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "4.4 The Mean Value Theorem - Calculus Volume 1",
+   "url": "https://openstax.org/books/calculus-volume-1/pages/4-4-the-mean-value-theorem",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "ae538b95eb3a38efc39b63d15f354d1728abc710b13853ba4a49f9438feb35eb",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The Mean Value Theorem states that if f is continuous over the closed interval [a,b] and differentiable over the open interval (a,b), then there exists a point c∈(a,b) such that the tangent line to the graph of f at c is parallel to the secant line connecting (a,f(a)) and (b,f(b))."
+    }
+   ]
+  }
+ ]
+}

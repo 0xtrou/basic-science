@@ -1,0 +1,137 @@
+{
+ "lesson": "khong-gian-xac-suat-va-bien-co",
+ "title": {
+  "vi": "Không gian xác suất và biến cố",
+  "en": "Sample spaces and events"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Mỗi biến cố là một tập con của không gian mẫu chứa mọi kết quả có thể. Khi tính xác suất hợp hai biến cố $A\\cup B$, ta cộng $\\Pr(A)+\\Pr(B)$ rồi trừ đúng một lần phần giao $\\Pr(A\\cap B)$ đã bị đếm kép.",
+   "en": "An event is a subset of the sample space of possible outcomes. To find the probability of a union $A\\cup B$, add $\\Pr(A)+\\Pr(B)$ and subtract the overlap $\\Pr(A\\cap B)$ that was counted twice.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\Pr(A\\cup B)=\\Pr(A)+\\Pr(B)-\\Pr(A\\cap B)$",
+   "en": "$\\Pr(A\\cup B)=\\Pr(A)+\\Pr(B)-\\Pr(A\\cap B)$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Introduction to Probability",
+   "authors": [
+    "Charles M. Grinstead",
+    "J. Laurie Snell"
+   ],
+   "year": 2006,
+   "url": "https://math.dartmouth.edu/~prob/prob/prob.pdf",
+   "read": "full text",
+   "license": "GNU FDL",
+   "sha256": "ab7b082968e2771925b2c1339c87c75677a2a1368fc7db8cc62f5304035bb2be",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Second, each subset of a sample space is defined to be an event.",
+     "page": 26
+    }
+   ]
+  },
+  {
+   "type": "book",
+   "title": "Mathematics for Computer Science",
+   "authors": [
+    "Eric Lehman",
+    "F. Thomson Leighton",
+    "Albert R. Meyer"
+   ],
+   "year": 2018,
+   "url": "https://courses.csail.mit.edu/6.042/spring18/mcs.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "9d830266e4889d9913e6d1d939c0106bd1715adb9280ae987355dcbcbf6312ae",
+   "copy": "library/books/courses-csail-mit-edu-6-042-spring18-mcs.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A subset of S is called an event.",
+     "page": 800
+    },
+    {
+     "point": 2,
+     "quote": "Elements in both S1 and S2 are counted twice—once in the first term and once in the second. This double-counting is corrected by the final term.",
+     "page": 694
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "3.3 Two Basic Rules of Probability - Introductory Statistics 2e",
+   "url": "https://openstax.org/books/introductory-statistics-2e/pages/3-3-two-basic-rules-of-probability",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "48b19289c28c3ccdef24ec81d8e97beb2eae5b479b7ad2b32a8d6e6e3df01c8d",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "If A and B are defined on a sample space, then: P(A OR B) = P(A) + P(B) - P(A AND B)."
+    },
+    {
+     "point": 2,
+     "quote": "If A and B are defined on a sample space, then: P(A OR B) = P(A) + P(B) - P(A AND B)."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "7.8 The Addition Rule for Probability - Contemporary Mathematics",
+   "url": "https://openstax.org/books/contemporary-mathematics/pages/7-8-the-addition-rule-for-probability",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "d6a7b03b1c0219f51441679f8ae60642113e0d7871e20e680c33c82487ecd55e",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "In this example, if we just add the two probabilities together, the outcome U is included in the sum twice: It’s one of the 6 outcomes represented in the numerator of 610 , and it’s one of the 4 outcomes represented in the numerator of 410."
+    },
+    {
+     "point": 2,
+     "quote": "Since it has been included twice, we can get a true accounting by excluding it once: 610+410−110=910."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Les probabilités dénombrables et leurs applications arithmétiques",
+   "authors": [
+    "M. Émile Borel"
+   ],
+   "year": 1909,
+   "container": "Rendiconti del Circolo Matematico di Palermo",
+   "volume": "27",
+   "issue": "1",
+   "pages": "247-271",
+   "url": "https://doi.org/10.1007/bf03019651",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "On a new axiomatic theory of probability",
+   "authors": [
+    "Alfréd Rényi"
+   ],
+   "year": 1955,
+   "container": "Acta Mathematica Academiae Scientiarum Hungaricae",
+   "volume": "6",
+   "issue": "3-4",
+   "pages": "285-335",
+   "url": "https://doi.org/10.1007/bf02024393",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

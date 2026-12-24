@@ -1,0 +1,136 @@
+{
+ "lesson": "lien-thong-va-duong-di-euler",
+ "title": {
+  "vi": "Liên thông và đường đi Euler",
+  "en": "Connectivity and Euler trails"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Một đồ thị vô hướng liên thông có đường đi Euler (đi qua mỗi cạnh đúng một lần) khi và chỉ khi số đỉnh bậc lẻ bằng $0$ (tạo chu trình khép kín) hoặc $2$ (làm hai đầu xuất phát và kết thúc).",
+   "en": "A connected undirected graph has an Euler trail (traversing every edge exactly once) if and only if it has $0$ odd-degree vertices (a closed Euler circuit) or $2$ (serving as start and finish).",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\#\\{v\\in V:\\deg(v)\\equiv 1\\pmod 2\\}\\in\\{0,2\\}$",
+   "en": "$\\#\\{v\\in V:\\deg(v)\\equiv 1\\pmod 2\\}\\in\\{0,2\\}$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Mathematics for Computer Science",
+   "authors": [
+    "Eric Lehman",
+    "F. Thomson Leighton",
+    "Albert R. Meyer"
+   ],
+   "year": 2018,
+   "url": "https://courses.csail.mit.edu/6.042/spring18/mcs.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "9d830266e4889d9913e6d1d939c0106bd1715adb9280ae987355dcbcbf6312ae",
+   "copy": "library/books/courses-csail-mit-edu-6-042-spring18-mcs.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Similarly, there is a walk that includes every edge exactly once but is not a tour— it begins and ends at different verticies—if and only if there are exactly two vertices of odd degree.",
+     "page": 532
+    },
+    {
+     "point": 2,
+     "quote": "Similarly, there is a walk that includes every edge exactly once but is not a tour— it begins and ends at different verticies—if and only if there are exactly two vertices of odd degree.",
+     "page": 532
+    }
+   ]
+  },
+  {
+   "type": "book",
+   "title": "Discrete Mathematics: An Open Introduction",
+   "authors": [
+    "Oscar Levin"
+   ],
+   "year": 2025,
+   "url": "https://discrete.openmathbooks.org/pdfs/dmoi4.pdf",
+   "read": "full text",
+   "license": "CC BY-NC-SA 4.0",
+   "sha256": "136eb2186bb91d7ecceadf47e6e08fe3b376660dfbbe59ddc989518ad93de37a",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The converse is also true: if all the vertices of a graph have even degree, then the graph has an Euler circuit, and if there are exactly two vertices with odd degree, the graph has an Euler trail.",
+     "page": 164
+    },
+    {
+     "point": 2,
+     "quote": "The converse is also true: if all the vertices of a graph have even degree, then the graph has an Euler circuit, and if there are exactly two vertices with odd degree, the graph has an Euler trail.",
+     "page": 164
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "12.5 Euler Circuits - Contemporary Mathematics",
+   "url": "https://openstax.org/books/contemporary-mathematics/pages/12-5-euler-circuits",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "bf431c51fe26f9d69ad83a5435b6727b351c51d807268a374e809b9a2005f9eb",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Since the degrees of the vertices are all even, and the graph is connected, the graph is Eulerian."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "12.6 Euler Trails - Contemporary Mathematics",
+   "url": "https://openstax.org/books/contemporary-mathematics/pages/12-6-euler-trails",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "66b9282adcda9af6164dfe705430ab69c5dbc42c56c3f78d805682432e84dc8c",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Just as Euler determined that only graphs with vertices of even degree have Euler circuits, he also realized that the only vertices of odd degree in a graph with an Euler trail are the starting and ending vertices."
+    },
+    {
+     "point": 2,
+     "quote": "Just as Euler determined that only graphs with vertices of even degree have Euler circuits, he also realized that the only vertices of odd degree in a graph with an Euler trail are the starting and ending vertices."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Eulerian Graph",
+   "url": "https://mathworld.wolfram.com/EulerianGraph.html",
+   "read": "full text",
+   "sha256": "4fbd55b127f56ca3537f0cf81ea8a70acd926754692832c441bf355626b2ecdc",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Euler showed (without proof) that a connected simple graph is Eulerian iff it has no graph vertices of odd vertex degree (i.e., all vertices are of even vertex degree)."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Ueber die Möglichkeit, einen Linienzug ohne Wiederholung und ohne Unterbrechung zu umfahren",
+   "authors": [
+    "Carl Hierholzer",
+    "Chr Wiener"
+   ],
+   "year": 1873,
+   "container": "Mathematische Annalen",
+   "volume": "6",
+   "issue": "1",
+   "pages": "30-32",
+   "url": "https://doi.org/10.1007/bf01442866",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

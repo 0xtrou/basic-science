@@ -1,0 +1,124 @@
+{
+ "lesson": "bang-tuan-hoan",
+ "title": {
+  "vi": "Bảng tuần hoàn các nguyên tố",
+  "en": "The periodic table of elements"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Các nguyên tố được xếp theo số hiệu nguyên tử $Z$ (số proton trong hạt nhân) tăng dần.",
+   "en": "Elements are arranged by increasing atomic number $Z$ (the number of protons in the nucleus).",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Chu kì là hàng ngang: số thứ tự chu kì bằng số lớp electron $n$ của nguyên tử (mỗi lớp chứa tối đa $2n^2$ electron).",
+   "en": "A period is a row: the period number equals the atom's number of electron shells $n$ (each shell holds up to $2n^2$ electrons).",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Nhóm là cột dọc: với các nhóm A, trừ heli ($Z = 2$), số thứ tự nhóm bằng số electron lớp ngoài cùng.",
+   "en": "A group is a column: for the A groups, except helium ($Z = 2$), the group number equals the number of outer-shell electrons.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Các nguyên tố cùng nhóm A thường có tính chất hóa học tương tự nhau vì có số electron lớp ngoài cùng giống nhau.",
+   "en": "Elements in the same A group generally share chemical properties because they have the same outer-shell electron pattern.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "2.5 The Periodic Table - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "9634c74f7380458dad83f8f41b0c8b093a5c9223ef588d2294c1fbda146ae77b",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "As you will learn in your further study of chemistry, elements in groups often behave in a somewhat similar manner."
+    },
+    {
+     "point": 1,
+     "quote": "A modern periodic table arranges the elements in increasing order of their atomic numbers and groups atoms with similar properties in the same vertical column (Figure 2.26)."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "6.5 Periodic Variations in Element Properties - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "f25bc9867f792bb9e4fa6a2bcbde650f5ba1c137dd6f3b74c6ed3b96b97b9cf1",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "The elements in groups (vertical columns) of the periodic table exhibit similar chemical behavior."
+    },
+    {
+     "point": 4,
+     "quote": "This similarity occurs because the members of a group have the same number and distribution of electrons in their valence shells."
+    },
+    {
+     "point": 3,
+     "quote": "This similarity occurs because the members of a group have the same number and distribution of electrons in their valence shells."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "18.1 Periodicity - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/18-1-periodicity",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "56d4f2245c0ea4443f97360a71d84e354242e722c53f13a763075a5220646df9",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "The properties of the alkali metals are similar to each other as expected for elements in the same family."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "XCIII.\nThe high-frequency spectra of the elements",
+   "authors": [
+    "H.G.J. Moseley"
+   ],
+   "year": 1913,
+   "container": "The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science",
+   "volume": "26",
+   "issue": "156",
+   "pages": "1024-1034",
+   "url": "https://doi.org/10.1080/14786441308635052",
+   "read": "full text",
+   "textUrl": "https://archive.org/download/crossref-pre-1923-scholarly-works/10.1080%252F14786441108637173.zip/10.1080%252F14786441308635052.pdf",
+   "license": "public-domain",
+   "sha256": "147e209ac673a096994250f490950a79d7326a9ef2514d856e96a37b4d18b173",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Atomic Shielding Constants",
+   "authors": [
+    "J. C. Slater"
+   ],
+   "year": 1930,
+   "container": "Physical Review",
+   "volume": "36",
+   "issue": "1",
+   "pages": "57-64",
+   "url": "https://doi.org/10.1103/physrev.36.57",
+   "read": "abstract",
+   "sha256": "70f703ba71cb84547624d61925f0a44d7b3459eee83f7def85b56630e5891e3f",
+   "evidence": []
+  }
+ ]
+}

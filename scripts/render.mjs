@@ -4,7 +4,6 @@
 import { mathModules } from './math-modules.mjs';
 import { models } from '../web/static/assets/js/math-models.js';
 const moduleOf = l => l.subject === 'toan' ? mathModules[l.stage-1] : undefined;
-import { readings } from './readings.mjs';
 import { practice } from './practice.mjs';
 import katex from 'katex';
 import fs from 'node:fs';
@@ -15,7 +14,12 @@ import { fileURLToPath } from 'node:url';
 import { formatQuantity } from '../web/static/assets/js/format.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const papers = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/papers.json'), 'utf8'));
+// Checked sources by lesson slug, written by scripts/sources.mjs to archives/<course>/<slug>.json.
+const ARCHIVES = path.join(ROOT, 'archives');
+const checked = Object.fromEntries(fs.readdirSync(ARCHIVES, { withFileTypes: true })
+  .filter((d) => d.isDirectory() && d.name !== 'library')
+  .flatMap((d) => fs.readdirSync(path.join(ARCHIVES, d.name)).map((f) => JSON.parse(fs.readFileSync(path.join(ARCHIVES, d.name, f), 'utf8'))))
+  .map((x) => [x.lesson, x]));
 const STATIC = path.join(ROOT, 'web/static');
 const SITE = 'https://learn.solo.engineer';
 // The one table of courses (order = display order). A new course is one more row here; nothing else enumerates subjects.
@@ -62,6 +66,16 @@ const UI = {
     courseDesc: byLang((c) => c.desc.vi),
     comingSoon: 'Sắp ra mắt', moreComing: 'Sắp có {n} bài', writing: 'Các bài đang được viết. Sắp có {n} bài.',
     progress: 'Tiến độ học', close: 'Đóng', lessons: 'bài', stages: 'giai đoạn', min: 'phút', learn: 'Bạn sẽ học được gì', courseNav: 'Nội dung khoá học',
+    allSources: 'Nguồn khoa học của bài này ({n})',
+    src: {
+      title: 'Nguồn khoa học', desc: 'Các bài báo và tài liệu khoa học đã đối chiếu với bài “{t}”, kèm câu trích nguyên văn cho từng ý chính.',
+      intro: 'Mỗi ý chính của bài được đối chiếu với tài liệu bên dưới. Việc đối chiếu do mô hình ngôn ngữ thực hiện sau khi bài được viết, và máy kiểm từng câu trích khớp nguyên văn với tài liệu. Đây không phải bình duyệt của chuyên gia.',
+      matched: 'nguồn có câu đối chiếu', checked: 'Đối chiếu ngày', back: 'Về bài học', sources: 'Nguồn đã đối chiếu', point: 'Ý', page: 'trang PDF',
+      quoteNote: 'Câu trích giữ nguyên tiếng Anh như trong tài liệu và có thể chỉ xác nhận một phần của ý chính.',
+      more: 'Tài liệu cùng chủ đề', moreNote: 'Các bài báo này có thật theo hồ sơ của nhà xuất bản, nhưng không có câu nào được dùng để đối chiếu, nên không tính là bằng chứng cho bài.',
+      none: '(chưa có câu đối chiếu)', example: '(kết quả tính từ ví dụ của bài)', open: 'Mở tài liệu', copy: 'Bản lưu',
+      read: { 'full text': 'lấy được toàn văn', abstract: 'chỉ đọc được tóm tắt', 'record only': 'chỉ kiểm được thông tin xuất bản' },
+    },
   },
   en: {
     practice: 'Practice', siteName: 'Learn Academy', skip: 'Skip to content', home: 'Home', stage: 'Stage',
@@ -83,6 +97,16 @@ const UI = {
     courseDesc: byLang((c) => c.desc.en),
     comingSoon: 'Coming soon', moreComing: '{n} more lessons coming', writing: 'Lessons are being written. {n} coming soon.',
     progress: 'Course progress', close: 'Close', lessons: 'lessons', stages: 'stages', min: 'min', learn: 'What you will learn', courseNav: 'Course content',
+    allSources: 'Scientific sources for this lesson ({n})',
+    src: {
+      title: 'Scientific sources', desc: 'Papers and reference works checked against the lesson “{t}”, with the exact words that support each key idea.',
+      intro: 'Each key idea was checked against the works below. A language model did the matching after the lesson was written, and a program confirmed that every quote appears word for word in its source. This is not expert peer review.',
+      matched: 'sources with a matching passage', checked: 'Checked on', back: 'Back to the lesson', sources: 'Checked sources', point: 'Idea', page: 'PDF page',
+      quoteNote: 'A quote may confirm only part of a key idea.',
+      more: 'Works on the same topic', moreNote: 'The publisher’s record confirms that these papers exist, but no passage from them was matched, so they do not count as evidence for the lesson.',
+      none: '(no matching passage yet)', example: '(computed from this lesson’s example)', open: 'Open the source', copy: 'Archived copy',
+      read: { 'full text': 'full text accessed', abstract: 'abstract only', 'record only': 'publication record only' },
+    },
   },
 };
 
@@ -96,6 +120,7 @@ function txt(text, lang) {
 }
 
 const lessonUrl = (slug, lang) => (lang === 'vi' ? `/bai/${slug}/` : `/en/lesson/${slug}/`);
+const sourcesUrl = (slug, lang) => lessonUrl(slug, lang) + (lang === 'vi' ? 'nguon/' : 'sources/');
 export const homeUrl = (lang) => (lang === 'vi' ? '/vi' : '/');
 const otherLang = (lang) => (lang === 'vi' ? 'en' : 'vi');
 const sortedLessons = (k) => [...k.lessons].sort((a, b) => a.order - b.order);
@@ -248,15 +273,54 @@ function sectionsHtml(k, lesson, lang, sections = lesson.sections) {
     return h;
   }).join('');
   if (lesson.mnemonic && lang === 'vi') out += mnemonicHtml(lesson.mnemonic);
-  const paper = papers[lesson.slug] ?? moduleOf(lesson)?.paper;
+  const sources = checked[lesson.slug]?.sources ?? [];
+  // owner rule: lesson pages name no textbook, so such a paper title shows on the sources page only
+  const paper = sources.find((x) => x.type === 'paper' && !/textbook|sách giáo khoa/i.test(x.title));
   if (paper) {
     out += `<article class="paper gz-card"><cite>${esc(paper.title)}</cite>
-      <p>${esc(paper.authors)} · ${paper.year}</p>
-      <a class="t-learn" href="https://doi.org/${esc(paper.doi)}">DOI ${esc(paper.doi)}${LEARN_CHEVRON}</a></article>`;
+      <p>${esc([byline(paper), paper.year].filter(Boolean).join(' · '))}</p>
+      <a class="t-learn" href="${esc(paper.url)}">DOI ${esc(paper.url.replace('https://doi.org/', ''))}${LEARN_CHEVRON}</a></article>`;
   }
-  const reading = readings[lesson.slug] ?? moduleOf(lesson)?.reading;
-  if (reading) out += `<p class="reading-source">${lang === 'vi' ? 'Đọc thêm' : 'Further reading'} · <a href="${esc(reading[1])}">${esc(reading[0])}</a></p>`;
+  if (checked[lesson.slug]) out += `<p class="reading-source"><a href="${sourcesUrl(lesson.slug, lang)}">${esc(UI[lang].allSources.replace('{n}', sources.length))}</a></p>`;
   return out;
+}
+
+const byline = ({ authors }) => (authors.length > 6 ? authors.slice(0, 3).join(', ') + ' et al.' : authors.join(', '));
+
+// One footnote page per lesson: each key point with its reference numbers, then every source and the words that were matched.
+function renderSources(k, lesson, lang) {
+  const U = UI[lang];
+  const S = U.src;
+  const rec = checked[lesson.slug];
+  const title = txt(lesson.title, lang);
+  const ref = (n) => `<a href="#nguon-${n}">[${n}]</a>`;
+  const points = lesson.core.map((text, i) => {
+    // A point rewritten after the check has lost its evidence until the check runs again; a prerequisite is not a claim.
+    const p = rec.points.find((x) => x.en === text.en && x.vi === text.vi);
+    if (!p && text.en.startsWith('Prerequisites')) return '';
+    const nums = p ? rec.sources.flatMap((x, j) => (x.evidence.some((e) => e.point === p.n) ? [j + 1] : [])) : [];
+    const note = nums.length ? `<sup class="refs">${nums.map(ref).join(' ')}</sup>` : `<small class="refs-none">${esc(p?.kind === 'example' ? S.example : S.none)}</small>`;
+    return `<li value="${i + 1}">${inline(txt(text, lang), lang, k)} ${note}</li>`;
+  }).join('');
+  const item = (x, j) => {
+    const place = [x.container, [x.volume, x.issue && `(${x.issue})`].filter(Boolean).join(''), x.pages].filter(Boolean).join(', ');
+    const meta = x.authors ? `${esc(byline(x))} (${x.year}). ${esc(place)}` : esc(new URL(x.url).hostname.replace(/^www\./, ''));
+    const copy = x.copy ? ` · <a href="https://github.com/0xtrou/basic-science/blob/main/archives/${esc(x.copy)}">${esc(S.copy)}</a>` : '';
+    return `<li id="nguon-${j + 1}" value="${j + 1}"><cite lang="en">${esc(x.title)}</cite><p>${meta}</p>
+      <p><a href="${esc(x.url)}">${esc(x.type === 'paper' ? 'DOI ' + x.url.replace('https://doi.org/', '') : S.open)}</a>${copy} · ${esc(S.read[x.read])}</p>` +
+      x.evidence.map((e) => `<blockquote lang="en"><p>${esc(e.quote)}</p><footer>${esc(S.point)} ${e.point}${e.page ? ` · ${esc(S.page)} ${e.page}` : ''}</footer></blockquote>`).join('') + '</li>';
+  };
+  const list = (id, heading, note, items) => (items ? `<section class="course-curriculum" aria-labelledby="${id}"><h2 class="mon__title" id="${id}">${esc(heading)}</h2>${note ? `<p>${esc(note)}</p>` : ''}<ol class="sources gz-card">${items}</ol></section>` : '');
+  const matched = rec.sources.filter((x) => x.evidence.length).length; // the matched ones come first
+  return landing(k, lang, {
+    TITLE: esc(S.title + ': ' + title), H1: esc(title), DESCRIPTION: esc(S.desc.replace('{t}', title).slice(0, 160)), INTRO: esc(S.intro),
+    CANONICAL: SITE + sourcesUrl(lesson.slug, lang), ALT_LINKS: altLinks(sourcesUrl(lesson.slug, 'vi'), sourcesUrl(lesson.slug, 'en')),
+    LANG_SWITCH: langSwitch(lang, sourcesUrl(lesson.slug, otherLang(lang))), NAV_COURSE: navCourse(lesson.subject, lang), EYEBROW: esc(S.title),
+    STATS: `<li>${matched} ${esc(S.matched)}</li><li>${esc(S.checked)} <time datetime="${rec.checkedOn}">${new Date(rec.checkedOn).toLocaleDateString(lang === 'vi' ? 'vi-VN' : 'en-GB', { timeZone: 'UTC' })}</time></li>`,
+    HERO_CTA: `<a class="gz-button gz-button--primary" href="${lessonUrl(lesson.slug, lang)}">${esc(S.back)}</a>`,
+    BODY: list('h-y', U.core, '', points) + list('h-nguon', S.sources, S.quoteNote, rec.sources.slice(0, matched).map(item).join('')) +
+      list('h-them', S.more, S.moreNote, rec.sources.slice(matched).map((x, j) => item(x, matched + j)).join('')),
+  });
 }
 
 function dataJson(k, lesson, lang) {
@@ -522,6 +586,7 @@ function renderPages(k0, staticDir = STATIC) {
     for (const s of subjects) pages.push([`${courseUrl(s, lang).slice(1)}index.html`, renderCourse(k, s, lang, staticDir)]);
     for (const l of sortedLessons(k)) {
       pages.push([lang === 'vi' ? `bai/${l.slug}/index.html` : `en/lesson/${l.slug}/index.html`, renderLesson(k, l, lang, staticDir)]);
+      if (checked[l.slug]) pages.push([sourcesUrl(l.slug, lang).slice(1) + 'index.html', renderSources(k, l, lang)]);
     }
   }
   return pages;
@@ -621,7 +686,7 @@ function discovery(k, staticDir) {
         hasPart: lessons.map(ref),
       });
       for (const l of lessons) add(ref(l), txt(l.description, lang), l.slug, {
-        citation: (papers[l.slug] ?? moduleOf(l)?.paper) && 'https://doi.org/' + (papers[l.slug] ?? moduleOf(l).paper).doi,
+        citation: checked[l.slug]?.sources.map((x) => x.url),
         isPartOf: course(s), learningResourceType: 'Interactive lesson', timeRequired: 'PT' + minutes(l, lang) + 'M',
       });
     }
@@ -727,6 +792,9 @@ function selftest() {
   expectThrow(() => inline('$x', 'en'), 'unclosed math');
   expectThrow(() => inline(String.raw`$\invalidCommand$`, 'en'), 'invalid TeX');
   const k = sampleKnowledge();
+  const source = (type, title, evidence) => ({ type, title, authors: ['A. Author'], year: 2000, container: 'J', url: 'https://doi.org/10.1/' + title, read: 'full text', evidence });
+  checked['bai-a'] = { lesson: 'bai-a', checkedOn: '2026-01-02', points: [{ n: 1, ...k.lessons[0].core[0], kind: 'general' }, { n: 2, vi: 'Bản cũ', en: 'Old text', kind: 'general' }],
+    sources: [source('paper', 'Alpha', [{ point: 1, quote: 'words <b>', page: 7 }, { point: 2, quote: 'old' }]), source('paper', 'Beta', [])] };
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'knowledge-render-'));
   try {
     fs.cpSync(STATIC, tmp, { recursive: true });
@@ -736,7 +804,7 @@ function selftest() {
     const files = ['index.html', 'vi.html', 'bai/bai-a/index.html', 'en/lesson/bai-a/index.html',
       'bai/bai-b/index.html', 'en/lesson/bai-b/index.html', 'vat-ly/index.html', 'hoa-hoc/index.html', 'en/physics/index.html', 'en/chemistry/index.html', 'dia-ly/index.html', 'en/quantum/index.html'];
     for (const f of files) need(fs.existsSync(path.join(tmp, f)), `file exists ${f}`);
-    need(n === 18, `page count 18, got ${n}`);
+    need(n === 20, `page count 20, got ${n}`);
     const vi = read('bai/bai-a/index.html');
     const en = read('en/lesson/bai-a/index.html');
     need(vi.includes('<html lang="vi" data-theme="dark">') && en.includes('<html lang="en" data-theme="dark">'), 'html lang');
@@ -764,6 +832,10 @@ function selftest() {
     need(minutes(k.lessons[0], 'vi') === 3, 'minutes floor');
     const words = (n) => ({ vi: Array(n).fill('từ').join(' '), en: Array(n).fill('word').join(' ') });
     need(minutes({ ...k.lessons[0], lead: words(1800) }, 'en') === 12, 'minutes: 1800 words is 10 + 2');
+    const srcPage = read('bai/bai-a/nguon/index.html');
+    need(srcPage.split('href="#nguon-1"').length === 2 && !srcPage.includes('href="#nguon-2"'), 'only an unchanged point keeps its reference');
+    need(srcPage.includes('words &lt;b&gt;') && srcPage.includes('trang PDF 7') && srcPage.includes('id="nguon-2"'), 'quote escaped, page shown, background source listed');
+    need(vi.includes('href="/bai/bai-a/nguon/"') && en.includes('href="/en/lesson/bai-a/sources/"'), 'lesson links its sources page');
     const json = JSON.parse(vi.match(/<script type="application\/json" id="lesson-data">([\s\S]*?)<\/script>/)[1]);
     need(json.lang === 'vi' && json.labels['slider-z'] === 'Số proton' && json.data.elements, 'DATA_JSON');
     need(json.facts['rho-test'].value === 2.44e-8, 'DATA_JSON facts');
@@ -891,6 +963,8 @@ function main() {
   }
   fs.copyFileSync(args.in, path.join(args.out, 'knowledge.json'));
   writeModelsIndex(args.out);
+  const missing = k.lessons.filter((l) => !checked[l.slug]).map((l) => l.slug);
+  if (missing.length) console.warn(`no checked sources (run scripts/sources.mjs): ${missing.join(', ')}`);
   const n = writePages(k, args.out, args.out);
   versionAssets(args.out);
   console.log(`rendered ${n} pages into ${args.out}`);

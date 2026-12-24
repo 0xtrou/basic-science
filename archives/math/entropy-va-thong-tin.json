@@ -1,0 +1,108 @@
+{
+ "lesson": "entropy-va-thong-tin",
+ "title": {
+  "vi": "Entropy và lượng thông tin",
+  "en": "Entropy and information"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Một kết quả có xác suất $p$ mang lượng thông tin $-\\log_2 p$ bit: càng hiếm càng nhiều thông tin.",
+   "en": "An outcome with probability $p$ carries $-\\log_2 p$ bits of information: the rarer it is, the more it tells you.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Entropy $H$ là trung bình các lượng thông tin đó: $H = -\\sum p\\log_2 p$, đo bằng bit cho mỗi kết quả.",
+   "en": "Entropy $H$ is their average: $H = -\\sum p\\log_2 p$, measured in bits per outcome.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Đồng xu cân có $H = 1$ bit, lớn nhất trong mọi đồng xu; đồng xu luôn ngửa có $H = 0$.",
+   "en": "A fair coin has $H = 1$ bit, the largest of any coin; a coin that always lands heads has $H = 0$.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Chọn một trong $8$ hộp đều nhau cần $3$ bit, tức đúng $3$ câu hỏi có hoặc không.",
+   "en": "Choosing one of $8$ equally likely boxes takes $3$ bits, that is exactly $3$ yes or no questions.",
+   "kind": "example"
+  },
+  {
+   "n": 5,
+   "vi": "Không có cách nén không mất mát nào đưa độ dài trung bình xuống dưới entropy của nguồn.",
+   "en": "No lossless compression can bring the average length below the source's entropy.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Source coding with escort distributions and Rényi entropy bounds",
+   "authors": [
+    "J.-F. Bercher"
+   ],
+   "year": 2009,
+   "container": "Physics Letters A",
+   "volume": "373",
+   "issue": "36",
+   "pages": "3235-3238",
+   "url": "https://doi.org/10.1016/j.physleta.2009.07.015",
+   "read": "full text",
+   "textUrl": "https://arxiv.org/pdf/1109.3385",
+   "license": null,
+   "sha256": "3643162ada7b6e682925919ec33b5b7470e98b9bb05c10acbd436449884e379a",
+   "evidence": [
+    {
+     "point": 5,
+     "quote": "The Shannon source coding theorem (noiseless coding theorem) indicates that the expected length of the code L̄ is bounded below by the entropy of the source, H1 (p)",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Shannon entropy: a rigorous notion at the crossroads between probability, information theory, dynamical systems and statistical physics",
+   "authors": [
+    "ANNICK LESNE"
+   ],
+   "year": 2014,
+   "container": "Mathematical Structures in Computer Science",
+   "volume": "24",
+   "issue": "3",
+   "pages": "e240311",
+   "url": "https://doi.org/10.1017/s0960129512000783",
+   "read": "full text",
+   "textUrl": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4A4B7B069BCF64CC595635D865317C83/S0960129512000783a.pdf/div-class-title-shannon-entropy-a-rigorous-notion-at-the-crossroads-between-probability-information-theory-dynamical-systems-and-statistical-physics-div.pdf",
+   "license": null,
+   "sha256": "d634a1233560df80d2001ca3355256604531505edcc6e1b1bd4cdb1800d04410",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Shannon introduced the quantity Ip (x) ≡ − log2 p(x) as a measure of the information given by the observation of x knowing the probability distribution p.",
+     "page": 4
+    },
+    {
+     "point": 2,
+     "quote": "Shannon entropy S(p) thus appears as the average missing information, that is, the average information required to specify the outcome x when the receiver knows the distribution p.",
+     "page": 4
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Entropy - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Entropy",
+   "read": "full text",
+   "sha256": "5582ebc73d5ed22ded128c8920163d86eae5cfe354e48f89aca4dfcce010768f",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "then the entropy is defined by the formula H(ξ)=−∑k=1∞pklogpk"
+    }
+   ]
+  }
+ ]
+}

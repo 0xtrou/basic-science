@@ -1,0 +1,56 @@
+{
+ "lesson": "toi-gian-mach-bang-ban-do-karnaugh",
+ "title": {
+  "vi": "Tối giản mạch bằng bản đồ Karnaugh",
+  "en": "Karnaugh maps"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Bản đồ Karnaugh sắp các ô trạng thái theo mã Gray sao cho hai ô kề nhau chỉ khác đúng một bit. Gom các nhóm ô $1$ có kích thước lũy thừa của $2$ giúp triệt tiêu biến thay đổi bên trong nhóm, giảm số cổng phần cứng.",
+   "en": "A Karnaugh map arranges states in Gray code so adjacent cells differ by a single bit. Grouping power-of-two blocks of $1$s eliminates every variable that flips inside the block, reducing hardware gates.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$AB+A\\bar B=A(B+\\bar B)=A$",
+   "en": "$AB+A\\bar B=A(B+\\bar B)=A$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "Karnaugh Map",
+   "url": "https://mathworld.wolfram.com/KarnaughMap.html",
+   "read": "full text",
+   "sha256": "8cb191a7931aa558476c81225da56d160036e7b609bcbc61b5efe9fed1cbc89c",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Each dimension spans an adjacent, though not necessarily so, pair of variables. Instead of a counting sequence, the variables' sequence is in Gray code, so that between each pair of adjacent cells (in rows or columns) only a single variable changes state."
+    },
+    {
+     "point": 1,
+     "quote": "Those variables which change within a loop can be eliminated."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "The Problem of Simplifying Truth Functions",
+   "authors": [
+    "W. V. Quine"
+   ],
+   "year": 1952,
+   "container": "The American Mathematical Monthly",
+   "volume": "59",
+   "issue": "8",
+   "pages": "521-531",
+   "url": "https://doi.org/10.1080/00029890.1952.11988183",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

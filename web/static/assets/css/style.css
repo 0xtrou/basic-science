@@ -1577,6 +1577,13 @@ body .gz-button--icon:active:not(:disabled) { scale: var(--press-icon-scale); }
 .paper cite { display: block; font-style: normal; font-weight: 700; color: var(--gz-text); }
 .paper p { margin: 0.35rem 0 0.5rem; font-size: 0.9rem; color: var(--gz-text-muted); }
 .paper a { font-size: 0.88rem; font-weight: 600; color: var(--gz-primary); text-decoration: none; }
+.sources.gz-card { padding: 1.25rem 1.35rem 1.25rem 2.75rem; border-radius: var(--radius-card); overflow-wrap: anywhere; }
+.sources > li + li { margin-top: 1.25rem; }
+.sources > li:target { scroll-margin-top: 6rem; background: var(--gz-tint-info); }
+.sources cite { font-style: normal; font-weight: 700; }
+.sources li > p, .sources footer, .refs-none { margin: 0.25rem 0; font-size: 0.9rem; color: var(--gz-text-muted); }
+.sources blockquote { margin: 0.6rem 0 0; padding: 0.7rem 0.9rem; border: 1px solid var(--gz-outline-soft); border-radius: var(--radius-control); }
+.sources blockquote p { margin: 0; }
 .reading-source { font-size: 0.92rem; color: var(--gz-text-muted); margin-top: 0.75rem; }
 
 /* Prediction quiz card (with 10-success-check & 12-error-state-shake) */

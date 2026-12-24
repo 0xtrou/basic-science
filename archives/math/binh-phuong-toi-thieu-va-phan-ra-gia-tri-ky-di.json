@@ -1,0 +1,70 @@
+{
+ "lesson": "binh-phuong-toi-thieu-va-phan-ra-gia-tri-ky-di",
+ "title": {
+  "vi": "Bình phương tối thiểu và phân rã giá trị kỳ dị",
+  "en": "Least squares and singular values"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Tại nghiệm bình phương tối thiểu, phần dư vuông góc với mọi cột. SVD tách các hướng yếu dễ khuếch đại nhiễu.",
+   "en": "At a least-squares solution the residual is orthogonal to every column. SVD exposes weak directions that amplify noise.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$A^\\top(Ax-b)=0,\\quad A=U\\Sigma V^\\top$",
+   "en": "$A^\\top(Ax-b)=0,\\quad A=U\\Sigma V^\\top$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "Singular Value Decomposition",
+   "url": "https://mathworld.wolfram.com/SingularValueDecomposition.html",
+   "read": "full text",
+   "sha256": "66249f441b4251b119ba2377399d7fcb9a5a7a247062741cdd79d1598443b6db",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The singular value decomposition of an m×n real matrix A is a factorization A=UDV^T."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Calculating the Singular Values and Pseudo-Inverse of a Matrix",
+   "authors": [
+    "G. Golub",
+    "W. Kahan"
+   ],
+   "year": 1965,
+   "container": "Journal of the Society for Industrial and Applied Mathematics Series B Numerical Analysis",
+   "volume": "2",
+   "issue": "2",
+   "pages": "205-224",
+   "url": "https://doi.org/10.1137/0702016",
+   "read": "abstract",
+   "sha256": "ddf4239e142fceba75455c4341a0e52dbbd5bf1dba1d42893a1977bc202b88c0",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Singular value decomposition and least squares solutions",
+   "authors": [
+    "G. H. Golub",
+    "C. Reinsch"
+   ],
+   "year": 1970,
+   "container": "Numerische Mathematik",
+   "volume": "14",
+   "issue": "5",
+   "pages": "403-420",
+   "url": "https://doi.org/10.1007/bf02163027",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

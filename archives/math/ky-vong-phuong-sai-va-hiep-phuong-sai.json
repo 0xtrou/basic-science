@@ -1,0 +1,76 @@
+{
+ "lesson": "ky-vong-phuong-sai-va-hiep-phuong-sai",
+ "title": {
+  "vi": "Kỳ vọng, phương sai và hiệp phương sai",
+  "en": "Expectation, variance and covariance"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Kỳ vọng của tổng luôn bằng tổng kỳ vọng, nhưng phương sai của tổng còn chứa thêm số hạng chéo $2\\operatorname{Cov}(X,Y)$ phản ánh mức hai biến biến động cùng chiều hay ngược chiều.",
+   "en": "The expectation of a sum is always the sum of expectations, whereas the variance of a sum includes a cross term $2\\operatorname{Cov}(X,Y)$ measuring whether the variables swing together or offset each other.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\operatorname{Var}(X+Y)=\\sigma_X^2+\\sigma_Y^2+2\\operatorname{Cov}(X,Y)$",
+   "en": "$\\operatorname{Var}(X+Y)=\\sigma_X^2+\\sigma_Y^2+2\\operatorname{Cov}(X,Y)$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Mathematics for Computer Science",
+   "authors": [
+    "Eric Lehman",
+    "F. Thomson Leighton",
+    "Albert R. Meyer"
+   ],
+   "year": 2018,
+   "url": "https://courses.csail.mit.edu/6.042/spring18/mcs.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "9d830266e4889d9913e6d1d939c0106bd1715adb9280ae987355dcbcbf6312ae",
+   "copy": "library/books/courses-csail-mit-edu-6-042-spring18-mcs.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The great thing about linearity of expectation is that no independence is required.",
+     "page": 889
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Covariance",
+   "url": "https://mathworld.wolfram.com/Covariance.html",
+   "read": "full text",
+   "sha256": "4855ab3f735687b5d6d929ae8373d4915c8674d32cf6e7bc7fdeecf62177010c",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The covariance is especially useful when looking at the variance of the sum of two random variates, since var(X+Y)=var(X)+var(Y)+2cov(X,Y)."
+    },
+    {
+     "point": 1,
+     "quote": "In fact, if cov(X,Y)>0 , then Y tends to increase as X increases, and if cov(X,Y)<0 , then Y tends to decrease as X increases."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Covariance - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Covariance",
+   "read": "full text",
+   "sha256": "f0042f28411e5033ca7f2dbbadcab99b218c63d4059db55f5174a2f02ce004a0",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The covariance naturally occurs in the expression for the variance of the sum of two random variables: D(X1+X2)=DX1+DX2+2cov⁡(X1,X2)."
+    }
+   ]
+  }
+ ]
+}

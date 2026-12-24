@@ -1,0 +1,51 @@
+{
+ "lesson": "bat-dang-thuc-hinh-hoc",
+ "title": {
+  "vi": "Bất đẳng thức hình học",
+  "en": "Geometric inequalities"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Với hai cạnh cho trước, diện tích tam giác lớn nhất khi góc xen giữa vuông vì sin không vượt một.",
+   "en": "For fixed adjacent sides the area is greatest at a right angle because sine never exceeds one.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$a,b>0,\\ 0<\\theta<\\pi\\Rightarrow S=\\tfrac12 ab\\sin\\theta\\le\\tfrac12 ab$",
+   "en": "$a,b>0,\\ 0<\\theta<\\pi\\Rightarrow S=\\tfrac12 ab\\sin\\theta\\le\\tfrac12 ab$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "8.1 Non-right Triangles: Law of Sines - Precalculus 2e",
+   "url": "https://openstax.org/books/precalculus-2e/pages/8-1-non-right-triangles-law-of-sines",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "779c7be7e3acd2c94ff9f1d86b60cea7493dcb2f5e5da6bfc3aaa49b4d221c69",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "This is equivalent to one-half of the product of two sides and the sine of their included angle."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Triangle Area",
+   "url": "https://mathworld.wolfram.com/TriangleArea.html",
+   "read": "full text",
+   "sha256": "5bcb3a7ffa34b4f8bcdf14816a15da9fff25f3311b54d5d46095a4f63426890a",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Delta = 1/2bcsinA (1) = 1/2casinB (2) = 1/2absinC (3)"
+    }
+   ]
+  }
+ ]
+}

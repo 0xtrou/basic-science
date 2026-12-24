@@ -1,0 +1,88 @@
+{
+ "lesson": "he-mat-troi",
+ "title": {
+  "vi": "Hệ Mặt Trời và định luật Kepler",
+  "en": "The Solar System and Kepler's law"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Khoảng cách trung bình từ Trái Đất tới Mặt Trời được chọn làm **1 đơn vị thiên văn** ($1\\,\\mathrm{AU} \\approx 150$ triệu $\\mathrm{km}$), giúp so sánh quy mô Hệ Mặt Trời gọn gàng.",
+   "en": "The average Earth–Sun distance defines **1 astronomical unit** ($1\\,\\mathrm{AU} \\approx 150$ million $\\mathrm{km}$), making Solar System distances easy to compare.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Với các hành tinh quay quanh Mặt Trời, định luật III Kepler liên hệ chu kỳ $T$ (tính bằng năm, $\\mathrm{yr}$) với bán trục lớn quỹ đạo $a$ (tính bằng $\\mathrm{AU}$) bằng công thức gọn $T^2 = a^3$, hay $T = a^{3/2}$.",
+   "en": "For planets orbiting the Sun, Kepler's third law links orbital period $T$ (in years, $\\mathrm{yr}$) and semimajor axis $a$ (in $\\mathrm{AU}$) through $T^2 = a^3$, or $T = a^{3/2}$.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Dạng đầy đủ theo cơ học Newton là $T^2 = \\frac{4\\pi^2 a^3}{GM}$, trong đó $G$ là hằng số hấp dẫn và $M$ là khối lượng vật trung tâm.",
+   "en": "The full Newtonian form is $T^2 = \\frac{4\\pi^2 a^3}{GM}$, where $G$ is the gravitational constant and $M$ is the mass of the central body.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Công thức rút gọn $T^2 = a^3$ chỉ đúng khi vật trung tâm có khối lượng bằng Mặt Trời; với vệ tinh quay quanh Trái Đất, ta phải thay $M$ bằng khối lượng Trái Đất.",
+   "en": "The shortcut $T^2 = a^3$ holds only when the central mass is the Sun; for satellites orbiting Earth, $M$ must be Earth's mass instead.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "3.1 The Laws of Planetary Motion - Astronomy 2e",
+   "url": "https://openstax.org/books/astronomy-2e/pages/3-1-the-laws-of-planetary-motion",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "52c50b76e4bffa339c568eb2a9870a56a6e66aa8fb22eeafcb674d862c2fe706",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "One AU is the average distance between Earth and the Sun and is approximately equal to 1.5×108 kilometers."
+    },
+    {
+     "point": 2,
+     "quote": "Kepler’s third law: The square of a planet’s orbital period is directly proportional to the cube of the semimajor axis of its orbit."
+    },
+    {
+     "point": 2,
+     "quote": "The relationship, now known as Kepler’s third law, says that a planet’s orbital period squared is proportional to the semimajor axis of its orbit cubed, or"
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "19.1 Fundamental Units of Distance - Astronomy 2e",
+   "url": "https://openstax.org/books/astronomy-2e/pages/19-1-fundamental-units-of-distance",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "3ecc048b1804af5d87b9c32ca8a1f426a1f86c66b1c3c3b9d9b3bec3ec3e0daa",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "From the various (related) solar system distances, astronomers selected the average distance from Earth to the Sun as our standard “measuring stick” within the solar system."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "A Jupiter-mass companion to a solar-type star",
+   "authors": [
+    "Michel Mayor",
+    "Didier Queloz"
+   ],
+   "year": 1995,
+   "container": "Nature",
+   "volume": "378",
+   "issue": "6555",
+   "pages": "355-359",
+   "url": "https://doi.org/10.1038/378355a0",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

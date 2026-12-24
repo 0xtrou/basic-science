@@ -1,0 +1,113 @@
+{
+ "lesson": "he-tuyen-tinh-va-khu-gauss",
+ "title": {
+  "vi": "Hệ tuyến tính và khử Gauss",
+  "en": "Gaussian elimination"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Cộng bội một hàng vào hàng khác là phép đảo được nên bảo toàn tập nghiệm. Khử dần từng cột trụ.",
+   "en": "Adding a row multiple to another row is reversible and preserves solutions. Eliminate one pivot column at a time.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$R_j\\leftarrow R_j-cR_i\\quad(i\\ne j)$",
+   "en": "$R_j\\leftarrow R_j-cR_i\\quad(i\\ne j)$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Linear Algebra",
+   "authors": [
+    "Jim Hefferon"
+   ],
+   "year": 2020,
+   "url": "https://jheffero.w3.uvm.edu/linearalgebra/book.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "44893828e0f0abe29b8fe7420a4d08ab7766d22d3ce2a4805aece1344e572907",
+   "copy": "library/books/jheffero-w3-uvm-edu-linearalgebra-book.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "If a linear system is changed to another by one of these operations (1) an equation is swapped with another (2) an equation has both sides multiplied by a nonzero constant (3) an equation is replaced by the sum of itself and a multiple of another then the two systems have the same set of solutions.",
+     "page": 14
+    },
+    {
+     "point": 1,
+     "quote": "adding a multiple of row i to row j (with i 6= j) is undone by subtracting the same multiple of row i from row j.",
+     "page": 62
+    },
+    {
+     "point": 2,
+     "quote": "adding a multiple of row i to row j (with i 6= j) is undone by subtracting the same multiple of row i from row j.",
+     "page": 62
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "11.6 Solving Systems with Gaussian Elimination - Algebra and Trigonometry 2e",
+   "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/11-6-solving-systems-with-gaussian-elimination",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "83f71adf035a221ebb4f890d416508c11d23ac117e1807fbe60d86bc55c89c1a",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Use row operations to obtain zeros down the first column below the first entry of 1."
+    },
+    {
+     "point": 2,
+     "quote": "Add the product of a row multiplied by a constant to another row."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Gaussian Elimination",
+   "url": "https://mathworld.wolfram.com/GaussianElimination.html",
+   "read": "full text",
+   "sha256": "885a03dd8493f157fde6ccb52f03912047371b9cf2bade8de1aa7184019f3a85",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Subtracting 9 times the first row from the third row gives"
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "DLMF: §3.2 Linear Algebra ‣ Areas ‣ Chapter 3 Numerical Methods",
+   "url": "https://dlmf.nist.gov/3.2",
+   "read": "full text",
+   "sha256": "43feddbd8dc38bd2c3915065a28e0c89043c5c7a8a2b50b06d00797adf1e26de",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "By repeatedly subtracting multiples of each row from the subsequent rows we"
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "How ordinary elimination became Gaussian elimination",
+   "authors": [
+    "Joseph F. Grcar"
+   ],
+   "year": 2011,
+   "container": "Historia Mathematica",
+   "volume": "38",
+   "issue": "2",
+   "pages": "163-218",
+   "url": "https://doi.org/10.1016/j.hm.2010.06.003",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

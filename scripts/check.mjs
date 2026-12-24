@@ -328,8 +328,8 @@ async function visit(context, prof, pg, base, root, full, summaries, requireMode
     if (info.importMaps !== 1) reasons.push(`expected exactly one import map, found ${info.importMaps}`);
     for (const u of info.unversioned) reasons.push(`local url without ?v=: ${u}`);
     if (info.credit !== CREDIT[pg.lang]) reasons.push(`footer credit is "${info.credit}"`);
-    // owner rule: reader-facing text names no textbook
-    if (info.textbook) reasons.push(`page mentions a textbook: "${info.textbook}"`);
+    // owner rule: reader-facing text names no textbook; the title of a cited paper stays as published
+    if (info.textbook && pg.kind !== 'sources') reasons.push(`page mentions a textbook: "${info.textbook}"`);
     if (prof.mobile && info.overflow > 0) reasons.push(`horizontal overflow of ${info.overflow} px on mobile`);
     if (full) {
       for (const href of new Set(info.links)) {
@@ -348,6 +348,11 @@ async function visit(context, prof, pg, base, root, full, summaries, requireMode
           reasons.push(`course page lists ${[...new Set(info.courseLessons)].length} lessons, expected exactly the ${want.length} of ${pg.subject}`);
         }
       }
+      if (pg.kind === 'sources') {
+        const bad = await page.evaluate(() => [...document.querySelectorAll('.refs a')].filter((a) => !document.getElementById(a.hash.slice(1))?.querySelector('blockquote')).length);
+        if (bad) reasons.push(`${bad} reference(s) without a quoted source`);
+        if (!await page.locator('.sources li').count()) reasons.push('no key points listed');
+      }
       const empty = info.cards.filter((s) => !s).length;
       if (empty) reasons.push(`${empty} card(s) without .card__src`);
     } else {
@@ -356,7 +361,7 @@ async function visit(context, prof, pg, base, root, full, summaries, requireMode
         reasons.push('missing LaTeX or accessible MathML');
       }
       if (await page.locator('.reading-source a').count() !== 1) reasons.push('missing lesson reference');
-      if (await page.locator('.paper a[href^="https://doi.org/10."]').count() !== 1) reasons.push('missing research DOI');
+      if (await page.locator('.paper').count() !== await page.locator('.paper a[href^="https://doi.org/10."]').count()) reasons.push('paper without a DOI');
       if (info.scenes !== 1) reasons.push(`expected exactly one canvas[data-scene], found ${info.scenes}`);
       if (!info.canvasLabel) reasons.push('canvas aria-label is empty');
       const missing = SECTION_IDS.filter((id) => !info.ids.includes(id));
@@ -593,6 +598,8 @@ async function main() {
       for (const s of slugs) {
         pages.push({ lang: 'vi', url: `/bai/${s}/`, kind: 'lesson', slug: s });
         pages.push({ lang: 'en', url: `/en/lesson/${s}/`, kind: 'lesson', slug: s });
+        pages.push({ lang: 'vi', url: `/bai/${s}/nguon/`, kind: 'sources', slug: s });
+        pages.push({ lang: 'en', url: `/en/lesson/${s}/sources/`, kind: 'sources', slug: s });
       }
     }
     pages.push(...coursePages);

@@ -1,0 +1,75 @@
+{
+ "lesson": "logic-vi-tu-va-thu-tu-luong-tu",
+ "title": {
+  "vi": "Logic vị từ và thứ tự lượng từ",
+  "en": "Predicate logic and quantifier order"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Thứ tự của $\\forall$ (với mọi) và $\\exists$ (tồn tại) quyết định biến sau có được phép chọn phụ thuộc vào biến trước hay không. Khi phủ định một chuỗi lượng từ, ta đổi $\\forall$ thành $\\exists$ và ngược lại rồi giữ nguyên miền giá trị.",
+   "en": "The order of $\\forall$ (for all) and $\\exists$ (there exists) decides whether the inner choice may depend on the outer variable. Negating a quantifier prefix flips $\\forall$ and $\\exists$ while keeping the domain fixed.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\neg\\forall x\\exists y\\,P(x,y)\\iff\\exists x\\forall y\\,\\neg P(x,y)$",
+   "en": "$\\neg\\forall x\\exists y\\,P(x,y)\\iff\\exists x\\forall y\\,\\neg P(x,y)$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Discrete Mathematics: An Open Introduction",
+   "authors": [
+    "Oscar Levin"
+   ],
+   "year": 2025,
+   "url": "https://discrete.openmathbooks.org/pdfs/dmoi4.pdf",
+   "read": "full text",
+   "license": "CC BY-NC-SA 4.0",
+   "sha256": "136eb2186bb91d7ecceadf47e6e08fe3b376660dfbbe59ddc989518ad93de37a",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Symbolically, we can pass the negation symbol over a quantifier, but that causes the quantifier to switch type.",
+     "page": 72
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "The completeness of the first-order functional calculus",
+   "authors": [
+    "Leon Henkin"
+   ],
+   "year": 1949,
+   "container": "Journal of Symbolic Logic",
+   "volume": "14",
+   "issue": "3",
+   "pages": "159-166",
+   "url": "https://doi.org/10.2307/2267044",
+   "read": "abstract",
+   "sha256": "29206f4a3eb2510cbd6c6f69e358df2c7940cdf0d50d6d94ffe1863c0fa41026",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Generalized quantifiers and natural language",
+   "authors": [
+    "Jon Barwise",
+    "Robin Cooper"
+   ],
+   "year": 1981,
+   "container": "Linguistics and Philosophy",
+   "volume": "4",
+   "issue": "2",
+   "pages": "159-219",
+   "url": "https://doi.org/10.1007/bf00350139",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

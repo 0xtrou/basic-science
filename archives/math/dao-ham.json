@@ -1,0 +1,220 @@
+{
+ "lesson": "dao-ham",
+ "title": {
+  "vi": "Đạo hàm và tốc độ biến thiên",
+  "en": "Derivatives and rates of change"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Tốc độ thay đổi trung bình của hàm $f(t)$ trên đoạn từ $t_0$ đến $t_0 + h$ là độ dốc đường cát tuyến nối hai điểm: $D(h) = \\frac{f(t_0 + h) - f(t_0)}{h}$.",
+   "en": "The average rate of change of $f(t)$ from $t_0$ to $t_0 + h$ is the slope of the secant line joining those two points: $D(h) = \\frac{f(t_0 + h) - f(t_0)}{h}$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Đạo hàm tại $t_0$ là giới hạn khi bước $h$ tiến về $0$ (độ dốc tiếp tuyến): $f'(t_0) = \\lim_{h \\to 0} \\frac{f(t_0 + h) - f(t_0)}{h}$.",
+   "en": "The derivative at $t_0$ is the limit as step $h$ shrinks to $0$ (the tangent slope): $f'(t_0) = \\lim_{h \\to 0} \\frac{f(t_0 + h) - f(t_0)}{h}$.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Với hàm $f(t) = t^2$ tại $t_0 = 2$, thương sai phân rút gọn đẹp mắt thành $D(h) = \\frac{(2 + h)^2 - 2^2}{h} = 4 + h$, tiến dần về đúng $4$ khi $h \\to 0$.",
+   "en": "For $f(t) = t^2$ at $t_0 = 2$, the difference quotient simplifies cleanly to $D(h) = \\frac{(2 + h)^2 - 2^2}{h} = 4 + h$, approaching $4$ as $h \\to 0$.",
+   "kind": "example"
+  },
+  {
+   "n": 4,
+   "vi": "Trong thực tế (như đồng hồ GPS), chọn bước $h$ quá lớn làm mất chi tiết tăng tốc, còn chọn $h$ quá nhỏ lại khuếch đại nhiễu đo.",
+   "en": "In real sensors like GPS watches, too large an interval $h$ blurs acceleration while too tiny an $h$ amplifies measurement noise.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Numerical Differentiation of Noisy, Nonsmooth Data",
+   "authors": [
+    "Rick Chartrand"
+   ],
+   "year": 2011,
+   "container": "ISRN Applied Mathematics",
+   "volume": "2011",
+   "pages": "1-11",
+   "url": "https://doi.org/10.5402/2011/164564",
+   "read": "abstract",
+   "sha256": "fef4bcb487122a4ce0d5c5338ed691f136a32a050db6ce70149fa5e5d8a1fe7f",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "Regularizing the differentiation process avoids the noise amplification of finite-difference methods."
+    }
+   ]
+  },
+  {
+   "type": "book",
+   "title": "Basic Analysis: Introduction to Real Analysis",
+   "authors": [
+    "Jiří Lebl"
+   ],
+   "year": 2026,
+   "url": "https://www.jirka.org/ra/realanal.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "3006fcd8fe7cbbf781e451c1e5260da014ea9a6792d4aea4cf516732defb9e44",
+   "copy": "library/books/jirka-org-ra-realanal.pdf",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "When we take the limit as x goes to c, we get the right-hand plot, where we see that the derivative of the function at the point c is the slope of the line tangent to the graph of f at the point c.",
+     "page": 155
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "3.1 Defining the Derivative - Calculus Volume 1",
+   "url": "https://openstax.org/books/calculus-volume-1/pages/3-1-defining-the-derivative",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "1d98b00f02e79eaf6ef16bc8f21a26c70a5640c15735a79e4faa5541c11e2d67",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The slope of this line is given by an equation in the form of a difference quotient:"
+    },
+    {
+     "point": 2,
+     "quote": "The slope of the tangent line at a is the rate of change of the function at a, as shown in Figure 3.4(c)."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "3.4 Derivatives as Rates of Change - Calculus Volume 1",
+   "url": "https://openstax.org/books/calculus-volume-1/pages/3-4-derivatives-as-rates-of-change",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "000bdc0df314896afa71b1ccb8f822843f969e3f7c55aab37440aee41701e780",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The average rate of change of the function f over that same interval is the ratio of the amount of change over that interval to the corresponding change in the x values."
+    },
+    {
+     "point": 2,
+     "quote": "As we already know, the instantaneous rate of change of f(x) at a is its derivative"
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "1.3 Rates of Change and Behavior of Graphs - Precalculus 2e",
+   "url": "https://openstax.org/books/precalculus-2e/pages/1-3-rates-of-change-and-behavior-of-graphs",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "f3f4863e813f8c69edd3d2455635f80e5956922904150cb4af57736a13039038",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The average rate of change between two input values is the total change of the function values (output values) divided by the change in the input values."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Derivative",
+   "url": "https://mathworld.wolfram.com/Derivative.html",
+   "read": "full text",
+   "sha256": "a15875d7822d72fd58e37606ed26b6083f610f4261fcc25dfe50d389839ac00d",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The derivative of a function is its instantaneous rate of change with respect to one of its variables."
+    },
+    {
+     "point": 4,
+     "quote": "Numerical differentiation can amplify small errors in function values, since a finite difference estimate divides a difference of values by a small step size."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Numerical Differentiation",
+   "url": "https://mathworld.wolfram.com/NumericalDifferentiation.html",
+   "read": "full text",
+   "sha256": "113a9aca7a3431b3a3bae653f61362f768e3f883c84d4d40c3432fb64859c1f0",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The simplest approach simply uses the definition of the derivative f^'(x)=lim_(h->0)(f(x+h)-f(x))/h (1) by evaluating the difference quotient at a small nonzero step h ."
+    },
+    {
+     "point": 4,
+     "quote": "Computing a derivative from nearby approximate function values can amplify data errors and roundoff error."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Smoothing and Differentiation of Data by Simplified Least Squares Procedures.",
+   "authors": [
+    "Abraham. Savitzky",
+    "M. J. E. Golay"
+   ],
+   "year": 1964,
+   "container": "Analytical Chemistry",
+   "volume": "36",
+   "issue": "8",
+   "pages": "1627-1639",
+   "url": "https://doi.org/10.1021/ac60214a047",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Concept image and concept definition in mathematics with particular reference to limits and continuity",
+   "authors": [
+    "David Tall",
+    "Shlomo Vinner"
+   ],
+   "year": 1981,
+   "container": "Educational Studies in Mathematics",
+   "volume": "12",
+   "issue": "2",
+   "pages": "151-169",
+   "url": "https://doi.org/10.1007/bf00305619",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Students' understanding of differentiation",
+   "authors": [
+    "A. Orton"
+   ],
+   "year": 1983,
+   "container": "Educational Studies in Mathematics",
+   "volume": "14",
+   "issue": "3",
+   "pages": "235-250",
+   "url": "https://doi.org/10.1007/bf00410540",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "A theoretical framework for analyzing student understanding of the concept of derivative",
+   "authors": [
+    "Michelle Zandieh"
+   ],
+   "year": 2001,
+   "container": "CBMS Issues in Mathematics Education",
+   "pages": "103-127",
+   "url": "https://doi.org/10.1090/cbmath/008/06",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

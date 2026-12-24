@@ -1,0 +1,71 @@
+{
+ "lesson": "tich-phan-suy-rong",
+ "title": {
+  "vi": "Tích phân suy rộng",
+  "en": "Improper integrals"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Để tính diện tích trên miền vô hạn, ta cắt ở cận hữu hạn $R$ rồi cho $R\\to\\infty$. Việc hàm tiến về $0$ chỉ là điều kiện cần: tốc độ giảm phải đủ nhanh (với $x^{-p}$ cần $p>1$) thì tổng diện tích mới hữu hạn.",
+   "en": "To integrate over an unbounded domain, cut off at a finite $R$ and take the limit as $R\\to\\infty$. Decaying to zero is not enough: the tail must drop fast enough ($p>1$ for $x^{-p}$) for total area to stay finite.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\int_1^\\infty x^{-p}\\,dx=\\frac{1}{p-1},\\quad p>1$",
+   "en": "$\\int_1^\\infty x^{-p}\\,dx=\\frac{1}{p-1},\\quad p>1$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Basic Analysis: Introduction to Real Analysis",
+   "authors": [
+    "Jiří Lebl"
+   ],
+   "year": 2026,
+   "url": "https://www.jirka.org/ra/realanal.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "3006fcd8fe7cbbf781e451c1e5260da014ea9a6792d4aea4cf516732defb9e44",
+   "copy": "library/books/jirka-org-ra-realanal.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "These integrals are called improper integrals and are limits of integrals rather than integrals themselves.",
+     "page": 214
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "3.7 Improper Integrals - Calculus Volume 2",
+   "url": "https://openstax.org/books/calculus-volume-2/pages/3-7-improper-integrals",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "d63dd8dd5525e77b8761cd9a1a4abd5bad4592273f0ad621ea1ac857c701b7cd",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "We can integrate ∫atf(x)dx for any value of t, so it is reasonable to look at the behavior of this integral as we substitute larger values of t."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Improper integral - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Improper_integral",
+   "read": "full text",
+   "sha256": "29574205bf8e1f56d0da3660af5a2ef5c43435dce6a1df2d463178711d2be2ac",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "If the limit exists and is finite, then one says that the improper integral converges and if not, that it diverges."
+    }
+   ]
+  }
+ ]
+}

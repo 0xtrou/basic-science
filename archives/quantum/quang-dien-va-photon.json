@@ -1,0 +1,74 @@
+{
+ "lesson": "quang-dien-va-photon",
+ "title": {
+  "vi": "Hiệu ứng quang điện và hạt photon",
+  "en": "The photoelectric effect and photons"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Ánh sáng truyền đi dưới dạng các gói năng lượng nhỏ gọi là photon; mỗi photon có năng lượng $E = hf = \\frac{hc}{\\lambda} \\approx \\frac{1240\\,\\mathrm{eV\\cdot nm}}{\\lambda}$.",
+   "en": "Light delivers energy in discrete packets called photons, each with energy $E = hf = \\frac{hc}{\\lambda} \\approx \\frac{1240\\,\\mathrm{eV\\cdot nm}}{\\lambda}$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Để bứt khỏi bề mặt kim loại, electron cần nhận ít nhất một mức năng lượng tối thiểu gọi là công thoát $\\Phi$ (trong mô phỏng này $\\Phi = 4\\,\\mathrm{eV}$, ứng với ngưỡng $\\lambda_0 = 310\\,\\mathrm{nm}$).",
+   "en": "To escape a metal surface, an electron must receive at least the material's work function $\\Phi$ (here $\\Phi = 4\\,\\mathrm{eV}$, giving a threshold wavelength $\\lambda_0 = 310\\,\\mathrm{nm}$).",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Phần năng lượng dư biến thành động năng cực đại của electron bật ra: $K_{\\max} = E - \\Phi$ (khi $E \\ge \\Phi$).",
+   "en": "Any leftover photon energy becomes the escaped electron's maximum kinetic energy: $K_{\\max} = E - \\Phi$ (for $E \\ge \\Phi$).",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Tăng cường độ sáng làm tăng số photon tới mỗi giây (tăng số electron nếu đã vượt ngưỡng), nhưng chỉ có giảm bước sóng $\\lambda$ mới tăng năng lượng của từng photon.",
+   "en": "Turning up brightness sends more photons per second (more current once above threshold), but only shortening wavelength $\\lambda$ raises each photon's energy.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "6.2 Photoelectric Effect - University Physics Volume 3",
+   "url": "https://openstax.org/books/university-physics-volume-3/pages/6-2-photoelectric-effect",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "1978de28dfbcb7db98c0feedbc2752ee2419fed4450525b58ff9a88ee84981d3",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "He postulated that an electromagnetic wave carries its energy in discrete packets."
+    },
+    {
+     "point": 1,
+     "quote": "Each photon moves at the speed of light and carries an energy quantum Ef."
+    },
+    {
+     "point": 2,
+     "quote": "When the work function is large (when electrons are bound fast to the metal surface), the energy of the threshold photon must be large to produce a photoelectron, and then the corresponding threshold frequency is large."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "A Direct Photoelectric Determination of Planck's \"h\"",
+   "authors": [
+    "R. A. Millikan"
+   ],
+   "year": 1916,
+   "container": "Physical Review",
+   "volume": "7",
+   "issue": "3",
+   "pages": "355-388",
+   "url": "https://doi.org/10.1103/physrev.7.355",
+   "read": "abstract",
+   "sha256": "c271953fbc8dea9e1860aeed58cc8e42edb6b8ad63c85413ba813df3bb03f2e1",
+   "evidence": []
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "lesson": "van-chuyen-qua-mang",
+ "title": {
+  "vi": "Vận chuyển qua màng tế bào",
+  "en": "Transport across the cell membrane"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Màng sinh chất bao quanh tế bào và cho một số chất đi qua có chọn lọc; nước đi qua màng bằng **thẩm thấu**.",
+   "en": "The membrane surrounds the cell and lets some substances through selectively; water crosses it by **osmosis**.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "**Khuếch tán** là chất tan đi từ chỗ đông sang chỗ thưa, không tốn năng lượng; **thẩm thấu** là khuếch tán của nước qua màng, từ nơi ít chất tan sang nơi nhiều chất tan hơn.",
+   "en": "**Diffusion** moves solutes from crowded to sparse regions at no energy cost; **osmosis** is water diffusing across a membrane, from fewer solutes toward more.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Dung dịch **đẳng trương** (NaCl $0.9\\,\\%$) giữ hồng cầu bình thường; dung dịch **nhược trương** làm hồng cầu phồng, dung dịch **ưu trương** làm hồng cầu teo.",
+   "en": "**Isotonic** solution ($0.9\\,\\%$ NaCl) keeps red cells normal; **hypotonic** solution swells them, and **hypertonic** solution shrinks them.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "**Vận chuyển chủ động** đi ngược chiều nồng độ và tốn ATP, như bơm natri–kali đẩy $3$ ion Na⁺ ra và đưa $2$ ion K⁺ vào mỗi chu trình.",
+   "en": "**Active transport** moves substances against the gradient and uses ATP, as the sodium–potassium pump does, pushing $3$ Na⁺ out and bringing $2$ K⁺ in per cycle.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Biochemistry of Na,K-ATPase",
+   "authors": [
+    "Jack H. Kaplan"
+   ],
+   "year": 2002,
+   "container": "Annual Review of Biochemistry",
+   "volume": "71",
+   "issue": "1",
+   "pages": "511-535",
+   "url": "https://doi.org/10.1146/annurev.biochem.71.102201.141218",
+   "read": "abstract",
+   "sha256": "3d0dc5f6992b86f00acacf5b1e3a588feb334965f96849ad3fdaaf9556565f22",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "The Na,K-ATPase or sodium pump carries out the coupled extrusion and uptake of Na and K ions across the plasma membranes of cells of most higher eukaryotes."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "5.2 Passive Transport - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/5-2-passive-transport",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "2491828d7da759838d73e1e9349fe139ddb075f50800840c01c580bb348b894b",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "In other words, plasma membranes are selectively permeable (semipermeable)—they allow some substances to pass through, but not others."
+    },
+    {
+     "point": 2,
+     "quote": "While diffusion transports material across membranes and within cells, osmosis transports only water across a membrane and the membrane limits the solutes' diffusion in the water."
+    },
+    {
+     "point": 2,
+     "quote": "Over time, water diffuses across the membrane toward the side of the container that initially had a higher concentration of solute (lower concentration of water)."
+    },
+    {
+     "point": 3,
+     "quote": "In a hypertonic solution, water leaves a cell and the cell shrinks."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "5.3 Active Transport - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/5-3-active-transport",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "030a5fd8a927d97593ab26ad2fe36851908915bd1835898090d7414c2ff123be",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "The sodium-potassium pump is an example of primary active transport that moves ions, sodium and potassium ions in this instance, across a membrane against their concentration gradients."
+    },
+    {
+     "point": 4,
+     "quote": "Text within the image reads as follows: Primary Active Transport: the sodium potassium pump moves sodium ions using the energy of ATP hydrolysis to establish a concentration gradient of sodium ions."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "The influence of some cations on an adenosine triphosphatase from peripheral nerves",
+   "authors": [
+    "Jens Chr. Skou"
+   ],
+   "year": 1957,
+   "container": "Biochimica et Biophysica Acta",
+   "volume": "23",
+   "pages": "394-401",
+   "url": "https://doi.org/10.1016/0006-3002(57)90343-8",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Appearance of Water Channels in\nXenopus\nOocytes Expressing Red Cell CHIP28 Protein",
+   "authors": [
+    "Gregory M. Preston",
+    "Tiziana Piazza Carroll",
+    "William B. Guggino",
+    "Peter Agre"
+   ],
+   "year": 1992,
+   "container": "Science",
+   "volume": "256",
+   "issue": "5055",
+   "pages": "385-387",
+   "url": "https://doi.org/10.1126/science.256.5055.385",
+   "read": "abstract",
+   "sha256": "1678863e5c17f900b77c52a7fe053b8102caf3e6f39d26ae457b692d2380e435",
+   "evidence": []
+  }
+ ]
+}

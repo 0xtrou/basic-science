@@ -1,0 +1,72 @@
+{
+ "lesson": "trai-dat-tu-quay",
+ "title": {
+  "vi": "Trái Đất tự quay, giờ Mặt Trời và múi giờ",
+  "en": "Earth's rotation, solar time and time zones"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Trái Đất tự quay quanh trục theo chiều từ **Tây sang Đông** hết $360^\\circ$ trong một ngày $24\\,\\mathrm{h}$, nên tốc độ quay góc là $\\omega = \\frac{360^\\circ}{24\\,\\mathrm{h}} = 15^\\circ/\\mathrm{h}$ (tức $1^\\circ$ ứng với $4$ phút).",
+   "en": "Earth rotates **west to east** through $360^\\circ$ in $24\\,\\mathrm{h}$, giving an angular rate of $\\omega = \\frac{360^\\circ}{24\\,\\mathrm{h}} = 15^\\circ/\\mathrm{h}$ ($4$ minutes per degree).",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Độ chênh lệch giờ Mặt Trời giữa hai địa điểm cách nhau $\\Delta\\lambda$ độ kinh độ là $\\Delta t = \\frac{\\Delta\\lambda}{15^\\circ/\\mathrm{h}}$, lấy chiều Đông là dương ($\\Delta t > 0$: đi trước giờ).",
+   "en": "The solar-time difference across a longitude shift $\\Delta\\lambda$ is $\\Delta t = \\frac{\\Delta\\lambda}{15^\\circ/\\mathrm{h}}$, taking east as positive ($\\Delta t > 0$: ahead in time).",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Nhờ chiều quay Tây sang Đông, những nơi ở **phía Đông** xoay vào ánh nắng Mặt Trời trước nên giờ địa phương luôn sớm hơn (đi trước) so với phía Tây.",
+   "en": "Because Earth spins west to east, places farther **east** turn into sunlight first, so their local time is always ahead of places to the west.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Để sinh hoạt thuận tiện, thế giới chia thành **24 múi giờ** chuẩn quanh mốc $\\mathrm{UTC+0}$ tại kinh tuyến gốc Greenwich (Việt Nam dùng $\\mathrm{UTC+7}$, Tokyo dùng $\\mathrm{UTC+9}$), với ranh giới uốn theo biên giới quốc gia.",
+   "en": "For everyday convenience, the world uses **24 standard time zones** anchored to $\\mathrm{UTC+0}$ at Greenwich (Vietnam uses $\\mathrm{UTC+7}$, Tokyo $\\mathrm{UTC+9}$), with boundaries zig-zagging around country borders.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "4.1 Earth and Sky - Astronomy 2e",
+   "url": "https://openstax.org/books/astronomy-2e/pages/4-1-earth-and-sky",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "6d87b73735fbd97cee266c8c88c2849538f0d448d12a4b70c88504c8b1d493b7",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Two other directions are also defined by Earth’s motions: east is the direction toward which Earth rotates, and west is its opposite."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "4.3 Keeping Time - Astronomy 2e",
+   "url": "https://openstax.org/books/astronomy-2e/pages/4-3-keeping-time",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "2dbb5cd321934745b3d68512f8513fa07118d00c27bc363e925d8a258238d40c",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "You pass into a new time zone, on the average, about every 15° of longitude you travel, and each time you dutifully set your watch ahead an hour."
+    },
+    {
+     "point": 3,
+     "quote": "The fact that time is always advancing as you move toward the east presents a problem."
+    },
+    {
+     "point": 4,
+     "quote": "By 1900, most of the world was using the system of 24 standardized global time zones."
+    }
+   ]
+  }
+ ]
+}

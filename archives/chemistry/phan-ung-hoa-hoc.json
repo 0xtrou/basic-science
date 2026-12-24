@@ -1,0 +1,108 @@
+{
+ "lesson": "phan-ung-hoa-hoc",
+ "title": {
+  "vi": "Phản ứng hóa học và bảo toàn khối lượng",
+  "en": "Chemical reactions and conservation of mass"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Trong phản ứng hóa học, nguyên tử không mất đi mà chỉ được sắp xếp lại thành chất mới; vì vậy **tổng khối lượng được bảo toàn**: khối lượng chất tham gia bằng khối lượng sản phẩm.",
+   "en": "In a chemical reaction atoms are not lost; they are rearranged into new substances, so **total mass is conserved**: the mass of the reactants equals the mass of the products.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Phương trình hóa học được cân bằng bằng **hệ số** đặt trước công thức, sao cho số nguyên tử mỗi nguyên tố hai vế bằng nhau; **chỉ số** dưới nguyên tố thì không bao giờ đổi.",
+   "en": "A chemical equation is balanced with **coefficients** placed in front of formulas so that each element has equal atom counts on both sides; the **subscripts** never change.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Dấu hiệu nhận biết phản ứng là đổi màu, tạo chất khí, tạo kết tủa, tỏa hay thu nhiệt, hoặc phát sáng.",
+   "en": "A reaction shows itself by a colour change, a gas, a precipitate, heat released or absorbed, or light.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Chất tinh khiết có tính chất xác định, còn hỗn hợp như không khí (khoảng $21\\%$ oxi và $78\\%$ nitơ theo thể tích) có thành phần thay đổi được.",
+   "en": "A pure substance has fixed properties, while a mixture such as air (about $21\\%$ oxygen and $78\\%$ nitrogen by volume) has a composition that can vary.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Student understanding of chemical equation balancing",
+   "authors": [
+    "W. L. Yarroch"
+   ],
+   "year": 1985,
+   "container": "Journal of Research in Science Teaching",
+   "volume": "22",
+   "issue": "5",
+   "pages": "449-459",
+   "url": "https://doi.org/10.1002/tea.3660220507",
+   "read": "abstract",
+   "sha256": "437e228c2f46ead68dad27818ef3ef4af468bfa70c2b85e1ca263c99d45c4e69",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "It was further noted that these same students possessed very poor understanding of the concept of chemical subscript and were willing to violate the balancing rule which states that subscripts are not to be changed while balancing equations."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "1.2 Phases and Classification of Matter - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/1-2-phases-and-classification-of-matter",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "29e0acc4625697f8900b7e602292564f0ec9e64ed83aee452ea75bf56ffd04b2",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "This is most clearly seen during the bottling process, when glucose turns into ethanol and carbon dioxide, and the total mass of the substances does not change."
+    },
+    {
+     "point": 4,
+     "quote": "All specimens of a pure substance have exactly the same makeup and properties."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Pupils' Conceptions of Matter and its Transformations (age 12-16)",
+   "authors": [
+    "Björn Andersson"
+   ],
+   "year": 1990,
+   "container": "Studies in Science Education",
+   "volume": "18",
+   "issue": "1",
+   "pages": "53-85",
+   "url": "https://doi.org/10.1080/03057269008559981",
+   "read": "abstract",
+   "sha256": "6c342e1eba28e8f1cfbd95887cdf09d09aa3bec43cc55479d46cf17bdfe94bbb",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Experimental Study on Eliminating Misconceptions Regarding the Law of Conservation of Mass in Chemical Reactions in Gifted Students",
+   "authors": [
+    "Elif Öznur Tokgöz",
+    "Mustafa Sarıkaya"
+   ],
+   "year": 2025,
+   "container": "Journal of Chemical Education",
+   "volume": "102",
+   "issue": "6",
+   "pages": "2268-2282",
+   "url": "https://doi.org/10.1021/acs.jchemed.4c01285",
+   "read": "abstract",
+   "sha256": "21258899e71aff1b6979f2e1c810110c2366ed30590d9170511529ab8ee1365d",
+   "evidence": []
+  }
+ ]
+}

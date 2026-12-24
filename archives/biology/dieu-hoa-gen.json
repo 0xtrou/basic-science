@@ -1,0 +1,254 @@
+{
+ "lesson": "dieu-hoa-gen",
+ "title": {
+  "vi": "Điều hòa gen và biệt hóa tế bào",
+  "en": "Gene regulation and cell specialisation"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Hầu hết tế bào trong cơ thể có cùng bộ gen; khác biệt đến từ việc gen nào được bật. Gen được bật thì được phiên mã thành ARN rồi dịch thành prôtêin, gen tắt thì không.",
+   "en": "Most cells share one genome; what differs is which genes are switched on. A switched-on gene is transcribed into RNA and then translated into protein; a switched-off gene is not.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Mức bật của gen thường tăng nhanh quanh một ngưỡng nồng độ chất hoạt hóa, nên một thay đổi nhỏ gần ngưỡng có thể làm mức bật đổi nhiều nhất.",
+   "en": "Gene activity often rises steeply around an activator threshold, so a small change near the threshold can change activity the most.",
+   "kind": "example"
+  },
+  {
+   "n": 3,
+   "vi": "Điều hòa gen diễn ra ở nhiều bước: cách ADN được cuộn gói, phiên mã, xử lí ARN và tổng hợp prôtêin, không chỉ ở một công tắc duy nhất.",
+   "en": "Control happens at many steps: how DNA is packed, transcription, RNA processing and protein making, not only at one switch.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Vẫn có ngoại lệ với cùng một bộ gen: tế bào trứng và tinh trùng chỉ mang một nửa bộ gen, còn hồng cầu người trưởng thành không có nhân.",
+   "en": "There are exceptions to the one-genome rule: egg and sperm cells carry half a genome, and mature human red blood cells have no nucleus.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "The Developmental Capacity of Nuclei taken from Intestinal Epithelium Cells of Feeding Tadpoles",
+   "authors": [
+    "J. B. Gurdon"
+   ],
+   "year": 1962,
+   "container": "Development",
+   "volume": "10",
+   "issue": "4",
+   "pages": "622-640",
+   "url": "https://doi.org/10.1242/dev.10.4.622",
+   "read": "abstract",
+   "sha256": "65b5b00e57b9bdca37735b11e700caa396b6be3b663d5f847cd77dab882f76f8",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "These results show that a nucleus can promote the formation of a differentiated intestine cell and at the same time contain the genetic information necessary for the formation of all other types of differentiated somatic cell in a normal feeding tadpole."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Growth hormone regulation of the expression of differentiation-dependent genes in preadipocyte Ob1771 cells",
+   "authors": [
+    "A Doglio",
+    "C Dani",
+    "P Grimaldi",
+    "G Ailhaud"
+   ],
+   "year": 1986,
+   "container": "Biochemical Journal",
+   "volume": "238",
+   "issue": "1",
+   "pages": "123-129",
+   "url": "https://doi.org/10.1042/bj2380123",
+   "read": "abstract",
+   "sha256": "3293037e484de00630723140631df6dcd49940a57a0384233f639eaefb5ef862",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The expression of lipoprotein lipase, and that of unidentified pOb24 and pGH3 mRNAs, are early events which are independent of growth hormone supplementation."
+    },
+    {
+     "point": 3,
+     "quote": "However, the p422 mRNA is more abundant than would be predicted by its nuclear transcription alone, suggesting, in Ob1771 cells exposed to growth hormone, that there is a post-transcriptional level of control."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Regulation of adipose cell differentiation. I. Fatty acids are inducers of the aP2 gene expression.",
+   "authors": [
+    "EZ Amri",
+    "B Bertrand",
+    "G Ailhaud",
+    "P Grimaldi"
+   ],
+   "year": 1991,
+   "container": "Journal of Lipid Research",
+   "volume": "32",
+   "issue": "9",
+   "pages": "1449-1456",
+   "url": "https://doi.org/10.1016/s0022-2275(20)41912-1",
+   "read": "abstract",
+   "sha256": "10c05c79e6d3e4060fc828e51cdeff73588bb1bf789d12af975d9d0bcb3b759d",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Supplementation of the culture medium with fatty acids prevents the decrease of aP2 gene expression, and this effect appears primarily due to an increase in the transcriptional level of aP2 gene."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Redundant Regulation of T Cell Differentiation and TCRα Gene Expression by the Transcription Factors LEF-1 and TCF-1",
+   "authors": [
+    "Ross M Okamura",
+    "Mikael Sigvardsson",
+    "Juan Galceran",
+    "Sjef Verbeek",
+    "Hans Clevers",
+    "Rudolf Grosschedl"
+   ],
+   "year": 1998,
+   "container": "Immunity",
+   "volume": "8",
+   "issue": "1",
+   "pages": "11-20",
+   "url": "https://doi.org/10.1016/s1074-7613(00)80454-9",
+   "read": "abstract",
+   "sha256": "8116225c798281da790f498e3e20da35bf57b83987cbacfef07b65249a2dda36",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Together, these data show that LEF-1 and TCF-1 are redundant in the regulation of T cell differentiation and gene expression."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Regulation of gene expression during swarmer cell differentiation inProteus mirabilis",
+   "authors": [
+    "Randy M. Morgenstein",
+    "Bree Szostek",
+    "Philip N. Rather"
+   ],
+   "year": 2010,
+   "container": "FEMS Microbiology Reviews",
+   "volume": "34",
+   "issue": "5",
+   "pages": "753-763",
+   "url": "https://doi.org/10.1111/j.1574-6976.2010.00229.x",
+   "read": "abstract",
+   "sha256": "a0d8059668c9975517d3ce90402530ce03dce726ca7ba0505337200a268ff73e",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A key event in the differentiation process is the upregulation of FlhD(2)C(2), which activates the flagellar regulon and additional genes required for differentiation."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "16.1 Regulation of Gene Expression - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/16-1-regulation-of-gene-expression",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "c2e18506d30ca509ed2eca7154d2416e0c00a1bd01fc5291eb86fb66efdc2050",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The process of turning on a gene to produce RNA and protein is called gene expression."
+    },
+    {
+     "point": 3,
+     "quote": "The regulation of gene expression can occur at all stages of the process (Figure 16.3)."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "16.2 Prokaryotic Gene Regulation - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/16-2-prokaryotic-gene-regulation",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "3aa974fd38957b39d257ec0512660a8ef3275fd57d78c2681b9f4abafae06e6e",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The genes are transcribed into a single mRNA, which is then translated to produce all five enzymes."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "16.3 Eukaryotic Epigenetic Gene Regulation - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/16-3-eukaryotic-epigenetic-gene-regulation",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "2ff3debb997824d785100c5b92d48103f6dc03ef0538e8424050cde0161c2990",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "Unlike prokaryotic cells, eukaryotic cells can regulate gene expression at many different levels."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Genetic regulatory mechanisms in the synthesis of proteins",
+   "authors": [
+    "François Jacob",
+    "Jacques Monod"
+   ],
+   "year": 1961,
+   "container": "Journal of Molecular Biology",
+   "volume": "3",
+   "issue": "3",
+   "pages": "318-356",
+   "url": "https://doi.org/10.1016/s0022-2836(61)80072-7",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "The language of covalent histone modifications",
+   "authors": [
+    "Brian D. Strahl",
+    "C. David Allis"
+   ],
+   "year": 2000,
+   "container": "Nature",
+   "volume": "403",
+   "issue": "6765",
+   "pages": "41-45",
+   "url": "https://doi.org/10.1038/47412",
+   "read": "abstract",
+   "sha256": "464b77e3f24bad8aa20a112171463f226ab45cc6b217a90d0aea6158387842ab",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Induction of Pluripotent Stem Cells from Mouse Embryonic and Adult Fibroblast Cultures by Defined Factors",
+   "authors": [
+    "Kazutoshi Takahashi",
+    "Shinya Yamanaka"
+   ],
+   "year": 2006,
+   "container": "Cell",
+   "volume": "126",
+   "issue": "4",
+   "pages": "663-676",
+   "url": "https://doi.org/10.1016/j.cell.2006.07.024",
+   "read": "abstract",
+   "sha256": "34b40cc1e3914997548f8a15225f42d686a6b027f6eed09d4c9bebdeaf2d305d",
+   "evidence": []
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "lesson": "dong-co-nhiet-va-tu-lanh",
+ "title": {
+  "vi": "Động cơ nhiệt và tủ lạnh",
+  "en": "Heat engines and refrigerators"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Động cơ nhiệt lấy nhiệt $Q_1$ từ nguồn nóng, sinh công $A$ và thải nhiệt $Q_2$ sang nguồn lạnh. Hiệu suất $\\eta = A/Q_1$ luôn nhỏ hơn $1$.",
+   "en": "A heat engine takes heat $Q_1$ from a hot source, makes work $A$, and dumps heat $Q_2$ into a cold source. Its efficiency $\\eta = A/Q_1$ is always below $1$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Giới hạn Các-nô: $\\eta_{\\max} = 1 - T_2/T_1$, với $T$ tính bằng kelvin. Đây là trần lý thuyết cho mọi động cơ chạy giữa hai nhiệt độ đó.",
+   "en": "The Carnot limit is $\\eta_{\\max} = 1 - T_2/T_1$, with $T$ in kelvin. It is the theoretical ceiling for any engine running between those two temperatures.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Tủ lạnh và máy bơm nhiệt là động cơ chạy ngược: chúng dùng công để chuyển nhiệt từ chỗ lạnh sang chỗ nóng, nên nhiệt thải ra luôn lớn hơn nhiệt lấy từ trong ra.",
+   "en": "A refrigerator or heat pump is an engine run backwards: it uses work to move heat from cold to hot, so the heat it releases is always more than the heat it removes.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Phải đổi nhiệt độ sang kelvin trước khi tính. Dùng độ C có thể cho kết quả vô nghĩa: nguồn lạnh $0\\,^\\circ\\mathrm{C}$ sẽ cho hiệu suất $100\\%$, điều không thể có.",
+   "en": "Convert temperatures to kelvin before calculating. Using Celsius can give meaningless results: a cold source at $0\\,^\\circ\\mathrm{C}$ would give $100\\%$, which is impossible.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Heat flow and efficiency in a microscopic engine",
+   "authors": [
+    "B.-Q. Ai",
+    "H.-Z. Xie",
+    "D.-H. Wen",
+    "X.-M. Liu",
+    "L.-G. Liu"
+   ],
+   "year": 2005,
+   "container": "The European Physical Journal B",
+   "volume": "48",
+   "issue": "1",
+   "pages": "101-106",
+   "url": "https://doi.org/10.1140/epjb/e2005-00383-0",
+   "read": "full text",
+   "textUrl": "https://arxiv.org/pdf/physics/0504118",
+   "license": null,
+   "sha256": "1630a1c52cffacaec992d3bdd2f2d6feb56cdc816dabe8b10c023ef0b2c378ee",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "The motor will absorb the heat from the cold reservoir and release it to the hot reservoir.",
+     "page": 11
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "4.2 Heat Engines - University Physics Volume 2",
+   "url": "https://openstax.org/books/university-physics-volume-2/pages/4-2-heat-engines",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "14f7bd11360b01f17944cbe27d23b26d5e9b534de93feb0b6336be6677c4c201",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The engine absorbs heat Qh from a heat source (hot reservoir) of Kelvin temperature Th, uses some of that energy to produce useful work W, and then discards the remaining energy as heat Qc into a heat sink (cold reservoir) of Kelvin temperature Tc."
+    },
+    {
+     "point": 1,
+     "quote": "With a heat engine working between two heat reservoirs, we get out W and put in Qh, so the efficiency of the engine is e=WQh=1−QcQh."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "4.3 Refrigerators and Heat Pumps - University Physics Volume 2",
+   "url": "https://openstax.org/books/university-physics-volume-2/pages/4-3-refrigerators-and-heat-pumps",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "0bd2562f6ce47169c1b6f0c7a582f1f0a4fa09c002d9ae0b7bc9dd0874aec9c6",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "Either a refrigerator or a heat pump is an engine running in reverse."
+    },
+    {
+     "point": 3,
+     "quote": "A refrigerator (or heat pump) absorbs heat Qc from the cold reservoir at Kelvin temperature Tc and discards heat Qh to the hot reservoir at Kelvin temperature Th, while work W is done on the engine’s working substance, as shown by the arrow pointing toward the system in the figure."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "4.5 The Carnot Cycle - University Physics Volume 2",
+   "url": "https://openstax.org/books/university-physics-volume-2/pages/4-5-the-carnot-cycle",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "2450f1582ea19da84007f8f3fbea4295c70745895ee057e131355337c7bca313",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "An engine does not necessarily have to follow a Carnot engine cycle. All engines, however, have the same net effect, namely the absorption of heat from a hot reservoir, the production of work, and the discarding of heat to a cold reservoir."
+    },
+    {
+     "point": 2,
+     "quote": "No engine working between two reservoirs at constant temperatures can have a greater efficiency than a reversible engine."
+    },
+    {
+     "point": 3,
+     "quote": "The refrigerator extracts heat Qc from a cold-temperature reservoir at Tc when the ideal gas expands isothermally."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Efficiency of a Carnot engine at maximum power output",
+   "authors": [
+    "F. L. Curzon",
+    "B. Ahlborn"
+   ],
+   "year": 1975,
+   "container": "American Journal of Physics",
+   "volume": "43",
+   "issue": "1",
+   "pages": "22-24",
+   "url": "https://doi.org/10.1119/1.10023",
+   "read": "abstract",
+   "sha256": "059985b80ea587ea6e2edf127fd746beed392d3b0ba90a98491e8e97e5308401",
+   "evidence": []
+  }
+ ]
+}

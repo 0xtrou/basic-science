@@ -1,0 +1,102 @@
+{
+ "lesson": "dong-dang-va-vi-tu",
+ "title": {
+  "vi": "Đồng dạng và vị tự",
+  "en": "Similarity and dilation"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Vị tự nhân các độ dài với trị tuyệt đối của tỉ số. Hai chiều độc lập khiến diện tích nhân với bình phương tỉ số.",
+   "en": "Dilation scales lengths by the absolute factor. Two independent dimensions make area scale quadratically.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$P'=O+k(P-O),\\quad L'=\\lvert k\\rvert L,\\quad S'=k^2 S$",
+   "en": "$P'=O+k(P-O),\\quad L'=\\lvert k\\rvert L,\\quad S'=k^2 S$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "Dilation",
+   "url": "https://mathworld.wolfram.com/Dilation.html",
+   "read": "full text",
+   "sha256": "db5403cc8f2ea3ff25062dd3de9809fdd419817b3eec34446da7b59886594ef0",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A dilation is a similarity transformation that maps each line to a parallel line whose length is a fixed multiple of the original line's length."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Similarity",
+   "url": "https://mathworld.wolfram.com/Similarity.html",
+   "read": "full text",
+   "sha256": "538572b8142f8d1c1291b48a4bdd74841dc71c65ab339764ba3393743ac7cd5c",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A similarity is a transformation that preserves angles and changes all distances in the same ratio, called the ratio of magnification."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Homothety - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Homothety",
+   "read": "full text",
+   "sha256": "136c9f795a4eee2ef267d59ee615c5b50021f2731a0a0cdbd0fcd9a923811947",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Under a homothety segments are mapped into parallel segments with a length which is |k| times the original length, i.e. a homothety is a contraction (expansion) of the Euclidean space at the point O."
+    },
+    {
+     "point": 2,
+     "quote": "Under a homothety segments are mapped into parallel segments with a length which is |k| times the original length, i.e. a homothety is a contraction (expansion) of the Euclidean space at the point O."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "The Predominance of the Linear Model in Secondary School Students' Solutions of Word Problems Involving Length and Area of Similar Plane Figures",
+   "authors": [
+    "Dirk De Bock",
+    "Lieven Verschaffel",
+    "Dirk Janssens"
+   ],
+   "year": 1998,
+   "container": "Educational Studies in Mathematics",
+   "volume": "35",
+   "issue": "1",
+   "pages": "65-83",
+   "url": "https://doi.org/10.1023/a:1003151011999",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Improper use of linear reasoning: An in-depth study of the nature and the irresistibility of secondary school students' errors",
+   "authors": [
+    "Dirk De Bock",
+    "Wim Van Dooren",
+    "Dirk Janssens",
+    "Lieven Verschaffel"
+   ],
+   "year": 2002,
+   "container": "Educational Studies in Mathematics",
+   "volume": "50",
+   "issue": "3",
+   "pages": "311-334",
+   "url": "https://doi.org/10.1023/a:1021205413749",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}
