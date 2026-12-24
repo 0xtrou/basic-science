@@ -1,8 +1,23 @@
 export const mathModules = [
   {
+    "vi": "Toán trong đời sống",
+    "en": "Everyday Mathematics",
+    "end": 8,
+    "reading": [
+      "OpenStax Prealgebra 2e",
+      "https://openstax.org/details/books/prealgebra-2e"
+    ],
+    "paper": {
+      "title": "Exponential Growth Bias and Household Finance",
+      "authors": "Victor Stango, Jonathan Zinman",
+      "year": 2009,
+      "doi": "10.1111/j.1540-6261.2009.01518.x"
+    }
+  },
+  {
     "vi": "Nền tảng toán học",
     "en": "Mathematical Foundations",
-    "end": 8,
+    "end": 16,
     "reading": [
       "MIT 6.1200J · Mathematics for Computer Science",
       "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/"
@@ -17,7 +32,7 @@ export const mathModules = [
   {
     "vi": "Đại số",
     "en": "Algebra",
-    "end": 20,
+    "end": 28,
     "reading": [
       "OpenStax Algebra and Trigonometry 2e",
       "https://openstax.org/details/books/algebra-and-trigonometry-2e"
@@ -32,7 +47,7 @@ export const mathModules = [
   {
     "vi": "Bất đẳng thức",
     "en": "Inequalities",
-    "end": 32,
+    "end": 40,
     "reading": [
       "OpenStax Algebra and Trigonometry 2e",
       "https://openstax.org/details/books/algebra-and-trigonometry-2e"
@@ -47,7 +62,7 @@ export const mathModules = [
   {
     "vi": "Hình học",
     "en": "Geometry",
-    "end": 48,
+    "end": 56,
     "reading": [
       "MIT 18.900 · Geometry and Topology in the Plane",
       "https://ocw.mit.edu/courses/18-900-geometry-and-topology-in-the-plane-spring-2023/"
@@ -62,7 +77,7 @@ export const mathModules = [
   {
     "vi": "Đại số tuyến tính",
     "en": "Linear Algebra",
-    "end": 58,
+    "end": 66,
     "reading": [
       "MIT 18.06 · Linear Algebra",
       "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/"
@@ -77,7 +92,7 @@ export const mathModules = [
   {
     "vi": "Giải tích",
     "en": "Calculus",
-    "end": 72,
+    "end": 80,
     "reading": [
       "OpenStax Calculus Volumes 1–3",
       "https://openstax.org/details/books/calculus-volume-1"
@@ -92,7 +107,7 @@ export const mathModules = [
   {
     "vi": "Phương trình vi phân",
     "en": "Differential Equations",
-    "end": 80,
+    "end": 88,
     "reading": [
       "MIT 18.03 · Differential Equations",
       "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/"
@@ -107,7 +122,7 @@ export const mathModules = [
   {
     "vi": "Xác suất và thống kê",
     "en": "Probability and Statistics",
-    "end": 90,
+    "end": 98,
     "reading": [
       "OpenStax Introductory Statistics 2e",
       "https://openstax.org/details/books/introductory-statistics-2e"
@@ -122,7 +137,7 @@ export const mathModules = [
   {
     "vi": "Toán rời rạc",
     "en": "Discrete Mathematics",
-    "end": 121,
+    "end": 129,
     "reading": [
       "MIT 6.1200J · Mathematics for Computer Science",
       "https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/"

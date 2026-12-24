@@ -3,6 +3,32 @@ import Knowledge.Data.Lessons.PhanSo
 import Knowledge.Data.Lessons.PhanTram
 import Knowledge.Data.Lessons.HinhChuNhat
 import Knowledge.Basic
+import Knowledge.Data.Lessons.PhanTramVaTiLe
+import Knowledge.Data.Lessons.HamSoBacNhatVaDoThi
+import Knowledge.Data.Lessons.DinhLyPytago
+import Knowledge.Data.Lessons.TiSoLuongGiac
+import Knowledge.Data.Lessons.PhongToDienTichTheTich
+import Knowledge.Data.Lessons.DuongTronVaSoPi
+import Knowledge.Data.Lessons.LuyThuaLogaritLaiKep
+import Knowledge.Data.Lessons.TrungBinhVaTrungVi
+import Knowledge.Data.Lessons.ChuyenDongNem
+import Knowledge.Data.Lessons.DongLuongVaVaCham
+import Knowledge.Data.Lessons.DonBayVaMomen
+import Knowledge.Data.Lessons.TruyenNhiet
+import Knowledge.Data.Lessons.TinhDienVaTuDien
+import Knowledge.Data.Lessons.DienXoayChieuVaBienAp
+import Knowledge.Data.Lessons.HinhDangPhanTuVaLienKetHidro
+import Knowledge.Data.Lessons.NhietPhanUng
+import Knowledge.Data.Lessons.TachChat
+import Knowledge.Data.Lessons.NuocCungDaVoiHangDong
+import Knowledge.Data.Lessons.SatThepVaSuGi
+import Knowledge.Data.Lessons.XaPhongVaChatGiatRua
+import Knowledge.Data.Lessons.NhomMauVaDiTruyenLienKetGioiTinh
+import Knowledge.Data.Lessons.CayLonLenRaHoa
+import Knowledge.Data.Lessons.ThanVaCanBangNuoc
+import Knowledge.Data.Lessons.HoocmonVaDuongHuyet
+import Knowledge.Data.Lessons.SinhSanNguoi
+import Knowledge.Data.Lessons.CoXuongVaVanDong
 import Knowledge.Data.Datasets
 import Knowledge.Data.Concepts
 import Knowledge.Data.Plan
@@ -85,6 +111,32 @@ def plan : List PlanEntry := Data.plan ++ Data.mathUnits.map Data.MathUnit.entry
 
 /-- Lesson facts plus facts generated from datasets. -/
 def allFacts : List Fact := (Data.mathUnits.map Data.MathUnit.fact) ++
+  Data.PhanTramVaTiLe.facts ++
+  Data.HamSoBacNhatVaDoThi.facts ++
+  Data.DinhLyPytago.facts ++
+  Data.TiSoLuongGiac.facts ++
+  Data.PhongToDienTichTheTich.facts ++
+  Data.DuongTronVaSoPi.facts ++
+  Data.LuyThuaLogaritLaiKep.facts ++
+  Data.TrungBinhVaTrungVi.facts ++
+  Data.ChuyenDongNem.facts ++
+  Data.DongLuongVaVaCham.facts ++
+  Data.DonBayVaMomen.facts ++
+  Data.TruyenNhiet.facts ++
+  Data.TinhDienVaTuDien.facts ++
+  Data.DienXoayChieuVaBienAp.facts ++
+  Data.HinhDangPhanTuVaLienKetHidro.facts ++
+  Data.NhietPhanUng.facts ++
+  Data.TachChat.facts ++
+  Data.NuocCungDaVoiHangDong.facts ++
+  Data.SatThepVaSuGi.facts ++
+  Data.XaPhongVaChatGiatRua.facts ++
+  Data.NhomMauVaDiTruyenLienKetGioiTinh.facts ++
+  Data.CayLonLenRaHoa.facts ++
+  Data.ThanVaCanBangNuoc.facts ++
+  Data.HoocmonVaDuongHuyet.facts ++
+  Data.SinhSanNguoi.facts ++
+  Data.CoXuongVaVanDong.facts ++
   Data.PhanSo.facts ++
   Data.PhanTram.facts ++
   Data.HinhChuNhat.facts ++
@@ -163,7 +215,33 @@ def allFacts : List Fact := (Data.mathUnits.map Data.MathUnit.fact) ++
 
 /-- Only lessons whose SOW has filled in the data. -/
 def allLessons : List Lesson := (Data.mathUnits.map Data.MathUnit.lesson) ++
-  [Data.PhanSo.lesson,
+  [Data.PhanTramVaTiLe.lesson,
+  Data.HamSoBacNhatVaDoThi.lesson,
+  Data.DinhLyPytago.lesson,
+  Data.TiSoLuongGiac.lesson,
+  Data.PhongToDienTichTheTich.lesson,
+  Data.DuongTronVaSoPi.lesson,
+  Data.LuyThuaLogaritLaiKep.lesson,
+  Data.TrungBinhVaTrungVi.lesson,
+  Data.ChuyenDongNem.lesson,
+  Data.DongLuongVaVaCham.lesson,
+  Data.DonBayVaMomen.lesson,
+  Data.TruyenNhiet.lesson,
+  Data.TinhDienVaTuDien.lesson,
+  Data.DienXoayChieuVaBienAp.lesson,
+  Data.HinhDangPhanTuVaLienKetHidro.lesson,
+  Data.NhietPhanUng.lesson,
+  Data.TachChat.lesson,
+  Data.NuocCungDaVoiHangDong.lesson,
+  Data.SatThepVaSuGi.lesson,
+  Data.XaPhongVaChatGiatRua.lesson,
+  Data.NhomMauVaDiTruyenLienKetGioiTinh.lesson,
+  Data.CayLonLenRaHoa.lesson,
+  Data.ThanVaCanBangNuoc.lesson,
+  Data.HoocmonVaDuongHuyet.lesson,
+  Data.SinhSanNguoi.lesson,
+  Data.CoXuongVaVanDong.lesson,
+  Data.PhanSo.lesson,
   Data.PhanTram.lesson,
   Data.HinhChuNhat.lesson,
   Data.NguyenTuElectron.lesson,

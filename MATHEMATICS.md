@@ -1,6 +1,6 @@
 # Mathematics · Learn Academy
 
-121 bài trong 9 học phần, gồm 31 bài toán rời rạc.
+129 bài trong 10 học phần, gồm 31 bài toán rời rạc.
 
 ## Lộ trình ưu tiên
 
@@ -10,7 +10,18 @@
 
 Mỗi bài dự kiến có bản Anh và Việt, kiến thức tiên quyết, lập luận hoặc chứng minh, công thức LaTeX, ví dụ đời sống, mô phỏng Moonbase, bài tập kèm lời giải và tài liệu đọc có nguồn. Với bất đẳng thức, kiểm tra miền xác định, trường hợp đẳng thức và thử lại nghiệm. Với đồ thị, dùng mạng đường đi để phân biệt đường ngắn nhất với cây khung nhỏ nhất.
 
-## 1. Nền tảng toán học · Mathematical Foundations (8)
+## 1. Toán trong đời sống · Everyday Mathematics (8)
+
+- [x] Phần trăm và tỉ lệ
+- [x] Hàm số bậc nhất và đồ thị
+- [x] Định lý Pytago
+- [x] Sin, cos, tan trong tam giác vuông
+- [x] Diện tích, thể tích và tỉ lệ phóng to
+- [x] Đường tròn và số π
+- [x] Lũy thừa, logarit và lãi kép
+- [x] Trung bình, trung vị và ngoại lệ
+
+## 2. Nền tảng toán học · Mathematical Foundations (8)
 
 - [x] Mệnh đề và điều kiện cần, đủ
 - [x] Biến và lượng từ trong định nghĩa
@@ -21,7 +32,7 @@ Mỗi bài dự kiến có bản Anh và Việt, kiến thức tiên quyết, l�
 - [x] Tính đầy đủ của số thực và cận đúng
 - [x] Giá trị tuyệt đối và khoảng cách
 
-## 2. Đại số · Algebra (12)
+## 3. Đại số · Algebra (12)
 
 - [x] Đa thức và định lý phần dư
 - [x] Nghiệm và bội nghiệm
@@ -36,7 +47,7 @@ Mỗi bài dự kiến có bản Anh và Việt, kiến thức tiên quyết, l�
 - [x] Phương trình có tham số
 - [x] Phương pháp Newton và hội tụ địa phương
 
-## 3. Bất đẳng thức · Inequalities (12)
+## 4. Bất đẳng thức · Inequalities (12)
 
 - [x] Thứ tự và tổng bình phương
 - [x] AM–GM và điều kiện đẳng thức
@@ -51,7 +62,7 @@ Mỗi bài dự kiến có bản Anh và Việt, kiến thức tiên quyết, l�
 - [x] Minkowski và chuẩn
 - [x] Cực trị có ràng buộc và cận sắc
 
-## 4. Hình học · Geometry (16)
+## 5. Hình học · Geometry (16)
 
 - [x] Tiên đề và phép dựng Euclid
 - [x] Đồng dạng và vị tự
@@ -70,7 +81,7 @@ Mỗi bài dự kiến có bản Anh và Việt, kiến thức tiên quyết, l�
 - [x] Mặt bậc hai
 - [x] Tam giác cầu và độ dư góc
 
-## 5. Đại số tuyến tính · Linear Algebra (10)
+## 6. Đại số tuyến tính · Linear Algebra (10)
 
 - [x] Hệ tuyến tính và khử Gauss
 - [x] Không gian vectơ và không gian con
@@ -83,7 +94,7 @@ Mỗi bài dự kiến có bản Anh và Việt, kiến thức tiên quyết, l�
 - [x] Trực giao hóa Gram–Schmidt
 - [x] Bình phương tối thiểu và phân rã giá trị kỳ dị
 
-## 6. Giải tích · Calculus (14)
+## 7. Giải tích · Calculus (14)
 
 - [x] Dãy hội tụ và giới hạn
 - [x] Giới hạn hàm theo epsilon và delta
@@ -100,7 +111,7 @@ Mỗi bài dự kiến có bản Anh và Việt, kiến thức tiên quyết, l�
 - [x] Đạo hàm riêng và gradient
 - [x] Tích phân nhiều lớp và Jacobian
 
-## 7. Phương trình vi phân · Differential Equations (8)
+## 8. Phương trình vi phân · Differential Equations (8)
 
 - [x] Trường hướng và bài toán giá trị đầu
 - [x] Tồn tại và duy nhất nghiệm
@@ -111,7 +122,7 @@ Mỗi bài dự kiến có bản Anh và Việt, kiến thức tiên quyết, l�
 - [x] Ổn định và tuyến tính hóa
 - [x] Euler, Runge–Kutta và sai số
 
-## 8. Xác suất và thống kê · Probability and Statistics (10)
+## 9. Xác suất và thống kê · Probability and Statistics (10)
 
 - [x] Không gian xác suất và biến cố
 - [x] Xác suất có điều kiện và Bayes
@@ -124,7 +135,7 @@ Mỗi bài dự kiến có bản Anh và Việt, kiến thức tiên quyết, l�
 - [x] Kiểm định giả thuyết
 - [x] Hồi quy tuyến tính và phần dư
 
-## 9. Toán rời rạc · Discrete Mathematics (31)
+## 10. Toán rời rạc · Discrete Mathematics (31)
 
 - [x] Bảng chân trị và tính thỏa được
 - [x] Tương đương logic và dạng chuẩn

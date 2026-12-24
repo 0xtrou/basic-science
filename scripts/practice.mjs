@@ -296,4 +296,108 @@ export const practice = {
     vi: 'Nếu hiệu suất truyền là $20\\%$, năng lượng ở bậc $4$ của chuỗi bắt đầu từ $10\\,000\\,\\mathrm{kcal}$ ở cỏ chỉ còn $10\\,\\mathrm{kcal}$.',
     en: 'If transfer efficiency is $20\\%$, the energy at level $4$ of a chain starting with $10\\,000\\,\\mathrm{kcal}$ of grass is only $10\\,\\mathrm{kcal}$.',
   }],
+  'phan-tram-va-ti-le': [false, {
+    vi: 'Giảm $25\\%$ rồi tăng $25\\%$ thì giá cuối bằng đúng giá gốc.',
+    en: 'A cut of $25\\%$ followed by a rise of $25\\%$ returns the price exactly to its original value.',
+  }],
+  'ham-so-bac-nhat-va-do-thi': [true, {
+    vi: 'Đường $y = 12 + 15x$ cắt trục tung tại điểm có tung độ $12$.',
+    en: 'The line $y = 12 + 15x$ crosses the vertical axis at the point with height $12$.',
+  }],
+  'dinh-ly-pytago': [false, {
+    vi: 'Tam giác có ba cạnh $6$, $8$, $9$ là tam giác vuông, vì $6^2 + 8^2$ bằng bình phương cạnh dài nhất.',
+    en: 'A triangle with sides $6$, $8$, $9$ is right-angled, because $6^2 + 8^2$ equals the square of its longest side.',
+  }],
+  'ti-so-luong-giac': [true, {
+    vi: 'Với góc nhọn $\\alpha = 60^\\circ$, tỉ số cạnh đối chia cạnh kề của tam giác vuông bằng $\\sqrt{3}$.',
+    en: 'For an acute angle $\\alpha = 60^\\circ$, the opposite side divided by the adjacent side of a right triangle equals $\\sqrt{3}$.',
+  }],
+  'phong-to-dien-tich-the-tich': [true, {
+    vi: 'Bánh pizza đường kính $40$ cm có diện tích gấp $4$ lần bánh $20$ cm.',
+    en: 'A pizza $40$ cm across has $4$ times the area of a $20$ cm pizza.',
+  }],
+  'duong-tron-va-so-pi': [false, {
+    vi: 'Đường tròn có chu vi $10$ cm thì đường kính dài $10\\pi$ cm.',
+    en: 'A circle with circumference $10$ cm has a diameter of $10\\pi$ cm.',
+  }],
+  'luy-thua-logarit-lai-kep': [true, {
+    vi: 'Gửi $50$ triệu đồng với lãi kép $4\\%$ mỗi năm, sau $1$ năm được $52$ triệu đồng.',
+    en: '$50$ million VND at $4\\%$ compound interest a year becomes $52$ million VND after $1$ year.',
+  }],
+  'trung-binh-va-trung-vi': [false, {
+    vi: 'Dãy $1, 2, 3, 50$ có trung vị là $3$, còn trung bình là $14$.',
+    en: 'The list $1, 2, 3, 50$ has median $3$ and mean $14$.',
+  }],
+  'chuyen-dong-nem': [true, {
+    vi: 'Ném xiên với $v=10\\,\\mathrm{m/s}$, bỏ qua sức cản: góc $30^\\circ$ và góc $60^\\circ$ cho cùng tầm xa, khoảng $8.84\\,\\mathrm{m}$.',
+    en: 'Thrown at $v=10\\,\\mathrm{m/s}$ with no drag, launch angles $30^\\circ$ and $60^\\circ$ give the same range, about $8.84\\,\\mathrm{m}$.',
+  }],
+  'dong-luong-va-va-cham': [false, {
+    vi: 'Trong va chạm mềm, hai xe dính nhau, nên động năng của hệ sau va chạm bằng động năng trước va chạm.',
+    en: 'In a soft collision where two cars lock together, the system kinetic energy after the collision equals that before it.',
+  }],
+  'don-bay-va-momen': [true, {
+    vi: 'Tải $600\\,\\mathrm{N}$ đặt cách trục $0.5\\,\\mathrm{m}$ được cân bằng bởi lực $300\\,\\mathrm{N}$ đặt cách trục $1\\,\\mathrm{m}$ trên cùng một thanh nhẹ.',
+    en: 'A $600\\,\\mathrm{N}$ load placed $0.5\\,\\mathrm{m}$ from the pivot is balanced by a $300\\,\\mathrm{N}$ force placed $1\\,\\mathrm{m}$ from the pivot on the same light bar.',
+  }],
+  'truyen-nhiet': [false, {
+    vi: 'Với cùng một tấm xốp, nếu chiều dày tăng từ $5\\,\\mathrm{cm}$ lên $10\\,\\mathrm{cm}$ thì công suất nhiệt truyền qua tăng gấp đôi.',
+    en: 'For the same foam sheet, if its thickness rises from $5\\,\\mathrm{cm}$ to $10\\,\\mathrm{cm}$, the heat power passing through doubles.',
+  }],
+  'tinh-dien-va-tu-dien': [true, {
+    vi: 'Nếu hai điện tích $1\\,\\mu\\mathrm{C}$ đẩy nhau với lực $0.899\\,\\mathrm{N}$ ở khoảng cách $10\\,\\mathrm{cm}$, thì ở $20\\,\\mathrm{cm}$ lực chỉ còn khoảng $0.225\\,\\mathrm{N}$.',
+    en: 'If two $1\\,\\mu\\mathrm{C}$ charges repel with $0.899\\,\\mathrm{N}$ at $10\\,\\mathrm{cm}$, at $20\\,\\mathrm{cm}$ the force is only about $0.225\\,\\mathrm{N}$.',
+  }],
+  'dien-xoay-chieu-va-bien-ap': [false, {
+    vi: 'Máy biến áp lí tưởng nâng điện áp từ $10\\,\\mathrm{kV}$ lên $20\\,\\mathrm{kV}$ thì công suất đầu ra gấp đôi công suất đầu vào.',
+    en: 'An ideal transformer that raises the voltage from $10\\,\\mathrm{kV}$ to $20\\,\\mathrm{kV}$ delivers output power twice the input power.',
+  }],
+  'hinh-dang-phan-tu-va-lien-ket-hidro': [false, {
+    vi: 'Liên kết hiđro nằm bên trong phân tử nước và mạnh hơn liên kết cộng hóa trị $\\mathrm{O{-}H}$.',
+    en: 'The hydrogen bond lies inside the water molecule and is stronger than the covalent $\\mathrm{O{-}H}$ bond.',
+  }],
+  'nhiet-phan-ung': [true, {
+    vi: 'Theo mô hình trong bài, đốt cháy $32\\,\\mathrm{g}$ metan tỏa khoảng $1780\\,\\mathrm{kJ}$.',
+    en: 'In the lesson model, burning $32\\,\\mathrm{g}$ of methane releases about $1780\\,\\mathrm{kJ}$.',
+  }],
+  'tach-chat': [true, {
+    vi: 'Với $K = 3$, chiết hai lần, mỗi lần bằng thể tích nước, còn lại $6.25\\%$; con số này thấp hơn $14.29\\%$ của một lần chiết với dung môi gấp đôi.',
+    en: 'With $K = 3$, two extractions each equal to the water volume leave $6.25\\%$, which is less than the $14.29\\%$ left by one extraction with twice the solvent.',
+  }],
+  'nuoc-cung-da-voi-hang-dong': [false, {
+    vi: 'Đun $100\\,\\mathrm{L}$ nước có độ cứng tạm thời $200\\,\\mathrm{mg/L}$ luôn để lại đúng $25\\,\\mathrm{g}$ cặn.',
+    en: 'Boiling $100\\,\\mathrm{L}$ of water with temporary hardness of $200\\,\\mathrm{mg/L}$ always leaves exactly $25\\,\\mathrm{g}$ of scale.',
+  }],
+  'sat-thep-va-su-gi': [true, {
+    vi: 'Nếu quặng chứa $60\\%$ $\\mathrm{Fe_2O_3}$ và thu hồi hết sắt, mỗi tấn quặng cho khoảng $420\\,\\mathrm{kg}$ sắt.',
+    en: 'If the ore contains $60\\%$ $\\mathrm{Fe_2O_3}$ and all the iron is recovered, each tonne of ore gives about $420\\,\\mathrm{kg}$ of iron.',
+  }],
+  'xa-phong-va-chat-giat-rua': [false, {
+    vi: 'Theo công thức trong bài, $1\\,\\mathrm{kg}$ tristearin cần khoảng $120\\,\\mathrm{g}$ NaOH.',
+    en: 'By the formula in this lesson, $1\\,\\mathrm{kg}$ of tristearin needs about $120\\,\\mathrm{g}$ of NaOH.',
+  }],
+  'nhom-mau-va-di-truyen-lien-ket-gioi-tinh': [true, {
+    vi: 'Hai bố mẹ đều nhóm máu AB không thể sinh con nhóm O, vì mỗi người chỉ truyền $I^A$ hoặc $I^B$ và không có alen $i$.',
+    en: 'Two parents who are both group AB cannot have a group O child, because each passes on $I^A$ or $I^B$ and carries no $i$ allele.',
+  }],
+  'cay-lon-len-ra-hoa': [false, {
+    vi: 'Theo mô hình, ở $30\\,\\mathrm{°C}$ cây chín sau $25$ ngày.',
+    en: 'In the model, at $30\\,\\mathrm{°C}$ the plant ripens after $25$ days.',
+  }],
+  'than-va-can-bang-nuoc': [true, {
+    vi: 'Nếu GFR là $60\\,\\mathrm{mL/min}$ suốt $24$ giờ, lượng dịch lọc khoảng $86\\,\\mathrm{L}$ mỗi ngày.',
+    en: 'If GFR stays at $60\\,\\mathrm{mL/min}$ for $24$ hours, the filtrate is about $86\\,\\mathrm{L}$ a day.',
+  }],
+  'hoocmon-va-duong-huyet': [false, {
+    vi: 'Với đường huyết $12\\,\\mathrm{mmol/L}$ và $5\\,\\mathrm{L}$ máu, lượng đường trong máu khoảng $12\\,\\mathrm{g}$.',
+    en: 'With blood sugar of $12\\,\\mathrm{mmol/L}$ and $5\\,\\mathrm{L}$ of blood, the sugar in the blood is about $12\\,\\mathrm{g}$.',
+  }],
+  'sinh-san-nguoi': [true, {
+    vi: 'Theo mô hình với $20\\,\\%$ mỗi chu kì, khả năng cộng dồn sau $2$ chu kì là $36\\,\\%$.',
+    en: 'In the model with $20\\,\\%$ per cycle, the cumulative chance after $2$ cycles is $36\\,\\%$.',
+  }],
+  'co-xuong-va-van-dong': [false, {
+    vi: 'Với vật $5\\,\\mathrm{kg}$, $L = 35\\,\\mathrm{cm}$ và $d = 7\\,\\mathrm{cm}$, lực cơ khoảng $300\\,\\mathrm{N}$.',
+    en: 'With a $5\\,\\mathrm{kg}$ load, $L = 35\\,\\mathrm{cm}$ and $d = 7\\,\\mathrm{cm}$, the muscle force is about $300\\,\\mathrm{N}$.',
+  }],
 };

@@ -8,7 +8,7 @@ test('Mathematics modules cover the entire published sequence', () => {
   const course = K.lessons.filter(l=>l.subject==='toan').sort((a,b)=>a.order-b.order);
   assert.equal(course.length, mathModules.at(-1).end);
   assert.deepEqual(course.map(l=>l.order), Array.from({length:course.length},(_,i)=>i+1));
-  assert.equal(course[mathModules[7].end].slug, 'bang-chan-tri-va-tinh-thoa-duoc');
+  assert.equal(course[mathModules[8].end].slug, 'bang-chan-tri-va-tinh-thoa-duoc');
   for (const [slug, [[min,max,start,step], evaluate]] of Object.entries(models)) {
     const lesson = course.find(l=>l.slug===slug);
     assert.ok(lesson,slug);
