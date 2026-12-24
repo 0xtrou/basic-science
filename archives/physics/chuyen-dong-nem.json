@@ -1,0 +1,152 @@
+{
+ "lesson": "chuyen-dong-nem",
+ "title": {
+  "vi": "Chuyển động ném",
+  "en": "Projectile motion"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Chuyển động ném là tổng hợp của chuyển động ngang đều và chuyển động rơi tự do theo phương thẳng đứng. Hai phần này không ảnh hưởng nhau, nên có thể tính riêng từng phần.",
+   "en": "Projectile motion combines uniform horizontal motion with free fall in the vertical direction. The two parts do not affect each other, so each can be calculated alone.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Vật ném ngang và vật thả rơi từ cùng một độ cao chạm đất cùng lúc, vì theo phương thẳng đứng cả hai đều rơi với cùng gia tốc $g$.",
+   "en": "A sideways-thrown object and a dropped one from the same height land together, because both fall vertically with the same acceleration $g$.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Với tốc độ ném $v$ và góc ném $\\theta$, tầm xa khi bỏ qua sức cản là $d = v^2\\sin 2\\theta/g$. Góc $45^\\circ$ cho tầm xa lớn nhất vì $\\sin 90^\\circ = 1$.",
+   "en": "With launch speed $v$ and angle $\\theta$, the range without drag is $d = v^2\\sin 2\\theta/g$. The $45^\\circ$ angle gives the longest range because $\\sin 90^\\circ = 1$.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Hai góc phụ nhau, ví dụ $30^\\circ$ và $60^\\circ$, cho cùng tầm xa vì $\\sin 60^\\circ = \\sin 120^\\circ$.",
+   "en": "Complementary angles such as $30^\\circ$ and $60^\\circ$ give the same range, since $\\sin 60^\\circ = \\sin 120^\\circ$.",
+   "kind": "general"
+  },
+  {
+   "n": 5,
+   "vi": "Ở điểm cao nhất, vận tốc vẫn khác không: thành phần thẳng đứng bằng $0$, còn thành phần ngang $v\\cos\\theta$ vẫn còn.",
+   "en": "At the top of the path the speed is not zero: the vertical part is $0$, but the horizontal part $v\\cos\\theta$ remains.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Effectiveness of PhET Interactive Simulation-Based Learning on Grade XI Students' Conceptual Understanding of Projectile Motion",
+   "authors": [
+    "Wawan Suherman",
+    "Rahayu Kariadinata",
+    "Muhammad Minan Chusni"
+   ],
+   "year": 2025,
+   "container": "CAHAYA: Journal of Research on Science Education",
+   "volume": "3",
+   "issue": "2",
+   "pages": "57-71",
+   "url": "https://doi.org/10.70115/cahaya.v3i2.331",
+   "read": "full text",
+   "textUrl": "https://ejournal.ahs-edu.org/index.php/cahaya/article/download/331/300",
+   "license": "cc-by-sa",
+   "sha256": "346c6cf62be7a9ab471ab7b28eb0e9667b6133b3852f91ad89ec7ef621a30a34",
+   "copy": "library/papers/10-70115-cahaya-v3i2-331.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "In projectile motion, horizontal and vertical motions are actually independent: horizontally, the object moves at a constant speed, while vertically, the object experiences acceleration due to gravity.",
+     "page": 11
+    },
+    {
+     "point": 3,
+     "quote": "The range formula R = vo 2 sin 2 gx 2 and trajectory equation y = x tan  − are 2vo 2 cos 2  g no longer just symbols, but are displayed as actual motion on the screen, complete with graphs and vectors.",
+     "page": 11
+    },
+    {
+     "point": 2,
+     "quote": "In projectile motion, horizontal and vertical motions are actually independent: horizontally, the object moves at a constant speed, while vertically, the object experiences acceleration due to gravity.",
+     "page": 11
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "4.3 Projectile Motion - University Physics Volume 1",
+   "url": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "d70756fc01d41f09f1173491ad33c6ea6618e6cc258a4038886af0baf015e46f",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The most important fact to remember here is that motions along perpendicular axes are independent and thus can be analyzed separately."
+    },
+    {
+     "point": 1,
+     "quote": "The horizontal motion is simple, because ax=0 and vx is a constant."
+    },
+    {
+     "point": 3,
+     "quote": "We see the range is directly proportional to the square of the initial speed v0 and sin2θ0 , and it is inversely proportional to the acceleration of gravity."
+    },
+    {
+     "point": 3,
+     "quote": "Furthermore, we see from the factor sin2θ0 that the range is maximum at 45°."
+    },
+    {
+     "point": 4,
+     "quote": "It is interesting that the same range is found for two initial launch angles that sum to 90°."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "3.3: Projectile Motion - Physics LibreTexts",
+   "url": "https://phys.libretexts.org/Bookshelves/University_Physics/Physics_(Boundless)/3%3A_Two-Dimensional_Kinematics/3.3%3A_Projectile_Motion",
+   "read": "full text",
+   "license": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sha256": "b1c7d2e082c9a19efd05fdf99f0ed16a8f91a57499010ec2aa41ce751a73450c",
+   "copy": "library/phys-libretexts-org/phys-libretexts-org-bookshelves-university-physics-physics-boundless-3-3a-two-dimensional-.txt",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "In projectile motion, there is no acceleration in the horizontal direction. The acceleration, \\(\\mathrm{a}\\), in the vertical direction is just due to gravity, also known as free fall:"
+    },
+    {
+     "point": 3,
+     "quote": "The range of an object, given the initial launch angle and initial velocity is found with: \\(\\mathrm{R=\\dfrac{v_i^2 \\sin ^⁡2 &theta;_i}{g}}\\)."
+    },
+    {
+     "point": 4,
+     "quote": "If an object is projected at the same initial speed, but two complementary angles of projection, the range of the projectile will be the same."
+    },
+    {
+     "point": 5,
+     "quote": "When the projectile reaches a vertical velocity of zero, this is the maximum height of the projectile and then gravity will take over and accelerate the object downward."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Galileo's Discovery of the Parabolic Trajectory",
+   "authors": [
+    "Stillman Drake",
+    "James MacLachlan"
+   ],
+   "year": 1975,
+   "container": "Scientific American",
+   "volume": "232",
+   "issue": "3",
+   "pages": "102-111",
+   "url": "https://doi.org/10.1038/scientificamerican0375-102",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

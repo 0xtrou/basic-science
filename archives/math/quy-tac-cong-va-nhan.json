@@ -1,0 +1,38 @@
+{
+ "lesson": "quy-tac-cong-va-nhan",
+ "title": {
+  "vi": "Quy tắc cộng và nhân",
+  "en": "Sum and product rules"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Quy tắc cộng cộng số phương án của các lựa chọn hoàn toàn rời nhau; quy tắc nhân nhân số cách ở từng bước nối tiếp khi mỗi lựa chọn bước trước đều mở ra cùng một số cách ở bước sau.",
+   "en": "The sum rule adds counts of mutually disjoint alternatives; the product rule multiplies stage counts whenever every choice at an earlier stage leaves the same number of continuations.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\#(A\\cup B)=\\#A+\\#B\\ (A\\cap B=\\varnothing),\\quad\\#(A\\times B)=\\#A\\cdot\\#B$",
+   "en": "$\\#(A\\cup B)=\\#A+\\#B\\ (A\\cap B=\\varnothing),\\quad\\#(A\\times B)=\\#A\\cdot\\#B$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "7.1 The Multiplication Rule for Counting - Contemporary Mathematics",
+   "url": "https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "20f17199e9e41bf04d46d62a9ee24604dd5b148bcb630f8b4514795d801c6c4a",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "This rule says that if there are n ways to accomplish one task and m ways to accomplish a second task, then there are n×m ways to accomplish both tasks."
+    }
+   ]
+  }
+ ]
+}

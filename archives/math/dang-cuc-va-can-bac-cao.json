@@ -1,0 +1,68 @@
+{
+ "lesson": "dang-cuc-va-can-bac-cao",
+ "title": {
+  "vi": "Dạng cực và căn bậc cao",
+  "en": "Polar form and roots of unity"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Nhân số phức làm cộng góc. Chia góc cùng các bội vòng đầy đủ cho bậc căn để lấy mọi nghiệm phân biệt.",
+   "en": "Complex multiplication adds angles. Divide the angle plus full turns by the root degree to obtain all distinct roots.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$z^n=1\\ (n\\in\\mathbb Z^+)\\iff z_k=e^{2\\pi i k/n},\\ k\\in\\{0,1,\\dots,n-1\\}$",
+   "en": "$z^n=1\\ (n\\in\\mathbb Z^+)\\iff z_k=e^{2\\pi i k/n},\\ k\\in\\{0,1,\\dots,n-1\\}$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "10.5 Polar Form of Complex Numbers - Algebra and Trigonometry 2e",
+   "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/10-5-polar-form-of-complex-numbers",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "dbd34ba4822f43291a7a0848dae6c469a3a500682a12a9051100ebc4e6af644d",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The rules are based on multiplying the moduli and adding the arguments."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Root of Unity",
+   "url": "https://mathworld.wolfram.com/RootofUnity.html",
+   "read": "full text",
+   "sha256": "5013d8562bb489889e0a92a51581a0ccacbff4f93658d19776ce5b2dffd70f13",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The n th roots of unity are roots e^(2piik/n) of the cyclotomic equation x^n=1,"
+    },
+    {
+     "point": 2,
+     "quote": "The n th roots of unity are roots e^(2piik/n) of the cyclotomic equation x^n=1,"
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Euler Formula",
+   "url": "https://mathworld.wolfram.com/EulerFormula.html",
+   "read": "full text",
+   "sha256": "92d0ce8f8bab244ee8771fd143345c3737e89ecefb50fc3325c245fdf998046d",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Its group kernel consists of the pairs (1,2pik) for integers k . Thus, taking angles modulo 2pi identifies the multiplicative group of nonzero complex numbers with the direct product of the positive reals under multiplication and the angle group R/(2piZ) under addition."
+    }
+   ]
+  }
+ ]
+}

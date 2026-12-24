@@ -1,0 +1,55 @@
+{
+ "lesson": "thiet-dien-da-dien",
+ "title": {
+  "vi": "Thiết diện đa diện",
+  "en": "Polyhedral cross sections"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Tìm giao với từng cạnh rồi nối các điểm cùng mặt. Thiết diện song song đáy hình chóp đồng dạng với đáy.",
+   "en": "Intersect each edge and join points sharing a face. Pyramid sections parallel to the base are similar to it.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$0\\le h\\le H,\\ H>0\\Rightarrow S(h)=S_0\\left(1-\\frac{h}{H}\\right)^2$",
+   "en": "$0\\le h\\le H,\\ H>0\\Rightarrow S(h)=S_0\\left(1-\\frac{h}{H}\\right)^2$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "6.2 Determining Volumes by Slicing - Calculus Volume 1",
+   "url": "https://openstax.org/books/calculus-volume-1/pages/6-2-determining-volumes-by-slicing",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "7a071711620918ca27460b0eebac72fc585c27194e832af5467a3aa3a3ea89a3",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "We know the base is a square, so the cross-sections are squares as well (step 1)."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Pyramid",
+   "url": "https://mathworld.wolfram.com/Pyramid.html",
+   "read": "full text",
+   "sha256": "078054beb8c525f09a5adef44f86b121afa1c7ceb897ab821cd86dd0e0b01d1d",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "An arbitrary pyramid has a single cross-sectional shape whose lengths scale linearly with height."
+    },
+    {
+     "point": 2,
+     "quote": "The area at a height z above the base is therefore given by A(z)=A_b((h-z)^2)/(h^2)."
+    }
+   ]
+  }
+ ]
+}

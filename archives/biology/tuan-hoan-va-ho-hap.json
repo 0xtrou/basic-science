@@ -1,0 +1,135 @@
+{
+ "lesson": "tuan-hoan-va-ho-hap",
+ "title": {
+  "vi": "Tuần hoàn và hô hấp",
+  "en": "Circulation and breathing"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Tim là máy bơm bốn ngăn; một chu kì kéo dài khoảng $0.8\\,\\mathrm{s}$, gồm tâm nhĩ co, tâm thất co và nghỉ chung.",
+   "en": "The heart is a four-chamber pump; one cycle lasts about $0.8\\,\\mathrm{s}$: atrial contraction, ventricular contraction and a short rest.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Lưu lượng tim $Q$ bằng nhịp tim nhân thể tích mỗi nhịp: lúc nghỉ, $75 \\times 70\\,\\mathrm{mL} \\approx 5.25\\,\\text{L/phút}$, gần bằng cả lượng máu của cơ thể.",
+   "en": "Cardiac output $Q$ is heart rate times stroke volume: at rest, $75 \\times 70\\,\\mathrm{mL} \\approx 5.25\\,\\mathrm{L/min}$, close to the body's whole blood volume.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Máu đi qua hai vòng: vòng nhỏ qua phổi lấy oxi, vòng lớn đưa oxi đến mọi tế bào và mang $\\mathrm{CO_2}$ về.",
+   "en": "Blood runs in two circuits: the small circuit through the lungs picks up oxygen, and the large circuit delivers it to every cell and brings $\\mathrm{CO_2}$ back.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Thở là đưa khí ra vào phổi: $16 \\times 500\\,\\mathrm{mL} = 8\\,\\text{L/phút}$; oxi và $\\mathrm{CO_2}$ trao đổi ở phế nang bằng khuếch tán.",
+   "en": "Breathing moves air in and out of the lungs: $16 \\times 500\\,\\mathrm{mL} = 8\\,\\mathrm{L/min}$; oxygen and $\\mathrm{CO_2}$ swap across the alveoli by diffusion.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "19.3 Cardiac Cycle - Anatomy and Physiology 2e",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "347d5474b2c00548e0f1a063cf9214bf909e63d9a5e970229eeca510e5ec80b0",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The cardiac cycle begins with atrial systole and progresses to ventricular systole, atrial diastole, and ventricular diastole, when the cycle begins again."
+    },
+    {
+     "point": 2,
+     "quote": "Stroke volume will normally be in the range of 70–80 mL."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "20.5 Circulatory Pathways - Anatomy and Physiology 2e",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "f9db5aacf5b168178434ef4655c07ed7d8814fb00779aa6566939a32ef6bdc7f",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "The pulmonary capillaries surround lung structures known as alveoli that are the sites of oxygen and carbon dioxide exchange."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "22.4 Gas Exchange - Anatomy and Physiology 2e",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "9a1570dd4d876fe90a371d6988036436480aea445c8a7a14e0482eb9ca00514c",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "Gas exchange occurs at two sites in the body: in the lungs, where oxygen is picked up and carbon dioxide is released at the respiratory membrane, and at the tissues, where oxygen is released and carbon dioxide is picked up."
+    },
+    {
+     "point": 4,
+     "quote": "In external respiration, oxygen diffuses across the respiratory membrane from the alveolus to the capillary, whereas carbon dioxide diffuses out of the capillary into the alveolus."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "40.3 Mammalian Heart and Blood Vessels - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/40-3-mammalian-heart-and-blood-vessels",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "f7388fece4bcdba88461814a7b08642cade5180ca2dc248537f914a47426371a",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "In humans, the heart is about the size of a clenched fist; it is divided into four chambers: two atria and two ventricles."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "22.3 The Process of Breathing - Anatomy and Physiology 2e",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "d35c0f8c75b851aa54a101808dd3fc51c755132bb53e6efbe2806f3713468cc6",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "Tidal volume (TV) is the amount of air that normally enters the lungs during quiet breathing, which is about 500 milliliters."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Regulation of stroke volume during submaximal and maximal upright exercise in normal man.",
+   "authors": [
+    "M B Higginbotham",
+    "K G Morris",
+    "R S Williams",
+    "P A McHale",
+    "R E Coleman",
+    "F R Cobb"
+   ],
+   "year": 1986,
+   "container": "Circulation Research",
+   "volume": "58",
+   "issue": "2",
+   "pages": "281-291",
+   "url": "https://doi.org/10.1161/01.res.58.2.281",
+   "read": "abstract",
+   "sha256": "af62f160b0d3d5f656833277d22a24e5c14f0a5367b6565ecb660db9af1e3a02",
+   "evidence": []
+  }
+ ]
+}

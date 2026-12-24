@@ -1,0 +1,93 @@
+{
+ "lesson": "oxi-hoa-khu-va-pin-dien",
+ "title": {
+  "vi": "Oxi hóa – khử và pin điện hóa",
+  "en": "Redox and electrochemical cells"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "**Oxi hóa – khử** là sự chuyển electron: chất khử **nhường** electron (bị oxi hóa), chất oxi hóa **nhận** electron (bị khử). Hai quá trình luôn đi cùng nhau.",
+   "en": "**Oxidation and reduction** are electron transfer: the reducing agent **gives up** electrons (is oxidised), the oxidising agent **takes** them (is reduced). The two always happen together.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Kim loại có thế điện cực chuẩn $E^\\circ$ thấp, như kẽm, dễ nhường electron; kim loại có $E^\\circ$ cao, như đồng, khó nhường hơn.",
+   "en": "A metal with a low standard electrode potential $E^\\circ$, such as zinc, gives up electrons easily; one with a high $E^\\circ$, such as copper, does so less readily.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Nối hai điện cực khác nhau bằng dây dẫn và cầu muối tạo pin với $E = E^\\circ_{(+)} - E^\\circ_{(-)}$. Pin Zn–Cu: $0.34 - (-0.76) = 1.10\\,\\mathrm{V}$.",
+   "en": "Joining two different electrodes with a wire and a salt bridge makes a cell with $E = E^\\circ_{(+)} - E^\\circ_{(-)}$. For Zn–Cu: $0.34 - (-0.76) = 1.10\\,\\mathrm{V}$.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "**Điện phân** dùng dòng điện từ ngoài để ép phản ứng không tự xảy ra. Khối lượng chất thoát ra tuân theo định luật Fa-ra-đây: $m = \\dfrac{A \\cdot I \\cdot t}{n \\cdot F}$.",
+   "en": "**Electrolysis** uses an outside current to force a reaction that would not happen by itself. The mass released follows Faraday's law: $m = \\dfrac{A \\cdot I \\cdot t}{n \\cdot F}$.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "17.7 Electrolysis - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/17-7-electrolysis",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "915405568861ae312cda39704e445832156fedb3993e7ea292c8d4fba6957112",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "an external circuit does work on a redox system by imposing a voltage sufficient to drive an otherwise nonspontaneous reaction, a process known as electrolysis"
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "17.3 Electrode and Cell Potentials - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "243a959de92bfe0199ee413f9e2eb0d2fa7024b408517c18188f687470259aff",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "It is only the difference in potential between two half-cells that may be measured"
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "4.2 Classifying Chemical Reactions - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "aa407716bc689295fc05acd4a17c0ec51ba191883b93cfa7108e842c90a16d12",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "For redox reactions of this sort, the loss and gain of electrons define the complementary processes that occur: oxidation=loss of electronsreduction=gain of electrons"
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "VI. Experimental researches in electricity.-Seventh Series",
+   "authors": [
+    "Michael Faraday"
+   ],
+   "year": 1834,
+   "container": "Philosophical Transactions of the Royal Society of London",
+   "issue": "124",
+   "pages": "77-122",
+   "url": "https://doi.org/10.1098/rstl.1834.0008",
+   "read": "abstract",
+   "sha256": "ba13f765149ecf8011de581ede3754a86c9bc904af7752dbc585bd41baa6c108",
+   "evidence": []
+  }
+ ]
+}

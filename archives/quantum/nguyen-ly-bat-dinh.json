@@ -1,0 +1,94 @@
+{
+ "lesson": "nguyen-ly-bat-dinh",
+ "title": {
+  "vi": "Nguyên lý bất định Heisenberg",
+  "en": "Heisenberg's uncertainty principle"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Một sóng thuần chỉ có một bước sóng duy nhất (động lượng xác định tuyệt đối) sẽ trải dài vô tận trong không gian, nên vị trí hoàn toàn bất định.",
+   "en": "A pure wave with one exact wavelength (exact momentum) stretches endlessly through space, leaving its position completely indefinite.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Để gom sóng thành một \"gói sóng\" hẹp bề rộng $\\Delta x$, tự nhiên phải trộn nhiều bước sóng khác nhau, tạo ra độ trải động lượng $\\Delta p$.",
+   "en": "To localize a particle into a narrow wave packet of width $\\Delta x$, nature must blend many wavelengths together, creating a momentum spread $\\Delta p$.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Nguyên lý bất định Heisenberg đặt giới hạn cứng cho mọi trạng thái lượng tử: $\\Delta x\\,\\Delta p \\ge \\frac{\\hbar}{2}$, với $\\hbar = \\frac{h}{2\\pi} \\approx 1.055 \\times 10^{-34}\\,\\mathrm{J\\cdot s}$.",
+   "en": "Heisenberg's uncertainty principle sets a hard floor for every quantum state: $\\Delta x\\,\\Delta p \\ge \\frac{\\hbar}{2}$, where $\\hbar = \\frac{h}{2\\pi} \\approx 1.055 \\times 10^{-34}\\,\\mathrm{J\\cdot s}$.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Cận dưới động lượng $\\Delta p_{\\min} = \\frac{\\hbar}{2\\,\\Delta x}$ là tính chất vốn có của sóng lượng tử, không phải do thước đo kém chính xác.",
+   "en": "The lower bound $\\Delta p_{\\min} = \\frac{\\hbar}{2\\,\\Delta x}$ is an intrinsic property of quantum waves, not a flaw in our measuring tools.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Quantum States and Hardy’s Formulation of the Uncertainty Principle: a Symplectic Approach",
+   "authors": [
+    "Maurice de Gosson",
+    "Franz Luef"
+   ],
+   "year": 2007,
+   "container": "Letters in Mathematical Physics",
+   "volume": "80",
+   "issue": "1",
+   "pages": "69-82",
+   "url": "https://doi.org/10.1007/s11005-007-0150-6",
+   "read": "full text",
+   "textUrl": "https://arxiv.org/pdf/quant-ph/0703063",
+   "license": null,
+   "sha256": "8e20f4b080663867f0ccc42899a4decd3041a6fc7daf432b67fb9937c610d673",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "Wiener observed that Weyl’s formulation of Heisenberg’s uncertainty principle means that a quantum state ψ and its Fourier transform cannot both be well-localized in phase space.",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "7.2 The Heisenberg Uncertainty Principle - University Physics Volume 3",
+   "url": "https://openstax.org/books/university-physics-volume-3/pages/7-2-the-heisenberg-uncertainty-principle",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "8335e308921175004fb83d40cc2700484a3e40c4e9d2cc8aab1c27a537bd8ec5",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The uncertainty of position is infinite (we are completely uncertain about position) and the uncertainty of the momentum is zero (we are completely certain about momentum)."
+    },
+    {
+     "point": 2,
+     "quote": "A wave packet contains many wavelengths and therefore by de Broglie’s relations many momenta—possible in quantum mechanics!"
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "The Uncertainty Principle",
+   "authors": [
+    "H. P. Robertson"
+   ],
+   "year": 1929,
+   "container": "Physical Review",
+   "volume": "34",
+   "issue": "1",
+   "pages": "163-164",
+   "url": "https://doi.org/10.1103/physrev.34.163",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

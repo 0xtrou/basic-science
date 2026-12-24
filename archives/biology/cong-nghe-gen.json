@@ -1,0 +1,290 @@
+{
+ "lesson": "cong-nghe-gen",
+ "title": {
+  "vi": "Công nghệ gen: PCR và CRISPR",
+  "en": "Gene technology: PCR and CRISPR"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "PCR nhân ADN theo cấp số nhân: nếu hiệu suất là $100\\%$, mỗi chu kì số bản nhân đôi đúng, nên sau $30$ chu kì có $2^{30}$ bản.",
+   "en": "PCR multiplies DNA exponentially: at $100\\%$ efficiency the number of copies doubles exactly each cycle, so after $30$ cycles there are $2^{30}$ copies.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Hiệu suất dưới $100\\%$ làm mất một phần nhỏ mỗi chu kì, nhưng phần mất cộng dồn: với $90\\%$, sau $30$ chu kì chỉ còn khoảng $21\\%$ mức hoàn hảo.",
+   "en": "Efficiency below $100\\%$ loses a small fraction each cycle, but the losses compound: at $90\\%$, only about $21\\%$ of the perfect count remains after $30$ cycles.",
+   "kind": "example"
+  },
+  {
+   "n": 3,
+   "vi": "CRISPR-Cas9 là một hệ cắt ADN có định hướng: đoạn ARN dẫn đường khớp với trình tự cần cắt, còn enzim Cas9 đến đó và cắt.",
+   "en": "CRISPR-Cas9 is a guided DNA cutter: a guide RNA matches the target sequence, and the Cas9 enzyme goes there and cuts.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Chuyển gen (đưa một gen mới vào sinh vật) khác với chỉnh sửa gen (thay đổi một đoạn có sẵn). Ví dụ, gen insulin người được chuyển vào vi khuẩn để sản xuất insulin.",
+   "en": "Transferring a gene (adding a new gene to an organism) differs from editing a gene (changing a stretch already there). For example, the human insulin gene is moved into bacteria to make insulin.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Expression in Escherichia coli of chemically synthesized genes for human insulin.",
+   "authors": [
+    "D V Goeddel",
+    "D G Kleid",
+    "F Bolivar",
+    "H L Heyneker",
+    "D G Yansura",
+    "R Crea",
+    "T Hirose",
+    "A Kraszewski",
+    "K Itakura",
+    "A D Riggs"
+   ],
+   "year": 1979,
+   "container": "Proceedings of the National Academy of Sciences",
+   "volume": "76",
+   "issue": "1",
+   "pages": "106-110",
+   "url": "https://doi.org/10.1073/pnas.76.1.106",
+   "read": "abstract",
+   "sha256": "a9219ca6f1ae3a7e9c2797dd5ac07f3c61aa409c04a7802e33cd390c0d032d4e",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "The cloned synthetic genes were then fused to an Escherichia coli beta-galactosidase gene to provide efficient transcription and translation and a stable precursor protein."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Amplification efficiency: linking baseline and bias in the analysis of quantitative PCR data",
+   "authors": [
+    "J. M. Ruijter",
+    "C. Ramakers",
+    "W. M. H. Hoogaars",
+    "Y. Karlen",
+    "O. Bakker",
+    "M. J. B. van den Hoff",
+    "A. F. M. Moorman"
+   ],
+   "year": 2009,
+   "container": "Nucleic Acids Research",
+   "volume": "37",
+   "issue": "6",
+   "pages": "e45-e45",
+   "url": "https://doi.org/10.1093/nar/gkp045",
+   "read": "full text",
+   "textUrl": "https://europepmc.org/articles/PMC2665230",
+   "license": "cc by-nc",
+   "sha256": "598c13d8eb4c725c077f795e133a15a16ffdde238e217b4827b9256fed67237c",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The basic equation for PCR kinetics (Equation 1) states that the amount of amplicon after c cycles (Nc) is the starting concentration of the amplicon (N0) times the amplification efficiency (E) to the power c."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "A Programmable Dual-RNA–Guided DNA Endonuclease in Adaptive Bacterial Immunity",
+   "authors": [
+    "Martin Jinek",
+    "Krzysztof Chylinski",
+    "Ines Fonfara",
+    "Michael Hauer",
+    "Jennifer A. Doudna",
+    "Emmanuelle Charpentier"
+   ],
+   "year": 2012,
+   "container": "Science",
+   "volume": "337",
+   "issue": "6096",
+   "pages": "816-821",
+   "url": "https://doi.org/10.1126/science.1225829",
+   "read": "abstract",
+   "sha256": "c6f792a6beb80891b46e52e47d46a4fb879dabdb3c66f629c271ee1c1c2c3686",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "At sites complementary to the crRNA-guide sequence, the Cas9 HNH nuclease domain cleaves the complementary strand, whereas the Cas9 RuvC-like domain cleaves the noncomplementary strand."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Accurate Estimation of Nucleic Acids by Amplification Efficiency Dependent PCR",
+   "authors": [
+    "Nilanjana Chatterjee",
+    "Tanmay Banerjee",
+    "Santanu Datta"
+   ],
+   "year": 2012,
+   "container": "PLoS ONE",
+   "volume": "7",
+   "issue": "8",
+   "pages": "e42063",
+   "url": "https://doi.org/10.1371/journal.pone.0042063",
+   "read": "full text",
+   "textUrl": "https://europepmc.org/articles/PMC3422235",
+   "license": "cc by",
+   "sha256": "a9d0a0fd980c7c8a78a9e655d68ce76fa4a60cb0641c662984fb1990a6c39bff",
+   "copy": "library/papers/10-1371-journal-pone-0042063.xml",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Due to the exponential nature of PCR even a small difference in the efficiency of individual amplification steps can have a significant effect on the amount of product accumulated after a limited number of cycles."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "CRISPR/Cas9 systems have off-target activity with insertions or deletions between target DNA and guide RNA sequences",
+   "authors": [
+    "Y. Lin",
+    "T. J. Cradick",
+    "M. T. Brown",
+    "H. Deshmukh",
+    "P. Ranjan",
+    "N. Sarode",
+    "B. M. Wile",
+    "P. M. Vertino",
+    "F. J. Stewart",
+    "G. Bao"
+   ],
+   "year": 2014,
+   "container": "Nucleic Acids Research",
+   "volume": "42",
+   "issue": "11",
+   "pages": "7473-7485",
+   "url": "https://doi.org/10.1093/nar/gku402",
+   "read": "full text",
+   "textUrl": "https://europepmc.org/articles/PMC4066799",
+   "license": "cc by-nc",
+   "sha256": "ad906d780a8e11e7b53a3b26b02bac6aab5497253b3efa32a3b210a273c90d52",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "Chimeric single-guided RNAs (sgRNAs) based on CRISPR (9) have been engineered to direct the Cas9 nuclease to cleave complementary genomic sequences when followed by a 5′-NGG protospacer-adjacent motif (PAM) in eukaryotic cells (10–12)."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "CRISPRseek: A Bioconductor Package to Identify Target-Specific Guide RNAs for CRISPR-Cas9 Genome-Editing Systems",
+   "authors": [
+    "Lihua J. Zhu",
+    "Benjamin R. Holmes",
+    "Neil Aronin",
+    "Michael H. Brodsky"
+   ],
+   "year": 2014,
+   "container": "PLoS ONE",
+   "volume": "9",
+   "issue": "9",
+   "pages": "e108424",
+   "url": "https://doi.org/10.1371/journal.pone.0108424",
+   "read": "full text",
+   "textUrl": "https://europepmc.org/articles/PMC4172692",
+   "license": "cc by",
+   "sha256": "bbe2443ad33d0603a87c7b70f731badf9e0820713c6b37d8b6324d43e35f220d",
+   "copy": "library/papers/10-1371-journal-pone-0108424.xml",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "Modified versions of CRISPR-Cas systems have been developed that use a CRISPR-derived guide RNA (gRNA) sequence to direct the nuclease activity of Cas9 proteins to specific targets within the genome [4]."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "17.1 Biotechnology - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/17-1-biotechnology",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "d1368f8f745f599a1b8605eeb71366851f871541ff51f88327aa72b086db789a",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "This cycle is repeated again and again. Each time, the newly synthesized strands serve as templates so that the amount of D N A doubles with each cycle."
+    },
+    {
+     "point": 4,
+     "quote": "Scientists have repurposed and engineered plasmids as vectors for molecular cloning and the large-scale production of important reagents, such as insulin and human growth hormone."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Press release: The 1993 Nobel Prize in Chemistry - NobelPrize.org",
+   "url": "https://www.nobelprize.org/prizes/chemistry/1993/press-release/",
+   "read": "full text",
+   "sha256": "7c7251dc9796bd19c19db7a181c9b4215849204a1a0479e23fd6305c8e1e4600",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The procedure is then repeated time after time, doubling at each step the number of copies of the desired DNA segment."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Press release: The Nobel Prize in Chemistry 2020 - NobelPrize.org",
+   "url": "https://www.nobelprize.org/prizes/chemistry/2020/press-release/",
+   "read": "full text",
+   "sha256": "262d6a2af285fd50f5c422725ba69078698d9c11b3552a4e75cdc351402667cb",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "In their natural form, the scissors recognise DNA from viruses, but Charpentier and Doudna proved that they could be controlled so that they can cut any DNA molecule at a predetermined site."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Primer-directed enzymatic amplification of DNA with a thermostable DNA polymerase",
+   "authors": [
+    "RK Saiki",
+    "DH Gelfand",
+    "S Stoffel",
+    "SJ Scharf",
+    "R Higuchi",
+    "GT Horn",
+    "KB Mullis",
+    "HA Erlich"
+   ],
+   "year": 1988,
+   "container": "Science",
+   "volume": "239",
+   "issue": "4839",
+   "pages": "487-491",
+   "url": "https://doi.org/10.1126/science.239.4839.487",
+   "read": "abstract",
+   "sha256": "e03480b32b11235243ec64b2110f05d13baa52eae3de1a178af9b76db6fad1fb",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "The new frontier of genome engineering with CRISPR-Cas9",
+   "authors": [
+    "Jennifer A. Doudna",
+    "Emmanuelle Charpentier"
+   ],
+   "year": 2014,
+   "container": "Science",
+   "volume": "346",
+   "issue": "6213",
+   "pages": "1258096",
+   "url": "https://doi.org/10.1126/science.1258096",
+   "read": "abstract",
+   "sha256": "b9ea54e3d7d16bc11384ff1dc3b6546966b898e49471ff112b272c27fcf88c81",
+   "evidence": []
+  }
+ ]
+}

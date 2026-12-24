@@ -1,0 +1,91 @@
+{
+ "lesson": "song-va-am-thanh",
+ "title": {
+  "vi": "Sóng và âm thanh",
+  "en": "Waves and sound"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Sóng cơ là dao động lan truyền trong môi trường: nó mang năng lượng chứ không mang theo vật chất. Với mọi sóng, $v = \\lambda f$, trong đó $v$ là tốc độ, $\\lambda$ là bước sóng và $f$ là tần số.",
+   "en": "A mechanical wave is an oscillation that travels through a medium: it carries energy, not matter along with it. For every wave, $v = \\lambda f$, where $v$ is speed, $\\lambda$ wavelength and $f$ frequency.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Âm là sóng cơ nên cần môi trường, không truyền trong chân không. Âm truyền nhanh nhất trong chất rắn, rồi đến lỏng, rồi đến khí: khoảng $340$, $1500$ và $6100\\,\\mathrm{m/s}$ trong không khí, nước và thép.",
+   "en": "Sound is a mechanical wave, so it needs a medium and cannot travel through a vacuum. It moves fastest in solids, then liquids, then gases: about $340$, $1500$ and $6100\\,\\mathrm{m/s}$ in air, water and steel.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Tần số quyết định độ cao của âm, còn biên độ quyết định độ to; tai người nghe được từ khoảng $20\\,\\mathrm{Hz}$ đến $20\\,000\\,\\mathrm{Hz}$.",
+   "en": "Frequency sets pitch and amplitude sets loudness; the human ear hears from about $20\\,\\mathrm{Hz}$ to $20\\,000\\,\\mathrm{Hz}$.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Mức cường độ âm tính theo lôgarit: cứ tăng $10\\,\\mathrm{dB}$ là cường độ gấp $10$ lần; âm khoảng $130\\,\\mathrm{dB}$ đã gây đau tai.",
+   "en": "The sound level is logarithmic: each $+10\\,\\mathrm{dB}$ means ten times the intensity; a sound near $130\\,\\mathrm{dB}$ causes pain.",
+   "kind": "general"
+  },
+  {
+   "n": 5,
+   "vi": "Các sóng chồng chất khi gặp nhau: trên dây đàn có sóng dừng với tần số $f_n = n f_1$, còn hai âm gần tần số tạo ra phách với tần số $|f_1 - f_2|$.",
+   "en": "Waves superpose when they meet: a vibrating string has standing waves at $f_n = n f_1$, and two close frequencies produce beats at $|f_1 - f_2|$.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "16.1 Traveling Waves - University Physics Volume 1",
+   "url": "https://openstax.org/books/university-physics-volume-1/pages/16-1-traveling-waves",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "e9a1d0fb7620b8e49ccc6ee0f1c5f3cd422785197600fe6c0c3e4846940d0389",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "As stated above, the period of the wave is equal to the time for one oscillation, but it is also equal to the time for one wavelength to pass through a point along the wave’s path."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "17.2 Speed of Sound - University Physics Volume 1",
+   "url": "https://openstax.org/books/university-physics-volume-1/pages/17-2-speed-of-sound",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "46af751feed3ee03ef478247e0363d95676957f62910403690f11c5877a6961f",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Because they travel at the same speed in a given medium, low-frequency sounds must have a greater wavelength than high-frequency sounds."
+    },
+    {
+     "point": 2,
+     "quote": "Because liquids and solids are relatively rigid and very difficult to compress, the speed of sound in such media is generally greater than in gases."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "The speed of sound in air as a function of temperature",
+   "authors": [
+    "Rand S. Worland",
+    "D. David Wilson"
+   ],
+   "year": 1999,
+   "container": "The Physics Teacher",
+   "volume": "37",
+   "issue": "1",
+   "pages": "53-57",
+   "url": "https://doi.org/10.1119/1.880153",
+   "read": "abstract",
+   "sha256": "d0c689209280de0dd72b43a3ee6f02c6503398462f32fa95c07bb3d8143d0eac",
+   "evidence": []
+  }
+ ]
+}

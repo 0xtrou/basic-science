@@ -1,0 +1,93 @@
+{
+ "lesson": "ham-hop-va-ham-nguoc",
+ "title": {
+  "vi": "Hàm hợp và hàm ngược",
+  "en": "Composition and inverse functions"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Hàm ngược tồn tại trên ảnh khi hàm gốc đơn ánh. Hoàn tác các thao tác theo thứ tự ngược.",
+   "en": "A function has an inverse on its image when it is injective. Undo operations in reverse order.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$f(x)=3x+2,\\quad f^{-1}(y)=\\frac{y-2}{3}$",
+   "en": "$f(x)=3x+2,\\quad f^{-1}(y)=\\frac{y-2}{3}$",
+   "kind": "example"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Book of Proof",
+   "authors": [
+    "Richard Hammack"
+   ],
+   "year": 2018,
+   "url": "https://richardhammack.github.io/BookOfProof/Main.pdf",
+   "read": "full text",
+   "license": "CC BY-NC-ND 4.0",
+   "sha256": "d36cba06e72a00e8646b7472acb9390a0de71fac2ce2e2582a6871e04d5407c7",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Thus, in order for g−1 to be a function, it would be necessary that g be injective.",
+     "page": 251
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "3.7 Inverse Functions - Algebra and Trigonometry 2e",
+   "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/3-7-inverse-functions",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "37f226810c1f399752daf012e552a787c5663c85a4032da2a2977a90d1e2b923",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "In order for a function to have an inverse, it must be a one-to-one function."
+    },
+    {
+     "point": 1,
+     "quote": "Notice the inverse operations are in reverse order of the operations from the original function."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Inverse function - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Inverse_function",
+   "read": "full text",
+   "sha256": "2c8253609120e5d40fdfb02a540efb34c58b07c32286819faf1b4b136165c8c3",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Often, if a map f:X→Y is injective, then we can consider it as an invertible map from X into its range f(X) and its inverse, defined on f(X), is also denoted by f−1."
+    },
+    {
+     "point": 1,
+     "quote": "Moreover, let f:X→Y and g:Y→Z be two invertible maps. The inverse of g∘f is then given by f−1∘g−1."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "The inverse function: Prospective teachers' use of \"undoing\"",
+   "authors": [
+    "RUHAMA EVEN"
+   ],
+   "year": 1992,
+   "container": "International Journal of Mathematical Education in Science and Technology",
+   "volume": "23",
+   "issue": "4",
+   "pages": "557-562",
+   "url": "https://doi.org/10.1080/0020739x.1992.10715689",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

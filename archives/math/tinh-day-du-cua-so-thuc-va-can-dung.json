@@ -1,0 +1,127 @@
+{
+ "lesson": "tinh-day-du-cua-so-thuc-va-can-dung",
+ "title": {
+  "vi": "Tính đầy đủ của số thực và cận đúng",
+  "en": "Completeness and suprema"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Mỗi tập con thực không rỗng bị chặn trên có cận trên bé nhất. Cận đó không nhất thiết thuộc tập.",
+   "en": "Every nonempty real set bounded above has a least upper bound. It need not be attained.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$A\\subseteq\\mathbb R,\\ A\\ne\\varnothing,\\ \\exists M\\ \\forall x\\in A:\\ x\\le M\\Rightarrow\\exists\\sup A\\in\\mathbb R$",
+   "en": "$A\\subseteq\\mathbb R,\\ A\\ne\\varnothing,\\ \\exists M\\ \\forall x\\in A:\\ x\\le M\\Rightarrow\\exists\\sup A\\in\\mathbb R$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Real Analysis in Reverse",
+   "authors": [
+    "James Propp"
+   ],
+   "year": 2013,
+   "container": "The American Mathematical Monthly",
+   "volume": "120",
+   "issue": "5",
+   "pages": "392",
+   "url": "https://doi.org/10.4169/amer.math.monthly.120.05.392",
+   "read": "full text",
+   "textUrl": "https://arxiv.org/pdf/1204.4483",
+   "license": null,
+   "sha256": "367d69df868babd139b60b889d0dd2229795fb9020b851a0b9b8ca8c320d9f9b",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The Dedekind Completeness Property: Suppose S is a nonempty subset of R that is bounded above. Then there exists a number c that is an upper bound of S such that every upper bound of S is greater than or equal to c.",
+     "page": 5
+    },
+    {
+     "point": 2,
+     "quote": "The Dedekind Completeness Property: Suppose S is a nonempty subset of R that is bounded above. Then there exists a number c that is an upper bound of S such that every upper bound of S is greater than or equal to c.",
+     "page": 5
+    }
+   ]
+  },
+  {
+   "type": "book",
+   "title": "Basic Analysis: Introduction to Real Analysis",
+   "authors": [
+    "Jiří Lebl"
+   ],
+   "year": 2026,
+   "url": "https://www.jirka.org/ra/realanal.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "3006fcd8fe7cbbf781e451c1e5260da014ea9a6792d4aea4cf516732defb9e44",
+   "copy": "library/books/jirka-org-ra-realanal.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A supremum or infimum for 𝐸 (even if it exists) need not be in 𝐸.",
+     "page": 24
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Supremum",
+   "url": "https://mathworld.wolfram.com/Supremum.html",
+   "read": "full text",
+   "sha256": "8d6578cc289ae42c576dd2b3911a120206b88f2db7a0793ba8c98c930301f1c0",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Consider the real numbers with their usual order. Then for any set M subset= R , the supremum supM exists (in R ) if and only if M is bounded from above and nonempty."
+    },
+    {
+     "point": 2,
+     "quote": "Consider the real numbers with their usual order. Then for any set M subset= R , the supremum supM exists (in R ) if and only if M is bounded from above and nonempty."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Upper and lower bounds - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Supremum",
+   "read": "full text",
+   "sha256": "20636b165541a76369921a137282cd8f7b74a7f2b06c6d23c6c8f338fd75c87a",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "All non-empty sets bounded from above have finite least upper bounds, while all those bounded from below have finite greatest lower bounds."
+    },
+    {
+     "point": 1,
+     "quote": "These examples show, in particular, that the least upper bound (greatest lower bound) may either belong to the set (e.g. in the case of the interval [a,b]) or not belong to it (e.g. in the case of the interval (a,b))."
+    },
+    {
+     "point": 2,
+     "quote": "All non-empty sets bounded from above have finite least upper bounds, while all those bounded from below have finite greatest lower bounds."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Toward a More Complete List of Completeness Axioms",
+   "authors": [
+    "Holger Teismann"
+   ],
+   "year": 2013,
+   "container": "The American Mathematical Monthly",
+   "volume": "120",
+   "issue": "2",
+   "pages": "99",
+   "url": "https://doi.org/10.4169/amer.math.monthly.120.02.099",
+   "read": "abstract",
+   "sha256": "09382b98f6f3e02948439345686f822a928d1c08445094a6bf74a2ed89f5a7b0",
+   "evidence": []
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "lesson": "khi-hau-va-dai-khi-hau",
+ "title": {
+  "vi": "Góc chiếu Mặt Trời và các đới khí hậu",
+  "en": "Solar angle and climate zones"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Trên đỉnh khí quyển, mỗi mét vuông đặt **vuông góc** với tia nắng nhận được công suất trung bình gọi là **hằng số Mặt Trời** $S_0 = 1361\\,\\mathrm{W/m^2}$.",
+   "en": "At the top of Earth's atmosphere, a square metre facing **straight into** the Sun receives an average power called the **solar constant**, $S_0 = 1361\\,\\mathrm{W/m^2}$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Khi tia nắng nghiêng một **góc thiên đỉnh** $\\theta$ (góc đo giữa tia nắng và đường thẳng đứng, $0^\\circ \\le \\theta \\le 90^\\circ$), mặt đất nằm ngang chỉ hứng được phần diện tích chiếu $A_\\perp = A\\cos\\theta$, nên cường độ bức xạ là $F = S_0\\cos\\theta$.",
+   "en": "When sunlight tilts by **zenith angle** $\\theta$ from vertical ($0^\\circ \\le \\theta \\le 90^\\circ$), a flat patch intercepts a narrower beam $A_\\perp = A\\cos\\theta$, giving irradiance $F = S_0\\cos\\theta$.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Ở góc nghiêng $\\theta = 60^\\circ$, $\\cos 60^\\circ = 0.5$ nên mỗi mét vuông chỉ còn nhận đúng một nửa công suất đỉnh: $F = 680.5\\,\\mathrm{W/m^2}$.",
+   "en": "At $\\theta = 60^\\circ$, $\\cos 60^\\circ = 0.5$, cutting top-of-atmosphere power per square metre exactly in half to $F = 680.5\\,\\mathrm{W/m^2}$.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Do mặt cong Trái Đất, góc chiếu $\\theta$ tăng dần từ Xích đạo về cực, tạo nên ba **đới khí hậu** lớn: **nhiệt đới** (nắng gắt quanh năm), **ôn đới** (thay đổi mạnh theo mùa) và **hàn đới** (nắng rất xiên, lạnh giá).",
+   "en": "Because Earth curves away from the Sun, $\\theta$ grows toward the poles, creating Earth's three major **climate zones**: **tropical** (hot year-round), **temperate** (strong seasons) and **polar** (low slanted sun, freezing).",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "4.2 The Seasons - Astronomy 2e",
+   "url": "https://openstax.org/books/astronomy-2e/pages/4-2-the-seasons",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "6b52cbd167bffd4b1af28a963f5aa182a7dce1cbceb481c21f0303ce58091dfc",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "But if you hold the flashlight at an angle (if the wall “leans out” of the beam), then the spot of light is more spread out."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Climate and Earth’s Energy Budget - NASA Science",
+   "url": "https://earthobservatory.nasa.gov/features/EnergyBalance",
+   "read": "full text",
+   "license": "US government work, public domain",
+   "sha256": "21d79ffddf4ea6a6590e58e213089ba7a8a74439ea87152e59c41cafb99f5684",
+   "copy": "library/earthobservatory-nasa-gov/earthobservatory-nasa-gov-features-energybalance.txt",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "At Earth’s average distance from the Sun (about 150 million kilometers), the average intensity of solar energy reaching the top of the atmosphere directly facing the Sun is about 1,360 watts per square meter, according to measurements made by the most recent NASA satellite missions."
+    }
+   ]
+  }
+ ]
+}

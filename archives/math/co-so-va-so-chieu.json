@@ -1,0 +1,79 @@
+{
+ "lesson": "co-so-va-so-chieu",
+ "title": {
+  "vi": "Cơ sở và số chiều",
+  "en": "Bases and dimension"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Một cơ sở vừa sinh toàn bộ không gian vừa độc lập tuyến tính. Hiệu hai cách biểu diễn phải có mọi hệ số bằng không.",
+   "en": "A basis spans and is independent. Subtracting two representations forces all coefficient differences to vanish.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$v=\\sum_{i=1}^n c_i b_i$",
+   "en": "$v=\\sum_{i=1}^n c_i b_i$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Linear Algebra",
+   "authors": [
+    "Jim Hefferon"
+   ],
+   "year": 2020,
+   "url": "https://jheffero.w3.uvm.edu/linearalgebra/book.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "44893828e0f0abe29b8fe7420a4d08ab7766d22d3ce2a4805aece1344e572907",
+   "copy": "library/books/jheffero-w3-uvm-edu-linearalgebra-book.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A basis for a vector space is a sequence of vectors that is linearly independent and that spans the space.",
+     "page": 131
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Lecture 9: Independence, basis, and dimension | Linear Algebra | Mathematics | MIT OpenCourseWare",
+   "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-9-independence-basis-and-dimension/",
+   "read": "full text",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "4cfa9e31f29890d04bc819f1f4466c86d532481aa7fb80d7dbbc96a67374d10c",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A basis is a set of vectors, as few as possible, whose combinations produce all vectors in the space."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Vector Basis",
+   "url": "https://mathworld.wolfram.com/VectorBasis.html",
+   "read": "full text",
+   "sha256": "c599fc4a825a03626546719f6143a4b860e4006ad2a90cd35fe688b28ed3f1a2",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A vector basis of a finite-dimensional vector space V is defined as a subset v_1,...,v_n of vectors in V that are linearly independent and span V."
+    },
+    {
+     "point": 1,
+     "quote": "Consequently, if (v_1,v_2,...,v_n) is a list of vectors in V , then these vectors form a vector basis iff every v in V can be uniquely written as v=a_1v_1+a_2v_2+...+a_nv_n,"
+    },
+    {
+     "point": 2,
+     "quote": "then these vectors form a vector basis iff every v in V can be uniquely written as v=a_1v_1+a_2v_2+...+a_nv_n,"
+    }
+   ]
+  }
+ ]
+}

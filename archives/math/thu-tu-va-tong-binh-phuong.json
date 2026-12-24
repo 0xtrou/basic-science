@@ -1,0 +1,65 @@
+{
+ "lesson": "thu-tu-va-tong-binh-phuong",
+ "title": {
+  "vi": "Thứ tự và tổng bình phương",
+  "en": "Order and sums of squares"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Chuyển mọi hạng sang một vế rồi hoàn thành bình phương. Tổng bình phương thực bằng không chỉ khi từng số hạng bằng không.",
+   "en": "Move everything to one side and complete squares. A real sum of squares vanishes only if each term does.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$a^2+b^2-2ab=(a-b)^2\\ge 0$",
+   "en": "$a^2+b^2-2ab=(a-b)^2\\ge 0$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "1.5 Factoring Polynomials - Algebra and Trigonometry 2e",
+   "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/1-5-factoring-polynomials",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "dc20242d5b79bed7b80225024752a22c03e67a40ef042a5bb0cff5a0f9de0901",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "when a binomial is squared, the result is the square of the first term added to twice the product of the two terms and the square of the last term."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "2.5 Quadratic Equations - Algebra and Trigonometry 2e",
+   "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-5-quadratic-equations",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "f60315930105c08d00735abce5940c47a67e7aa4d68616ccea1bfc249d557f28",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Using this method, we add or subtract terms to both sides of the equation until we have a perfect square trinomial on one side of the equal sign."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Completing the Square",
+   "url": "https://mathworld.wolfram.com/CompletingtheSquare.html",
+   "read": "full text",
+   "sha256": "1605c035fc6bf3082453b0b8836d911ccb15ce1550fdd76458bb44848512275c",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Completing the square, also called completion of the square, is the geometric or algebraic operation that forms a square from a quadratic polynomial."
+    }
+   ]
+  }
+ ]
+}

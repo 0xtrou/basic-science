@@ -1,0 +1,98 @@
+{
+ "lesson": "enzim-va-atp",
+ "title": {
+  "vi": "Enzim và ATP",
+  "en": "Enzymes and ATP"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "**Enzim** là prôtêin xúc tác: làm phản ứng nhanh hơn rất nhiều lần mà bản thân enzim không bị tiêu hao.",
+   "en": "**Enzymes** are protein catalysts: they speed a reaction up many times over without being used up.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Mỗi enzim chỉ vừa với một loại cơ chất, như khóa và chìa; khi hình dạng bị hỏng (biến tính) thì mất tác dụng.",
+   "en": "Each enzim fits one kind of substrate, like a lock and key; once its shape is damaged (denatured), it stops working.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Nhiệt độ và pH có mức làm việc tốt nhất; khi tăng cơ chất, tốc độ tăng rồi bão hòa vì các enzim đã kín chỗ.",
+   "en": "Temperature and pH each have an optimum; adding substrate raises the rate until it levels off, because all enzyme sites are full.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "**ATP** là đồng tiền năng lượng: thủy phân $1\\,\\mathrm{mol}$ ATP thành ADP giải phóng khoảng $7.3\\,\\mathrm{kcal}$, rồi tế bào nạp lại ADP thành ATP liên tục.",
+   "en": "**ATP** is the energy currency: hydrolysing $1\\,\\mathrm{mol}$ ATP to ADP releases about $7.3\\,\\mathrm{kcal}$, and the cell keeps recharging ADP back into ATP.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "6.4 ATP: Adenosine Triphosphate - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/6-4-atp-adenosine-triphosphate",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "20595d5f57c725c98bd0714fcb4e4518ae4c2b9c336500e86bbad75e2bce6dd9",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "One ATP molecule's hydrolysis releases 7.3 kcal/mol of energy (∆G = −7.3 kcal/mol of energy)."
+    },
+    {
+     "point": 4,
+     "quote": "The calculated ∆G for the hydrolysis of one ATP mole into ADP and Pi is −7.3 kcal/mole (−30.5 kJ/mol)."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "6.5 Enzymes - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "6824967051f1f159e0f7a37f4f7e4e7c00077bf8f30ad265782093a3b83831a2",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A substance that helps a chemical reaction to occur is a catalyst, and the special molecules that catalyze biochemical reactions are enzymes."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Press release: The 1997 Nobel Prize in Chemistry - NobelPrize.org",
+   "url": "https://www.nobelprize.org/prizes/chemistry/1997/press-release/",
+   "read": "full text",
+   "sha256": "c7914408fe4612aab58b57cbe4bba918f2813e6ad06749b413f36da277483105",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "ATP has been termed the cell’s energy currency."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "The Original Michaelis Constant: Translation of the 1913 Michaelis–Menten Paper",
+   "authors": [
+    "Kenneth A. Johnson",
+    "Roger S. Goody"
+   ],
+   "year": 2011,
+   "container": "Biochemistry",
+   "volume": "50",
+   "issue": "39",
+   "pages": "8264-8269",
+   "url": "https://doi.org/10.1021/bi201284u",
+   "read": "abstract",
+   "sha256": "0cadcbe24526d62bc231be148dd75923c789fa0ffa69f796ea93bd13c2f39f6f",
+   "evidence": []
+  }
+ ]
+}

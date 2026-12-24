@@ -1,0 +1,62 @@
+{
+ "lesson": "nghich-dao-qua-duong-tron",
+ "title": {
+  "vi": "Nghịch đảo qua đường tròn",
+  "en": "Circle inversion"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Ảnh nằm trên cùng tia và tích khoảng cách đến tâm cố định. Tâm bị loại vì không có ảnh hữu hạn.",
+   "en": "The image lies on the same ray with fixed distance product. The centre has no finite image.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$OP\\cdot OP'=R^2\\quad(R>0,\\ OP>0)$",
+   "en": "$OP\\cdot OP'=R^2\\quad(R>0,\\ OP>0)$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "Inverse Points",
+   "url": "https://mathworld.wolfram.com/InversePoints.html",
+   "read": "full text",
+   "sha256": "9ff05cc0cc853af2332a967c2b1706fcc9cbe0013397b719d6d8add8a7ebe3b5",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The points P and P^' , neither equal to O , are inverse points with respect to C if they lie on the same ray from O and satisfy OP·OP^'=OQ^2=k^2"
+    },
+    {
+     "point": 2,
+     "quote": "The points P and P^' , neither equal to O , are inverse points with respect to C if they lie on the same ray from O and satisfy OP·OP^'=OQ^2=k^2"
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Inversion - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Inversion",
+   "read": "full text",
+   "sha256": "2cf2b5783307c6673b5dd438b9f87160f75919aba14dc70e3bc9d0c13703326c",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A transformation taking each point A of the plane to the point A′ on the ray OA for which OA′.OA=k, where k is a constant real number."
+    },
+    {
+     "point": 1,
+     "quote": "The centre of an inversion does not have an image."
+    },
+    {
+     "point": 2,
+     "quote": "A transformation taking each point A of the plane to the point A′ on the ray OA for which OA′.OA=k, where k is a constant real number."
+    }
+   ]
+  }
+ ]
+}

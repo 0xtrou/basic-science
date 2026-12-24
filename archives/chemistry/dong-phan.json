@@ -1,0 +1,109 @@
+{
+ "lesson": "dong-phan",
+ "title": {
+  "vi": "Đồng phân: cùng công thức, khác chất",
+  "en": "Isomers: same formula, different substance"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Đồng phân là các chất có cùng số nguyên tử mỗi loại nhưng khác cách nối hoặc cách sắp xếp trong không gian.",
+   "en": "Isomers have the same numbers of each kind of atom but differ in how the atoms are joined or arranged in space.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Số đồng phân tăng rất nhanh theo số cacbon: ankan $\\mathrm{C_nH_{2n+2}}$ có $1$ đồng phân khi $n \\le 3$, $3$ khi $n = 5$ và $75$ khi $n = 10$.",
+   "en": "The count rises fast with carbon number: alkanes $\\mathrm{C_nH_{2n+2}}$ have $1$ isomer for $n \\le 3$, $3$ for $n = 5$ and $75$ for $n = 10$.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Cách nối khác nhau đổi nhiệt độ sôi: ba pentan sôi ở khoảng $36\\,^\\circ\\mathrm{C}$, $28\\,^\\circ\\mathrm{C}$ và $9.5\\,^\\circ\\mathrm{C}$.",
+   "en": "Different joins change the boiling point: the three pentanes boil at about $36\\,^\\circ\\mathrm{C}$, $28\\,^\\circ\\mathrm{C}$ and $9.5\\,^\\circ\\mathrm{C}$.",
+   "kind": "example"
+  },
+  {
+   "n": 4,
+   "vi": "Xoay một liên kết đơn không tạo đồng phân mới. Đổi thứ tự nối nguyên tử thì được đồng phân cấu tạo khác.",
+   "en": "Rotating a single bond creates no new isomer. Changing the order in which atoms are joined gives a different structural isomer.",
+   "kind": "general"
+  },
+  {
+   "n": 5,
+   "vi": "Hai dạng ảnh gương của một phân tử, như hai dạng của axit amin, không chồng khít lên nhau và cơ thể vẫn phân biệt được chúng.",
+   "en": "Mirror-image molecules, such as the two forms of an amino acid, do not overlap, and the body tells them apart.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Numbers of Monosubstituted Alkanes as Stereoisomers",
+   "authors": [
+    "Shinsaku FUJITA"
+   ],
+   "year": 2007,
+   "container": "Journal of Computer Chemistry, Japan",
+   "volume": "6",
+   "issue": "1",
+   "pages": "59-72",
+   "url": "https://doi.org/10.2477/jccj.6.59",
+   "read": "full text",
+   "textUrl": "https://www.jstage.jst.go.jp/article/jccj/6/1/6_1_59/_pdf",
+   "license": null,
+   "sha256": "0320e226605130b81a74246ca0addc99c5e84099ade9653962c8f8b5d1c24a45",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The term stereoisomerism is defined as “Isomerism due to differences in the spatial arrangement of atoms without any differences in connectivity or bond multiplicity between the isomers”",
+     "page": 12
+    },
+    {
+     "point": 5,
+     "quote": "One of a pair of molecular entities which are mirror images of each other and non-superposable.",
+     "page": 12
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "20.1 Hydrocarbons - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "ca079569e9868b53b61b6d31e7e69081b99ebf65d3f76191672ba0f11d753a4c",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Constitutional isomers have the same molecular formula but different spatial arrangements of the atoms in their molecules."
+    },
+    {
+     "point": 4,
+     "quote": "These three representations of the structure of n-butane are not isomers because they all contain the same arrangement of atoms and bonds."
+    },
+    {
+     "point": 3,
+     "quote": "The different geometries produce different physical properties, such as boiling point, that may make separation of the isomers possible:"
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "THE NUMBER OF ISOMERIC HYDROCARBONS OF THE METHANE SERIES",
+   "authors": [
+    "Henry R. Henze",
+    "Charles M. Blair"
+   ],
+   "year": 1931,
+   "container": "Journal of the American Chemical Society",
+   "volume": "53",
+   "issue": "8",
+   "pages": "3077-3085",
+   "url": "https://doi.org/10.1021/ja01359a034",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

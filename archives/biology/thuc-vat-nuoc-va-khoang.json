@@ -1,0 +1,90 @@
+{
+ "lesson": "thuc-vat-nuoc-va-khoang",
+ "title": {
+  "vi": "Cây hút nước và thoát hơi nước",
+  "en": "How plants move water"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Rễ hút nước nhờ lông hút theo thẩm thấu; từ rễ, nước và muối khoáng đi lên theo mạch gỗ.",
+   "en": "Root hairs take up water by osmosis, and water with dissolved minerals climbs the xylem.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Phần lớn nước bị mất qua lá: khoảng $98\\%$ lượng nước cây hút vào thoát ra, chỉ khoảng $2\\%$ được giữ lại.",
+   "en": "Most of the water is lost through leaves: about $98\\%$ of what the roots take up escapes, and only about $2\\%$ stays.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Tốc độ thoát hơi tăng theo độ thiếu hụt hơi nước $\\mathrm{VPD}$: không khí càng khô thì chênh lệch hơi nước giữa lá và không khí càng lớn.",
+   "en": "Transpiration rises with the vapour pressure deficit $\\mathrm{VPD}$: the drier the air, the larger the gap between leaf and air.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Khí khổng mở để $\\mathrm{CO_2}$ vào quang hợp, nhưng đồng thời để hơi nước thoát ra; cây đóng khí khổng khi thiếu nước hoặc ban đêm.",
+   "en": "Stomata open to let $\\mathrm{CO_2}$ in for photosynthesis, but they also let water out; plants close them when water is short or at night.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "30.3 Roots - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/30-3-roots",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "0052894b64ea8cbccc1c5c893c90a26977aed9d379f4371f109e1d66fec5618c",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Root hairs, which are extensions of root epidermal cells, increase the surface area of the root, greatly contributing to the absorption of water and minerals."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "30.4 Leaves - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/30-4-leaves",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "69f71b1af1417feb5b8752dc47606428d1bdfc70cc3d6c525d3990cf6bbc6bd2",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The xylem consists of tracheids and vessels, which transport water and minerals to the leaves."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "30.5 Transport of Water and Solutes in Plants - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "63d287eb0d71153a23271997aede5058432ec9d4a9a1ca8400654e0c4b92b003",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A blowup of the root indicates that negative water potential draws water from the soil into the root hairs, then into the root xylem."
+    },
+    {
+     "point": 2,
+     "quote": "Up to 90 percent of the water taken up by roots may be lost through transpiration."
+    },
+    {
+     "point": 4,
+     "quote": "Stomata are surrounded by two specialized cells called guard cells, which open and close in response to environmental cues such as light intensity and quality, leaf water status, and carbon dioxide concentrations."
+    },
+    {
+     "point": 4,
+     "quote": "Stomata must open to allow air containing carbon dioxide and oxygen to diffuse into the leaf for photosynthesis and respiration."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "lesson": "tri-rieng-va-vecto-rieng",
+ "title": {
+  "vi": "Trị riêng và vectơ riêng",
+  "en": "Eigenvalues and eigenvectors"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Vectơ riêng khác không chỉ bị nhân vô hướng. Trừ bội ma trận đơn vị phải cho ma trận suy biến.",
+   "en": "An eigenvector is nonzero and is scaled by the map. Subtracting the eigenvalue times identity must yield a singular matrix.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$v\\ne 0,\\ Av=\\lambda v\\Rightarrow \\det(A-\\lambda I)=0$",
+   "en": "$v\\ne 0,\\ Av=\\lambda v\\Rightarrow \\det(A-\\lambda I)=0$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Linear Algebra",
+   "authors": [
+    "Jim Hefferon"
+   ],
+   "year": 2020,
+   "url": "https://jheffero.w3.uvm.edu/linearalgebra/book.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "44893828e0f0abe29b8fe7420a4d08ab7766d22d3ce2a4805aece1344e572907",
+   "copy": "library/books/jheffero-w3-uvm-edu-linearalgebra-book.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A square matrix T has a scalar eigenvalue λ associated with the nonzero eigenvector ~ζ if T ~ζ = λ · ~ζ.",
+     "page": 423
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Lecture 21: Eigenvalues and eigenvectors | Linear Algebra | Mathematics | MIT OpenCourseWare",
+   "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/resources/lecture-21-eigenvalues-and-eigenvectors/",
+   "read": "full text",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "a88700e87a3cdcea548bf99487ae4fd9170ac0aa79caefcea708f95a50c3b507",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "If the product Ax points in the same direction as the vector x, we say that x is an eigenvector of A."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Eigenvalue",
+   "url": "https://mathworld.wolfram.com/Eigenvalue.html",
+   "read": "full text",
+   "sha256": "f2245c67e0b5202466043d77344d9d0194c418e934d007d64d5f74346401c12d",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "As shown in Cramer's rule, a linear system of equations has nontrivial solutions iff the determinant vanishes, so the solutions of equation (5) are given by det(A-lambdaI)=0."
+    },
+    {
+     "point": 2,
+     "quote": "As shown in Cramer's rule, a linear system of equations has nontrivial solutions iff the determinant vanishes, so the solutions of equation (5) are given by det(A-lambdaI)=0."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Eigenvector",
+   "url": "https://mathworld.wolfram.com/Eigenvector.html",
+   "read": "full text",
+   "sha256": "22e9a89015e36c8174c395d0fa335df14e131fb11d561ee076e5a4e10e4602ba",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Eigenvectors may not be equal to the zero vector. A nonzero scalar multiple of an eigenvector is equivalent to the original eigenvector."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Cauchy and the spectral theory of matrices",
+   "authors": [
+    "Thomas Hawkins"
+   ],
+   "year": 1975,
+   "container": "Historia Mathematica",
+   "volume": "2",
+   "issue": "1",
+   "pages": "1-29",
+   "url": "https://doi.org/10.1016/0315-0860(75)90032-4",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "lesson": "may-tinh-luong-tu",
+ "title": {
+  "vi": "Qubit, rối lượng tử và máy tính lượng tử",
+  "en": "Qubits, entanglement and quantum computing"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Một qubit thuần ở trạng thái chồng chập viết là $|\\psi\\rangle = \\cos\\!\\left(\\frac{\\theta}{2}\\right)|0\\rangle + e^{i\\phi}\\sin\\!\\left(\\frac{\\theta}{2}\\right)|1\\rangle$, biểu diễn bằng một điểm trên **cầu Bloch** với vĩ độ (góc cực) $\\theta \\in [0^\\circ, 180^\\circ]$ và kinh độ (pha tương đối) $\\phi \\in [0^\\circ, 360^\\circ]$.",
+   "en": "A pure qubit in superposition is written $|\\psi\\rangle = \\cos\\!\\left(\\frac{\\theta}{2}\\right)|0\\rangle + e^{i\\phi}\\sin\\!\\left(\\frac{\\theta}{2}\\right)|1\\rangle$, mapped onto the **Bloch sphere** by polar angle $\\theta \\in [0^\\circ, 180^\\circ]$ and relative phase $\\phi \\in [0^\\circ, 360^\\circ]$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Khi đo trong cơ sở chuẩn $\\{|0\\rangle, |1\\rangle\\}$, qubit sụp về $0$ hoặc $1$ với xác suất $P(0) = \\cos^2(\\theta/2)$ và $P(1) = \\sin^2(\\theta/2)$ (luôn có $P(0) + P(1) = 1$).",
+   "en": "Measured in the standard $\\{|0\\rangle, |1\\rangle\\}$ basis, the qubit snaps to $0$ or $1$ with probabilities $P(0) = \\cos^2(\\theta/2)$ and $P(1) = \\sin^2(\\theta/2)$ (always summing to $1$).",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Góc pha $\\phi$ không làm thay đổi $P(0)$ hay $P(1)$ khi đo trực tiếp, nhưng quyết định cách các trạng thái **giao thoa** tăng cường hay triệt tiêu nhau sau các cổng lượng tử.",
+   "en": "The phase slider $\\phi$ leaves $P(0)$ and $P(1)$ unchanged on direct readout, yet it governs how states **interfere** constructively or destructively after quantum gates.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "**Rối lượng tử** (entanglement) buộc chặt nhiều qubit vào một trạng thái chung không thể mô tả từng qubit riêng lẻ — tạo nên sức mạnh tính toán cho những bài toán chuyên biệt như mô phỏng phân tử và phân tích thừa số.",
+   "en": "**Quantum entanglement** links multiple qubits into one inseparable joint state — unlocking major speedups for specific tasks like simulating molecules and factoring large numbers.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "Bloch Sphere",
+   "url": "https://mathworld.wolfram.com/BlochSphere.html",
+   "read": "full text",
+   "sha256": "3d0f95ef607522faf0e5fda86900db455b146ace71aa2002fff15ba34e7bb1e1",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The qubit |psi>=a|0>+b|1> can be represented as a point (theta,phi) on a unit sphere called the Bloch sphere."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Quantum Computing (Stanford Encyclopedia of Philosophy)",
+   "url": "https://plato.stanford.edu/entries/qt-quantcomp/",
+   "read": "full text",
+   "sha256": "014ea846ff7b11779f55dc34f129c96751402be6495a73365dd6ff758c9b7bd6",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "When measured, however, it yields only the classical result (0 or 1) with certain probabilities specified by the quantum state."
+    },
+    {
+     "point": 4,
+     "quote": "Shor (1994) who showed how a quantum algorithm apparently can factor large numbers into primes far more efficiently than any known classical algorithm."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Teleporting an unknown quantum state via dual classical and Einstein-Podolsky-Rosen channels",
+   "authors": [
+    "Charles H. Bennett",
+    "Gilles Brassard",
+    "Claude Crépeau",
+    "Richard Jozsa",
+    "Asher Peres",
+    "William K. Wootters"
+   ],
+   "year": 1993,
+   "container": "Physical Review Letters",
+   "volume": "70",
+   "issue": "13",
+   "pages": "1895-1899",
+   "url": "https://doi.org/10.1103/physrevlett.70.1895",
+   "read": "abstract",
+   "sha256": "776931a90e9782fac9c720b98613fa73506eb5bd27f606646af5c41aa35a454e",
+   "evidence": []
+  }
+ ]
+}

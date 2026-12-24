@@ -1,0 +1,54 @@
+{
+ "lesson": "chebyshev-cho-hai-day-cung-thu-tu",
+ "title": {
+  "vi": "Chebyshev cho hai dãy cùng thứ tự",
+  "en": "Chebyshev’s sum inequality"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Khi hai dãy cùng tăng, tích các hiệu tương ứng không âm. Cộng theo mọi cặp rồi khai triển.",
+   "en": "For two increasing sequences corresponding differences have nonnegative products. Sum over pairs and expand.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$a_1\\le\\dots\\le a_n,\\ b_1\\le\\dots\\le b_n\\Rightarrow n\\sum_{i=1}^n a_ib_i-\\Bigl(\\sum_{i=1}^n a_i\\Bigr)\\Bigl(\\sum_{i=1}^n b_i\\Bigr)=\\sum_{i<j}(a_i-a_j)(b_i-b_j)\\ge 0$",
+   "en": "$a_1\\le\\dots\\le a_n,\\ b_1\\le\\dots\\le b_n\\Rightarrow n\\sum_{i=1}^n a_ib_i-\\Bigl(\\sum_{i=1}^n a_i\\Bigr)\\Bigl(\\sum_{i=1}^n b_i\\Bigr)=\\sum_{i<j}(a_i-a_j)(b_i-b_j)\\ge 0$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "Chebyshev Sum Inequality",
+   "url": "https://mathworld.wolfram.com/ChebyshevSumInequality.html",
+   "read": "full text",
+   "sha256": "ce2181440b69946a7272330e5d0ec45b8623cacf3f4ff3af33e2602d26adc094",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "a_1>=a_2>=...>=a_n (1) b_1>=b_2>=...>=b_n, (2) then nsum_(k=1)^na_kb_k>=(sum_(k=1)^na_k)(sum_(k=1)^nb_k)."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Chebyshev inequality - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Chebyshev_inequality",
+   "read": "full text",
+   "sha256": "0de9c7ae88201a1552739ad6c006e441dd4376af45e3362313d907bf8a97d682",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "for finite monotone sequences a1≤⋯≤an,b1≤⋯≤bn The inequality ∑k=1nak∑k=1nbk≤n∑k=1nakbk."
+    },
+    {
+     "point": 1,
+     "quote": "It is not important that f and g be non-negative. The proof consists of simply integrating the non-negative function τ(x,y)=[f(x)−f(y)][g(x)−g(y)] over the square [a,b]×[a,b]."
+    }
+   ]
+  }
+ ]
+}

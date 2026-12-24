@@ -1,0 +1,146 @@
+{
+ "lesson": "phep-toan-tap-hop-va-tap-luy-thua",
+ "title": {
+  "vi": "Phép toán tập hợp và tập lũy thừa",
+  "en": "Set operations and power sets"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Tập lũy thừa $\\mathcal P(S)$ gom toàn bộ các tập con của $S$, kể cả tập rỗng $\\varnothing$ và chính $S$. Vì mỗi phần tử có đúng hai lựa chọn độc lập — lấy hoặc bỏ — nên tập có $n$ phần tử có đúng $2^n$ tập con.",
+   "en": "The power set $\\mathcal P(S)$ collects all subsets of $S$, including the empty set $\\varnothing$ and $S$ itself. Because each element faces an independent yes–no choice, an $n$-element set has exactly $2^n$ subsets.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\#\\mathcal P(S)=2^{\\#S}$",
+   "en": "$\\#\\mathcal P(S)=2^{\\#S}$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Book of Proof",
+   "authors": [
+    "Richard Hammack"
+   ],
+   "year": 2018,
+   "url": "https://richardhammack.github.io/BookOfProof/Main.pdf",
+   "read": "full text",
+   "license": "CC BY-NC-ND 4.0",
+   "sha256": "d36cba06e72a00e8646b7472acb9390a0de71fac2ce2e2582a6871e04d5407c7",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "If A is a set, the power set of A is another set, denoted as P (A) and defined to be the set of all subsets of A .",
+     "page": 27
+    },
+    {
+     "point": 2,
+     "quote": "As we saw in the previous section, if a finite set A has n elements, then it has 2n subsets, and thus its power set has 2n elements.",
+     "page": 27
+    }
+   ]
+  },
+  {
+   "type": "book",
+   "title": "Mathematics for Computer Science",
+   "authors": [
+    "Eric Lehman",
+    "F. Thomson Leighton",
+    "Albert R. Meyer"
+   ],
+   "year": 2018,
+   "url": "https://courses.csail.mit.edu/6.042/spring18/mcs.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "9d830266e4889d9913e6d1d939c0106bd1715adb9280ae987355dcbcbf6312ae",
+   "copy": "library/books/courses-csail-mit-edu-6-042-spring18-mcs.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The set of all the subsets of a set A is called the power set pow.A/ of A.",
+     "page": 113
+    },
+    {
+     "point": 2,
+     "quote": "The fact that there are 2n subsets of an n-element set was proved in Theorem 4.5.5 by setting up a bijection between the subsets and the length-n bit-strings.",
+     "page": 665
+    }
+   ]
+  },
+  {
+   "type": "book",
+   "title": "Discrete Mathematics: An Open Introduction",
+   "authors": [
+    "Oscar Levin"
+   ],
+   "year": 2025,
+   "url": "https://discrete.openmathbooks.org/pdfs/dmoi4.pdf",
+   "read": "full text",
+   "license": "CC BY-NC-SA 4.0",
+   "sha256": "136eb2186bb91d7ecceadf47e6e08fe3b376660dfbbe59ddc989518ad93de37a",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "We call the set of all subsets of 𝐴 the power set of 𝐴, and write it 𝒫(𝐴).",
+     "page": 414
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "1.2 Subsets - Contemporary Mathematics",
+   "url": "https://openstax.org/books/contemporary-mathematics/pages/1-2-subsets",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "7c40f2d89391c558ccc2aadc6a30f8a4c70923cd32ff448607de585218505c69",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A one-element set has two subsets, the empty set and itself."
+    },
+    {
+     "point": 2,
+     "quote": "The number of subsets of a finite set A is equal to 2 raised to the power of n(A) , where n(A) is the number of elements in set A :"
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Power set - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Power_set",
+   "read": "full text",
+   "sha256": "237209d72c87ce917b3d2b7277732f7697a79e7117c705c523dea489bd7f8676",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The set of all subsets of X, denoted 𝒫(X)."
+    },
+    {
+     "point": 2,
+     "quote": "The power set of a finite set of n elements has 2n elements."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Power Set",
+   "url": "https://mathworld.wolfram.com/PowerSet.html",
+   "read": "full text",
+   "sha256": "ff9bdb0aec41da3e5d72e93e675836f3aeb5d1590092fcb45c757204e20928f2",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The power set of a set S , sometimes also called the powerset, is the set of all subsets of S ."
+    },
+    {
+     "point": 2,
+     "quote": "The order of a power set of a set of order n is 2^n ."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,201 @@
+{
+ "lesson": "truyen-nhiet",
+ "title": {
+  "vi": "Truyền nhiệt: dẫn, đối lưu, bức xạ",
+  "en": "Heat transfer: conduction, convection, radiation"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Nhiệt truyền theo ba cách: dẫn nhiệt từ phần này sang phần kia của vật hoặc giữa các vật chạm nhau, đối lưu theo dòng chất lỏng hoặc chất khí chuyển động, và bức xạ nhiệt bằng sóng điện từ, đi được cả qua chân không.",
+   "en": "Heat travels in three ways: conduction within a material or between touching objects, convection carried by moving fluid, and radiation by electromagnetic waves, which also cross a vacuum.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Chất khí thường dẫn nhiệt kém, chất rắn thường tốt hơn, và kim loại dẫn nhiệt rất tốt. Vì vậy không khí bị nhốt trong sợi len hay bọt xốp là lớp cách nhiệt tốt.",
+   "en": "Gases usually conduct heat poorly, solids usually better, and metals very well. So air trapped in wool fibres or foam makes a good insulator.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Hệ số dẫn nhiệt $\\lambda$ của xốp cách nhiệt thông dụng khoảng $0.04\\,\\mathrm{W/(m\\,K)}$, nên một tấm xốp dày làm chậm dòng nhiệt rất nhiều.",
+   "en": "The thermal conductivity $\\lambda$ of common insulating foam is about $0.04\\,\\mathrm{W/(m\\,K)}$, so a thick foam sheet slows the heat flow a great deal.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Phích nước làm chậm cả ba đường: chân không ngăn dẫn nhiệt và đối lưu, còn thành bạc phản xạ lại phần bức xạ. Không có cách nào chặn hoàn toàn, nên nước vẫn nguội dần.",
+   "en": "A vacuum flask slows all three routes: the vacuum stops conduction and convection, and the silvered walls reflect radiation back. Nothing blocks heat completely, so the water still cools slowly.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Lightweight lignocellulosic foams for thermal insulation",
+   "authors": [
+    "Tia Lohtander",
+    "Reima Herrala",
+    "Päivi Laaksonen",
+    "Sami Franssila",
+    "Monika Österberg"
+   ],
+   "year": 2022,
+   "container": "Cellulose",
+   "volume": "29",
+   "issue": "3",
+   "pages": "1855-1871",
+   "url": "https://doi.org/10.1007/s10570-021-04385-6",
+   "read": "abstract",
+   "sha256": "0939034d39fc8e15f1d9504f513556a14c349129a47f319a9061189caa7c95fe",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Foams are mainly composed of dispersed gas trapped in a liquid or solid phase making them lightweight and thermally insulating materials."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "New wellbore temperature control design for preventing failure and poor performance of logging tools in high pressure – high temperature wells",
+   "authors": [
+    "William Ejuvweyerome Odiete"
+   ],
+   "year": 2022,
+   "container": "Heliyon",
+   "volume": "8",
+   "issue": "5",
+   "pages": "e09404",
+   "url": "https://doi.org/10.1016/j.heliyon.2022.e09404",
+   "read": "full text",
+   "textUrl": "https://europepmc.org/articles/PMC9127320",
+   "license": "cc by-nc-nd",
+   "sha256": "b952aa7aa703b9801630392137dd1112178135d6a8a7859cfd741ca7f1ad5cd9",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "They encapsulate the logging tools but thermal insulating jacket functions by thermal insulation while vacuum flask functions by using its internal silver lining and vacuum to reduce heat transfer to the logging tools."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Porous Thermal Insulation Polyurethane Foam Materials",
+   "authors": [
+    "Zhiguo Wang",
+    "Chengzhu Wang",
+    "Yuebin Gao",
+    "Zhao Li",
+    "Yu Shang",
+    "Haifu Li"
+   ],
+   "year": 2023,
+   "container": "Polymers",
+   "volume": "15",
+   "issue": "18",
+   "pages": "3818",
+   "url": "https://doi.org/10.3390/polym15183818",
+   "read": "full text",
+   "textUrl": "https://europepmc.org/articles/PMC10537539",
+   "license": "cc by",
+   "sha256": "ab1d644e66072b0443f2df707c889a73ff63a2d09e30061453a9896743d25209",
+   "copy": "library/papers/10-3390-polym15183818.xml",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "The PU composite effectively restricted air flow and heat conduction with its unique nanoporous structure [55], and the thermal conductivity decreased from 0.0309 W/(m·K) for pure PU to 0.0282 W/(m·K)."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "1.6 Mechanisms of Heat Transfer - University Physics Volume 2",
+   "url": "https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "3466e89d90bcca877d5640d0f7fd5acd69b2402e0a33875e540f67520363820d",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "In a fireplace, heat transfer occurs by all three methods: conduction, convection, and radiation."
+    },
+    {
+     "point": 1,
+     "quote": "Convection is the heat transfer by the macroscopic movement of a fluid."
+    },
+    {
+     "point": 1,
+     "quote": "No medium is required for electromagnetic waves to propagate."
+    },
+    {
+     "point": 2,
+     "quote": "Table 1.5 shows that polystyrene foam is a very poor conductor and thus a good insulator."
+    },
+    {
+     "point": 2,
+     "quote": "Like polystyrene foam, these all contain many small pockets of air, taking advantage of air’s poor thermal conductivity."
+    },
+    {
+     "point": 3,
+     "quote": "In developing insulation, the smaller the conductivity k and the larger the thickness d, the better."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Performance characteristics and practical applications of common building thermal insulation materials",
+   "authors": [
+    "Dr. Mohammad S. Al-Homoud"
+   ],
+   "year": 2005,
+   "container": "Building and Environment",
+   "volume": "40",
+   "issue": "3",
+   "pages": "353-366",
+   "url": "https://doi.org/10.1016/j.buildenv.2004.05.013",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Vacuum insulation panels for building applications: A review and beyond",
+   "authors": [
+    "Ruben Baetens",
+    "Bjørn Petter Jelle",
+    "Jan Vincent Thue",
+    "Martin J. Tenpierik",
+    "Steinar Grynning",
+    "Sivert Uvsløkk",
+    "Arild Gustavsen"
+   ],
+   "year": 2010,
+   "container": "Energy and Buildings",
+   "volume": "42",
+   "issue": "2",
+   "pages": "147-172",
+   "url": "https://doi.org/10.1016/j.enbuild.2009.09.005",
+   "read": "full text",
+   "textUrl": "https://lirias.kuleuven.be/retrieve/fd3d3dc5-c871-4594-83ba-b1982945c5f1",
+   "license": "other-oa",
+   "sha256": "01980bb3f4542c493a7fe2a6389e23dba7faf061ddd146f187615fb777ab03d0",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Traditional, state-of-the-art and future thermal building insulation materials and solutions – Properties, requirements and possibilities",
+   "authors": [
+    "Bjørn Petter Jelle"
+   ],
+   "year": 2011,
+   "container": "Energy and Buildings",
+   "volume": "43",
+   "issue": "10",
+   "pages": "2549-2563",
+   "url": "https://doi.org/10.1016/j.enbuild.2011.05.015",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

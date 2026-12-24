@@ -1,0 +1,178 @@
+{
+ "lesson": "toc-do-phan-ung-va-can-bang",
+ "title": {
+  "vi": "Tốc độ phản ứng và cân bằng hóa học",
+  "en": "Reaction rate and chemical equilibrium"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Phản ứng xảy ra khi các hạt va chạm **đủ mạnh** (đạt năng lượng hoạt hóa $E_a$) và **đúng hướng**. Tốc độ phụ thuộc số va chạm hiệu quả trong mỗi giây.",
+   "en": "A reaction happens when particles collide **hard enough** (reaching the activation energy $E_a$) and **in the right orientation**. The rate depends on the number of effective collisions per second.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Nồng độ cao, diện tích bề mặt lớn, nhiệt độ cao và chất xúc tác đều làm tăng số va chạm hiệu quả, nên phản ứng nhanh hơn.",
+   "en": "High concentration, large surface area, high temperature and a catalyst all raise the number of effective collisions, so the reaction goes faster.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Quy tắc gần đúng: mỗi $10\\,^\\circ\\mathrm{C}$ tăng, tốc độ tăng khoảng $2$ đến $4$ lần. Đây chỉ là ước lượng, vì hệ số thật phụ thuộc năng lượng hoạt hóa.",
+   "en": "A rough rule: for each $10\\,^\\circ\\mathrm{C}$ rise, the rate increases by about $2$ to $4$ times. This is only an estimate, because the true factor depends on the activation energy.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Nhiều phản ứng là thuận nghịch ($\\rightleftharpoons$). Khi tốc độ thuận bằng tốc độ nghịch thì nồng độ không đổi nhưng phản ứng không dừng; đó là **cân bằng động**.",
+   "en": "Many reactions are reversible ($\\rightleftharpoons$). When the forward and reverse rates are equal, concentrations stop changing but the reactions do not stop; this is a **dynamic equilibrium**.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "On the Theory of Oxidation-Reduction Reactions Involving Electron Transfer. I",
+   "authors": [
+    "R. A. Marcus"
+   ],
+   "year": 1956,
+   "container": "The Journal of Chemical Physics",
+   "volume": "24",
+   "issue": "5",
+   "pages": "966-978",
+   "url": "https://doi.org/10.1063/1.1742723",
+   "read": "abstract",
+   "sha256": "f3bb3251af086f1dd95d673838ae3e75a6d91b50d34a00ab4793dedfd370767f",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "When the latter process is more probable than the former, the over-all reaction rate is shown to be simply the rate of formation of the intermediate state, namely the collision number in solution multiplied by exp(—ΔF*/kT)."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "12.2 Factors Affecting Reaction Rates - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/12-2-factors-affecting-reaction-rates",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "4288484a589ead64b42d6fa7a8bb792017dfdf148775e250b6a6c4dcd1784644",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Compared with the reaction rate for large solid particles, the rate for smaller particles will be greater because the surface area in contact with the other reactant phase is greater."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "12.5 Collision Theory - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/12-5-collision-theory",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "4bdf71d984598e6091f2ec3ac941bc7fb1cba474e7ee5613604f5f2e5eb515a3",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "More collisions mean a faster reaction rate, assuming the energy of the collisions is adequate."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "12.7 Catalysis - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/12-7-catalysis",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "dcf46e48e6722e8231320b42fc7d6302092a6d3f04ccc20e027fabad0e5cdab0",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Although the catalyzed reaction mechanism for a reaction needn’t necessarily involve a different number of steps than the uncatalyzed mechanism, it must provide a reaction path whose rate determining step is faster (lower Ea)."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "13.1 Chemical Equilibria - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/13-1-chemical-equilibria",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "43013ae990c3ac15ca70a1974ee950d2226411d62f177cc46165c58e300a0e76",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "When the rates of the forward and reverse reactions are equal, the concentrations of the reactant and product species remain constant over time and the system is at equilibrium."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "13.3 Shifting Equilibria: Le Châtelier’s Principle - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "8b39734d6424b007ba8743c4125af27bb2c84f7b82c56ff67ae20c05f0ce25bf",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "A system at equilibrium is in a state of dynamic balance, with forward and reverse reactions taking place at equal rates."
+    },
+    {
+     "point": 4,
+     "quote": "When this system is at equilibrium, the forward and reverse reaction rates are equal. ratef=rater"
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Über die Reaktionsgeschwindigkeit bei der Inversion von Rohrzucker durch Säuren",
+   "authors": [
+    "Svante Arrhenius"
+   ],
+   "year": 1889,
+   "container": "Zeitschrift für Physikalische Chemie",
+   "volume": "4U",
+   "issue": "1",
+   "pages": "226-248",
+   "url": "https://doi.org/10.1515/zpch-1889-0416",
+   "read": "abstract",
+   "sha256": "853d4267d3e207ee1ded2869c25b97898b8b020e9b409ddc2f30973577ab4e83",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "The Activated Complex in Chemical Reactions",
+   "authors": [
+    "Henry Eyring"
+   ],
+   "year": 1935,
+   "container": "The Journal of Chemical Physics",
+   "volume": "3",
+   "issue": "2",
+   "pages": "107-115",
+   "url": "https://doi.org/10.1063/1.1749604",
+   "read": "abstract",
+   "sha256": "5b5dfc95f7580241cd14ad473871137191281f45188578c682f5cf72673b3ccf",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "The development of the Arrhenius equation",
+   "authors": [
+    "Keith J. Laidler"
+   ],
+   "year": 1984,
+   "container": "Journal of Chemical Education",
+   "volume": "61",
+   "issue": "6",
+   "pages": "494",
+   "url": "https://doi.org/10.1021/ed061p494",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "lesson": "bat-dang-thuc-tam-giac",
+ "title": {
+  "vi": "Bất đẳng thức tam giác",
+  "en": "Triangle inequality"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Bình phương độ dài tổng rồi chặn tích vô hướng bằng tích hai chuẩn. Đẳng thức cần hai vectơ cùng hướng hoặc có vectơ không.",
+   "en": "Square the norm of the sum and bound the dot product by the product of lengths. Equality requires aligned vectors or a zero vector.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\Vert u+v\\Vert\\le\\Vert u\\Vert+\\Vert v\\Vert,\\quad \\Vert u+v\\Vert^2\\le(\\Vert u\\Vert+\\Vert v\\Vert)^2$",
+   "en": "$\\Vert u+v\\Vert\\le\\Vert u\\Vert+\\Vert v\\Vert,\\quad \\Vert u+v\\Vert^2\\le(\\Vert u\\Vert+\\Vert v\\Vert)^2$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Linear Algebra",
+   "authors": [
+    "Jim Hefferon"
+   ],
+   "year": 2020,
+   "url": "https://jheffero.w3.uvm.edu/linearalgebra/book.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "44893828e0f0abe29b8fe7420a4d08ab7766d22d3ce2a4805aece1344e572907",
+   "copy": "library/books/jheffero-w3-uvm-edu-linearalgebra-book.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The heart of the Triangle Inequality’s proof is the ~u • ~v ⩽ |~u | |~v | line.",
+     "page": 55
+    },
+    {
+     "point": 1,
+     "quote": "For any ~u,~v ∈ Rn , |~u + ~v | ⩽ |~u | + |~v | with equality if and only if one of the vectors is a nonnegative scalar multiple of the other one.",
+     "page": 54
+    },
+    {
+     "point": 2,
+     "quote": "For any ~u,~v ∈ Rn , |~u + ~v | ⩽ |~u | + |~v | with equality if and only if one of the vectors is a nonnegative scalar multiple of the other one.",
+     "page": 54
+    }
+   ]
+  },
+  {
+   "type": "book",
+   "title": "Basic Analysis: Introduction to Real Analysis",
+   "authors": [
+    "Jiří Lebl"
+   ],
+   "year": 2026,
+   "url": "https://www.jirka.org/ra/realanal.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "3006fcd8fe7cbbf781e451c1e5260da014ea9a6792d4aea4cf516732defb9e44",
+   "copy": "library/books/jirka-org-ra-realanal.pdf",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Proposition 1.3.2 (Triangle Inequality). |𝑥 + 𝑦| ≤ |𝑥| + |𝑦| for all 𝑥, 𝑦 ∈ ℝ.",
+     "page": 36
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "2.1 Vectors in the Plane - Calculus Volume 3",
+   "url": "https://openstax.org/books/calculus-volume-3/pages/2-1-vectors-in-the-plane",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "295e3bb27fa3afc899e13960c3e5dee9e209f3fdbbd85c81ffb990592649388e",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "There is one case, however, when the resultant vector u+v has the same magnitude as the sum of the magnitudes of u and v. This happens only when u and v have the same direction."
+    },
+    {
+     "point": 2,
+     "quote": "It follows that the length of any one side is less than the sum of the lengths of the remaining sides. So we have"
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Triangle Inequality",
+   "url": "https://mathworld.wolfram.com/TriangleInequality.html",
+   "read": "full text",
+   "sha256": "65df3de80ce66e03420d3e1f71a83f0f3b40de4356b797c85640fe76f93f3d0e",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Let x and y be vectors. Then the triangle inequality is given by |x|-|y|<=|x+y|<=|x|+|y|."
+    }
+   ]
+  }
+ ]
+}

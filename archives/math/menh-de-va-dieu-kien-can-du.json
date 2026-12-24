@@ -1,0 +1,123 @@
+{
+ "lesson": "menh-de-va-dieu-kien-can-du",
+ "title": {
+  "vi": "Mệnh đề và điều kiện cần, đủ",
+  "en": "Necessary and sufficient conditions"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Một kéo theo chỉ sai khi tiền đề đúng và kết luận sai. Đảo chiều tạo mệnh đề mới.",
+   "en": "An implication fails only with a true premise and false conclusion. Reversing it creates a different claim.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$P\\Rightarrow Q\\equiv\\neg P\\lor Q$",
+   "en": "$P\\Rightarrow Q\\equiv\\neg P\\lor Q$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Book of Proof",
+   "authors": [
+    "Richard Hammack"
+   ],
+   "year": 2018,
+   "url": "https://richardhammack.github.io/BookOfProof/Main.pdf",
+   "read": "full text",
+   "license": "CC BY-NC-ND 4.0",
+   "sha256": "d36cba06e72a00e8646b7472acb9390a0de71fac2ce2e2582a6871e04d5407c7",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "There is only one way this promise can be broken (i.e., be false), namely if P is true but Q is false.",
+     "page": 55
+    }
+   ]
+  },
+  {
+   "type": "book",
+   "title": "Mathematics for Computer Science",
+   "authors": [
+    "Eric Lehman",
+    "F. Thomson Leighton",
+    "Albert R. Meyer"
+   ],
+   "year": 2018,
+   "url": "https://courses.csail.mit.edu/6.042/spring18/mcs.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "9d830266e4889d9913e6d1d939c0106bd1715adb9280ae987355dcbcbf6312ae",
+   "copy": "library/books/courses-csail-mit-edu-6-042-spring18-mcs.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "P IMPLIES Q is not sound: if P is assigned T and Q is assigned F, then the antecedent is true and the consequent is not.",
+     "page": 18
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "2.4 Truth Tables for the Conditional and Biconditional - Contemporary Mathematics",
+   "url": "https://openstax.org/books/contemporary-mathematics/pages/2-4-truth-tables-for-the-conditional-and-biconditional",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "a3e3ffba43fdb7cb762aff3779b57ce623943d2d5019cf0b6c4792a95ea17a37",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Notice that the only time the conditional statement, p→q, is false is when the hypothesis, p , is true and the conclusion, q , is false."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "2.5 Equivalent Statements - Contemporary Mathematics",
+   "url": "https://openstax.org/books/contemporary-mathematics/pages/2-5-equivalent-statements",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "653fb4aa7c6c8ec2810723966bea8867bfeab6d1e80de5e81708612e26a8cd9f",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The converse is if q then p , and it is formed by interchanging the hypothesis and the conclusion."
+    },
+    {
+     "point": 2,
+     "quote": "Because the last column is true for every entry, the biconditional is valid and the statement p→q is logically equivalent to the statement ~p∨q ."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Converse",
+   "url": "https://mathworld.wolfram.com/Converse.html",
+   "read": "full text",
+   "sha256": "30df4363cec520d327510ac5ea04f39e150594ba2f687bfa7226047c2b014309",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Given the statement \"if P , then Q ,\" or P=>Q , the converse is \"if Q , then P .\""
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "The Logic of Conditionals (Stanford Encyclopedia of Philosophy)",
+   "url": "https://plato.stanford.edu/entries/logic-conditionals/",
+   "read": "full text",
+   "sha256": "d8d7a1455a36d15f39f1d6b8908f9fd872ce21c9126e81bb5cfc9ce9749e2938",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "all agree that a conditional is false if its antecedent is true and its consequent is false."
+    }
+   ]
+  }
+ ]
+}

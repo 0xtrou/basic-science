@@ -1,0 +1,101 @@
+{
+ "lesson": "vi-sinh-vat-va-mien-dich",
+ "title": {
+  "vi": "Vi sinh vật, virut và miễn dịch",
+  "en": "Microbes, viruses and immunity"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Vi khuẩn là tế bào nhân sơ, phân đôi khoảng mỗi $20\\,\\text{phút}$ khi điều kiện thuận lợi, nên số lượng tăng theo cấp số nhân.",
+   "en": "Bacteria are prokaryotic cells that divide about every $20\\,\\mathrm{min}$ under good conditions, so their numbers grow exponentially.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Virut không phải tế bào: chỉ có lõi axit nuclêic và vỏ prôtêin, nhỏ hơn vi khuẩn nhiều lần, và phải dùng bộ máy của tế bào chủ để nhân lên.",
+   "en": "A virus is not a cell: it has only a nucleic-acid core inside a protein coat, is many times smaller than a bacterium, and copies itself using its host cell's machinery.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Cơ thể có ba lớp phòng thủ: da và niêm mạc, miễn dịch không đặc hiệu, và miễn dịch đặc hiệu nhờ kháng thể do tế bào lympho B tiết ra.",
+   "en": "The body has three lines of defence: skin and mucous membranes, non-specific immunity, and specific immunity, in which B lymphocytes release antibodies.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Vắc xin cho hệ miễn dịch làm quen với mầm bệnh trước, nên khi gặp mầm thật, cơ thể phản ứng nhanh và mạnh hơn.",
+   "en": "A vaccine lets the immune system learn the pathogen in advance, so it responds faster and more strongly to the real one.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "6.1 Viruses - Microbiology",
+   "url": "https://openstax.org/books/microbiology/pages/6-1-viruses",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "54e59181555faf407f47eb4713207d9313921aab65d946b3e73ad43d73d1d151",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The genome of a virus enters a host cell and directs the production of the viral components, proteins and nucleic acids, needed to form new virus particles called virions."
+    },
+    {
+     "point": 2,
+     "quote": "As a result of continuing research into the nature of viruses, we now know they consist of a nucleic acid (either RNA or DNA, but never both) surrounded by a protein coat called a capsid (see Figure 6.5)."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "18.4 B Lymphocytes and Humoral Immunity - Microbiology",
+   "url": "https://openstax.org/books/microbiology/pages/18-4-b-lymphocytes-and-humoral-immunity",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "fae8c9f6ae655ff2f92da29dac5cffe396cfcf76050ea90625a79d1dfc3cce81",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "Humoral immunity refers to mechanisms of the adaptive immune defenses that are mediated by antibodies secreted by B lymphocytes, or B cells."
+    },
+    {
+     "point": 4,
+     "quote": "During the primary response, some of the cloned B cells are differentiated into memory B cells programmed to respond to subsequent exposures."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "18.5 Vaccines - Microbiology",
+   "url": "https://openstax.org/books/microbiology/pages/18-5-vaccines",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "9b63d8de5533f0924abd9dfe7d5c26a10b8e3432386d3bb527a7fcd242a11323",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "For a vaccine to provide protection against a disease, it must expose an individual to pathogen-specific antigens that will stimulate a protective adaptive immune response."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "THE GROWTH OF BACTERIAL CULTURES",
+   "authors": [
+    "Jacques Monod"
+   ],
+   "year": 1949,
+   "container": "Annual Review of Microbiology",
+   "volume": "3",
+   "issue": "1",
+   "pages": "371-394",
+   "url": "https://doi.org/10.1146/annurev.mi.03.100149.002103",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

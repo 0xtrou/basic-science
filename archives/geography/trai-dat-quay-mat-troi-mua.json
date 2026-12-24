@@ -1,0 +1,85 @@
+{
+ "lesson": "trai-dat-quay-mat-troi-mua",
+ "title": {
+  "vi": "Độ nghiêng trục Trái Đất và bốn mùa",
+  "en": "Earth's axial tilt and the seasons"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Trục tự quay của Trái Đất nghiêng **$23.44^\\circ$** so với pháp tuyến mặt phẳng quỹ đạo và luôn chỉ về cùng một hướng khi quay quanh Mặt Trời, khiến hai bán cầu lần lượt ngả về phía Mặt Trời trong năm.",
+   "en": "Earth's spin axis tilts **$23.44^\\circ$** from the orbital perpendicular and points in the same direction all year, so the Northern and Southern Hemispheres take turns leaning toward the Sun.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "**Xích vĩ Mặt Trời** $\\delta$ là vĩ độ nơi tia nắng chiếu thẳng góc $90^\\circ$ lúc giữa trưa; nó dao động đều trong năm từ $-23.44^\\circ$ (Đông chí) qua $0^\\circ$ (Xuân phân, Thu phân) đến $+23.44^\\circ$ (Hạ chí).",
+   "en": "**Solar declination** $\\delta$ is the latitude where the noon Sun stands directly overhead; it shifts through the year from $-23.44^\\circ$ (December solstice) through $0^\\circ$ (equinoxes) to $+23.44^\\circ$ (June solstice).",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Độ cao Mặt Trời lúc giữa trưa (góc đo từ đường chân trời lên Mặt Trời) tại vĩ độ $\\varphi$ là $\\alpha = 90^\\circ - \\lvert\\varphi - \\delta\\rvert$.",
+   "en": "The noon Sun's altitude above the horizon at latitude $\\varphi$ is $\\alpha = 90^\\circ - \\lvert\\varphi - \\delta\\rvert$.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Mô hình tương tác lấy ví dụ ở vĩ độ ôn đới **$\\varphi = 40^\\circ\\mathrm{N}$** (tương đương Bắc Kinh, Madrid hay New York); còn tại Hà Nội nhiệt đới ($\\varphi \\approx 21^\\circ\\mathrm{N}$), Mặt Trời lên thẳng đỉnh đầu ($\\alpha = 90^\\circ$) tới hai lần mỗi năm.",
+   "en": "The interactive model uses a temperate example at **$\\varphi = 40^\\circ\\mathrm{N}$** (like Beijing, Madrid or New York); in tropical Hanoi ($\\varphi \\approx 21^\\circ\\mathrm{N}$), the Sun passes directly overhead ($\\alpha = 90^\\circ$) twice a year.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "4.2 The Seasons - Astronomy 2e",
+   "url": "https://openstax.org/books/astronomy-2e/pages/4-2-the-seasons",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "6b52cbd167bffd4b1af28a963f5aa182a7dce1cbceb481c21f0303ce58091dfc",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Note that our axis continues to point the same direction in the sky throughout the year."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "What Causes the Seasons? | NASA Space Place – NASA Science for Kids",
+   "url": "https://spaceplace.nasa.gov/seasons/en/",
+   "read": "full text",
+   "license": "US government work, public domain",
+   "sha256": "4a8fc665d23d03803e44a35dce0e9b65f73a0bff2fe5fcaead6f760163598a01",
+   "copy": "library/spaceplace-nasa-gov/spaceplace-nasa-gov-seasons-en.txt",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "As Earth orbits the Sun, its tilted axis always points in the same direction."
+    },
+    {
+     "point": 1,
+     "quote": "It is winter in December in the Northern Hemisphere, because that is when it is the South Pole's turn to be tilted toward the Sun."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Insolation values for the climate of the last 10 million years",
+   "authors": [
+    "A. Berger",
+    "M.F. Loutre"
+   ],
+   "year": 1991,
+   "container": "Quaternary Science Reviews",
+   "volume": "10",
+   "issue": "4",
+   "pages": "297-317",
+   "url": "https://doi.org/10.1016/0277-3791(91)90033-q",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

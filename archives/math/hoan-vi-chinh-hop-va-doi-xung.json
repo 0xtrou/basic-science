@@ -1,0 +1,79 @@
+{
+ "lesson": "hoan-vi-chinh-hop-va-doi-xung",
+ "title": {
+  "vi": "Hoán vị, chỉnh hợp và đối xứng",
+  "en": "Permutations and symmetry"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Chỉnh hợp $P(n,k)$ đếm cách xếp có thứ tự $k$ phần tử từ $n$ phần tử không lặp. Khi một phép đối xứng (như xoay bàn tròn) gộp đúng $n$ cách xếp giống nhau thành một, ta chia cho $n$ để khử lặp.",
+   "en": "A permutation $P(n,k)$ counts ordered selections of $k$ distinct items from $n$. When symmetry (like rotating a round table) makes $n$ arrangements identical, dividing by $n$ removes the overcounting.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$P(n,k)=\\frac{n!}{(n-k)!}$",
+   "en": "$P(n,k)=\\frac{n!}{(n-k)!}$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Book of Proof",
+   "authors": [
+    "Richard Hammack"
+   ],
+   "year": 2018,
+   "url": "https://richardhammack.github.io/BookOfProof/Main.pdf",
+   "read": "full text",
+   "license": "CC BY-NC-ND 4.0",
+   "sha256": "d36cba06e72a00e8646b7472acb9390a0de71fac2ce2e2582a6871e04d5407c7",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Fact 3.4 A k-permutation of an n-element set is a non-repetitive length- k list made from elements of the set.",
+     "page": 95
+    },
+    {
+     "point": 2,
+     "quote": "The number of k-permutations of an n-element set is denoted P(n, k), and P(n, k) = n(n − 1)(n − 2) · · · (n − k + 1).",
+     "page": 95
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "7.2 Permutations - Contemporary Mathematics",
+   "url": "https://openstax.org/books/contemporary-mathematics/pages/7-2-permutations",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "7ac7f20c7899743b321776ebd422409ab87fdb826ad123704cbef799944fc9cb",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A permutation is an ordered list of objects taken from a given population."
+    },
+    {
+     "point": 1,
+     "quote": "The list cannot contain any repeated items."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Circular Permutation",
+   "url": "https://mathworld.wolfram.com/CircularPermutation.html",
+   "read": "full text",
+   "sha256": "804382443fab48ed545dd91986096955094befe30f3ddfd431327c75519f60d0",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The number is (n-1)! instead of the usual factorial n! since all cyclic permutations of objects are equivalent because the circle can be rotated."
+    }
+   ]
+  }
+ ]
+}

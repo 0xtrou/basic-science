@@ -1,0 +1,66 @@
+{
+ "lesson": "hieu-ung-duong-ham",
+ "title": {
+  "vi": "Hiệu ứng đường hầm lượng tử",
+  "en": "Quantum tunnelling"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Một quả bóng lăn lên dốc cao hơn năng lượng của nó chắc chắn sẽ quay ngược lại, nhưng sóng lượng tử không dừng đột ngột tại bức tường thế $V > E$ mà thấm sâu vào trong và suy giảm nhanh theo hàm mũ.",
+   "en": "A rolling ball always bounces back from a hill higher than its energy, but a quantum wave does not stop dead at a barrier ($V > E$) — it leaks inside and decays exponentially.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Tốc độ suy giảm biên độ bên trong hàng rào bề dày $L$ phụ thuộc vào hệ số $\\kappa = \\frac{\\sqrt{2m(V - E)}}{\\hbar}$: rào càng cao hoặc hạt càng nặng thì $\\kappa$ càng lớn.",
+   "en": "The wave's decay rate inside a barrier of thickness $L$ is set by $\\kappa = \\frac{\\sqrt{2m(V - E)}}{\\hbar}$: higher barriers or heavier particles give a larger $\\kappa$.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Mật độ xác suất của thành phần sóng suy giảm tỉ lệ với bình phương biên độ: $\\frac{\\rho_-(L)}{\\rho_-(0)} = e^{-2\\kappa L}$ (cũng là xấp xỉ cho xác suất xuyên hầm $T \\approx e^{-2\\kappa L}$ với rào đủ dày).",
+   "en": "The decaying wave's probability density falls as squared amplitude: $\\frac{\\rho_-(L)}{\\rho_-(0)} = e^{-2\\kappa L}$ (which also estimates the tunneling probability $T \\approx e^{-2\\kappa L}$ for thick barriers).",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Vì nằm trong hàm mũ, chỉ cần tăng bề dày $L$ thêm một chút cỡ một phần mười nanômét cũng đủ làm dòng xuyên hầm sụt giảm gần mười lần.",
+   "en": "Because $L$ sits inside an exponential, widening a gap by just a tenth of a nanometre can cut tunneling current by nearly tenfold.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "7.6 The Quantum Tunneling of Particles through Potential Barriers - University Physics Volume 3",
+   "url": "https://openstax.org/books/university-physics-volume-3/pages/7-6-the-quantum-tunneling-of-particles-through-potential-barriers",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "c20b656cfd5d6c00edbb2b44cbbb997307ed04f063e0c5628808d3bea07a37bb",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "It decays exponentially in the region between x=0 and x=L, and is labeled psi sub I I in this region."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Surface imaging by scanning tunneling microscopy",
+   "authors": [
+    "G. Binnig",
+    "H. Rohrer"
+   ],
+   "year": 1983,
+   "container": "Ultramicroscopy",
+   "volume": "11",
+   "issue": "2-3",
+   "pages": "157-160",
+   "url": "https://doi.org/10.1016/0304-3991(83)90231-0",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

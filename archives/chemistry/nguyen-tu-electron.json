@@ -1,0 +1,152 @@
+{
+ "lesson": "nguyen-tu-electron",
+ "title": {
+  "vi": "Nguyên tử, lớp vỏ electron và ion",
+  "en": "Atoms, electron shells and ions"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Nguyên tử gồm hạt nhân (proton mang điện dương, thường kèm nơtron không mang điện) và lớp vỏ gồm các electron mang điện âm.",
+   "en": "An atom consists of a nucleus (positively charged protons, usually with neutral neutrons) surrounded by negatively charged electrons.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Nguyên tử trung hòa về điện vì số proton bằng số electron; số proton $Z$ quyết định tên nguyên tố ($Z = 11$ là natri, $Z = 17$ là clo).",
+   "en": "An atom is electrically neutral because protons equal electrons; the proton number $Z$ defines the element ($Z = 11$ is sodium, $Z = 17$ is chlorine).",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Lớp electron thứ $n$ chứa tối đa $2n^2$ electron ($2, 8, 18, \\dots$); riêng với 18 nguyên tố đầu, lớp 3 điền đến 8 trước khi bắt đầu sang lớp 4.",
+   "en": "Shell $n$ holds at most $2n^2$ electrons ($2, 8, 18, \\dots$); for the first 18 elements, shell 3 fills to 8 before shell 4 begins.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Số electron lớp ngoài cùng quyết định tính chất hóa học; nguyên tử mất hay nhận electron sẽ trở thành ion mang điện.",
+   "en": "The outer-shell electrons govern chemical behaviour; losing or gaining electrons turns an atom into a charged ion.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "2.3 Atomic Structure and Symbolism - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "d77b84d82f759125c2f04d049892f97850be1e2e33c61d670bf22621987e2ca1",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "It was learned that an atom contains a very small nucleus composed of positively charged protons and uncharged neutrons, surrounded by a much larger volume of space containing negatively charged electrons."
+    },
+    {
+     "point": 2,
+     "quote": "A neutral atom must contain the same number of positive and negative charges, so the number of protons equals the number of electrons."
+    },
+    {
+     "point": 2,
+     "quote": "The number of protons in the nucleus of an atom is its atomic number (Z). This is the defining trait of an element: Its value determines the identity of the atom."
+    },
+    {
+     "point": 4,
+     "quote": "An atom that gains one or more electrons will exhibit a negative charge and is called an anion."
+    },
+    {
+     "point": 4,
+     "quote": "Positively charged atoms called cations are formed when an atom loses one or more electrons."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "6.4 Electronic Structure of Atoms (Electron Configurations) - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "4c703b8a0c8c041e3e0ad04c78e9cc1b9f6f3e1a1987f67f8036a5ad1f322e08",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "Because they are in the outer shells of an atom, valence electrons play the most important role in chemical reactions."
+    },
+    {
+     "point": 4,
+     "quote": "Ions are formed when atoms gain or lose electrons."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "7.1 Ionic Bonding - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/7-1-ionic-bonding",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "f3702d6ad72d6a38367a21b086b1bb874db05a1fc91a658d983fc7bcd94ea8ea",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "A cation (a positive ion) forms when a neutral atom loses one or more electrons from its valence shell, and an anion (a negative ion) forms when a neutral atom gains one or more electrons in its valence shell."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "LXXIX.\nThe scattering of α and β particles by matter and the structure of the atom",
+   "authors": [
+    "E. Rutherford"
+   ],
+   "year": 1911,
+   "container": "The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science",
+   "volume": "21",
+   "issue": "125",
+   "pages": "669-688",
+   "url": "https://doi.org/10.1080/14786440508637080",
+   "read": "full text",
+   "textUrl": "https://archive.org/download/crossref-pre-1923-scholarly-works/10.1080%252F14786440308635106.zip/10.1080%252F14786440508637080.pdf",
+   "license": "public-domain",
+   "sha256": "82ba9e28deb02592ca821523e94027e1ef94f845c362a5c9a378a4e1ef0b45c6",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "XCIII.\nThe high-frequency spectra of the elements",
+   "authors": [
+    "H.G.J. Moseley"
+   ],
+   "year": 1913,
+   "container": "The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science",
+   "volume": "26",
+   "issue": "156",
+   "pages": "1024-1034",
+   "url": "https://doi.org/10.1080/14786441308635052",
+   "read": "full text",
+   "textUrl": "https://archive.org/download/crossref-pre-1923-scholarly-works/10.1080%252F14786441108637173.zip/10.1080%252F14786441308635052.pdf",
+   "license": "public-domain",
+   "sha256": "147e209ac673a096994250f490950a79d7326a9ef2514d856e96a37b4d18b173",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "I.\nOn the constitution of atoms and molecules",
+   "authors": [
+    "N. Bohr"
+   ],
+   "year": 1913,
+   "container": "The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science",
+   "volume": "26",
+   "issue": "151",
+   "pages": "1-25",
+   "url": "https://doi.org/10.1080/14786441308634955",
+   "read": "full text",
+   "textUrl": "https://archive.org/download/crossref-pre-1923-scholarly-works/10.1080%252F14786441108637173.zip/10.1080%252F14786441308634955.pdf",
+   "license": "public-domain",
+   "sha256": "bb3d739cd9487daf973324a4a3d55833a68da98b945dbde5cdd316b0d50d7ca1",
+   "evidence": []
+  }
+ ]
+}

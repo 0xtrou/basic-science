@@ -1,0 +1,68 @@
+{
+ "lesson": "ellipse-va-tieu-diem",
+ "title": {
+  "vi": "Ellipse và tiêu điểm",
+  "en": "Ellipses and foci"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Giữ tổng khoảng cách tới hai tiêu điểm cố định. Tại đỉnh trục nhỏ, định lý Pythagoras xác định tiêu cự.",
+   "en": "Fix the sum of distances to two foci. At a minor-axis vertex Pythagoras determines the focal distance.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$a\\ge b>0:\\quad PF_1+PF_2=2a,\\quad c^2=a^2-b^2$",
+   "en": "$a\\ge b>0:\\quad PF_1+PF_2=2a,\\quad c^2=a^2-b^2$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "7.5 Conic Sections - Calculus Volume 2",
+   "url": "https://openstax.org/books/calculus-volume-2/pages/7-5-conic-sections",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "769ad7d81004a6d0edcf702586a98192ff55664d13a9099aeca2830717b72978",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "An ellipse is the set of all points for which the sum of their distances from two fixed points (the foci) is constant."
+    },
+    {
+     "point": 2,
+     "quote": "and the foci are located at (h±c,k), where c2=a2−b2."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Ellipse",
+   "url": "https://mathworld.wolfram.com/Ellipse.html",
+   "read": "full text",
+   "sha256": "f7db7f6b9277872cc46f8fa2eae00ca95cf9e03ba34f6a6d67589aa039b49932",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "An ellipse is a curve that is the locus of all points in the plane the sum of whose distances r_1 and r_2 from two fixed points F_1 and F_2 (the foci) separated by a distance of 2c is a given positive constant"
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Ellipse - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Ellipse",
+   "read": "full text",
+   "sha256": "78f75f4654bc0ad71f6dc06abca8da6e705c54bd1bd00a9122c29bc2125a7c19",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "An ellipse also turns out to be the set of points M of a plane (see Figure 1) for each of which the sum of the distances from two given points F1 and F2 (the foci) is constant and equal to 2a>F1F2."
+    }
+   ]
+  }
+ ]
+}

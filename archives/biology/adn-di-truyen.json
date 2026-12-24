@@ -1,0 +1,167 @@
+{
+ "lesson": "adn-di-truyen",
+ "title": {
+  "vi": "ADN và quy luật di truyền",
+  "en": "DNA and heredity"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "ADN gồm hai mạch xoắn kép chạy ngược chiều nhau, ghép từ bốn loại nuclêôtit theo kí hiệu quốc tế $\\mathrm{A, T, G, C}$ (trong tài liệu tiếng Việt cũ $\\mathrm{C}$ còn viết là $\\mathrm{X}$).",
+   "en": "DNA is a double helix of two antiparallel strands built from four kinds of nucleotide: $\\mathrm{A, T, G, C}$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Nguyên tắc bổ sung giữ hai mạch khớp nhau: $\\mathrm{A=T}$ ($2$ liên kết hiđro) và $\\mathrm{G\\equiv C}$ ($3$ liên kết hiđro).",
+   "en": "Complementary base pairing locks the two strands together: $\\mathrm{A=T}$ ($2$ hydrogen bonds) and $\\mathrm{G\\equiv C}$ ($3$ hydrogen bonds).",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Khi nhân đôi, hai mạch tách ra và mỗi mạch làm khuôn lắp mạch mới bổ sung, tạo hai phân tử ADN giống hệt nhau (mỗi phân tử giữ một mạch cũ).",
+   "en": "During replication, the strands unzip and each templates a new complementary strand, producing two identical DNAs (each keeping one original strand).",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Gen là đoạn ADN mã hóa pôlipeptit hoặc ARN; ADN cuộn với prôtêin thành nhiễm sắc thể ($46$ chiếc ở tế bào người).",
+   "en": "A gene is a stretch of DNA encoding a polypeptide or RNA; DNA wound with proteins forms chromosomes ($46$ in a human body cell).",
+   "kind": "general"
+  },
+  {
+   "n": 5,
+   "vi": "Trong phép lai một cặp tính trạng của Menđen ($A$ trội hoàn toàn so với $a$), $Aa \\times Aa \\to 1\\,AA : 2\\,Aa : 1\\,aa$, cho tỉ lệ kiểu hình $3:1$.",
+   "en": "In Mendel's single-trait cross ($A$ completely dominant over $a$), $Aa \\times Aa \\to 1\\,AA : 2\\,Aa : 1\\,aa$, giving a $3:1$ phenotype ratio.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "14.2 DNA Structure and Sequencing - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "a2c41d8d26f727d34d12b9441217b19ccb5be8a569dc057b04119b6e435617f3",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Watson and Crick proposed that DNA is made up of two strands that are twisted around each other to form a right-handed helix."
+    },
+    {
+     "point": 1,
+     "quote": "The two strands are anti-parallel in nature; that is, the 3' end of one strand faces the 5' end of the other strand."
+    },
+    {
+     "point": 2,
+     "quote": "The base pairs are stabilized by hydrogen bonds: adenine and thymine form two hydrogen bonds and cytosine and guanine form three hydrogen bonds."
+    },
+    {
+     "point": 4,
+     "quote": "At the most basic level, DNA is wrapped around proteins known as histones to form structures called nucleosomes."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "14.3 Basics of DNA Replication - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/14-3-basics-of-dna-replication",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "eaf1cca5ad7290acbf764dc277c700201a16f60d82c271b2e65d55d52aaf4a72",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "The double-helix model suggests that the two strands of the double helix separate during replication, and each strand serves as a template from which the new complementary strand is copied."
+    },
+    {
+     "point": 3,
+     "quote": "When two daughter DNA copies are formed, they have the same sequence and are divided equally into the two daughter cells."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "12.1 Mendel’s Experiments and the Laws of Probability - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "d65a59ec8d2cff1597fdd3b9cd9b03c70c729bb71067e1ef34abdd1d19cfeb88",
+   "evidence": [
+    {
+     "point": 5,
+     "quote": "The resulting hybrids in the F1 generation all had violet flowers. In the F2 generation, approximately three quarters of the plants had violet flowers, and one quarter had white flowers."
+    },
+    {
+     "point": 5,
+     "quote": "This was a ratio of 3.15 violet flowers per one white flower, or approximately 3:1."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Molecular Configuration in Sodium Thymonucleate",
+   "authors": [
+    "ROSALIND E. FRANKLIN",
+    "R. G. GOSLING"
+   ],
+   "year": 1953,
+   "container": "Nature",
+   "volume": "171",
+   "issue": "4356",
+   "pages": "740-741",
+   "url": "https://doi.org/10.1038/171740a0",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid",
+   "authors": [
+    "J. D. WATSON",
+    "F. H. C. CRICK"
+   ],
+   "year": 1953,
+   "container": "Nature",
+   "volume": "171",
+   "issue": "4356",
+   "pages": "737-738",
+   "url": "https://doi.org/10.1038/171737a0",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "The Chromosome Number of Man",
+   "authors": [
+    "Joe Hin Tjio",
+    "Albert Levan"
+   ],
+   "year": 1956,
+   "container": "Problems of Birth Defects",
+   "pages": "112-118",
+   "url": "https://doi.org/10.1007/978-94-011-6621-8_13",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "The replication of DNA in\nEscherichia coli",
+   "authors": [
+    "Matthew Meselson",
+    "Franklin W. Stahl"
+   ],
+   "year": 1958,
+   "container": "Proceedings of the National Academy of Sciences",
+   "volume": "44",
+   "issue": "7",
+   "pages": "671-682",
+   "url": "https://doi.org/10.1073/pnas.44.7.671",
+   "read": "abstract",
+   "sha256": "63f9c6f04ea12e5c947d3f0c9eda59c270f94dbdd1449fcb0bfb8dda268d29ba",
+   "evidence": []
+  }
+ ]
+}

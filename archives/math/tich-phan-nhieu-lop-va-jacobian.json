@@ -1,0 +1,86 @@
+{
+ "lesson": "tich-phan-nhieu-lop-va-jacobian",
+ "title": {
+  "vi": "Tích phân nhiều lớp và Jacobian",
+  "en": "Multiple integrals and Jacobians"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Khi đổi hệ tọa độ trong tích phân bội, phần tử diện tích hay thể tích bị co giãn cục bộ theo trị tuyệt đối định thức ma trận Jacobi. Trong tọa độ cực $(r,\\theta)$, hệ số giãn chính là $r$.",
+   "en": "Changing coordinates in a multiple integral stretches or shrinks local area or volume by the absolute value of the Jacobian determinant. In polar coordinates $(r,\\theta)$, this scaling factor is $r$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$x=r\\cos\\theta,\\ y=r\\sin\\theta\\Rightarrow dA=r\\,dr\\,d\\theta$",
+   "en": "$x=r\\cos\\theta,\\ y=r\\sin\\theta\\Rightarrow dA=r\\,dr\\,d\\theta$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "5.3 Double Integrals in Polar Coordinates - Calculus Volume 3",
+   "url": "https://openstax.org/books/calculus-volume-3/pages/5-3-double-integrals-in-polar-coordinates",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "515a519374a005c37133cda60d47b9f197deea50659e1a3b32f2f4cc37e7864e",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Notice that the expression for dA is replaced by rdrdθ when working in polar coordinates."
+    },
+    {
+     "point": 2,
+     "quote": "When the function f is given in terms of x and y, using x=rcosθ,y=rsinθ,anddA=rdrdθ changes it to"
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "5.7 Change of Variables in Multiple Integrals - Calculus Volume 3",
+   "url": "https://openstax.org/books/calculus-volume-3/pages/5-7-change-of-variables-in-multiple-integrals",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "a5e72c7ce4093c0a742b9975e63d1db9b55f89e134c48ced3f813ed2b3516ec4",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "We know that r≥0, so |J(r,θ,z)|=r. Then the triple integral is"
+    },
+    {
+     "point": 2,
+     "quote": "The transformation in the example is T(r,θ)=(rcosθ,rsinθ) where x=rcosθ and y=rsinθ."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Polar Coordinates",
+   "url": "https://mathworld.wolfram.com/PolarCoordinates.html",
+   "read": "full text",
+   "sha256": "ce8b4ad828746ac5f4cf0b96699b8d72daa02bc1e5bd38026917843052a37ea0",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "and, using the usual convention r>=0 , the area element by dA=rdrdtheta."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Jacobian - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Jacobian",
+   "read": "full text",
+   "sha256": "f60400f75fcad645e30e9524d1bb7015c1562f2a228f3fcaa17d4ec2f03f6368",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "the absolute value of the Jacobian determinant gives the infinitesimal dilatation of the volume element in passing from the variables x1,…,xn to the variables f1,…,fn."
+    }
+   ]
+  }
+ ]
+}

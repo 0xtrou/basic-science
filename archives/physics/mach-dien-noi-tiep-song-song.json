@@ -1,0 +1,147 @@
+{
+ "lesson": "mach-dien-noi-tiep-song-song",
+ "title": {
+  "vi": "Mạch điện nối tiếp và song song",
+  "en": "Series and parallel circuits"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Mạch nối tiếp là một đường đi duy nhất: cùng một dòng điện qua mọi phần tử và $R = R_1 + R_2$. Hỏng một chỗ là cả mạch tắt.",
+   "en": "A series circuit is one path: the same current flows through every element and $R = R_1 + R_2$. A break anywhere switches the whole circuit off.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Mạch song song có các nhánh cùng hiệu điện thế; $\\dfrac{1}{R} = \\dfrac{1}{R_1} + \\dfrac{1}{R_2}$, nên điện trở tương đương luôn nhỏ hơn điện trở nhỏ nhất trong các nhánh.",
+   "en": "A parallel circuit has branches at the same voltage; $\\dfrac{1}{R} = \\dfrac{1}{R_1} + \\dfrac{1}{R_2}$, so the equivalent resistance is always smaller than the smallest branch.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Nhà ta mắc song song vì mỗi đồ dùng cần đủ $220\\,\\mathrm{V}$ và hoạt động độc lập: tắt một bóng không làm các bóng khác tắt.",
+   "en": "Homes wire appliances in parallel because each needs the full $220\\,\\mathrm{V}$ and must work independently: switching one bulb off does not switch the others off.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Công suất điện là $P = UI = I^2 R = U^2/R$. Trên cùng hiệu điện thế $220\\,\\mathrm{V}$, thiết bị công suất lớn có điện trở nhỏ.",
+   "en": "Electrical power is $P = UI = I^2 R = U^2/R$. At the same $220\\,\\mathrm{V}$, a higher-power appliance has a lower resistance.",
+   "kind": "general"
+  },
+  {
+   "n": 5,
+   "vi": "Dòng điện qua điện trở tỏa nhiệt $Q = I^2 R t$. Dây quá nhỏ gặp tải lớn sẽ nóng và có thể cháy, nên cầu chì và aptomat được đặt để ngắt mạch.",
+   "en": "Current through a resistor releases heat $Q = I^2 R t$. A wire too thin for a large load overheats and may catch fire, which is why fuses and circuit breakers cut the circuit.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "9.5 Electrical Energy and Power - University Physics Volume 2",
+   "url": "https://openstax.org/books/university-physics-volume-2/pages/9-5-electrical-energy-and-power",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "fbe363aa644a8e19e8412de786da984742a3c6553a2cbe83f4e863848644a6bc",
+   "evidence": [
+    {
+     "point": 5,
+     "quote": "As we have seen, when a current is running through a conductor, the kinetic energy of the charge carriers is converted into thermal energy in the conductor."
+    },
+    {
+     "point": 5,
+     "quote": "The wire is designed to heat up and break at the rated current."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "10.2 Resistors in Series and Parallel - University Physics Volume 2",
+   "url": "https://openstax.org/books/university-physics-volume-2/pages/10-2-resistors-in-series-and-parallel",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "a6628d23c2891ba4ed8d32cfa191ca55475b5ab2597cc2e4efa9721e8be97ef3",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Since there is only one path for the charges to flow through, the current is the same through each resistor."
+    },
+    {
+     "point": 1,
+     "quote": "The equivalent resistance of a set of resistors in a series connection is equal to the algebraic sum of the individual resistances."
+    },
+    {
+     "point": 1,
+     "quote": "For example, if several lamps are connected in series and one bulb burns out, all the other lamps go dark."
+    },
+    {
+     "point": 2,
+     "quote": "In the case of a parallel configuration, each resistor has the same potential drop across it, and the currents through each resistor may be different, depending on the resistor."
+    },
+    {
+     "point": 2,
+     "quote": "This relationship results in an equivalent resistance RP that is less than the smallest of the individual resistances."
+    },
+    {
+     "point": 3,
+     "quote": "For example, an automobile’s headlights, radio, and other systems are wired in parallel, so that each subsystem utilizes the full voltage of the source and can operate completely independently."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "10.6 Household Wiring and Electrical Safety - University Physics Volume 2",
+   "url": "https://openstax.org/books/university-physics-volume-2/pages/10-6-household-wiring-and-electrical-safety",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "376122a924ec850141b221f2ccdd5c048c19177d5fec397358ffb6da7b86b815",
+   "evidence": [
+    {
+     "point": 5,
+     "quote": "If either I or RW is too large, the wires overheat. Fuses and circuit breakers are used to limit excessive currents."
+    },
+    {
+     "point": 4,
+     "quote": "As current flows through a wire, the power dissipated in the supply wires is P=I2RW, where RW is the resistance of the wires and I is the current flowing through the wires."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Ueber die Auflösung der Gleichungen, auf welche man bei der Untersuchung der linearen Vertheilung galvanischer Ströme geführt wird",
+   "authors": [
+    "G. Kirchhoff"
+   ],
+   "year": 1847,
+   "container": "Annalen der Physik",
+   "volume": "148",
+   "issue": "12",
+   "pages": "497-508",
+   "url": "https://doi.org/10.1002/andp.18471481202",
+   "read": "abstract",
+   "sha256": "29ba180c4b0953fdc61ed3c6ae1410ef0496f4b5ac01cd0222ae79177bd61ed0",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Students’ understanding of direct current resistive electrical circuits",
+   "authors": [
+    "Paula Vetter Engelhardt",
+    "Robert J. Beichner"
+   ],
+   "year": 2003,
+   "container": "American Journal of Physics",
+   "volume": "72",
+   "issue": "1",
+   "pages": "98-115",
+   "url": "https://doi.org/10.1119/1.1614813",
+   "read": "full text",
+   "textUrl": "https://arxiv.org/pdf/physics/0304040",
+   "license": null,
+   "sha256": "0f168ab2a63640698f01c612d32a10fec6ac7f37b417337b47aad061aeabaccb",
+   "evidence": []
+  }
+ ]
+}

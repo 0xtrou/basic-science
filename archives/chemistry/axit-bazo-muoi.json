@@ -1,0 +1,79 @@
+{
+ "lesson": "axit-bazo-muoi",
+ "title": {
+  "vi": "Axit, bazơ, muối và thang pH",
+  "en": "Acids, bases, salts and the pH scale"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Axit phân li ra ion $\\mathrm{H^+}$ khi tan trong nước (làm quỳ tím hóa đỏ); bazơ tan (kiềm) phân li ra ion $\\mathrm{OH^-}$ (làm quỳ tím hóa xanh).",
+   "en": "An acid releases $\\mathrm{H^+}$ ions in water (turning litmus red); a soluble base (alkali) releases $\\mathrm{OH^-}$ ions (turning litmus blue).",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Khi axit gặp bazơ, ion $\\mathrm{H^+}$ kết hợp với $\\mathrm{OH^-}$ tạo thành nước: $\\mathrm{H^+} + \\mathrm{OH^-} \\to \\mathrm{H_2O}$ (phản ứng trung hòa).",
+   "en": "When an acid meets a base, $\\mathrm{H^+}$ joins $\\mathrm{OH^-}$ to form water: $\\mathrm{H^+} + \\mathrm{OH^-} \\to \\mathrm{H_2O}$ (neutralisation).",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Muối gồm ion kim loại (hoặc $\\mathrm{NH_4^+}$) kết hợp với gốc axit; ví dụ muối ăn $\\mathrm{NaCl}$.",
+   "en": "A salt pairs a metal ion (or $\\mathrm{NH_4^+}$) with an acid radical; for example table salt $\\mathrm{NaCl}$.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Thang $\\mathrm{pH} = -\\log_{10}[\\mathrm{H^+}]$ thường chạy từ $0$ đến $14$ cho dung dịch nước loãng: nhỏ hơn $7$ là axit, bằng $7$ là trung tính (ở $25^\\circ\\mathrm{C}$), lớn hơn $7$ là bazơ.",
+   "en": "The scale $\\mathrm{pH} = -\\log_{10}[\\mathrm{H^+}]$ runs from $0$ to $14$ for common dilute aqueous solutions: below $7$ is acidic, $7$ is neutral (at $25^\\circ\\mathrm{C}$), above $7$ is basic.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "14.1 Brønsted-Lowry Acids and Bases - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/14-1-bronsted-lowry-acids-and-bases",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "8302a5da4e8db07b57ab8ec32eb2f5c173c16781ee09a5e3f37b3d7c04d18329",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The significance of hydrogen was reemphasized in 1884 when Svante Arrhenius defined an acid as a compound that dissolves in water to yield hydrogen cations (now recognized to be hydronium ions) and a base as a compound that dissolves in water to yield hydroxide anions."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "14.2 pH and pOH - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "7cffc7757777307bd5dc90f79d8ba71bab7d067f1904830e37d9dd65672c4d46",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "A solution is neutral if it contains equal concentrations of hydronium and hydroxide ions; acidic if it contains a greater concentration of hydronium ions than hydroxide ions; and basic if it contains a lesser concentration of hydronium ions than hydroxide ions."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "pH and the Henderson-Hasselbalch equation",
+   "authors": [
+    "A.Gorman Hills"
+   ],
+   "year": 1973,
+   "container": "The American Journal of Medicine",
+   "volume": "55",
+   "issue": "2",
+   "pages": "131-133",
+   "url": "https://doi.org/10.1016/0002-9343(73)90160-5",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "lesson": "day-hoat-dong-hoa-hoc",
+ "title": {
+  "vi": "Dãy hoạt động hóa học của kim loại",
+  "en": "The reactivity series of metals"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Dãy hoạt động hóa học xếp kim loại từ mạnh đến yếu về phản ứng hóa học: $\\mathrm{K, Na, Mg, Al, Zn, Fe, Pb, (H), Cu, Ag, Au}$.",
+   "en": "The reactivity series orders metals from most to least chemically reactive: $\\mathrm{K, Na, Mg, Al, Zn, Fe, Pb, (H), Cu, Ag, Au}$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Kim loại đứng trước $\\mathrm{H}$ tác dụng với axit loãng ($\\mathrm{HCl}$, $\\mathrm{H_2SO_4}$ loãng) giải phóng khí $\\mathrm{H_2}$; kim loại đứng sau $\\mathrm{H}$ thì không (riêng $\\mathrm{HNO_3}$ là ngoại lệ có tính oxi hóa mạnh).",
+   "en": "Metals above $\\mathrm{H}$ react with dilute acids ($\\mathrm{HCl}$, dilute $\\mathrm{H_2SO_4}$) releasing $\\mathrm{H_2}$ gas; metals below $\\mathrm{H}$ do not (oxidising acids like $\\mathrm{HNO_3}$ are exceptions).",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Kim loại đứng trước đẩy được kim loại đứng sau ra khỏi dung dịch muối của nó, chẳng hạn $\\mathrm{Fe} + \\mathrm{CuSO_4} \\to \\mathrm{FeSO_4} + \\mathrm{Cu}$.",
+   "en": "A metal higher in the series displaces a lower metal from its salt solution, such as $\\mathrm{Fe} + \\mathrm{CuSO_4} \\to \\mathrm{FeSO_4} + \\mathrm{Cu}$.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Các kim loại kiềm như $\\mathrm{K}$ và $\\mathrm{Na}$ phản ứng mạnh với nước ngay ở nhiệt độ thường nên không dùng để đẩy kim loại khỏi muối.",
+   "en": "Alkali metals such as $\\mathrm{K}$ and $\\mathrm{Na}$ react vigorously with water at room temperature, so they are not used to displace metals from salts.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "4.2 Classifying Chemical Reactions - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "aa407716bc689295fc05acd4a17c0ec51ba191883b93cfa7108e842c90a16d12",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "Single-displacement (replacement) reactions are redox reactions in which an ion in solution is displaced (or replaced) via the oxidation of a metallic element."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "18.1 Periodicity - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/18-1-periodicity",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "56d4f2245c0ea4443f97360a71d84e354242e722c53f13a763075a5220646df9",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Zinc and cadmium have lower reduction potentials than hydrogen, and, like the alkali metals and alkaline earth metals, they will produce hydrogen gas when they react with acids."
+    },
+    {
+     "point": 4,
+     "quote": "The alkali metals all react vigorously with water to form hydrogen gas and a basic solution of the metal hydroxide."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "The activity series of the metals",
+   "authors": [
+    "William F. Kieffer"
+   ],
+   "year": 1950,
+   "container": "Journal of Chemical Education",
+   "volume": "27",
+   "issue": "12",
+   "pages": "659",
+   "url": "https://doi.org/10.1021/ed027p659",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

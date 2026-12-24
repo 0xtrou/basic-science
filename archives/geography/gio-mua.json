@@ -1,0 +1,67 @@
+{
+ "lesson": "gio-mua",
+ "title": {
+  "vi": "Nhiệt dung biển và gió mùa Việt Nam",
+  "en": "Ocean heat capacity and Vietnam's monsoons"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Nhiệt dung thể tích của nước biển rất lớn ($\\rho c \\approx 4.1\\,\\mathrm{MJ/(m^3\\cdot K)}$), đồng thời sóng và dòng chảy trộn nhiệt xuống lớp nước sâu $H$ (hàng chục mét), khiến biển đóng vai trò \"bể đệm nhiệt\" khổng lồ.",
+   "en": "Seawater has a huge volumetric heat capacity ($\\rho c \\approx 4.1\\,\\mathrm{MJ/(m^3\\cdot K)}$), and waves mix heat down through a layer of depth $H$ (tens of metres), turning the ocean into a massive thermal buffer.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Khi mỗi mét vuông mặt biển nhận nhiệt lượng ròng $Q_A$, độ tăng nhiệt độ của lớp trộn sâu $H$ là $\\Delta T = \\frac{Q_A}{\\rho c H}$: lớp nước trộn càng sâu ($H$ lớn) thì nhiệt độ tăng càng ít.",
+   "en": "When each square metre of sea absorbs net heat $Q_A$, a mixed layer of depth $H$ warms by $\\Delta T = \\frac{Q_A}{\\rho c H}$: a deeper mixed layer ($H$) means a much smaller temperature rise.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Đất liền không có sự khuấy trộn như nước nên nắng chỉ đốt nóng một lớp đất đá rất mỏng gần bề mặt (vừa có $\\rho c$ nhỏ hơn, vừa có $H$ nhỏ hơn), khiến **lục địa nóng rất nhanh vào mùa hạ và lạnh rất nhanh vào mùa đông**.",
+   "en": "Solid ground cannot mix like water, so sunlight heats only a thin surface skin (lower $\\rho c$ and much smaller $H$), causing **continents to heat rapidly in summer and chill rapidly in winter**.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Chênh lệch nhiệt độ giữa lục địa châu Á và đại dương tạo ra **gió mùa**: mùa hạ **gió mùa Tây Nam** thổi ẩm từ biển vào đất liền nóng gây mưa lớn; mùa đông **gió mùa Đông Bắc** từ lục địa lạnh thổi ra biển ấm mang rét về miền Bắc Việt Nam.",
+   "en": "This seasonal Asian land–ocean contrast drives the **monsoons**: in summer the **southwest monsoon** brings wet heat from sea to warm land, while in winter the **northeast monsoon** sweeps cool dry air from the chilly continent toward the warmer ocean.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "1.4 Heat Transfer, Specific Heat, and Calorimetry - University Physics Volume 2",
+   "url": "https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "8e950bc1e28059a1b7d324c11a074e98ac01f9266b8d53accaa89082d44caaa8",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "The reason is that water has a greater specific heat than most common substances and thus undergoes a smaller temperature change for a given heat transfer."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Link between the Land–Sea Thermal Contrast and the Asian Summer Monsoon",
+   "authors": [
+    "Zhiyan Zuo",
+    "Kaiwen Zhang"
+   ],
+   "year": 2023,
+   "container": "Journal of Climate",
+   "volume": "36",
+   "issue": "1",
+   "pages": "213-225",
+   "url": "https://doi.org/10.1175/jcli-d-21-0944.1",
+   "read": "abstract",
+   "sha256": "1a08a41131e4883ad0556cbe69a7434b859feda452db662e374d973af8bcbfa9",
+   "evidence": []
+  }
+ ]
+}

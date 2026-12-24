@@ -1,0 +1,213 @@
+{
+ "lesson": "ung-thu",
+ "title": {
+  "vi": "Ung thư",
+  "en": "Cancer"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Ung thư bắt đầu khi một dòng tế bào tích lũy đủ nhiều đột biến ở các gen điều khiển phân bào; đa số ung thư cần vài bước như vậy.",
+   "en": "Cancer starts when one line of cells accumulates enough mutations in genes that control division; most cancers need several such steps.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Gen sinh ung giống chân ga bị kẹt ở vị trí nhấn; gen ức chế khối u giống phanh bị hỏng. Thường cần cả hai loại lỗi để tế bào thoát khỏi kiểm soát.",
+   "en": "An oncogene is like an accelerator stuck down; a tumour-suppressor gene is like failed brakes. Usually both kinds of fault are needed for a cell to escape control.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Trong mô hình của Armitage và Doll, tỉ lệ tăng gần theo lũy thừa $6$ của tuổi: ở tuổi $80$ tỉ lệ gấp $64$ lần tuổi $40$.",
+   "en": "In the Armitage and Doll model, the rate rises roughly as the sixth power of age: at age $80$ it is $64$ times the rate at age $40$.",
+   "kind": "example"
+  },
+  {
+   "n": 4,
+   "vi": "Khối u lành tính thường nằm yên tại chỗ; khối u ác tính xâm lấn mô lân cận và có thể di căn sang nơi khác.",
+   "en": "A benign tumour usually stays in place; a malignant one invades nearby tissue and can spread elsewhere.",
+   "kind": "general"
+  },
+  {
+   "n": 5,
+   "vi": "Các yếu tố đã biết làm tăng nguy cơ gồm khói thuốc lá, tia cực tím và một số virus như HPV. Phần lớn đột biến trong ung thư xảy ra trong đời sống tế bào và không truyền từ cha mẹ.",
+   "en": "Known risk factors include tobacco smoke, ultraviolet light and some viruses such as HPV. Most cancer mutations arise during a cell's life and are not inherited from parents.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "The Causes of Cancer: Quantitative Estimates of Avoidable Risks of Cancer in the United States Today",
+   "authors": [
+    "Richard Doll",
+    "Richard Peto"
+   ],
+   "year": 1981,
+   "container": "JNCI: Journal of the National Cancer Institute",
+   "volume": "66",
+   "issue": "6",
+   "pages": "1192-1308",
+   "url": "https://doi.org/10.1093/jnci/66.6.1192",
+   "read": "abstract",
+   "sha256": "9b010bd490db33e77faa3aedd80f3f974fabc5204aabecf4bdf48cac800e007a",
+   "evidence": [
+    {
+     "point": 5,
+     "quote": "By far the largest reliably known percentage is the 30% of current U.S. cancer deaths that are due to tobacco, although it is possible that some nutritional factor(s) may eventually be found to be of comparable importance."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Papillomaviruses and cancer: from basic studies to clinical application",
+   "authors": [
+    "Harald zur Hausen"
+   ],
+   "year": 2002,
+   "container": "Nature Reviews Cancer",
+   "volume": "2",
+   "issue": "5",
+   "pages": "342-350",
+   "url": "https://doi.org/10.1038/nrc798",
+   "read": "abstract",
+   "sha256": "dcc85d2d6ce87d7c85c2d19ab2d08f7cc2df9b37d6b26445a81213489cf38e7a",
+   "evidence": [
+    {
+     "point": 5,
+     "quote": "Epidemiological studies have underlined that HPVs are the main aetiological factor for cervical cancer."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "microRNA-320a inhibits tumor invasion by targeting neuropilinï¿½1 and is associated with liver metastasis in colorectal cancer",
+   "authors": [
+    "Yulan Liu"
+   ],
+   "year": 2011,
+   "container": "Oncology Reports",
+   "url": "https://doi.org/10.3892/or.2011.1561",
+   "read": "full text",
+   "textUrl": "https://www.spandidos-publications.com/10.3892/or.2011.1561/download",
+   "license": null,
+   "sha256": "6e1c737bfc1b89eff5e8f7c03c1425d7fbb96eacadf04e2daf500f9b0b66d831",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "The formation of liver metastases is a multistep process involving the escape of tumor cells from a primary CRC, intravasation into the systemic circulation, survival during transit in the vasculature, extravasation into the parenchyma of liver tissues, and ultimately the outgrowth of macroscopic liver metastasis formation through proliferation and angiogenesis.",
+     "page": 1
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Cancer Genome Landscapes",
+   "authors": [
+    "Bert Vogelstein",
+    "Nickolas Papadopoulos",
+    "Victor E. Velculescu",
+    "Shibin Zhou",
+    "Luis A. Diaz",
+    "Kenneth W. Kinzler"
+   ],
+   "year": 2013,
+   "container": "Science",
+   "volume": "339",
+   "issue": "6127",
+   "pages": "1546-1558",
+   "url": "https://doi.org/10.1126/science.1235122",
+   "read": "abstract",
+   "sha256": "b739394f6fa86a4939c735a3600bbc26676e5599a90efa24934357106c6bbbf9",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A typical tumor contains two to eight of these \"driver gene\" mutations; the remaining mutations are passengers that confer no selective growth advantage."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "10.4 Cancer and the Cell Cycle - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/10-4-cancer-and-the-cell-cycle",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "4e9513b828ebad729b20f16bf183e1f26c6438a42dcdcd6e893a9e58cc3ed760",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Cells such as these daughter cells quickly accumulate both oncogenes and non-functional tumor-suppressor genes."
+    },
+    {
+     "point": 2,
+     "quote": "Tumor suppressors are similar to brakes in a vehicle: Malfunctioning brakes can contribute to a car crash!"
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "16.7 Cancer and Gene Regulation - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/16-7-cancer-and-gene-regulation",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "b034777bb963ecf25e0aadd91dbc668b8663897664750cfefb895a4416a9b996",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Proto-oncogenes are positive cell-cycle regulators."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "The Nobel Prize in Physiology or Medicine 2008 - NobelPrize.org",
+   "url": "https://www.nobelprize.org/prizes/medicine/2008/summary/",
+   "read": "full text",
+   "sha256": "58f314102e0f6b16155b865d90a4d5f188dd2cde001314fce80a5b173d80be54",
+   "evidence": [
+    {
+     "point": 5,
+     "quote": "The Nobel Prize in Physiology or Medicine 2008 was divided, one half awarded to Harald zur Hausen \"for his discovery of human papilloma viruses causing cervical cancer\", the other half jointly to Françoise Barré-Sinoussi and Luc Montagnier \"for their discovery of human immunodeficiency virus\""
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "The Age Distribution of Cancer and a Multi-stage Theory of Carcinogenesis",
+   "authors": [
+    "P Armitage",
+    "R Doll"
+   ],
+   "year": 1954,
+   "container": "British Journal of Cancer",
+   "volume": "8",
+   "issue": "1",
+   "pages": "1-12",
+   "url": "https://doi.org/10.1038/bjc.1954.1",
+   "read": "full text",
+   "textUrl": "https://europepmc.org/articles/PMC2007940",
+   "license": "cc by",
+   "sha256": "deb05a99c301c4e6e89b0bcf09677883edfd6a01317a619148da247ff8621445",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Hallmarks of Cancer: The Next Generation",
+   "authors": [
+    "Douglas Hanahan",
+    "Robert A. Weinberg"
+   ],
+   "year": 2011,
+   "container": "Cell",
+   "volume": "144",
+   "issue": "5",
+   "pages": "646-674",
+   "url": "https://doi.org/10.1016/j.cell.2011.02.013",
+   "read": "abstract",
+   "sha256": "fec5cb2b7cc2e8ce8c8260bf9e1b21df1f90cafbdb830eb156d0f7b8e4e3886c",
+   "evidence": []
+  }
+ ]
+}

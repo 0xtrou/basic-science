@@ -1,0 +1,57 @@
+{
+ "lesson": "cheo-hoa",
+ "title": {
+  "vi": "Chéo hóa",
+  "en": "Diagonalization"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Ghép đủ vectơ riêng độc lập làm cột ma trận đổi cơ sở. Trong cơ sở mới, lặp phép biến đổi chỉ cần nâng lũy thừa từng trị riêng.",
+   "en": "Use a full independent eigenbasis as columns. Repeated transformation then reduces to scalar powers.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$A=PDP^{-1}\\Rightarrow A^n=PD^nP^{-1}$",
+   "en": "$A=PDP^{-1}\\Rightarrow A^n=PD^nP^{-1}$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Linear Algebra",
+   "authors": [
+    "Jim Hefferon"
+   ],
+   "year": 2020,
+   "url": "https://jheffero.w3.uvm.edu/linearalgebra/book.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "44893828e0f0abe29b8fe7420a4d08ab7766d22d3ce2a4805aece1344e572907",
+   "copy": "library/books/jheffero-w3-uvm-edu-linearalgebra-book.pdf",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Write T for the matrix and ~vn for the vector with components F(n) and F(n − 1) so that ~vn = T n−1~v1 for n ⩾ 1. If we diagonalize T then we have a fast way to compute its powers: where T = PDP−1 then T n = PDn P−1 and the n-th power of the diagonal matrix D is the diagonal matrix whose entries are the n-th powers of the entries of D.",
+     "page": 485
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Diagonalizable Matrix",
+   "url": "https://mathworld.wolfram.com/DiagonalizableMatrix.html",
+   "read": "full text",
+   "sha256": "5f90a934649d555b516d9eba6c30905116199d59280cdc589c1026ba288a0c40",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A diagonalizable matrix over a field F is an n×n matrix A with entries in F that can be written in the form A=PDP^(-1), where D is a diagonal matrix over F with the eigenvalues of A on its diagonal and P is a nonsingular n×n matrix over F whose columns are the eigenvectors corresponding to the eigenvalues in D ."
+    }
+   ]
+  }
+ ]
+}

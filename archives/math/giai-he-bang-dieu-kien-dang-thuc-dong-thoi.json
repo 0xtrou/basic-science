@@ -1,0 +1,23 @@
+{
+ "lesson": "giai-he-bang-dieu-kien-dang-thuc-dong-thoi",
+ "title": {
+  "vi": "Giải hệ bằng điều kiện đẳng thức đồng thời",
+  "en": "Systems and simultaneous equality"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Khi tổng hai biểu thức đạt tổng hai cận trên, cả hai phải đạt cận cùng lúc. Giao các điều kiện rồi thử lại toàn hệ.",
+   "en": "When a sum attains the sum of upper bounds, both bounds must be tight simultaneously. Intersect equality conditions and check the full system.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$x+y=6,\\ xy=9\\Rightarrow (x-y)^2=(x+y)^2-4xy=0$",
+   "en": "$x+y=6,\\ xy=9\\Rightarrow (x-y)^2=(x+y)^2-4xy=0$",
+   "kind": "example"
+  }
+ ],
+ "sources": []
+}

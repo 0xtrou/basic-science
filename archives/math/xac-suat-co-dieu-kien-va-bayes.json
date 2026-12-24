@@ -1,0 +1,92 @@
+{
+ "lesson": "xac-suat-co-dieu-kien-va-bayes",
+ "title": {
+  "vi": "Xác suất có điều kiện và Bayes",
+  "en": "Conditional probability and Bayes"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Định lý Bayes cho phép lật ngược chiều điều kiện: biết độ nhạy của dấu hiệu khi sự kiện xảy ra, ta cập nhật xác suất sự kiện thật dựa trên tỉ lệ nền ban đầu và tổng xác suất phát ra dấu hiệu (gồm cả báo nhầm).",
+   "en": "Bayes’ theorem reverses conditioning: knowing how often a signal fires when an event is true, it updates the event’s probability using both the base rate and the total chance of seeing the signal (including false alarms).",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$P(A\\mid B)=\\frac{P(B\\mid A)P(A)}{P(B)},\\quad P(B)>0$",
+   "en": "$P(A\\mid B)=\\frac{P(B\\mid A)P(A)}{P(B)},\\quad P(B)>0$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Introduction to Probability",
+   "authors": [
+    "Charles M. Grinstead",
+    "J. Laurie Snell"
+   ],
+   "year": 2006,
+   "url": "https://math.dartmouth.edu/~prob/prob/prob.pdf",
+   "read": "full text",
+   "license": "GNU FDL",
+   "sha256": "ab7b082968e2771925b2c1339c87c75677a2a1368fc7db8cc62f5304035bb2be",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Using (4.1), (4.2), and (4.3) yields Bayes’ formula: P (Hi )P (E|Hi ) . P (Hi |E) = Pm k=1 P (Hk )P (E|Hk )",
+     "page": 154
+    }
+   ]
+  },
+  {
+   "type": "book",
+   "title": "Mathematics for Computer Science",
+   "authors": [
+    "Eric Lehman",
+    "F. Thomson Leighton",
+    "Albert R. Meyer"
+   ],
+   "year": 2018,
+   "url": "https://courses.csail.mit.edu/6.042/spring18/mcs.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "9d830266e4889d9913e6d1d939c0106bd1715adb9280ae987355dcbcbf6312ae",
+   "copy": "library/books/courses-csail-mit-edu-6-042-spring18-mcs.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "This in turn leads to a three-event version of Bayes’ Rule in which the probability of event E1 given A is calculated from the “inverse” conditional probabilities of A given E1 , E2 , and E3",
+     "page": 827
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Bayes' Theorem",
+   "url": "https://mathworld.wolfram.com/BayesTheorem.html",
+   "read": "full text",
+   "sha256": "1e50b5cb4996ba9e876585ca1e65b7a4c958c73c579463338cac157467ab6e96",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Bayes' theorem, also called Bayes' rule, expresses a conditional probability in terms of its reverse and the corresponding marginal probabilities."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Bayes formula - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Bayes_formula",
+   "read": "full text",
+   "sha256": "9754e170159b1449cf751d9f3ead7b40c36628780b7eaa98ff65858c90f15819",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A formula with which it is possible to compute a posteriori probabilities of events (or of hypotheses) from a priori probabilities."
+    }
+   ]
+  }
+ ]
+}

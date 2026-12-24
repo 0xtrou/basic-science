@@ -1,0 +1,87 @@
+{
+ "lesson": "dan-so-va-do-thi",
+ "title": {
+  "vi": "Tăng trưởng quần thể, dân số và đô thị hóa",
+  "en": "Population growth and urbanisation"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Khi thức ăn và không gian còn dư dả, quần thể tăng gần theo hàm mũ; nhưng khi đông lên, cạnh tranh tài nguyên tạo ra giới hạn gọi là **sức chứa môi trường** $K$.",
+   "en": "When food and space are plentiful, populations grow nearly exponentially; as crowding rises, resource limits impose a ceiling called **carrying capacity** $K$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Mô hình **tăng trưởng logistic** mô tả đường cong chữ S bằng phương trình $\\frac{dN}{dt} = rN\\left(1 - \\frac{N}{K}\\right)$, trong đó $N$ là số cá thể và $r$ là tốc độ tăng nội tại lúc còn thưa.",
+   "en": "The **logistic growth** model captures this S-curve with $\\frac{dN}{dt} = rN\\left(1 - \\frac{N}{K}\\right)$, where $N$ is population size and $r$ is the intrinsic growth rate when uncrowded.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Ví dụ trong mô hình theo dõi một quần thể khởi đầu $N_0 = 100$, sức chứa $K = 1000$ và $r = 0.06\\,\\mathrm{yr}^{-1}$ ($6\\%$/năm): công thức nghiệm là $N(t) = \\frac{1000}{1 + 9e^{-0.06 t}}$, cho $N(50) \\approx 690.57$.",
+   "en": "Our model tracks a population starting at $N_0 = 100$ with $K = 1000$ and $r = 0.06\\,\\mathrm{yr}^{-1}$ ($6\\%$/yr): the closed form is $N(t) = \\frac{1000}{1 + 9e^{-0.06 t}}$, giving $N(50) \\approx 690.57$.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "**Dân số loài người và đô thị hóa** cũng trải qua quá trình chuyển đổi tương tự: bùng nổ mạnh khi y tế cải thiện và người dân di cư vào thành phố, rồi chậm dần khi mức sinh giảm và áp lực hạ tầng, nhà ở gia tăng.",
+   "en": "**Human population and urbanization** follow a similar transition: rapid growth from better healthcare and rural-to-urban migration, followed by slowing growth as birth rates fall and housing and infrastructure tighten.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "45.3 Environmental Limits to Population Growth - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/45-3-environmental-limits-to-population-growth",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "97fb4f4c64d64e4d4fff7cdbee58547396f68f86711129de13d28e5004c7db74",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Notice that when N is very small, (K-N)/K becomes close to K/K or 1, and the right side of the equation reduces to rmaxN, which means the population is growing exponentially and is not influenced by carrying capacity."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Logistic Equation",
+   "url": "https://mathworld.wolfram.com/LogisticEquation.html",
+   "read": "full text",
+   "sha256": "aa8ddbb19818bf1f98fcb77e085bc784ed4f048957bfa968659ed908296629dd",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The continuous version of the logistic model is described by the differential equation (dN)/(dt)=(rN(K-N))/K, (1) where r is the Malthusian parameter (rate of maximum population growth) and K is the so-called carrying capacity (i.e., the maximum sustainable population)."
+    },
+    {
+     "point": 2,
+     "quote": "The continuous version of the logistic model is described by the differential equation (dN)/(dt)=(rN(K-N))/K, (1) where r is the Malthusian parameter (rate of maximum population growth) and K is the so-called carrying capacity (i.e., the maximum sustainable population)."
+    },
+    {
+     "point": 3,
+     "quote": "Dividing both sides by K and defining x=N/K then gives the differential equation (dx)/(dt)=rx(1-x), (2) which is known as the logistic equation and has solution x(t)=1/(1+(1/(x_0)-1)e^(-rt)), (3) where x_0=x(0)!=0 and the denominator is nonzero."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Simple mathematical models with very complicated dynamics",
+   "authors": [
+    "Robert M. May"
+   ],
+   "year": 1976,
+   "container": "Nature",
+   "volume": "261",
+   "issue": "5560",
+   "pages": "459-467",
+   "url": "https://doi.org/10.1038/261459a0",
+   "read": "abstract",
+   "sha256": "979608733917b6bb9d4f3be0ec4ed90ab116cf6500cf831e1e05d43a8028dee5",
+   "evidence": []
+  }
+ ]
+}

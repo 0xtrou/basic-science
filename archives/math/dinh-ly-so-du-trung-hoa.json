@@ -1,0 +1,37 @@
+{
+ "lesson": "dinh-ly-so-du-trung-hoa",
+ "title": {
+  "vi": "Định lý số dư Trung Hoa",
+  "en": "Chinese remainder theorem"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Khi hai môđun $m_1,m_2$ nguyên tố cùng nhau ($\\gcd(m_1,m_2)=1$), mọi hệ hai điều kiện đồng dư luôn có đúng một lớp nghiệm duy nhất theo môđun tích $m_1m_2$.",
+   "en": "Whenever two moduli $m_1,m_2$ are coprime ($\\gcd(m_1,m_2)=1$), any system of two congruences has a unique solution class modulo their product $m_1m_2$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$x\\equiv 2\\pmod 3,\\quad x\\equiv 3\\pmod 5\\iff x\\equiv 8\\pmod{15}$",
+   "en": "$x\\equiv 2\\pmod 3,\\quad x\\equiv 3\\pmod 5\\iff x\\equiv 8\\pmod{15}$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "Chinese Remainder Theorem",
+   "url": "https://mathworld.wolfram.com/ChineseRemainderTheorem.html",
+   "read": "full text",
+   "sha256": "144b883ab8f266c860e763fbd457b89e76721b9161980e8b13af767db64c3822",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Equivalently, every pair of residue classes modulo m_1 and m_2 corresponds to a unique residue class modulo m_1m_2 ."
+    }
+   ]
+  }
+ ]
+}

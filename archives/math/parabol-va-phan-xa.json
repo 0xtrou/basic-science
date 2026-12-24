@@ -1,0 +1,78 @@
+{
+ "lesson": "parabol-va-phan-xa",
+ "title": {
+  "vi": "Parabol và phản xạ",
+  "en": "Parabolas and reflection"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Khoảng cách đến tiêu điểm bằng khoảng cách đến đường chuẩn. Pháp tuyến phân giác các hướng phản xạ thích hợp.",
+   "en": "Focus and directrix distances agree. The normal bisects the angle between the outgoing ray and reversed incident direction.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$x^2+(y-f)^2=(y+f)^2\\iff x^2=4fy\\quad(f>0)$",
+   "en": "$x^2+(y-f)^2=(y+f)^2\\iff x^2=4fy\\quad(f>0)$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "12.3 The Parabola - Algebra and Trigonometry 2e",
+   "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/12-3-the-parabola",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "e76b4cbfcd1ce0a8f8f0216e3c1329d24be90a2e2890f58ed8271798db46889f",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Graph (a) shows the parabola y^2 = 4px with p > 0, opening to the right, with focus at (p,0) and directrix x = -p."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "7.5 Conic Sections - Calculus Volume 2",
+   "url": "https://openstax.org/books/calculus-volume-2/pages/7-5-conic-sections",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "769ad7d81004a6d0edcf702586a98192ff55664d13a9099aeca2830717b72978",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A parabola is the set of all points whose distance from a fixed point, called the focus, is equal to the distance from a fixed line, called the directrix."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Parabola",
+   "url": "https://mathworld.wolfram.com/Parabola.html",
+   "read": "full text",
+   "sha256": "734d9fb91606530b847d50ee1a89a9c1ea2af4397b69b9a7b19b3b961793a8dc",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A parabola (plural \"parabolas\"; Gray 1997, p. 45) is the set of all points in the plane equidistant from a given line L (the conic section directrix) and a given point F not on the line (the focus)."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Parabola - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Parabola",
+   "read": "full text",
+   "sha256": "1423e3beec14e91b6858a92989f4575f7a91ef91af6571a002e31f75e3a207c5",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A parabola is a set of points M in the plane for each of which the distance to a given point F( the focus of the parabola) is equal to the distance to a certain given line d( the directrix)."
+    }
+   ]
+  }
+ ]
+}

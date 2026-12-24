@@ -1,0 +1,72 @@
+{
+ "lesson": "mol-va-tinh-toan-hoa-hoc",
+ "title": {
+  "vi": "Mol và tính toán hóa học",
+  "en": "The mole and chemical calculations"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "**Mol** là một lượng hạt: $1\\,\\mathrm{mol}$ chứa $6.02 \\times 10^{23}$ hạt (số A-vô-ga-đrô $N_A$), giống như một tá chứa $12$ cái.",
+   "en": "A **mole** is an amount of particles: $1\\,\\mathrm{mol}$ holds $6.02 \\times 10^{23}$ particles (Avogadro's number $N_A$), just as a dozen holds $12$ things.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Khối lượng mol $M$ tính bằng $\\mathrm{g/mol}$ có số bằng khối lượng phân tử; ví dụ $M(\\mathrm{H_2O}) = 18\\,\\mathrm{g/mol}$.",
+   "en": "The molar mass $M$, in $\\mathrm{g/mol}$, has the same number as the molecular mass; for example $M(\\mathrm{H_2O}) = 18\\,\\mathrm{g/mol}$.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Ba cách đổi: $n = m / M$; $n = V / 22.4$ với $V$ tính bằng lít ở điều kiện tiêu chuẩn; và $n = N / N_A$.",
+   "en": "Three conversions: $n = m / M$; $n = V / 22.4$ with $V$ in litres at standard conditions; and $n = N / N_A$.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Hệ số trong phương trình là tỉ lệ **số mol**. Chất **hết trước** quyết định lượng sản phẩm, còn chất dư thì không tham gia.",
+   "en": "Coefficients give the ratio of **moles**. The reactant that runs out first sets the amount of product; the leftover reactant does not take part.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "4.4 Reaction Yields - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/4-4-reaction-yields",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "991dd501ecbf4a70a32198cee36617e09c7190bbbf6259b46bf270ccdc4d2d06",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "The reactant yielding the lesser amount of product is the limiting reactant."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Definition of the mole (IUPAC Recommendation 2017)",
+   "authors": [
+    "Roberto Marquardt",
+    "Juris Meija",
+    "Zoltán Mester",
+    "Marcy Towns",
+    "Ron Weir",
+    "Richard Davis",
+    "Jürgen Stohner"
+   ],
+   "year": 2018,
+   "container": "Pure and Applied Chemistry",
+   "volume": "90",
+   "issue": "1",
+   "pages": "175-180",
+   "url": "https://doi.org/10.1515/pac-2017-0106",
+   "read": "abstract",
+   "sha256": "74d797b8f000ffcde65682dbd4e2c4dda9cdd310daf68570adf0dcf4dd0d1ab0",
+   "evidence": []
+  }
+ ]
+}

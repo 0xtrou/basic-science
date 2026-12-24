@@ -1,0 +1,65 @@
+{
+ "lesson": "bien-va-luong-tu-trong-dinh-nghia",
+ "title": {
+  "vi": "Biến và lượng từ trong định nghĩa",
+  "en": "Variables and quantifiers"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Một nhân chứng được chọn sau biến phổ quát có thể phụ thuộc biến đó. Đảo lượng từ đòi một nhân chứng chung.",
+   "en": "A witness chosen after a universal variable may depend on it. Reversing quantifiers asks for one common witness.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\forall n\\in\\mathbb N\\ \\exists m\\in\\mathbb N:\\ m>n$",
+   "en": "$\\forall n\\in\\mathbb N\\ \\exists m\\in\\mathbb N:\\ m>n$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Book of Proof",
+   "authors": [
+    "Richard Hammack"
+   ],
+   "year": 2018,
+   "url": "https://richardhammack.github.io/BookOfProof/Main.pdf",
+   "read": "full text",
+   "license": "CC BY-NC-ND 4.0",
+   "sha256": "d36cba06e72a00e8646b7472acb9390a0de71fac2ce2e2582a6871e04d5407c7",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "In words, we must show that for any b ∈ B, there is at least one a ∈ A (which may depend on b) having the property that f (a) = b.",
+     "page": 242
+    }
+   ]
+  },
+  {
+   "type": "book",
+   "title": "Mathematics for Computer Science",
+   "authors": [
+    "Eric Lehman",
+    "F. Thomson Leighton",
+    "Albert R. Meyer"
+   ],
+   "year": 2018,
+   "url": "https://courses.csail.mit.edu/6.042/spring18/mcs.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "9d830266e4889d9913e6d1d939c0106bd1715adb9280ae987355dcbcbf6312ae",
+   "copy": "library/books/courses-csail-mit-edu-6-042-spring18-mcs.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Swapping the order of different kinds of quantifiers (existential or universal) usually changes the meaning of a proposition.",
+     "page": 73
+    }
+   ]
+  }
+ ]
+}

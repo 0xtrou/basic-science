@@ -1,0 +1,120 @@
+{
+ "lesson": "thuyet-tuong-doi-hep",
+ "title": {
+  "vi": "Thuyết tương đối hẹp",
+  "en": "Special relativity"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Tốc độ ánh sáng trong chân không là $c = 299\\,792\\,458\\,\\mathrm{m/s}$ với mọi người quan sát quán tính. Đó là điểm xuất phát của thuyết tương đối hẹp.",
+   "en": "The speed of light in vacuum is $c = 299\\,792\\,458\\,\\mathrm{m/s}$ for every inertial observer. This is the starting point of special relativity.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Đồng hồ chuyển động chạy chậm hơn đồng hồ đứng yên theo hệ số $\\gamma = 1/\\sqrt{1 - (v/c)^2}$. Ở $0.6c$, $\\gamma = 1.25$.",
+   "en": "A moving clock runs slow relative to a stationary one by the factor $\\gamma = 1/\\sqrt{1 - (v/c)^2}$. At $0.6c$, $\\gamma = 1.25$.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Hai người quan sát chuyển động đều so với nhau đều thấy đồng hồ của người kia chạy chậm. Không ai đứng yên tuyệt đối.",
+   "en": "Two observers moving steadily relative to each other each see the other's clock run slow. Neither is absolutely at rest.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Hiệu ứng rất nhỏ ở tốc độ máy bay, nhưng GPS vẫn phải hiệu chỉnh. Chuyển động làm đồng hồ vệ tinh chậm khoảng $7\\,\\mu\\mathrm{s}$ mỗi ngày, còn trọng lực yếu hơn làm nó nhanh khoảng $45\\,\\mu\\mathrm{s}$, tổng cộng nhanh khoảng $38\\,\\mu\\mathrm{s}$.",
+   "en": "The effect is tiny at aircraft speeds, but GPS must still correct for it. Motion slows a satellite clock by about $7\\,\\mu\\mathrm{s}$ a day, weaker gravity speeds it up by about $45\\,\\mu\\mathrm{s}$, and the net gain is about $38\\,\\mu\\mathrm{s}$.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Around-the-World Atomic Clocks: Observed Relativistic Time Gains",
+   "authors": [
+    "J. C. Hafele",
+    "Richard E. Keating"
+   ],
+   "year": 1972,
+   "container": "Science",
+   "volume": "177",
+   "issue": "4044",
+   "pages": "168-170",
+   "url": "https://doi.org/10.1126/science.177.4044.168",
+   "read": "abstract",
+   "sha256": "b271be470cd32edb95d5ec351594b225b21f088f734e16ac0b772de52a203ce6",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "Relative to the atomic time scale of the U.S. Naval Observatory, the flying clocks lost 59 +/- 10 nanoseconds during the eastward trip and gained 273 +/- 7 nanoseconds during the westward trip, where the errors are the corresponding standard deviations."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Relativity in the Global Positioning System",
+   "authors": [
+    "Neil Ashby"
+   ],
+   "year": 2003,
+   "container": "Living Reviews in Relativity",
+   "volume": "6",
+   "issue": "1",
+   "pages": "1",
+   "url": "https://doi.org/10.12942/lrr-2003-1",
+   "read": "full text",
+   "textUrl": "https://europepmc.org/articles/PMC5253894",
+   "sha256": "499a29aaf4497ce3c59402e55eb50e58c97e5bc59a055638cefccccc5a1443fd",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "These clocks have gravitational and motional frequency shifts which are so large that, without carefully accounting for numerous relativistic effects, the system would not work."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "5.1 Invariance of Physical Laws - University Physics Volume 3",
+   "url": "https://openstax.org/books/university-physics-volume-3/pages/5-1-invariance-of-physical-laws",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "25a29a4b4ffcf6f4c99416fb72ff9cee501efea9c02bbf4dca9569ec88f9ee19",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Light travels in a vacuum with the same speed c in any direction in all inertial frames."
+    },
+    {
+     "point": 3,
+     "quote": "This postulate denies the existence of a special or preferred inertial frame."
+    },
+    {
+     "point": 3,
+     "quote": "We can only determine the relative motion of one frame with respect to another."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "5.3 Time Dilation - University Physics Volume 3",
+   "url": "https://openstax.org/books/university-physics-volume-3/pages/5-3-time-dilation",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "25449cc1a3498f79704f8f24a120082a543c3f10a01398fa316eab9f15703692",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "There is considerable experimental evidence that the equation Δt=γΔτ is correct."
+    },
+    {
+     "point": 3,
+     "quote": "Because motion is relative, the spaceship would seem to be stationary and Earth would appear to move."
+    }
+   ]
+  }
+ ]
+}

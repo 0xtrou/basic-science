@@ -1,0 +1,98 @@
+{
+ "lesson": "amgm-va-dieu-kien-dang-thuc",
+ "title": {
+  "vi": "AM–GM và điều kiện đẳng thức",
+  "en": "AM–GM and equality"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Với hai số không âm, khai triển bình phương hiệu hai căn. Dấu bằng buộc hai số bằng nhau.",
+   "en": "For nonnegative inputs expand the square of the difference of square roots. Equality requires identical inputs.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$a,b\\ge 0\\Rightarrow \\frac{a+b}{2}\\ge\\sqrt{ab},\\quad a+b-2\\sqrt{ab}=(\\sqrt a-\\sqrt b)^2\\ge 0$",
+   "en": "$a,b\\ge 0\\Rightarrow \\frac{a+b}{2}\\ge\\sqrt{ab},\\quad a+b-2\\sqrt{ab}=(\\sqrt a-\\sqrt b)^2\\ge 0$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Infinite sequences and their h-type indices",
+   "authors": [
+    "Leo Egghe",
+    "Ronald Rousseau"
+   ],
+   "year": 2019,
+   "container": "Journal of Informetrics",
+   "volume": "13",
+   "issue": "1",
+   "pages": "291-298",
+   "url": "https://doi.org/10.1016/j.joi.2019.01.005",
+   "read": "full text",
+   "textUrl": "https://lirias.kuleuven.be/retrieve/5f693fe3-9953-44a8-8351-a3174b042e30",
+   "license": "other-oa",
+   "sha256": "25ed89cdcfefda6b2a3a1466b6f1236e3ac3770dac2ac70c3e8d835f84344c5a",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "if a and b are non-negative numbers then min(a,b) ≤ hm(a,b) ≤ geom(a,b) ≤ arith(a,b) ≤ max(a,b) (*)",
+     "page": 8
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Arithmetic Mean",
+   "url": "https://mathworld.wolfram.com/ArithmeticMean.html",
+   "read": "full text",
+   "sha256": "75b714ecb1d2b7f29edcca28aa15eb47365bc5cfe095e943b951e157339857da",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "(sqrt(a)-sqrt(b))^2=a-2sqrt(ab)+b>=0 (14) (a+b)/2>=sqrt(ab) (15) A>=G, (16) with equality iff a=b ."
+    },
+    {
+     "point": 2,
+     "quote": "(sqrt(a)-sqrt(b))^2=a-2sqrt(ab)+b>=0 (14) (a+b)/2>=sqrt(ab) (15) A>=G, (16) with equality iff a=b ."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "A refinement of the arithmetic mean-geometric mean inequality",
+   "authors": [
+    "D. I. Cartwright",
+    "M. J. Field"
+   ],
+   "year": 1978,
+   "container": "Proceedings of the American Mathematical Society",
+   "volume": "71",
+   "issue": "1",
+   "pages": "36-38",
+   "url": "https://doi.org/10.1090/s0002-9939-1978-0476971-2",
+   "read": "abstract",
+   "sha256": "7be68540763503f553bdd674535874b625f6764b61e0028491863087b8101734",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "A refinement of the inequality between arithmetic and geometric means",
+   "authors": [
+    "J. M. Aldaz"
+   ],
+   "year": 2008,
+   "container": "Journal of Mathematical Inequalities",
+   "issue": "4",
+   "pages": "473-477",
+   "url": "https://doi.org/10.7153/jmi-02-42",
+   "read": "abstract",
+   "sha256": "a7d6795164e10f1e51831193ad8228b60b8b9630296240295ecc3a8106c856e3",
+   "evidence": []
+  }
+ ]
+}

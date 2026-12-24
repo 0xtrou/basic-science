@@ -1,0 +1,114 @@
+{
+ "lesson": "lien-ket-hoa-hoc",
+ "title": {
+  "vi": "Liên kết ion và cộng hóa trị",
+  "en": "Ionic and covalent chemical bonds"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Nguyên tử thường liên kết để lớp electron ngoài cùng bền vững ($8$ electron, riêng $\\mathrm{H}$ và $\\mathrm{He}$ là $2$) giống khí hiếm.",
+   "en": "Atoms usually bond to reach a stable outer shell ($8$ electrons, or $2$ for $\\mathrm{H}$ and $\\mathrm{He}$), like a noble gas.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Liên kết ion: bản chất là lực hút tĩnh điện giữa hai ion trái dấu, thường gặp giữa kim loại (cho electron) và phi kim (nhận electron); ví dụ $\\mathrm{NaCl}$ hay $\\mathrm{NH_4Cl}$.",
+   "en": "Ionic bond: electrostatic attraction between oppositely charged ions, commonly formed between a metal (gives electrons) and a non-metal (takes them); for example $\\mathrm{NaCl}$ or $\\mathrm{NH_4Cl}$.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Liên kết cộng hóa trị: các nguyên tử phi kim dùng chung cặp electron, như trong $\\mathrm{H_2O}$, $\\mathrm{O_2}$, $\\mathrm{N_2}$.",
+   "en": "Covalent bond: non-metal atoms share pairs of electrons, as in $\\mathrm{H_2O}$, $\\mathrm{O_2}$ and $\\mathrm{N_2}$.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Kim loại với phi kim thường tạo liên kết ion; phi kim với phi kim thường tạo liên kết cộng hóa trị.",
+   "en": "A metal with a non-metal usually forms an ionic bond; two non-metals usually form a covalent bond.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "7.1 Ionic Bonding - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/7-1-ionic-bonding",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "f3702d6ad72d6a38367a21b086b1bb874db05a1fc91a658d983fc7bcd94ea8ea",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "When forming a cation, an atom of a main group element tends to lose all of its valence electrons, thus assuming the electronic structure of the noble gas that precedes it in the periodic table."
+    },
+    {
+     "point": 2,
+     "quote": "Compounds composed of ions are called ionic compounds (or salts), and their constituent ions are held together by ionic bonds: electrostatic forces of attraction between oppositely charged cations and anions."
+    },
+    {
+     "point": 4,
+     "quote": "Binary ionic compounds are composed of just two elements: a metal (which forms the cations) and a nonmetal (which forms the anions)."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "7.2 Covalent Bonding - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "82559b30929d395d5900ac03dacb2f832ecda1cd6b631fea0ffe5956899bef16",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "For example, two hydrogen atoms bond covalently to form an H2 molecule; each hydrogen atom in the H2 molecule has two electrons stabilizing it, giving each atom the same number of valence electrons as the noble gas He."
+    },
+    {
+     "point": 2,
+     "quote": "Ionic bonding results from the electrostatic attraction of oppositely charged ions that are typically produced by the transfer of electrons between metallic and nonmetallic atoms."
+    },
+    {
+     "point": 3,
+     "quote": "A different type of bonding results from the mutual attraction of atoms for a “shared” pair of electrons."
+    },
+    {
+     "point": 4,
+     "quote": "Bonds between two nonmetals are generally covalent; bonding between a metal and a nonmetal is often ionic."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "THE NATURE OF THE CHEMICAL BOND. II. THE ONE-ELECTRON BOND AND THE THREE-ELECTRON BOND",
+   "authors": [
+    "Linus. Pauling"
+   ],
+   "year": 1931,
+   "container": "Journal of the American Chemical Society",
+   "volume": "53",
+   "issue": "9",
+   "pages": "3225-3237",
+   "url": "https://doi.org/10.1021/ja01360a004",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "THE NATURE OF THE CHEMICAL BOND. IV. THE ENERGY OF SINGLE BONDS AND THE RELATIVE ELECTRONEGATIVITY OF ATOMS",
+   "authors": [
+    "Linus Pauling"
+   ],
+   "year": 1932,
+   "container": "Journal of the American Chemical Society",
+   "volume": "54",
+   "issue": "9",
+   "pages": "3570-3582",
+   "url": "https://doi.org/10.1021/ja01348a011",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

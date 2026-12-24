@@ -1,0 +1,41 @@
+{
+ "lesson": "to-hop-va-nhi-thuc-newton",
+ "title": {
+  "vi": "Tổ hợp và nhị thức Newton",
+  "en": "Combinations and the binomial theorem"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Tổ hợp $\\binom{n}{k}$ đếm cách chọn tập con $k$ phần tử từ $n$ phần tử không quan tâm thứ tự bằng cách lấy chỉnh hợp $P(n,k)$ chia cho $k!$ hoán vị nội bộ. Khi khai triển $(1+x)^n$, hệ số của $x^k$ đúng bằng $\\binom{n}{k}$.",
+   "en": "The binomial coefficient $\\binom{n}{k}$ counts unordered $k$-subsets from $n$ items by dividing $P(n,k)$ by $k!$ internal reorderings. In $(1+x)^n$, the coefficient of $x^k$ is exactly $\\binom{n}{k}$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\binom{n}{k}=\\frac{n!}{k!(n-k)!},\\quad(1+x)^n=\\sum_{k=0}^n\\binom{n}{k}x^k$",
+   "en": "$\\binom{n}{k}=\\frac{n!}{k!(n-k)!},\\quad(1+x)^n=\\sum_{k=0}^n\\binom{n}{k}x^k$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "Binomial Coefficient",
+   "url": "https://mathworld.wolfram.com/BinomialCoefficient.html",
+   "read": "full text",
+   "sha256": "d455510ad453d838b65db86151a3a17ca5ae8a0e6dc3cc56a46d6896c8d853f6",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The binomial coefficient (n; k) is the number of ways of picking k unordered outcomes from n possibilities, also known as a combination or combinatorial number."
+    },
+    {
+     "point": 1,
+     "quote": "The symbols _nC_k and (n; k) are used to denote a binomial coefficient, and are sometimes read as \" n choose k .\" (n; k) therefore gives the number of k-subsets possible out of a set of n distinct items."
+    }
+   ]
+  }
+ ]
+}

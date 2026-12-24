@@ -1,0 +1,137 @@
+{
+ "lesson": "clo-iot-va-halogen",
+ "title": {
+  "vi": "Clo, iot và nhóm halogen",
+  "en": "Chlorine, iodine and the halogens"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Clo tan trong nước và tạo axit hipoclorơ $\\mathrm{HClO}$, chất diệt khuẩn mạnh hơn hẳn ion $\\mathrm{ClO^-}$ đi kèm.",
+   "en": "Chlorine dissolves in water and forms hypochlorous acid $\\mathrm{HClO}$, a far stronger germ-killer than the accompanying ion $\\mathrm{ClO^-}$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Tỉ lệ $\\mathrm{HClO}$ phụ thuộc vào pH: pH càng cao thì ion $\\mathrm{ClO^-}$ càng nhiều và khả năng diệt khuẩn càng kém.",
+   "en": "The share of $\\mathrm{HClO}$ depends on pH: the higher the pH, the more $\\mathrm{ClO^-}$ and the weaker the disinfection.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Mùi hắc không phải mùi của clo sạch mà đến từ cloramin, sinh ra khi clo gặp mồ hôi và nước tiểu.",
+   "en": "The sharp smell is not clean chlorine; it comes from chloramines, formed when chlorine meets sweat and urine.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Nước tẩy chứa $\\mathrm{ClO^-}$ không được trộn với axit, vì tạo khí clo độc, hoặc với amoniac, vì tạo cloramin độc.",
+   "en": "Bleach, which contains $\\mathrm{ClO^-}$, must never be mixed with acid, which releases toxic chlorine gas, or with ammonia, which forms toxic chloramines.",
+   "kind": "general"
+  },
+  {
+   "n": 5,
+   "vi": "Iot cũng thuộc nhóm halogen; cơ thể cần iot để tạo hoocmôn tuyến giáp.",
+   "en": "Iodine is also a halogen; the body needs iodine to make thyroid hormone.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Iodine-deficiency disorders",
+   "authors": [
+    "Michael B Zimmermann",
+    "Pieter L Jooste",
+    "Chandrakant S Pandav"
+   ],
+   "year": 2008,
+   "container": "The Lancet",
+   "volume": "372",
+   "issue": "9645",
+   "pages": "1251-1262",
+   "url": "https://doi.org/10.1016/s0140-6736(08)61005-3",
+   "read": "abstract",
+   "sha256": "79b7a32a2dd1a28e3f43d9e010e1f186ff348ca0c4cc9332b94bbf1a070e3da1",
+   "evidence": [
+    {
+     "point": 5,
+     "quote": "These effects are due to inadequate production of thyroid hormone and are termed iodine-deficiency disorders."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "18.11 Occurrence, Preparation, and Properties of Halogens - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/18-11-occurrence-preparation-and-properties-of-halogens",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "6a3388289d4333121f9cbd115f8893e823a32bc8c20c9a44f1b614487dd7204b",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Chlorine reacts with water to form hypochlorous acid, which oxidizes colored substances to colorless ones."
+    },
+    {
+     "point": 5,
+     "quote": "Iodine is essential to the function of the thyroid gland."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Chloramines in Drinking Water | US EPA",
+   "url": "https://www.epa.gov/dwreginfo/chloramines-drinking-water",
+   "read": "full text",
+   "license": "US government work, public domain",
+   "sha256": "c8c7ae927e4d12cdba6c2a91614b92c106c24694c5ef4b738483e5d51ced2db9",
+   "copy": "library/www-epa-gov/epa-gov-dwreginfo-chloramines-drinking-water.txt",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "Are most commonly formed when ammonia is added to chlorine to treat drinking water."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Reactions of chlorine with inorganic and organic compounds during water treatment—Kinetics and mechanisms: A critical review",
+   "authors": [
+    "Marie Deborde",
+    "Urs von Gunten"
+   ],
+   "year": 2008,
+   "container": "Water Research",
+   "volume": "42",
+   "issue": "1-2",
+   "pages": "13-51",
+   "url": "https://doi.org/10.1016/j.watres.2007.07.025",
+   "read": "abstract",
+   "sha256": "68fc8e8fc3f6ca05edd5c0b5fca469a1a6bcc981758889c6e2045636cffa9488",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Dynamics of gas-phase trichloramine (NCl3) in chlorinated, indoor swimming pool facilities",
+   "authors": [
+    "S.-C. Weng",
+    "W. A. Weaver",
+    "M. Zare Afifi",
+    "T. N. Blatchley",
+    "J. S. Cramer",
+    "J. Chen",
+    "E. R. Blatchley"
+   ],
+   "year": 2011,
+   "container": "Indoor Air",
+   "volume": "21",
+   "issue": "5",
+   "pages": "391-399",
+   "url": "https://doi.org/10.1111/j.1600-0668.2011.00710.x",
+   "read": "abstract",
+   "sha256": "5040c94dc34c30a43c79dd8e991f0cccef50751ef0a4831c7ba02690b7c8eaa8",
+   "evidence": []
+  }
+ ]
+}

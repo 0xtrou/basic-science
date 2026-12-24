@@ -1,0 +1,100 @@
+{
+ "lesson": "phan-tu-cua-su-song",
+ "title": {
+  "vi": "Phân tử của sự sống",
+  "en": "The molecules of life"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Bốn nguyên tố **C, H, O, N** chiếm khoảng $96\\,\\%$ khối lượng cơ thể sống, trong đó oxi nhiều nhất, khoảng $65\\,\\%$.",
+   "en": "Four elements, **C, H, O and N**, make up about $96\\,\\%$ of a living body's mass, with oxygen the largest share at about $65\\,\\%$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Bốn họ đại phân tử là **cacbohiđrat**, **lipit**, **prôtêin** và **axit nuclêic**; cacbohiđrat, prôtêin và axit nuclêic là chuỗi dài nối từ mắt xích nhỏ, còn lipit thì không.",
+   "en": "The four large-molecule families are **carbohydrates**, **lipids**, **proteins** and **nucleic acids**; carbohydrates, proteins and nucleic acids are long chains of small units, while lipids are not.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Mỗi mối nối giữa hai mắt xích là một **phản ứng ngưng tụ** và mất một phân tử nước, nên chuỗi $n$ mắt xích cộng lại nặng bằng $n$ lần mắt xích trừ đi $(n - 1)$ lần khối lượng nước.",
+   "en": "Each joint between two units is a **condensation reaction** that loses one water molecule, so a chain of $n$ units weighs $n$ units minus $(n - 1)$ waters.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Thứ tự các mắt xích quyết định chức năng: $20$ loại axit amin có thể xếp thành vô số chuỗi prôtêin khác nhau.",
+   "en": "The order of units sets the function: $20$ amino acids can be arranged into an enormous number of different protein chains.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "3.1 Synthesis of Biological Macromolecules - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/3-1-synthesis-of-biological-macromolecules",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "b79ef0762061900de3eb99e38c5bdd9530f522ff05175cd042d612acb72a3242",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "There are four major biological macromolecule classes (carbohydrates, lipids, proteins, and nucleic acids)."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "3.2 Carbohydrates - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/3-2-carbohydrates",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "bbf50144fd1f9e9869804938dc9940d73f83b96e9d6bf80140a35a5aaf90609a",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "Disaccharides (di- = “two”) form when two monosaccharides undergo a dehydration reaction (or a condensation reaction or dehydration synthesis)."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "3.4 Proteins - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/3-4-proteins",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "1c8704af836805784bebf801010644fe37c8befecdb85dc275cc734890681990",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "Different arrangements of the same 20 types of amino acids comprise all proteins."
+    },
+    {
+     "point": 4,
+     "quote": "The sequence and the number of amino acids ultimately determine the protein's shape, size, and function."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "The structure of proteins: Two hydrogen-bonded helical configurations of the polypeptide chain",
+   "authors": [
+    "Linus Pauling",
+    "Robert B. Corey",
+    "H. R. Branson"
+   ],
+   "year": 1951,
+   "container": "Proceedings of the National Academy of Sciences",
+   "volume": "37",
+   "issue": "4",
+   "pages": "205-211",
+   "url": "https://doi.org/10.1073/pnas.37.4.205",
+   "read": "abstract",
+   "sha256": "7f73719d870629d8ed73a3fe3d2abdd6d5eb011cb1e3ab582f0f67ecf6bf9603",
+   "evidence": []
+  }
+ ]
+}

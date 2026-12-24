@@ -1,0 +1,238 @@
+{
+ "lesson": "tinh-dien-va-tu-dien",
+ "title": {
+  "vi": "Tĩnh điện và tụ điện",
+  "en": "Static electricity and capacitors"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Cọ xát chuyển điện tích từ vật này sang vật kia, chủ yếu được giải thích bằng electron; với chất cách điện, ion và mảnh vật liệu rất nhỏ cũng có thể tham gia. Tổng điện tích không đổi. Vật mất electron nhiễm điện dương, vật nhận electron nhiễm điện âm.",
+   "en": "Rubbing moves charge from one object to another, usually explained by electrons; with insulators, ions and tiny bits of material may also take part. The total charge does not change. An object that loses electrons becomes positive, and one that gains them becomes negative.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Hai điện tích cùng dấu đẩy nhau, trái dấu hút nhau. Độ lớn lực $F = k\\,\\lvert q_1 q_2\\rvert/r^2$ giảm theo bình phương khoảng cách.",
+   "en": "Like charges repel and opposite charges attract. The size of the force, $F = k\\,\\lvert q_1 q_2\\rvert/r^2$, falls with the square of the distance.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Tụ điện là linh kiện tích và giữ điện tích: $Q = CU$ và năng lượng $W = CU^2/2$. Đèn flash máy ảnh dùng tụ để giải phóng năng lượng trong thời gian rất ngắn.",
+   "en": "A capacitor stores charge and energy: $Q = CU$ and $W = CU^2/2$. A camera flash uses one to release its energy in a very short time.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Điện áp cao không tự quyết định mức nguy hiểm: dòng điện đi qua cơ thể và thời gian tiếp xúc mới quyết định. Nhưng đừng coi điện áp cao là an toàn.",
+   "en": "High voltage alone does not decide the danger: the current through the body and the contact time do. But do not treat high voltage as safe.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Contact electrification of insulating materials",
+   "authors": [
+    "Daniel J Lacks",
+    "R Mohan Sankaran"
+   ],
+   "year": 2011,
+   "container": "Journal of Physics D: Applied Physics",
+   "volume": "44",
+   "issue": "45",
+   "pages": "453001",
+   "url": "https://doi.org/10.1088/0022-3727/44/45/453001",
+   "read": "abstract",
+   "sha256": "1b31d9a2d0a6aa149cad96d3917c8a17a152d4e8daade3c5c89f484619bab3b2",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "experiments suggest various species ranging from electrons to ions to nanoscopic bits of material"
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Recent Progress of Chemical Reactions Induced by Contact Electrification",
+   "authors": [
+    "Xinyi Huo",
+    "Shaoxin Li",
+    "Bing Sun",
+    "Zhong Lin Wang",
+    "Di Wei"
+   ],
+   "year": 2025,
+   "container": "Molecules",
+   "volume": "30",
+   "issue": "3",
+   "pages": "584",
+   "url": "https://doi.org/10.3390/molecules30030584",
+   "read": "full text",
+   "textUrl": "https://europepmc.org/articles/PMC11820200",
+   "license": "cc by",
+   "sha256": "32c5c2573b78ae472c5a89c836d0665c7fb84607475e1f19ae01fc336afc0647",
+   "copy": "library/papers/10-3390-molecules30030584.xml",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "One material loses electrons, becoming positively charged, while the other gains electrons, acquiring a negative charge."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "5.1 Electric Charge - University Physics Volume 2",
+   "url": "https://openstax.org/books/university-physics-volume-2/pages/5-1-electric-charge",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "5ddce78a7def96602f7a4a7c9e32839744956e97ab6b9e04f644c9d2926fcec8",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "When rubbed together, some negative charge is transferred to the amber, leaving the cloth with a net positive charge."
+    },
+    {
+     "point": 1,
+     "quote": "Charge be transferred from place to place, from one object to another, but the net charge (sum of all the charges) of the universe is constant."
+    },
+    {
+     "point": 2,
+     "quote": "To be more precise, we find experimentally that the magnitude of the force decreases as the square of the distance between the two interacting objects increases."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "5.3 Coulomb's Law - University Physics Volume 2",
+   "url": "https://openstax.org/books/university-physics-volume-2/pages/5-3-coulombs-law",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "c0762e60bfe77cac044c5179827430a8fec3d103fe857471c522ef89daca8059",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The magnitude of the force is linearly proportional to the net charge on each object and inversely proportional to the square of the distance between them."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "8.1 Capacitors and Capacitance - University Physics Volume 2",
+   "url": "https://openstax.org/books/university-physics-volume-2/pages/8-1-capacitors-and-capacitance",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "3be9338eb7670004f1957f78453055f0c02f4b71989e89b3011d93f1f7ffac79",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "A capacitor is a device used to store electrical charge and electrical energy."
+    },
+    {
+     "point": 3,
+     "quote": "The capacitance C of a capacitor is defined as the ratio of the maximum charge Q that can be stored in a capacitor to the applied voltage V across its plates."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "8.3 Energy Stored in a Capacitor - University Physics Volume 2",
+   "url": "https://openstax.org/books/university-physics-volume-2/pages/8-3-energy-stored-in-a-capacitor",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "90082e1c96f3c8eb8fa98d60bea1dba472d9bf39fdfb117282b993e3191db64a",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "Capacitors are also used to supply energy for flash lamps on cameras."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "10.6 Household Wiring and Electrical Safety - University Physics Volume 2",
+   "url": "https://openstax.org/books/university-physics-volume-2/pages/10-6-household-wiring-and-electrical-safety",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "376122a924ec850141b221f2ccdd5c048c19177d5fec397358ffb6da7b86b815",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "Current is the major factor determining shock severity."
+    },
+    {
+     "point": 4,
+     "quote": "A larger voltage is more hazardous, but since I=V/R, the severity of the shock depends on the combination of voltage and resistance."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "New Experimental Test of Coulomb's Law: A Laboratory Upper Limit on the Photon Rest Mass",
+   "authors": [
+    "E. R. Williams",
+    "J. E. Faller",
+    "H. A. Hill"
+   ],
+   "year": 1971,
+   "container": "Physical Review Letters",
+   "volume": "26",
+   "issue": "12",
+   "pages": "721-724",
+   "url": "https://doi.org/10.1103/physrevlett.26.721",
+   "read": "abstract",
+   "sha256": "ffdaadbbb13210326f4f9b642c0cbaa0d66fb1b1614c6b9898e093aeae17e9a8",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Electric injury, part I: treatment priorities, subtle diagnostic factors, and burns",
+   "authors": [
+    "Raymond M. Fish"
+   ],
+   "year": 1999,
+   "container": "The Journal of Emergency Medicine",
+   "volume": "17",
+   "issue": "6",
+   "pages": "977-983",
+   "url": "https://doi.org/10.1016/s0736-4679(99)00127-4",
+   "read": "abstract",
+   "sha256": "9015a237d2e1a89379ca26f1434664f357c335baf36e66cba141cf129d6b0c99",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Electric injury, part II: Specific injuries",
+   "authors": [
+    "Raymond M Fish"
+   ],
+   "year": 2000,
+   "container": "The Journal of Emergency Medicine",
+   "volume": "18",
+   "issue": "1",
+   "pages": "27-34",
+   "url": "https://doi.org/10.1016/s0736-4679(99)00158-4",
+   "read": "abstract",
+   "sha256": "601cf3b92710dd465e5f7565e805988dbd7c468ad635721dc0d0b9a83965ea82",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "A semi-quantitative tribo-electric series for polymeric materials: the influence of chemical structure and properties",
+   "authors": [
+    "A.F. Diaz",
+    "R.M. Felix-Navarro"
+   ],
+   "year": 2004,
+   "container": "Journal of Electrostatics",
+   "volume": "62",
+   "issue": "4",
+   "pages": "277-290",
+   "url": "https://doi.org/10.1016/j.elstat.2004.05.005",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "lesson": "dai-nang-luong-va-led",
+ "title": {
+  "vi": "Vùng cấm năng lượng và đèn LED",
+  "en": "Energy band gaps and LEDs"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Khi hàng tỉ nguyên tử kết hợp thành tinh thể rắn, các mức năng lượng rời rạc chồng lên nhau tạo thành các **dải năng lượng**: dải hóa trị (nơi electron bị giữ trong liên kết) và dải dẫn (nơi electron di chuyển tự do).",
+   "en": "When billions of atoms pack into a solid crystal, discrete atomic levels broaden into **energy bands**: a valence band (bound electrons) and a conduction band (mobile electrons).",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Khoảng trống năng lượng giữa đỉnh dải hóa trị và đáy dải dẫn gọi là **vùng cấm** $E_g$ (tính bằng $\\mathrm{eV}$): bán dẫn có $E_g$ vừa phải (khoảng $0.5\\text{--}3.5\\,\\mathrm{eV}$).",
+   "en": "The empty energy space between the valence band top and conduction band bottom is the **band gap** $E_g$ (in $\\mathrm{eV}$); semiconductors sit in the sweet spot around $0.5\\text{--}3.5\\,\\mathrm{eV}$.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Trong đèn LED, dòng điện đẩy electron lên dải dẫn; khi rơi trở xuống tái hợp với lỗ trống ở dải hóa trị, mỗi electron tỏa ra một photon có năng lượng $E_\\gamma \\approx E_g$.",
+   "en": "In an LED, electric current lifts electrons into the conduction band; when an electron drops back across $E_g$ to recombine with a hole, it emits a photon of energy $E_\\gamma \\approx E_g$.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Bước sóng ánh sáng LED tỉ lệ nghịch với vùng cấm: $\\lambda \\approx \\frac{1240\\,\\mathrm{eV\\cdot nm}}{E_g}$ — vùng cấm càng rộng, ánh sáng càng dịch từ hồng ngoại sang đỏ, lục, xanh lam rồi tử ngoại.",
+   "en": "LED wavelength scales inversely with band gap: $\\lambda \\approx \\frac{1240\\,\\mathrm{eV\\cdot nm}}{E_g}$ — wider gaps shift emission from infrared through red, green, and blue into ultraviolet.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "9.5 Band Theory of Solids - University Physics Volume 3",
+   "url": "https://openstax.org/books/university-physics-volume-3/pages/9-5-band-theory-of-solids",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "ced40111a4925cc3b2d766959dd91f79d1fb8d276514d05e02a00086f4b5474c",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "In the limit of a very large number N of atoms, we expect a spread of nearly continuous bands of electronic energy levels in a solid (see Figure 9.15(c))."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "9.6 Semiconductors and Doping - University Physics Volume 3",
+   "url": "https://openstax.org/books/university-physics-volume-3/pages/9-6-semiconductors-and-doping",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "16146a3db6c2dd41f4b5053ab6df7168be3dab5afc71e9b069be15f1da559c49",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "As mentioned, a semiconductor is a material with a filled valence band, an unfilled conduction band, and a relatively small energy gap between the bands."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Candela-class high-brightness InGaN/AlGaN double-heterostructure blue-light-emitting diodes",
+   "authors": [
+    "Shuji Nakamura",
+    "Takashi Mukai",
+    "Masayuki Senoh"
+   ],
+   "year": 1994,
+   "container": "Applied Physics Letters",
+   "volume": "64",
+   "issue": "13",
+   "pages": "1687-1689",
+   "url": "https://doi.org/10.1063/1.111832",
+   "read": "abstract",
+   "sha256": "64cbc9e7320e1f1f9f57a859b851f8caf7345e42919693e989459077cb4163cc",
+   "evidence": []
+  }
+ ]
+}

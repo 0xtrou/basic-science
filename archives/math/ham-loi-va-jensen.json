@@ -1,0 +1,87 @@
+{
+ "lesson": "ham-loi-va-jensen",
+ "title": {
+  "vi": "Hàm lồi và Jensen",
+  "en": "Convexity and Jensen’s inequality"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Đồ thị hàm lồi nằm dưới dây cung. Lặp phép lấy trung bình có trọng số cho nhiều điểm với trọng số không âm tổng bằng một.",
+   "en": "A convex graph lies below its chords. Iterate weighted averaging for nonnegative weights summing to one.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$f(\\lambda a+(1-\\lambda)b)\\le\\lambda f(a)+(1-\\lambda)f(b)\\quad(0\\le\\lambda\\le 1)$",
+   "en": "$f(\\lambda a+(1-\\lambda)b)\\le\\lambda f(a)+(1-\\lambda)f(b)\\quad(0\\le\\lambda\\le 1)$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "Jensen's Inequality",
+   "url": "https://mathworld.wolfram.com/JensensInequality.html",
+   "read": "full text",
+   "sha256": "6facbc2d9b886e5532106475c12d4b24a5f9496c4acfc70320bdbf7e3f36c24e",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Jensen's inequality states that, if p_1 , ..., p_n are nonnegative real numbers with sum 1, f:I->R is a convex function on an interval I , and x_1,...,x_n in I , then f(sum_(i=1)^np_ix_i)<=sum_(i=1)^np_if(x_i)."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Convex Function",
+   "url": "https://mathworld.wolfram.com/ConvexFunction.html",
+   "read": "full text",
+   "sha256": "386755b110bb5f32eaa007ea55fc75b1ad6bbc299f22d0c44e132373f34eba63",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A convex function on an interval I subset= R is a real-valued function f:I->R satisfying f[lambdax_1+(1-lambda)x_2]<=lambdaf(x_1)+(1-lambda)f(x_2) for x_1,x_2 in I and 0<=lambda<=1"
+    },
+    {
+     "point": 2,
+     "quote": "A convex function on an interval I subset= R is a real-valued function f:I->R satisfying f[lambdax_1+(1-lambda)x_2]<=lambdaf(x_1)+(1-lambda)f(x_2) for x_1,x_2 in I and 0<=lambda<=1"
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Jensen inequality - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Jensen_inequality",
+   "read": "full text",
+   "sha256": "aa67659d6853ff61ad4f5fa80218b25e55b7e5d9ea7ff513504878d15b809df8",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The inequality f(λ1x1+⋯+λnxn)≤ λ1f(x1)+⋯+λnf(xn),(1) where f is a convex function on some set C in 𝐑( see Convex function (of a real variable)), xi∈C, λi≥0, i=1…n, and λ1+⋯+λn=1."
+    },
+    {
+     "point": 2,
+     "quote": "The inequality f(λ1x1+⋯+λnxn)≤ λ1f(x1)+⋯+λnf(xn),(1) where f is a convex function on some set C in 𝐑( see Convex function (of a real variable)), xi∈C, λi≥0, i=1…n, and λ1+⋯+λn=1."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Sur les fonctions convexes et les inégalités entre les valeurs moyennes",
+   "authors": [
+    "J. L. W. V. Jensen"
+   ],
+   "year": 1906,
+   "container": "Acta Mathematica",
+   "volume": "30",
+   "issue": "0",
+   "pages": "175-193",
+   "url": "https://doi.org/10.1007/bf02418571",
+   "read": "abstract",
+   "sha256": "540c55be24eaf389d4ddb78fce9c37dc9d2e8f5fa64a15d58576975c586618ed",
+   "evidence": []
+  }
+ ]
+}

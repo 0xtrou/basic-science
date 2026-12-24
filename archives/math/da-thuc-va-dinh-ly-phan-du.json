@@ -1,0 +1,41 @@
+{
+ "lesson": "da-thuc-va-dinh-ly-phan-du",
+ "title": {
+  "vi": "Đa thức và định lý phần dư",
+  "en": "Polynomials and remainders"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Chia đa thức cho nhân tử bậc nhất cho dư hằng. Thay nghiệm của nhân tử để loại thương.",
+   "en": "Division by a linear monic factor leaves a constant. Evaluate at its root to eliminate the quotient.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$P(x)=(x-a)Q(x)+P(a)$",
+   "en": "$P(x)=(x-a)Q(x)+P(a)$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "Polynomial Remainder Theorem",
+   "url": "https://mathworld.wolfram.com/PolynomialRemainderTheorem.html",
+   "read": "full text",
+   "sha256": "ffd7457cf7a2540df60310162b7c71b1a531f3b3a3df54c3737fd525ba93521b",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The polynomial remainder theorem states that if a polynomial P(x) is divided by (x-r) , then the remainder is a constant given by P(r) ."
+    },
+    {
+     "point": 2,
+     "quote": "The polynomial remainder theorem states that if a polynomial P(x) is divided by (x-r) , then the remainder is a constant given by P(r) ."
+    }
+   ]
+  }
+ ]
+}

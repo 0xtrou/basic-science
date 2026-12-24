@@ -1,0 +1,37 @@
+{
+ "lesson": "he-phuong-trinh-doi-xung",
+ "title": {
+  "vi": "Hệ phương trình đối xứng",
+  "en": "Symmetric systems"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Dùng tổng và tích để đưa hai ẩn về hai nghiệm của cùng một phương trình. Phải xét cả thứ tự.",
+   "en": "Use sum and product to make the two unknowns roots of one polynomial. Account for both orders.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$x+y=s,\\ xy=p\\iff (t-x)(t-y)=t^2-st+p\\quad(\\forall t)$",
+   "en": "$x+y=s,\\ xy=p\\iff (t-x)(t-y)=t^2-st+p\\quad(\\forall t)$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "Vieta's Formulas",
+   "url": "https://mathworld.wolfram.com/VietasFormulas.html",
+   "read": "full text",
+   "sha256": "5ff2a1b2c2206d8f9a4b4426192907f193d6718b81e9cef3906acac3547a3c3b",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Over C , the system of equations obtained by fixing these elementary symmetric polynomials has as its solutions precisely all orderings of the multiset of roots of p (Wu 2003)."
+    }
+   ]
+  }
+ ]
+}

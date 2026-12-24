@@ -1,0 +1,112 @@
+{
+ "lesson": "ap-suat-va-luc-day",
+ "title": {
+  "vi": "Áp suất và lực đẩy Ác-si-mét",
+  "en": "Pressure and buoyancy"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Áp suất là lực ép vuông góc lên mỗi đơn vị diện tích: $p = F/S$. Cùng một lực, diện tích càng nhỏ thì áp suất càng lớn, nên lưỡi dao sắc cắt dễ hơn.",
+   "en": "Pressure is the perpendicular force on each unit of area: $p = F/S$. For the same force, a smaller area gives a larger pressure, so a sharp blade cuts more easily.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Trong chất lỏng đứng yên, áp suất tại độ sâu $h$ là $p = p_0 + \\rho g h$, và tại cùng một độ sâu thì áp suất như nhau theo mọi hướng.",
+   "en": "In still liquid, pressure at depth $h$ is $p = p_0 + \\rho g h$, and at a given depth it is the same in every direction.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Khí quyển cũng có trọng lượng: ở mực nước biển $p_0 = 101\\,325\\,\\mathrm{Pa}$ ($1\\,\\mathrm{atm}$). Xuống thêm $10\\,\\mathrm{m}$ nước, áp suất tăng thêm $98\\,000\\,\\mathrm{Pa}$, gần bằng một atm.",
+   "en": "The air above has weight too: at sea level $p_0 = 101\\,325\\,\\mathrm{Pa}$ ($1\\,\\mathrm{atm}$). Each extra $10\\,\\mathrm{m}$ of water adds $98\\,000\\,\\mathrm{Pa}$, nearly one atmosphere.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Lực đẩy Ác-si-mét hướng lên và bằng trọng lượng phần chất lỏng bị vật chiếm chỗ: $F_A = \\rho_{\\mathrm{l}}\\, g\\, V_{\\mathrm{c}}$.",
+   "en": "Archimedes' buoyant force points up and equals the weight of the liquid the object displaces: $F_A = \\rho_{\\mathrm{l}}\\, g\\, V_{\\mathrm{c}}$.",
+   "kind": "general"
+  },
+  {
+   "n": 5,
+   "vi": "Vật đặc nổi khi khối lượng riêng nhỏ hơn của chất lỏng; khi nổi cân bằng, phần chìm chiếm tỉ lệ $\\rho_{\\mathrm{v}}/\\rho_{\\mathrm{l}}$ thể tích vật.",
+   "en": "A solid floats when its density is less than the liquid's; at equilibrium the submerged fraction of its volume is $\\rho_{\\mathrm{v}}/\\rho_{\\mathrm{l}}$.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "14.2 Measuring Pressure - University Physics Volume 1",
+   "url": "https://openstax.org/books/university-physics-volume-1/pages/14-2-measuring-pressure",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "5fda6a5db63fd8af4b672060636ba221b30777e82488bae654a260f03dec3a35",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "One of the most important classes of pressure gauges applies the property that pressure due to the weight of a fluid of constant density is given by p=hρg ."
+    },
+    {
+     "point": 3,
+     "quote": "The millibar is a convenient unit for meteorologists because the average atmospheric pressure at sea level on Earth is 1.013×105Pa=1013mbar=1atm ."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "14.4 Archimedes’ Principle and Buoyancy - University Physics Volume 1",
+   "url": "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "4dc38fb62a447586e3da5c418f5a10f1e274d9a2e9e4c94bdcf8fba191203eab",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "The buoyant force on an object equals the weight of the fluid it displaces."
+    },
+    {
+     "point": 5,
+     "quote": "If an object’s average density is less than that of the surrounding fluid, it will float."
+    },
+    {
+     "point": 1,
+     "quote": "The force that provides the pressure of a fluid acts on a body perpendicular to the surface of the body."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Earth Atmosphere Model - Imperial Units",
+   "url": "https://www.grc.nasa.gov/www/k-12/airplane/atmos.html",
+   "read": "full text",
+   "license": "US government work, public domain",
+   "sha256": "381140c9fd8e4ed89998b51df90e32fa923606ab366f5834735da05e3bd3ae47",
+   "copy": "library/www-grc-nasa-gov/grc-nasa-gov-www-k-12-airplane-atmos-html.txt",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "The pressure of the air can be related to the weight of the air over a given location."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Archimedes' Principle and the Hydrostatic Paradox—Simple Demonstrations",
+   "authors": [
+    "George M. Koehl"
+   ],
+   "year": 1949,
+   "container": "American Journal of Physics",
+   "volume": "17",
+   "issue": "9",
+   "pages": "579-580",
+   "url": "https://doi.org/10.1119/1.1989699",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

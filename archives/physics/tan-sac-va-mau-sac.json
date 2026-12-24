@@ -1,0 +1,74 @@
+{
+ "lesson": "tan-sac-va-mau-sac",
+ "title": {
+  "vi": "Tán sắc và màu sắc",
+  "en": "Dispersion and colour"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Ánh sáng trắng là hỗn hợp của nhiều màu. Thủy tinh có chiết suất hơi khác nhau theo màu, nên mỗi màu bị bẻ một góc khác nhau và trải ra thành dải màu.",
+   "en": "White light is a mix of colours. Glass has a slightly different refractive index for each colour, so each colour bends by a different angle and the light spreads into bands.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Với thủy tinh quang học, chiết suất gần đúng là $n(\\lambda) = 1.5046 + \\dfrac{4200}{\\lambda^2}$, với $\\lambda$ tính bằng $\\mathrm{nm}$: bước sóng càng ngắn thì chiết suất càng lớn.",
+   "en": "For optical crown glass the index is roughly $n(\\lambda) = 1.5046 + \\dfrac{4200}{\\lambda^2}$, with $\\lambda$ in $\\mathrm{nm}$: the shorter the wavelength, the larger the index.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Ở $400\\,\\mathrm{nm}$ (tím), chiết suất khoảng $1.531$; ở $700\\,\\mathrm{nm}$ (đỏ), khoảng $1.513$. Chênh lệch khoảng $0.018$ là đủ để tạo ra cả một dải màu.",
+   "en": "At $400\\,\\mathrm{nm}$ (violet) the index is about $1.531$; at $700\\,\\mathrm{nm}$ (red) about $1.513$. The difference of about $0.018$ is enough to make a full spectrum.",
+   "kind": "example"
+  },
+  {
+   "n": 4,
+   "vi": "Trộn ánh sáng là cộng màu: đỏ với lục thành vàng, còn đỏ, lục và lam cộng lại thành trắng. Trộn sơn thì ngược lại: mỗi chất màu hấp thụ thêm ánh sáng, nên hỗn hợp càng trộn càng tối.",
+   "en": "Mixing light adds colours: red and green make yellow, and red, green and blue together make white. Mixing paint works the other way: each pigment absorbs more light, so the mixture gets darker.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "1.5 Dispersion - University Physics Volume 3",
+   "url": "https://openstax.org/books/university-physics-volume-3/pages/1-5-dispersion",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "cf1797d6f5d05e3844ed3d082f0b541117ac02fbc09c9b0181809907331c3045",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "White light, in particular, is a fairly uniform mixture of all visible wavelengths."
+    },
+    {
+     "point": 1,
+     "quote": "Thus, violet light is bent more than red light, as shown for a prism in Figure 1.22(b). White light is dispersed into the same sequence of wavelengths as seen in Figure 1.20 and Figure 1.21."
+    },
+    {
+     "point": 2,
+     "quote": "Note that for a given medium, n increases as wavelength decreases and is greatest for violet light."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "A letter of Mr. Isaac Newton, Professor of the Mathematicks in the University of Cambridge; containing his new theory about light and colors: sent by the author to the publisher from Cambridge, Febr. 6. 1671/72; in order to be communicated to the R. Society",
+   "authors": [
+    "Isaac Newton"
+   ],
+   "year": 1672,
+   "container": "Philosophical Transactions of the Royal Society of London",
+   "volume": "6",
+   "issue": "80",
+   "pages": "3075-3087",
+   "url": "https://doi.org/10.1098/rstl.1671.0072",
+   "read": "abstract",
+   "sha256": "4f80462295dfb439b2e5f63015215782ec7d2707c35f5279828a68e280356a99",
+   "evidence": []
+  }
+ ]
+}

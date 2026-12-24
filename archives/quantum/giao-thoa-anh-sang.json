@@ -1,0 +1,89 @@
+{
+ "lesson": "giao-thoa-anh-sang",
+ "title": {
+  "vi": "Giao thoa ánh sáng và độ lệch pha",
+  "en": "Light interference and phase"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Ánh sáng truyền đi như một sóng có đỉnh và đáy tuần hoàn; khi hai sóng kết hợp gặp nhau, ta cộng biên độ sóng trước rồi mới tính cường độ sáng.",
+   "en": "Light travels as a wave of alternating crests and troughs; when two coherent waves meet, we add their amplitudes first and then find the brightness.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Chênh lệch quãng đường $\\Delta r$ giữa hai tia quyết định độ lệch pha $\\phi = \\frac{2\\pi\\,\\Delta r}{\\lambda}$ (tính theo radian; đổi sang độ là $360^\\circ \\cdot \\Delta r/\\lambda$).",
+   "en": "The path difference $\\Delta r$ between two rays sets their phase difference $\\phi = \\frac{2\\pi\\,\\Delta r}{\\lambda}$ (in radians, or $360^\\circ \\cdot \\Delta r/\\lambda$ in degrees).",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Với hai sóng giống hệt nhau về biên độ và phân cực, tỉ số cường độ sáng tuân theo $\\frac{I}{I_{\\max}} = \\cos^2\\!\\left(\\frac{\\phi}{2}\\right)$.",
+   "en": "For two waves with matching amplitude and polarization, the relative intensity obeys $\\frac{I}{I_{\\max}} = \\cos^2\\!\\left(\\frac{\\phi}{2}\\right)$.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Cùng pha ($\\phi = 0^\\circ, 360^\\circ$) cho giao thoa cực đại ($I = I_{\\max}$); ngược pha ($\\phi = 180^\\circ$ hay $\\pi\\,\\mathrm{rad}$) làm hai sóng triệt tiêu hoàn toàn ($I = 0$).",
+   "en": "In-phase waves ($\\phi = 0^\\circ, 360^\\circ$) interfere constructively ($I = I_{\\max}$); opposite-phase waves ($\\phi = 180^\\circ$ or $\\pi\\,\\mathrm{rad}$) cancel completely ($I = 0$).",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "3.1 Young's Double-Slit Interference - University Physics Volume 3",
+   "url": "https://openstax.org/books/university-physics-volume-3/pages/3-1-youngs-double-slit-interference",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "fc97169afe604a70eb3cd154590ef74de5737f156dcc03edd15ad44937fff779",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The amplitudes of waves add. (a) Pure constructive interference is obtained when identical waves are in phase. (b) Pure destructive interference occurs when identical waves are exactly out of phase, or shifted by half a wavelength."
+    },
+    {
+     "point": 2,
+     "quote": "Similarly, if the path length difference is any integral number of wavelengths (λ , 2λ , 3λ , etc.), then constructive interference occurs."
+    },
+    {
+     "point": 2,
+     "quote": "More generally, if the path length difference Δl between the two waves is any half-integral number of wavelengths [(1 / 2)λ , (3 / 2)λ , (5 / 2)λ , etc.], then destructive interference occurs."
+    },
+    {
+     "point": 4,
+     "quote": "If the paths differ by a whole wavelength, then the waves arrive in phase (crest to crest) at the screen, interfering constructively."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "3.2 Mathematics of Interference - University Physics Volume 3",
+   "url": "https://openstax.org/books/university-physics-volume-3/pages/3-2-mathematics-of-interference",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "50a9a99ad196eebb85a0001111b13c9728e1b8536a43da0a868d5b33489337fa",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Combining this result with Equation 3.1, we obtain constructive interference for a double slit when the path length difference is an integral multiple of the wavelength, or dsinθ=mλ,form=0,±1,±2,±3,…(constructive interference)."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "II. The Bakerian Lecture. On the theory of light and colours",
+   "authors": [],
+   "year": 1802,
+   "container": "Philosophical Transactions of the Royal Society of London",
+   "volume": "92",
+   "pages": "12-48",
+   "url": "https://doi.org/10.1098/rstl.1802.0004",
+   "read": "abstract",
+   "sha256": "d203fd95a3a201e84e35a3381efc48f78c332c3d99a46e34d9701d9efcd05e39",
+   "evidence": []
+  }
+ ]
+}

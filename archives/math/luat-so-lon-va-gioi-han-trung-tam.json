@@ -1,0 +1,93 @@
+{
+ "lesson": "luat-so-lon-va-gioi-han-trung-tam",
+ "title": {
+  "vi": "Luật số lớn và giới hạn trung tâm",
+  "en": "Large numbers and the central limit theorem"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Với $n$ quan sát độc lập cùng phân phối có phương sai hữu hạn $\\sigma^2>0$, trung bình mẫu $\\bar X_n$ hội tụ về kỳ vọng $\\mu$, còn sai số chuẩn $\\sigma/\\sqrt{n}$ co lại theo $1/\\sqrt{n}$ với hình dạng tiệm cận phân phối chuẩn.",
+   "en": "For $n$ independent identically distributed observations with finite variance $\\sigma^2>0$, the sample mean $\\bar X_n$ converges to $\\mu$, while its standardized fluctuation approaches a normal curve with standard error $\\sigma/\\sqrt{n}$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\bar X_n\\xrightarrow{P}\\mu,\\quad\\frac{\\sqrt{n}(\\bar X_n-\\mu)}{\\sigma}\\xrightarrow{d}N(0,1)$",
+   "en": "$\\bar X_n\\xrightarrow{P}\\mu,\\quad\\frac{\\sqrt{n}(\\bar X_n-\\mu)}{\\sigma}\\xrightarrow{d}N(0,1)$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "7.1 The Central Limit Theorem for Sample Means (Averages) - Introductory Statistics 2e",
+   "url": "https://openstax.org/books/introductory-statistics-2e/pages/7-1-the-central-limit-theorem-for-sample-means-averages",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "85854dc91d49cc21cd0a8102c758641159a76b5b9982fa73a0c8561a0713b39e",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The sampling distribution of the mean approaches a normal distribution as n, the sample size, increases."
+    },
+    {
+     "point": 1,
+     "quote": "standard deviation of the sampling distribution is the standard deviation of the original distribution divided by the square root of n."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Central Limit Theorem",
+   "url": "https://mathworld.wolfram.com/CentralLimitTheorem.html",
+   "read": "full text",
+   "sha256": "c70d78c7262d514ef1d3f949d24044f025424b371cd25521254effb80ce77220",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The sample mean itself has mean mu and standard deviation sigma/sqrt(n). For large n , its distribution function is approximated by that of the normal distribution with those parameters."
+    },
+    {
+     "point": 2,
+     "quote": "Z_n=(sum_(j=1)^(n)X_j-nmu)/(sigmasqrt(n))=(sqrt(n)(X^__n-mu))/sigma, (1), where X^__n is the sample mean, converges in distribution to the standard normal distribution"
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Eine neue Herleitung des Exponentialgesetzes in der Wahrscheinlichkeitsrechnung",
+   "authors": [
+    "J. W. Lindeberg"
+   ],
+   "year": 1922,
+   "container": "Mathematische Zeitschrift",
+   "volume": "15",
+   "issue": "1",
+   "pages": "211-225",
+   "url": "https://doi.org/10.1007/bf01494395",
+   "read": "full text",
+   "textUrl": "https://archive.org/download/crossref-pre-1923-scholarly-works/10.1007%252Fbf01492817.zip/10.1007%252Fbf01494395.pdf",
+   "license": "public-domain",
+   "sha256": "a8e9f9396dea5b7c7018247b4b0cae7e2c3147da5c0ef15849fe61df8c1c43c6",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "The accuracy of the Gaussian approximation to the sum of independent variates",
+   "authors": [
+    "Andrew C. Berry"
+   ],
+   "year": 1941,
+   "container": "Transactions of the American Mathematical Society",
+   "volume": "49",
+   "issue": "1",
+   "pages": "122-136",
+   "url": "https://doi.org/10.1090/s0002-9947-1941-0003498-3",
+   "read": "abstract",
+   "sha256": "d22d6fa52d775c39a67b797ee066162809f20fcd627ba033fe68b4f73a7c1589",
+   "evidence": []
+  }
+ ]
+}

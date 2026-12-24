@@ -1,0 +1,38 @@
+{
+ "lesson": "mien-xac-dinh-va-tap-gia-tri",
+ "title": {
+  "vi": "Miền xác định và tập giá trị",
+  "en": "Domain and range"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Căn bậc hai thực yêu cầu biểu thức dưới căn không âm. Để tìm tập giá trị, giải ngược và kiểm tra dấu.",
+   "en": "Real square roots require a nonnegative radicand. Find the range by solving backwards and checking signs.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$y=\\sqrt{4-x^2},\\quad -2\\le x\\le 2$",
+   "en": "$y=\\sqrt{4-x^2},\\quad -2\\le x\\le 2$",
+   "kind": "example"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "3.2 Domain and Range - Algebra and Trigonometry 2e",
+   "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/3-2-domain-and-range",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "910af7cd19c9977ad47e15e0a66a4793710e1f781c589d0586bb52c7cc9fd4ce",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "We cannot include any input value that leads us to take an even root of a negative number if the domain and range consist of real numbers."
+    }
+   ]
+  }
+ ]
+}

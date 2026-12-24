@@ -1,0 +1,99 @@
+{
+ "lesson": "quy-nap-manh-va-thu-tu-tot",
+ "title": {
+  "vi": "Quy nạp mạnh và thứ tự tốt",
+  "en": "Strong induction and well-ordering"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Nguyên lý thứ tự tốt khẳng định mọi tập khác rỗng các số tự nhiên đều có phần tử nhỏ nhất. Tương đương với nó, quy nạp mạnh cho phép giả sử mệnh đề đúng với mọi số nhỏ hơn $n$, giúp chứng minh mọi số $n\\ge 2$ đều có ước nguyên tố ($p\\in\\mathbb P$) và phân tích được thành tích các số nguyên tố.",
+   "en": "The well-ordering principle says every nonempty set of natural numbers has a least element. Equivalently, strong induction assumes a claim holds for all values below $n$, proving every integer $n\\ge 2$ has a prime divisor ($p\\in\\mathbb P$) and factors into primes.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$n\\ge 2\\Rightarrow\\exists p\\in\\mathbb P:\\ p\\mid n$",
+   "en": "$n\\ge 2\\Rightarrow\\exists p\\in\\mathbb P:\\ p\\mid n$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Book of Proof",
+   "authors": [
+    "Richard Hammack"
+   ],
+   "year": 2018,
+   "url": "https://richardhammack.github.io/BookOfProof/Main.pdf",
+   "read": "full text",
+   "license": "CC BY-NC-ND 4.0",
+   "sha256": "d36cba06e72a00e8646b7472acb9390a0de71fac2ce2e2582a6871e04d5407c7",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Another thing that our ingrained understanding of number order tells us is that any non-empty subset of N has a smallest element.",
+     "page": 42
+    },
+    {
+     "point": 2,
+     "quote": "Now a, like any natural number greater than 1, has at least one prime divisor, and that means p_k | a for at least one of our n prime numbers p_k.",
+     "page": 152
+    }
+   ]
+  },
+  {
+   "type": "book",
+   "title": "Mathematics for Computer Science",
+   "authors": [
+    "Eric Lehman",
+    "F. Thomson Leighton",
+    "Albert R. Meyer"
+   ],
+   "year": 2018,
+   "url": "https://courses.csail.mit.edu/6.042/spring18/mcs.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "9d830266e4889d9913e6d1d939c0106bd1715adb9280ae987355dcbcbf6312ae",
+   "copy": "library/books/courses-csail-mit-edu-6-042-spring18-mcs.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "We’ll prove the uniqueness of prime factorization in a later chapter, but well ordering gives an easy proof that every integer greater than one can be expressed as some product of primes.",
+     "page": 40
+    },
+    {
+     "point": 1,
+     "quote": "We will prove the Theorem by strong induction, letting the induction hypothesis P(n) be n is a product of primes:",
+     "page": 157
+    },
+    {
+     "point": 2,
+     "quote": "Every positive integer greater than one can be factored as a product of primes.",
+     "page": 40
+    }
+   ]
+  },
+  {
+   "type": "book",
+   "title": "Discrete Mathematics: An Open Introduction",
+   "authors": [
+    "Oscar Levin"
+   ],
+   "year": 2025,
+   "url": "https://discrete.openmathbooks.org/pdfs/dmoi4.pdf",
+   "read": "full text",
+   "license": "CC BY-NC-SA 4.0",
+   "sha256": "136eb2186bb91d7ecceadf47e6e08fe3b376660dfbbe59ddc989518ad93de37a",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "There are also times when we might want to go even farther back to use an assumption that P(j) is true for j much smaller than k + 1.",
+     "page": 398
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "lesson": "doc-lap-va-phep-thu-bernoulli",
+ "title": {
+  "vi": "Độc lập và phép thử Bernoulli",
+  "en": "Independence and Bernoulli trials"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Với $n$ phép thử độc lập cùng xác suất thành công $p$, xác suất thất bại cả $n$ lần bằng $(1-p)^n$. Lấy phần bù $1-(1-p)^n$ cho ngay xác suất có ít nhất một lần thành công.",
+   "en": "In $n$ independent trials with success probability $p$, the chance of failing every single time is $(1-p)^n$. Taking the complement $1-(1-p)^n$ immediately gives the chance of at least one success.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$P(X\\ge 1)=1-(1-p)^n$",
+   "en": "$P(X\\ge 1)=1-(1-p)^n$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Introduction to Probability",
+   "authors": [
+    "Charles M. Grinstead",
+    "J. Laurie Snell"
+   ],
+   "year": 2006,
+   "url": "https://math.dartmouth.edu/~prob/prob/prob.pdf",
+   "read": "full text",
+   "license": "GNU FDL",
+   "sha256": "ab7b082968e2771925b2c1339c87c75677a2a1368fc7db8cc62f5304035bb2be",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Show that the probability that, in m trials, there are no successes is (1 − 1/n)m .",
+     "page": 45
+    }
+   ]
+  }
+ ]
+}

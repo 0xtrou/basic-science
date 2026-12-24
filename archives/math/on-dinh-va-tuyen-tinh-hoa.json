@@ -1,0 +1,84 @@
+{
+ "lesson": "on-dinh-va-tuyen-tinh-hoa",
+ "title": {
+  "vi": "Ổn định và tuyến tính hóa",
+  "en": "Stability and linearization"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Quanh một điểm cân bằng $a$ (nơi $f(a)=0$), đặt độ lệch nhỏ $z=y-a$ rồi khai triển bậc nhất thành $z'\\approx f'(a)z$. Nếu $f'(a)<0$ độ lệch tắt dần (cân bằng ổn định), nếu $f'(a)>0$ độ lệch khuếch đại (không ổn định).",
+   "en": "Near an equilibrium $a$ where $f(a)=0$, writing the small perturbation $z=y-a$ gives the linear approximation $z'\\approx f'(a)z$. Negative $f'(a)$ damps perturbations (stable), while positive $f'(a)$ amplifies them (unstable).",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$y'=f(y),\\ f(a)=0,\\ z=y-a\\Rightarrow z'\\approx f'(a)z$",
+   "en": "$y'=f(y),\\ f(a)=0,\\ z=y-a\\Rightarrow z'\\approx f'(a)z$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Notes on Diffy Qs: Differential Equations for Engineers",
+   "authors": [
+    "Jiří Lebl"
+   ],
+   "year": 2026,
+   "url": "https://www.jirka.org/diffyqs/diffyqs.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "82110f69bacf50e48075fa04f7cdd8ac5cdd1bc3960c1d4f4038419b37ac81d9",
+   "copy": "library/books/jirka-org-diffyqs-diffyqs.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "This matrix gives the best linear approximation as 𝑢 and 𝑣 (and therefore 𝑥 and 𝑦) vary.",
+     "page": 354
+    },
+    {
+     "point": 1,
+     "quote": "As both eigenvalues are real and negative, the critical point is a sink, and therefore an asymptotically stable equilibrium point.",
+     "page": 358
+    },
+    {
+     "point": 2,
+     "quote": "This matrix gives the best linear approximation as 𝑢 and 𝑣 (and therefore 𝑥 and 𝑦) vary.",
+     "page": 354
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "On the local linearization of differential equations",
+   "authors": [
+    "Philip Hartman"
+   ],
+   "year": 1963,
+   "container": "Proceedings of the American Mathematical Society",
+   "volume": "14",
+   "issue": "4",
+   "pages": "568-573",
+   "url": "https://doi.org/10.1090/s0002-9939-1963-0152718-3",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Equivalence and Decomposition of Vector Fields About an Elementary Critical Point",
+   "authors": [
+    "Kuo-Tsai Chen"
+   ],
+   "year": 1963,
+   "container": "American Journal of Mathematics",
+   "volume": "85",
+   "issue": "4",
+   "pages": "693",
+   "url": "https://doi.org/10.2307/2373115",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

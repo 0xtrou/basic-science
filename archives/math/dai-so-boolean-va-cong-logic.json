@@ -1,0 +1,95 @@
+{
+ "lesson": "dai-so-boolean-va-cong-logic",
+ "title": {
+  "vi": "Đại số Boolean và cổng logic",
+  "en": "Boolean algebra and logic gates"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Đại số Boolean thao tác trên hai giá trị $0,1$ qua các cổng cơ bản AND, OR, NOT. Luật De Morgan biến phủ định của phép hội thành tuyển các phủ định, tương ứng cổng NAND.",
+   "en": "Boolean algebra operates on bits $0,1$ using basic AND, OR and NOT gates. De Morgan’s law turns a negated conjunction into a disjunction of negations, matching the NAND gate.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\neg(A\\land B)=\\neg A\\lor\\neg B$",
+   "en": "$\\neg(A\\land B)=\\neg A\\lor\\neg B$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Foundations of Computation",
+   "authors": [
+    "Carol Critchlow",
+    "David Eck"
+   ],
+   "year": 2011,
+   "url": "https://math.hws.edu/FoundationsOfComputation/FoundationsOfComputation_2.3.2_6x9.pdf",
+   "read": "full text",
+   "license": "CC BY-NC-SA 4.0",
+   "sha256": "72173edd3ae34a1f7587a6cbc294e8b29d13ff4d8fa031a7ce50fe457c6cfd45",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A wire in a computer can be in one of two states, which we can think of as being on and off.",
+     "page": 23
+    },
+    {
+     "point": 1,
+     "quote": "An and gate is an electronic component with two input wires and one output wire, whose job is to turn its output on when both of its inputs are on and to turn its output off in any other case.",
+     "page": 23
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "2.6 De Morgan’s Laws - Contemporary Mathematics",
+   "url": "https://openstax.org/books/contemporary-mathematics/pages/2-6-de-morgans-laws",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "ff018f8f4df5c9b4844f011dec944f002f764e37010a103a2dfb1f825975d743",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "De Morgan’s Law for negation of a conjunction: ~(p∧q) ≡ ~p∨~q"
+    },
+    {
+     "point": 2,
+     "quote": "De Morgan’s Law for negation of a conjunction: ~(p∧q) ≡ ~p∨~q"
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Boolean Algebra",
+   "url": "https://mathworld.wolfram.com/BooleanAlgebra.html",
+   "read": "full text",
+   "sha256": "494865368e30065e1e7b4472e9c28fac6f70698104afb81487cd5a1bcfc76b2c",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Shannon (1938) proved that a two-valued Boolean algebra (whose members are most commonly denoted 0 and 1, or false and true) can describe the operation of two-valued electrical switching circuits."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Sets of independent postulates for the algebra of logic",
+   "authors": [
+    "Edward V. Huntington"
+   ],
+   "year": 1904,
+   "container": "Transactions of the American Mathematical Society",
+   "volume": "5",
+   "issue": "3",
+   "pages": "288-309",
+   "url": "https://doi.org/10.1090/s0002-9947-1904-1500675-4",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

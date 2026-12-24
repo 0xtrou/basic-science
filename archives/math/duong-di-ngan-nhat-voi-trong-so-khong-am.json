@@ -1,0 +1,69 @@
+{
+ "lesson": "duong-di-ngan-nhat-voi-trong-so-khong-am",
+ "title": {
+  "vi": "Đường đi ngắn nhất với trọng số không âm",
+  "en": "Shortest paths with nonnegative weights"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Thuật toán Dijkstra lặp lại bước chốt đỉnh chưa xét có khoảng cách tạm $d(u)$ nhỏ nhất rồi nới lỏng mọi cạnh kề theo quy tắc $d(v)\\leftarrow\\min(d(v),d(u)+w_{uv})$. Nhờ mọi trọng số không âm, đường vòng qua đỉnh chưa chốt không thể ngắn hơn.",
+   "en": "Dijkstra’s algorithm repeatedly locks in the unsettled vertex with smallest tentative distance $d(u)$ and relaxes outgoing edges via $d(v)\\leftarrow\\min(d(v),d(u)+w_{uv})$. Nonnegative weights ensure no detour through unsettled vertices can beat a settled distance.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$d(v)\\leftarrow\\min(d(v),d(u)+w_{uv}),\\quad w_{uv}\\ge 0$",
+   "en": "$d(v)\\leftarrow\\min(d(v),d(u)+w_{uv}),\\quad w_{uv}\\ge 0$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "Dijkstra's Algorithm",
+   "url": "https://mathworld.wolfram.com/DijkstrasAlgorithm.html",
+   "read": "full text",
+   "sha256": "7151d675daa99062ac719709a817c033b4a5e6c58c173a2a7a078639312543c1",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "It even finds the shortest paths from a source node s to all other nodes in the graph."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "A note on two problems in connexion with graphs",
+   "authors": [
+    "E. W. Dijkstra"
+   ],
+   "year": 1959,
+   "container": "Numerische Mathematik",
+   "volume": "1",
+   "issue": "1",
+   "pages": "269-271",
+   "url": "https://doi.org/10.1007/bf01386390",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Fibonacci heaps and their uses in improved network optimization algorithms",
+   "authors": [
+    "Michael L. Fredman",
+    "Robert Endre Tarjan"
+   ],
+   "year": 1987,
+   "container": "Journal of the ACM",
+   "volume": "34",
+   "issue": "3",
+   "pages": "596-615",
+   "url": "https://doi.org/10.1145/28869.28874",
+   "read": "abstract",
+   "sha256": "9e9581243af6b9bde7f886647b033e25d8885d382b1add7eb7dda6ec74775442",
+   "evidence": []
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "lesson": "nhiet-phan-ung",
+ "title": {
+  "vi": "Nhiệt phản ứng",
+  "en": "Heat of reaction"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Nhiệt phản ứng $\\Delta H$ là nhiệt trao đổi ở áp suất không đổi: $\\Delta H < 0$ với phản ứng tỏa nhiệt, $\\Delta H > 0$ với phản ứng thu nhiệt.",
+   "en": "The heat of reaction $\\Delta H$ is the heat exchanged at constant pressure: $\\Delta H < 0$ for an exothermic reaction and $\\Delta H > 0$ for an endothermic one.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Phá liên kết luôn tốn năng lượng, còn tạo thành liên kết luôn giải phóng năng lượng. Nhiệt của phản ứng là hiệu của hai phần này: năng lượng để phá trừ đi năng lượng giải phóng khi tạo mới.",
+   "en": "Breaking a bond always takes energy, and forming a bond always releases energy. The heat of reaction is the difference: energy to break minus energy released on forming.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Đốt cháy hoàn toàn $1\\,\\mathrm{mol}$ metan tạo nước lỏng tỏa khoảng $890\\,\\mathrm{kJ}$, nên $16\\,\\mathrm{g}$ metan cho $890\\,\\mathrm{kJ}$.",
+   "en": "Burning $1\\,\\mathrm{mol}$ of methane completely, with liquid water formed, releases about $890\\,\\mathrm{kJ}$, so $16\\,\\mathrm{g}$ of methane gives $890\\,\\mathrm{kJ}$.",
+   "kind": "example"
+  },
+  {
+   "n": 4,
+   "vi": "Nhiệt tỏa ra có thể đun nước theo công thức $Q = m\\,c\\,\\Delta t$, với nhiệt dung riêng $c = 4.2\\,\\mathrm{kJ/(kg\\cdot K)}$: cần $4.2\\,\\mathrm{kJ}$ để nâng $1\\,\\mathrm{kg}$ nước thêm $1\\,\\mathrm{K}$.",
+   "en": "The heat released can warm water by $Q = m\\,c\\,\\Delta t$, with specific heat $c = 4.2\\,\\mathrm{kJ/(kg\\cdot K)}$: it takes $4.2\\,\\mathrm{kJ}$ to raise $1\\,\\mathrm{kg}$ of water by $1\\,\\mathrm{K}$.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Why Combustions Are Always Exothermic, Yielding About\n418 kJ per Mole of O2",
+   "authors": [
+    "Klaus Schmidt-Rohr"
+   ],
+   "year": 2015,
+   "container": "Journal of Chemical Education",
+   "volume": "92",
+   "issue": "12",
+   "pages": "2094-2099",
+   "url": "https://doi.org/10.1021/acs.jchemed.5b00333",
+   "read": "abstract",
+   "sha256": "cbbb0e5ac1a95a5c8f0ace8085bfe1d67702f559b680f86b756fc1bcc3cf57a6",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The double bond in O2 is much weaker than other double bonds or pairs of single bonds, and therefore the formation of the stronger bonds in CO2 and H2O results in the release of energy, which is given off as heat or increases thermal motion."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Oxygen consumption as the definitive factor in predicting heat of combustion",
+   "authors": [
+    "R.D. Merckel",
+    "F.J.W.J. Labuschagne",
+    "M.D. Heydenrych"
+   ],
+   "year": 2019,
+   "container": "Applied Energy",
+   "volume": "235",
+   "pages": "1041-1047",
+   "url": "https://doi.org/10.1016/j.apenergy.2018.10.111",
+   "read": "full text",
+   "textUrl": "https://repository.up.ac.za/bitstream/2263/68048/1/Merckel_Oxygen_2019.pdf",
+   "license": null,
+   "sha256": "d3e913608ba8e30e8d2ea0dc405ff273f73c9e5f80b0280cef74de68d14cf14e",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The matter is discussed in much detail by Schmidt-Rohr [26], who demonstrates semi-quantitatively that the exothermicity of the combustion reaction is due to the weaker bonds in diatomic oxygen forming much stronger bonds in the combustion products of water and CO2, while bond changes of the fuels play only a minor role.",
+     "page": 3
+    },
+    {
+     "point": 3,
+     "quote": "Similarly for the combustion of methane, where ∆c 𝐻° 𝑚 (CH4 )|meas.,HHV = −890.7 MJ kmol−1 , ∆c 𝐻° 𝑚 (CH4 )|calc. may be determined by the following Equation:",
+     "page": 4
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "5.2 Calorimetry - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/5-2-calorimetry",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "e78e19555941397e456edbed54d040aec5cd41fd186e9e93ae4d3ad83f2ba972",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "The specific heat of water is approximately 4.184 J/g °C, so we use that for the specific heat of the solution."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "5.3 Enthalpy - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/5-3-enthalpy",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "c52c91d5ecdc82684b558bc048aa94e514eff5ee16a86d45800f7843da5a156b",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A negative value of an enthalpy change, ΔH < 0, indicates an exothermic reaction; a positive value, ΔH > 0, indicates an endothermic reaction."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "7.5 Strengths of Ionic and Covalent Bonds - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/7-5-strengths-of-ionic-and-covalent-bonds",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "1b1fd4b4fd442796e2aee01ab4fd155365929aabf3731e7bbbe0cd1e76d385bb",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The enthalpy change, ΔH, for a chemical reaction is approximately equal to the difference in the energy required to break all bonds in the reactants (energy “in”, positive sign) and the energy released when all bonds are formed in the products (energy “out,” negative sign)."
+    }
+   ]
+  }
+ ]
+}

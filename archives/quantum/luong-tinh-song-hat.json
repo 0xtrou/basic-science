@@ -1,0 +1,66 @@
+{
+ "lesson": "luong-tinh-song-hat",
+ "title": {
+  "vi": "Sóng vật chất de Broglie",
+  "en": "De Broglie matter waves"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Không chỉ ánh sáng vừa có tính sóng vừa có tính hạt, mọi hạt vật chất mang động lượng $p$ đều có bước sóng de Broglie $\\lambda = \\frac{h}{p}$.",
+   "en": "Wave–particle duality works both ways: any matter particle with momentum $p$ has a de Broglie wavelength $\\lambda = \\frac{h}{p}$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Khi electron (khối lượng $m_e$, điện tích $e$) được tăng tốc từ trạng thái nghỉ qua hiệu điện thế $U$, động năng của nó là $\\frac{p^2}{2m_e} = eU$, suy ra $p = \\sqrt{2m_e eU}$.",
+   "en": "When an electron (mass $m_e$, charge $e$) accelerates from rest through a voltage $U$, its kinetic energy satisfies $\\frac{p^2}{2m_e} = eU$, giving $p = \\sqrt{2m_e eU}$.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Thay hằng số Planck $h$, khối lượng $m_e$ và điện tích $e$ vào, ta có công thức gọn cho bước sóng electron: $\\lambda = \\frac{h}{\\sqrt{2m_e eU}} \\approx \\frac{1.226\\,\\mathrm{nm}}{\\sqrt{U\\,(\\mathrm{V})}}$.",
+   "en": "Substituting Planck's constant $h$, electron mass $m_e$, and charge $e$ yields the compact rule $\\lambda = \\frac{h}{\\sqrt{2m_e eU}} \\approx \\frac{1.226\\,\\mathrm{nm}}{\\sqrt{U\\,(\\mathrm{V})}}$.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Chỉ cần hiệu điện thế vài trăm volt, bước sóng electron đã nhỏ tới cỡ nguyên tử ($\\sim 0.1\\,\\mathrm{nm}$), giúp tạo ảnh nhiễu xạ tinh thể và soi vật thể siêu nhỏ.",
+   "en": "At just a hundred volts, an electron's wavelength shrinks to atomic scale ($\\sim 0.1\\,\\mathrm{nm}$), enabling crystal diffraction and nanoscale imaging.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "6.5 De Broglie’s Matter Waves - University Physics Volume 3",
+   "url": "https://openstax.org/books/university-physics-volume-3/pages/6-5-de-broglies-matter-waves",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "e2d48c22fb87973b39e0acbc2559d9df2fc3d79d6aba8534d571673e5fd19fe7",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Any particle that has energy and momentum is a de Broglie wave of frequency f and wavelength λ:"
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "The Scattering of Electrons by a Single Crystal of Nickel",
+   "authors": [
+    "C. Davisson",
+    "L. H. Germer"
+   ],
+   "year": 1927,
+   "container": "Nature",
+   "volume": "119",
+   "issue": "2998",
+   "pages": "558-560",
+   "url": "https://doi.org/10.1038/119558a0",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

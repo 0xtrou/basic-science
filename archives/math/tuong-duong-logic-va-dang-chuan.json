@@ -1,0 +1,118 @@
+{
+ "lesson": "tuong-duong-logic-va-dang-chuan",
+ "title": {
+  "vi": "Tương đương logic và dạng chuẩn",
+  "en": "Logical equivalence and normal forms"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Hai công thức tương đương logic khi có bảng chân trị giống hệt nhau. Để lập dạng chuẩn tuyển (DNF), ta viết một phép hội mô tả từng hàng cho kết quả $1$ rồi nối các hội đó bằng phép tuyển.",
+   "en": "Two formulas are logically equivalent when their truth tables match identically. To build disjunctive normal form (DNF), write a conjunction matching each row that outputs $1$ and join those clauses with disjunctions.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$P\\oplus Q\\equiv(P\\land\\neg Q)\\lor(\\neg P\\land Q)$",
+   "en": "$P\\oplus Q\\equiv(P\\land\\neg Q)\\lor(\\neg P\\land Q)$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Foundations of Computation",
+   "authors": [
+    "Carol Critchlow",
+    "David Eck"
+   ],
+   "year": 2011,
+   "url": "https://math.hws.edu/FoundationsOfComputation/FoundationsOfComputation_2.3.2_6x9.pdf",
+   "read": "full text",
+   "license": "CC BY-NC-SA 4.0",
+   "sha256": "72173edd3ae34a1f7587a6cbc294e8b29d13ff4d8fa031a7ce50fe457c6cfd45",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "For each variable, p, whose value is T in that row, include p itself in the conjunction; for each variable, q, whose value is F in the row, include ¬q in the conjunction.",
+     "page": 28
+    },
+    {
+     "point": 1,
+     "quote": "Take the disjunction of all such conjunctions constructed in this way, for each row in the table where the output value is true.",
+     "page": 29
+    }
+   ]
+  },
+  {
+   "type": "book",
+   "title": "Book of Proof",
+   "authors": [
+    "Richard Hammack"
+   ],
+   "year": 2018,
+   "url": "https://richardhammack.github.io/BookOfProof/Main.pdf",
+   "read": "full text",
+   "license": "CC BY-NC-ND 4.0",
+   "sha256": "d36cba06e72a00e8646b7472acb9390a0de71fac2ce2e2582a6871e04d5407c7",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "In general, two statements are logically equivalent if their truth values match up line-for-line in a truth table.",
+     "page": 63
+    }
+   ]
+  },
+  {
+   "type": "book",
+   "title": "Discrete Mathematics: An Open Introduction",
+   "authors": [
+    "Oscar Levin"
+   ],
+   "year": 2025,
+   "url": "https://discrete.openmathbooks.org/pdfs/dmoi4.pdf",
+   "read": "full text",
+   "license": "CC BY-NC-SA 4.0",
+   "sha256": "136eb2186bb91d7ecceadf47e6e08fe3b376660dfbbe59ddc989518ad93de37a",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "To verify that two statements are logically equivalent, you can make a truth table for each and check whether the columns for the two statements are identical.",
+     "page": 68
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "The Problem of Simplifying Truth Functions",
+   "authors": [
+    "W. V. Quine"
+   ],
+   "year": 1952,
+   "container": "The American Mathematical Monthly",
+   "volume": "59",
+   "issue": "8",
+   "pages": "521-531",
+   "url": "https://doi.org/10.1080/00029890.1952.11988183",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Minimization of Boolean Functions*",
+   "authors": [
+    "E. J. McCluskey"
+   ],
+   "year": 1956,
+   "container": "Bell System Technical Journal",
+   "volume": "35",
+   "issue": "6",
+   "pages": "1417-1444",
+   "url": "https://doi.org/10.1002/j.1538-7305.1956.tb03835.x",
+   "read": "abstract",
+   "sha256": "defe521e56c826b8c89bb6d135e4c3a5c729e9681766b3b825fb95af8dfa6051",
+   "evidence": []
+  }
+ ]
+}

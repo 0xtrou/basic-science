@@ -1,0 +1,56 @@
+{
+ "lesson": "nghiem-va-boi-nghiem",
+ "title": {
+  "vi": "Nghiệm và bội nghiệm",
+  "en": "Roots and multiplicity"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Tách lũy thừa cao nhất của nhân tử tuyến tính. Bội chẵn giữ dấu qua nghiệm, bội lẻ đổi dấu.",
+   "en": "Extract the highest power of the linear factor. Even multiplicity preserves sign across a root and odd multiplicity changes it.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$P(x)=(x-a)^m Q(x),\\quad m\\in\\mathbb Z^+,\\ Q(a)\\ne 0$",
+   "en": "$P(x)=(x-a)^m Q(x),\\quad m\\in\\mathbb Z^+,\\ Q(a)\\ne 0$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "5.3 Graphs of Polynomial Functions - Algebra and Trigonometry 2e",
+   "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-3-graphs-of-polynomial-functions",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "790e2782598cef232d4c12a3c10670fcf65ee724816c9130aac54d0efa187848",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "For zeros with even multiplicities, the graphs touch or are tangent to the x-axis. For zeros with odd multiplicities, the graphs cross or intersect the x-axis."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "5.5 Zeros of Polynomial Functions - Algebra and Trigonometry 2e",
+   "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-5-zeros-of-polynomial-functions",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "b3869e178e8b8012ffa81fc5bc88952061b7f4d6c50f381673acd03a8a3652e6",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "the graph bounces off the x-axis, indicating the even multiplicity (2,4,6…) for the zero"
+    },
+    {
+     "point": 1,
+     "quote": "the graph crosses the x-axis, indicating the odd multiplicity (1,3,5…) for the zero"
+    }
+   ]
+  }
+ ]
+}

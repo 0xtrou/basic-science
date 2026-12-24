@@ -1,0 +1,129 @@
+{
+ "lesson": "chuyen-dong-tron-va-ve-tinh",
+ "title": {
+  "vi": "Chuyển động tròn và vệ tinh",
+  "en": "Circular motion and satellites"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Vệ tinh đang rơi tự do. Không có lực nào đẩy nó lên; trọng lực luôn kéo nó về tâm Trái Đất, và nó rơi mãi mà không chạm đất.",
+   "en": "A satellite is in free fall. Nothing pushes it up; gravity pulls it toward Earth's centre all the time, and it never lands.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Muốn đi vòng tròn ở độ cao $h$, vận tốc phải đúng $v = \\sqrt{GM/(R + h)}$. Chậm hơn thì nó rơi sâu vào trong, nhanh hơn một chút thì quỹ đạo thành hình elip, vươn ra xa rồi quay lại.",
+   "en": "To circle at height $h$, the speed must be exactly $v = \\sqrt{GM/(R + h)}$. Slower, and it sinks inward; a little faster, and the orbit becomes an ellipse that swings out and comes back.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Càng cao thì vận tốc càng nhỏ: ở $400\\,\\mathrm{km}$ vệ tinh đi khoảng $7.67\\,\\mathrm{km/s}$, còn ở độ cao địa tĩnh chỉ cần khoảng $3.07\\,\\mathrm{km/s}$.",
+   "en": "Higher means slower: at $400\\,\\mathrm{km}$ a satellite moves at about $7.67\\,\\mathrm{km/s}$, while at geostationary height it needs only about $3.07\\,\\mathrm{km/s}$.",
+   "kind": "example"
+  },
+  {
+   "n": 4,
+   "vi": "Lực hấp dẫn đóng vai trò lực hướng tâm. Không cần thêm lực nào đẩy ra ngoài để giải thích vệ tinh hay chiếc xe đang rẽ.",
+   "en": "Gravity itself acts as the centripetal force. No extra force pushing outward is needed to explain a satellite or a car turning a corner.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "6.3 Centripetal Force - University Physics Volume 1",
+   "url": "https://openstax.org/books/university-physics-volume-1/pages/6-3-centripetal-force",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "94eeb283ddba6297c0467f9cb725b59d4d62172fae477480e3753cdec5e1a066",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "The centripetal force causing the car to turn in a circular path is due to friction between the tires and the road."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "13.4 Satellite Orbits and Energy - University Physics Volume 1",
+   "url": "https://openstax.org/books/university-physics-volume-1/pages/13-4-satellite-orbits-and-energy",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "4b32745a00795d8c714c3c7e76665a44be5585881e3c3c5b8f6ac122cbedf72b",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The astronauts would accelerate toward Earth along the noncircular paths shown and feel weightless."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Solution of the problem of artificial satellite theory without drag",
+   "authors": [
+    "Dirk Brouwer"
+   ],
+   "year": 1959,
+   "container": "The Astronomical Journal",
+   "volume": "64",
+   "pages": "378",
+   "url": "https://doi.org/10.1086/107958",
+   "read": "abstract",
+   "sha256": "efb19176c5583fb3cc56fa6bb5ebc4e10cb52d476dbb7eab7a92449d0ed7d9bd",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "The motion of a close earth satellite",
+   "authors": [
+    "Yoshihide Kozai"
+   ],
+   "year": 1959,
+   "container": "The Astronomical Journal",
+   "volume": "64",
+   "pages": "367",
+   "url": "https://doi.org/10.1086/107957",
+   "read": "abstract",
+   "sha256": "c6ed7350c5e24aa14ab0407629c346f1958e0391807e342902e77c31dfc61ee9",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "The evolution of orbits of artificial satellites of planets under the action of gravitational perturbations of external bodies",
+   "authors": [
+    "M.L. Lidov"
+   ],
+   "year": 1962,
+   "container": "Planetary and Space Science",
+   "volume": "9",
+   "issue": "10",
+   "pages": "719-759",
+   "url": "https://doi.org/10.1016/0032-0633(62)90129-0",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "GRACE Measurements of Mass Variability in the Earth System",
+   "authors": [
+    "Byron D. Tapley",
+    "Srinivas Bettadpur",
+    "John C. Ries",
+    "Paul F. Thompson",
+    "Michael M. Watkins"
+   ],
+   "year": 2004,
+   "container": "Science",
+   "volume": "305",
+   "issue": "5683",
+   "pages": "503-505",
+   "url": "https://doi.org/10.1126/science.1099192",
+   "read": "abstract",
+   "sha256": "0232708df2fd54247aa77833743cdde6a05f124e706603db7f47797616cd2b39",
+   "evidence": []
+  }
+ ]
+}

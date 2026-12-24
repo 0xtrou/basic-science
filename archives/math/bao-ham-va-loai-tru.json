@@ -1,0 +1,140 @@
+{
+ "lesson": "bao-ham-va-loai-tru",
+ "title": {
+  "vi": "Bao hàm và loại trừ",
+  "en": "Inclusion and exclusion"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Khi đếm hợp nhiều tập hợp có thể giao nhau, cộng kích thước từng tập sẽ đếm thừa phần giao đôi. Ta trừ phần giao đôi, rồi với ba tập trở lên lại cộng bù phần giao ba đã bị trừ quá tay.",
+   "en": "Counting a union of overlapping sets by adding individual sizes overcounts pairwise overlaps. Subtract pairwise intersections, and for three or more sets add back triple intersections that were subtracted too many times.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\#(A\\cup B)=\\#A+\\#B-\\#(A\\cap B)$",
+   "en": "$\\#(A\\cup B)=\\#A+\\#B-\\#(A\\cap B)$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Book of Proof",
+   "authors": [
+    "Richard Hammack"
+   ],
+   "year": 2018,
+   "url": "https://richardhammack.github.io/BookOfProof/Main.pdf",
+   "read": "full text",
+   "license": "CC BY-NC-ND 4.0",
+   "sha256": "d36cba06e72a00e8646b7472acb9390a0de71fac2ce2e2582a6871e04d5407c7",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "If we count the elements of A and then count the elements of B and add the two figures together, we get | A | + |B|. But if A and B have some elements in common, then we have counted each element in A ∩ B twice.",
+     "page": 105
+    },
+    {
+     "point": 2,
+     "quote": "If A and B are finite sets, then | A ∪ B| = | A | + |B| − | A ∩ B|.",
+     "page": 105
+    }
+   ]
+  },
+  {
+   "type": "book",
+   "title": "Mathematics for Computer Science",
+   "authors": [
+    "Eric Lehman",
+    "F. Thomson Leighton",
+    "Albert R. Meyer"
+   ],
+   "year": 2018,
+   "url": "https://courses.csail.mit.edu/6.042/spring18/mcs.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "9d830266e4889d9913e6d1d939c0106bd1715adb9280ae987355dcbcbf6312ae",
+   "copy": "library/books/courses-csail-mit-edu-6-042-spring18-mcs.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Elements in both S1 and S2 are counted twice—once in the first term and once in the second. This double-counting is corrected by the final term.",
+     "page": 694
+    },
+    {
+     "point": 2,
+     "quote": "For two sets, S1 and S2 , the Inclusion-Exclusion Rule is that the size of their union is: jS1 [ S2 j D jS1 j C jS2 j jS1 \\ S2 j",
+     "page": 694
+    }
+   ]
+  },
+  {
+   "type": "book",
+   "title": "Discrete Mathematics: An Open Introduction",
+   "authors": [
+    "Oscar Levin"
+   ],
+   "year": 2025,
+   "url": "https://discrete.openmathbooks.org/pdfs/dmoi4.pdf",
+   "read": "full text",
+   "license": "CC BY-NC-SA 4.0",
+   "sha256": "136eb2186bb91d7ecceadf47e6e08fe3b376660dfbbe59ddc989518ad93de37a",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "This makes sense since the three bit strings that start with 11 and end with 00 are counted in the 10 strings starting with 11 and again among the 5 strings ending with 00, so we have over-counted these exactly one time before we subtract them out.",
+     "page": 243
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "1.4 Set Operations with Two Sets - Contemporary Mathematics",
+   "url": "https://openstax.org/books/contemporary-mathematics/pages/1-4-set-operations-with-two-sets",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "9255ad6497d607d9db133c940b0400a76437bd1ae9d3c63e93465806c963aa27",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "If the two sets intersect, then A intersection B is a subset of both set A and set B. This means that if we add the cardinality of set A and set B, we will have added the number of elements in A intersection B twice, so we must then subtract it once as shown in the formula that follows."
+    },
+    {
+     "point": 2,
+     "quote": "The cardinality of A union B is found by adding the number of elements in set A to the number of elements in set B , then subtracting the number of elements in the intersection of set A and set B . n(A∪B)=n(A)+n(B)−n(A∩B) or n(AorB)=n(A)+n(B)−n(AandB)."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Inclusion-Exclusion Principle",
+   "url": "https://mathworld.wolfram.com/Inclusion-ExclusionPrinciple.html",
+   "read": "full text",
+   "sha256": "a57c7c37ae2f97c53c59393f3fa63fb89df3ee1c10363643d68de11ea3e73934",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The inclusion-exclusion principle counts the elements in a finite union of finite sets by correcting for overlaps."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "On the foundations of combinatorial theory I. Theory of M�bius Functions",
+   "authors": [
+    "Gian -Carlo Rota"
+   ],
+   "year": 1964,
+   "container": "Zeitschrift f�r Wahrscheinlichkeitstheorie und Verwandte Gebiete",
+   "volume": "2",
+   "issue": "4",
+   "pages": "340-368",
+   "url": "https://doi.org/10.1007/bf00531932",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

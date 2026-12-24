@@ -1,0 +1,108 @@
+{
+ "lesson": "phong-to-dien-tich-the-tich",
+ "title": {
+  "vi": "Diện tích, thể tích và tỉ lệ phóng to",
+  "en": "Area, volume and scaling up"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Phóng to mọi chiều dài $k$ lần thì diện tích gấp $k^2$ lần và thể tích gấp $k^3$ lần. Chiều dài tăng một chút, diện tích và thể tích tăng nhiều hơn.",
+   "en": "Scaling every length by $k$ multiplies the area by $k^2$ and the volume by $k^3$. A small rise in length gives a bigger rise in area and volume.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Bánh đường kính $30$ cm có diện tích gấp $(30/20)^2 = 2.25$ lần bánh $20$ cm, nhiều hơn hai chiếc $20$ cm vốn chỉ gấp $2$ lần.",
+   "en": "A $30$ cm pizza has $(30/20)^2 = 2.25$ times the area of a $20$ cm one, more than two $20$ cm pizzas, which give only $2$ times.",
+   "kind": "example"
+  },
+  {
+   "n": 3,
+   "vi": "Gấp đôi cạnh của khối lập phương làm diện tích bề mặt gấp $4$ lần nhưng thể tích gấp $8$ lần, nên tỉ lệ bề mặt trên thể tích giảm còn một nửa.",
+   "en": "Doubling the edge of a cube makes the surface area $4$ times larger but the volume $8$ times larger, so the ratio of surface to volume halves.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Diện tích hình tròn là $\\pi r^2 = \\pi d^2/4$, nên đường kính đi vào công thức dưới dạng bình phương.",
+   "en": "The area of a circle is $\\pi r^2 = \\pi d^2/4$, so the diameter enters the formula squared.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "9.2 Measuring Area - Contemporary Mathematics",
+   "url": "https://openstax.org/books/contemporary-mathematics/pages/9-2-measuring-area",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "317d96085465a9c4a3516884c6e48a28d71e03f851344f5717387fe891938ea7",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Because area is determined by multiplying two lengths, the magnitude of difference between different square units is exponential."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "9.3 Measuring Volume - Contemporary Mathematics",
+   "url": "https://openstax.org/books/contemporary-mathematics/pages/9-3-measuring-volume",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "5bfb4e9a091cb20bfa72e65649fa053bfa24fb879e83a9329774c91cb97028be",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Because volume is determined by multiplying three lengths, the magnitude of difference between different cubic units is exponential."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "9.6 Solve Geometry Applications: Volume and Surface Area - Prealgebra 2e",
+   "url": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "38d021d898e5fe5006cceeb2db17dc8954a04fccafbe2e7c5668c12e27ba1813",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "So for a cube, the formulas for volume and surface area are V=s3 and S=6s2."
+    },
+    {
+     "point": 4,
+     "quote": "Since the base of a cone is a circle, we can substitute the formula of area of a circle, πr2 , for B to get the formula for volume of a cone."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Area",
+   "url": "https://mathworld.wolfram.com/Area.html",
+   "read": "full text",
+   "sha256": "624fb3cd3e2f97db332b3d64afd06161d40c16d9eb63725b21631b12a71fd780",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The area of a rectangle is given by A_(rectangle)=ab, (3), where the sides are length a and b ."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Volume",
+   "url": "https://mathworld.wolfram.com/Volume.html",
+   "read": "full text",
+   "sha256": "5ecc7f186b5d72c9d1ccd73643a4c60617b9a99add7630e0c792bcc9d2922a80",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "For example, the volume of a box (cuboid) of length L , width W , and height H is given by V=L×W×H."
+    }
+   ]
+  }
+ ]
+}

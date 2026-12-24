@@ -1,0 +1,57 @@
+{
+ "lesson": "phuong-phap-tiep-tuyen",
+ "title": {
+  "vi": "Phương pháp tiếp tuyến",
+  "en": "Supporting tangents"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Tiếp tuyến của hàm lồi khả vi là cận dưới toàn cục trên khoảng lồi. Chọn điểm tiếp xúc tại nghiệm dự đoán.",
+   "en": "A differentiable convex function lies above its tangent on a convex interval. Choose contact at the expected equality point.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$f''(t)\\ge 0\\ (\\forall t\\in I),\\ a,x\\in I\\Rightarrow f(x)\\ge f(a)+f'(a)(x-a)$",
+   "en": "$f''(t)\\ge 0\\ (\\forall t\\in I),\\ a,x\\in I\\Rightarrow f(x)\\ge f(a)+f'(a)(x-a)$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "Convex Function",
+   "url": "https://mathworld.wolfram.com/ConvexFunction.html",
+   "read": "full text",
+   "sha256": "386755b110bb5f32eaa007ea55fc75b1ad6bbc299f22d0c44e132373f34eba63",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "For a differentiable function on an open interval I , convexity is equivalent to the function graph lying on or above every tangent line"
+    },
+    {
+     "point": 2,
+     "quote": "If f is twice differentiable on I , then a necessary and sufficient condition for convexity is f^('')(x)>=0 for all x in I"
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Sur les fonctions convexes et les inégalités entre les valeurs moyennes",
+   "authors": [
+    "J. L. W. V. Jensen"
+   ],
+   "year": 1906,
+   "container": "Acta Mathematica",
+   "volume": "30",
+   "issue": "0",
+   "pages": "175-193",
+   "url": "https://doi.org/10.1007/bf02418571",
+   "read": "abstract",
+   "sha256": "540c55be24eaf389d4ddb78fce9c37dc9d2e8f5fa64a15d58576975c586618ed",
+   "evidence": []
+  }
+ ]
+}

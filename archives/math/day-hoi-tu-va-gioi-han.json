@@ -1,0 +1,72 @@
+{
+ "lesson": "day-hoi-tu-va-gioi-han",
+ "title": {
+  "vi": "Dãy hội tụ và giới hạn",
+  "en": "Sequences and limits"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Với mỗi dung sai dương, tìm một chỉ số để mọi số hạng sau đó nằm trong dải sai số.",
+   "en": "For each positive tolerance choose an index beyond which all terms lie within the error band.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\forall\\varepsilon>0\\ \\exists N\\ \\forall n>N:\\ \\lvert a_n-L\\rvert<\\varepsilon$",
+   "en": "$\\forall\\varepsilon>0\\ \\exists N\\ \\forall n>N:\\ \\lvert a_n-L\\rvert<\\varepsilon$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "5.1 Sequences - Calculus Volume 2",
+   "url": "https://openstax.org/books/calculus-volume-2/pages/5-1-sequences",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "066b93dda382896fe81d2a51d79dacf091cfaaf7870e59ab3c7a7ca70b194c7f",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A sequence {an} converges to a real number L if for all ε>0, there exists an integer N such that |an−L|<ε if n≥N."
+    },
+    {
+     "point": 2,
+     "quote": "A sequence {an} converges to a real number L if for all ε>0, there exists an integer N such that |an−L|<ε if n≥N."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Letting the Intuitive bear on the Formal; A Didactical Approach for the Understanding of the Limit of a Sequence",
+   "authors": [
+    "Joanna Mamona-Downs"
+   ],
+   "year": 2001,
+   "container": "Educational Studies in Mathematics",
+   "volume": "48",
+   "issue": "2-3",
+   "pages": "259-288",
+   "url": "https://doi.org/10.1023/a:1016004822476",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Students’ images and their understanding of definitions of the limit of a sequence",
+   "authors": [
+    "Kyeong Hah Roh"
+   ],
+   "year": 2008,
+   "container": "Educational Studies in Mathematics",
+   "volume": "69",
+   "issue": "3",
+   "pages": "217-233",
+   "url": "https://doi.org/10.1007/s10649-008-9128-2",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

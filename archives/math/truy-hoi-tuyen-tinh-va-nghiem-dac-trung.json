@@ -1,0 +1,65 @@
+{
+ "lesson": "truy-hoi-tuyen-tinh-va-nghiem-dac-trung",
+ "title": {
+  "vi": "Truy hồi tuyến tính và nghiệm đặc trưng",
+  "en": "Characteristic roots of recurrences"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Thay thử dãy hình học $a_n=r^n$ biến hệ thức truy hồi tuyến tính hệ số hằng thành phương trình đa thức đặc trưng. Các nghiệm phân biệt $r_1,r_2$ tạo thành tổ hợp $c_1r_1^n+c_2r_2^n$, trong đó hằng số xác định từ điều kiện đầu.",
+   "en": "Substituting a geometric trial $a_n=r^n$ converts a constant-coefficient linear recurrence into a characteristic polynomial. Distinct roots $r_1,r_2$ combine as $c_1r_1^n+c_2r_2^n$, with coefficients fixed by the initial values.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$a_n=3a_{n-1}-2a_{n-2}\\Rightarrow r^2-3r+2=(r-1)(r-2)=0$",
+   "en": "$a_n=3a_{n-1}-2a_{n-2}\\Rightarrow r^2-3r+2=(r-1)(r-2)=0$",
+   "kind": "example"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Mathematics for Computer Science",
+   "authors": [
+    "Eric Lehman",
+    "F. Thomson Leighton",
+    "Albert R. Meyer"
+   ],
+   "year": 2018,
+   "url": "https://courses.csail.mit.edu/6.042/spring18/mcs.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "9d830266e4889d9913e6d1d939c0106bd1715adb9280ae987355dcbcbf6312ae",
+   "copy": "library/books/courses-csail-mit-edu-6-042-spring18-mcs.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Determine the values of these constants by solving the resulting system of linear equations.",
+     "page": 1018
+    }
+   ]
+  },
+  {
+   "type": "book",
+   "title": "Discrete Mathematics: An Open Introduction",
+   "authors": [
+    "Oscar Levin"
+   ],
+   "year": 2025,
+   "url": "https://discrete.openmathbooks.org/pdfs/dmoi4.pdf",
+   "read": "full text",
+   "license": "CC BY-NC-SA 4.0",
+   "sha256": "136eb2186bb91d7ecceadf47e6e08fe3b376660dfbbe59ddc989518ad93de37a",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "If 𝑟1 and 𝑟2 are two distinct roots of the characteristic polynomial (i.e., solutions to the characteristic equation), then the solution to the recurrence relation is 𝑎 𝑛 = 𝑎𝑟1𝑛 + 𝑏𝑟2𝑛 , where 𝑎 and 𝑏 are constants determined by the initial conditions.",
+     "page": 377
+    }
+   ]
+  }
+ ]
+}

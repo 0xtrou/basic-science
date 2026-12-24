@@ -1,0 +1,126 @@
+{
+ "lesson": "dien-tu",
+ "title": {
+  "vi": "Nam châm, từ trường và cảm ứng điện từ",
+  "en": "Magnets, magnetic fields and induction"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Nam châm có hai cực Bắc ($\\mathrm{N}$) và Nam ($\\mathrm{S}$): cực cùng tên đẩy nhau, khác tên hút nhau; xung quanh nó có từ trường biểu diễn bằng đường sức từ.",
+   "en": "A magnet has north ($\\mathrm{N}$) and south ($\\mathrm{S}$) poles: like poles repel and unlike poles attract; it is surrounded by a magnetic field drawn as field lines.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Dòng điện cũng tạo ra từ trường (thí nghiệm Ơ-xtét, 1820) — điện sinh ra từ.",
+   "en": "An electric current also creates a magnetic field (Oersted's 1820 discovery) — electricity makes magnetism.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Khi từ thông $\\Phi$ xuyên qua cuộn dây kín gồm $N$ vòng thay đổi, trong cuộn xuất hiện suất điện động cảm ứng $\\mathcal{E} = -N\\frac{\\Delta\\Phi}{\\Delta t}$ và dòng điện cảm ứng.",
+   "en": "When the magnetic flux $\\Phi$ through a closed $N$-turn coil changes, an induced EMF $\\mathcal{E} = -N\\frac{\\Delta\\Phi}{\\Delta t}$ drives an induced current.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Điều quyết định là sự **biến thiên**: nam châm đứng yên trong cuộn dây ($\\Delta\\Phi = 0$) thì không tạo ra dòng điện.",
+   "en": "What matters is **change**: a magnet resting still inside the coil ($\\Delta\\Phi = 0$) produces no current.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "11.1 Magnetism and Its Historical Discoveries - University Physics Volume 2",
+   "url": "https://openstax.org/books/university-physics-volume-2/pages/11-1-magnetism-and-its-historical-discoveries",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "cf30c766ef0453566efac4b19a547d084d656023e25ad78b8758144115bfd029",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Magnetic poles repel if they are alike (both N or both S), they attract if they are opposite (one N and the other S), and both poles of a magnet attract unmagnetized pieces of iron."
+    },
+    {
+     "point": 1,
+     "quote": "The field lines form loops that come out of the north pole of the magnet (near the earth’s geographic south pole) and into the magnet’s south (near earth’s geographic north) pole."
+    },
+    {
+     "point": 2,
+     "quote": "Back in 1819, the Danish physicist Hans Oersted was performing a lecture demonstration for some students and noticed that a compass needle moved whenever current flowed in a nearby wire."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "13.1 Faraday’s Law - University Physics Volume 2",
+   "url": "https://openstax.org/books/university-physics-volume-2/pages/13-1-faradays-law",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "81bd7c43192c57948a7cd8841e4ba26e062622fba4db7b01bfb284b794f63656",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "The emf ε induced is the negative change in the magnetic flux Φm per unit time."
+    },
+    {
+     "point": 3,
+     "quote": "Each turn experiences the same magnetic flux. Therefore, the net magnetic flux through the circuits is N times the flux through one turn, and Faraday’s law is written as"
+    },
+    {
+     "point": 4,
+     "quote": "The faster the motion, the greater the emf, and there is no emf when the magnet is stationary relative to the coil."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "13.6 Electric Generators and Back Emf - University Physics Volume 2",
+   "url": "https://openstax.org/books/university-physics-volume-2/pages/13-6-electric-generators-and-back-emf",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "b438b7f30d66fa2296a6401d21bc8683fed02a3b311608e11446e0f4c8fe16d4",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "When this generator coil is rotated through one-fourth of a revolution, the magnetic flux Φm changes from its maximum to zero, inducing an emf."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "V. Experimental researches in electricity",
+   "authors": [
+    "Michael Faraday"
+   ],
+   "year": 1832,
+   "container": "Philosophical Transactions of the Royal Society of London",
+   "issue": "122",
+   "pages": "125-162",
+   "url": "https://doi.org/10.1098/rstl.1832.0006",
+   "read": "abstract",
+   "sha256": "4c05a831daacbb1401042f713234c9650ed5b4452c8be814709c4ccaf02ceb6e",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "VIII. A dynamical theory of the electromagnetic field",
+   "authors": [
+    "James Clerk Maxwell"
+   ],
+   "year": 1865,
+   "container": "Philosophical Transactions of the Royal Society of London",
+   "issue": "155",
+   "pages": "459-512",
+   "url": "https://doi.org/10.1098/rstl.1865.0008",
+   "read": "full text",
+   "textUrl": "https://archive.org/download/dynamicaltheoryo00maxw/dynamicaltheoryo00maxw.pdf",
+   "license": "public-domain",
+   "sha256": "b5bad0eb4fe953c3f870f42fa25d975f0ad2cb4c4c439526ff9b30b5e2994390",
+   "evidence": []
+  }
+ ]
+}

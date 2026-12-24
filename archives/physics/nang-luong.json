@@ -1,0 +1,91 @@
+{
+ "lesson": "nang-luong",
+ "title": {
+  "vi": "Năng lượng và bảo toàn năng lượng",
+  "en": "Energy and conservation of energy"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Động năng là năng lượng của vật đang chuyển động: $W_d = \\frac{1}{2}mv^2$; thế năng trọng trường là năng lượng ở độ cao $h$: $W_t = mgh$.",
+   "en": "Kinetic energy belongs to motion: $K = \\frac{1}{2}mv^2$; gravitational potential energy belongs to height $h$: $U = mgh$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Cơ năng là tổng động năng và thế năng: $W = W_d + W_t$. Khi con lắc đung đưa không ma sát, $W_t$ và $W_d$ đổi chỗ cho nhau liên tục còn $W$ giữ nguyên.",
+   "en": "Mechanical energy is kinetic plus potential energy: $E = K + U$. In a frictionless pendulum, $U$ and $K$ trade back and forth while $E$ stays constant.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Năng lượng không tự sinh ra cũng không tự mất đi; nó chỉ chuyển từ dạng này sang dạng khác hoặc truyền từ vật này sang vật khác.",
+   "en": "Energy is neither created nor destroyed on its own; it only changes form or transfers from one object to another.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Khi có ma sát và sức cản, một phần cơ năng biến thành nhiệt năng: cơ năng giảm dần nhưng tổng năng lượng (cơ năng $+$ nhiệt) vẫn bảo toàn.",
+   "en": "With friction and drag, part of the mechanical energy becomes heat: mechanical energy falls, yet total energy (mechanical $+$ heat) stays conserved.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "8.3 Conservation of Energy - University Physics Volume 1",
+   "url": "https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "643bce432e9f1999ac8c24645b3743b38e5cb65c998271c55ac77347efebaeed",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Therefore, the mechanical energy of the system is conserved, as represented by Equation 8.13, 0=Δ(K+U)."
+    },
+    {
+     "point": 2,
+     "quote": "When the particle crosses the lowest point at the bottom of the swing, the energy moves from the potential energy column to the kinetic energy column."
+    },
+    {
+     "point": 3,
+     "quote": "A conserved quantity, in the scientific sense, can be transformed, but not strictly created or destroyed."
+    },
+    {
+     "point": 4,
+     "quote": "If a non-conservative force (e.g., friction) is doing work, then mechanical energy is not conserved."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "8.1 Potential Energy of a System - University Physics Volume 1",
+   "url": "https://openstax.org/books/university-physics-volume-1/pages/8-1-potential-energy-of-a-system",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "e78aa7f5d50bb826c0a72d4fe51b899b26b90e088e8a201d17077d1de4a56c57",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Therefore, energy is converted from gravitational potential energy back into kinetic energy."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "III. On the mechanical equivalent of heat",
+   "authors": [
+    "James Prescott Joule"
+   ],
+   "year": 1850,
+   "container": "Philosophical Transactions of the Royal Society of London",
+   "issue": "140",
+   "pages": "61-82",
+   "url": "https://doi.org/10.1098/rstl.1850.0004",
+   "read": "abstract",
+   "sha256": "60f8cc15f80fe59bfc26147471c2cf7c8372313606158616c6cc80e61f1be1d8",
+   "evidence": []
+  }
+ ]
+}

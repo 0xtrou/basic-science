@@ -1,0 +1,112 @@
+{
+ "lesson": "vong-tuan-hoan-nuoc",
+ "title": {
+  "vi": "Vòng tuần hoàn nước và cân bằng lưu vực",
+  "en": "The water cycle and catchment balance"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "**Đại dương** chiếm khoảng **$97\\%$** tổng lượng nước trên Trái Đất (nước mặn); chỉ khoảng **$3\\%$** là nước ngọt, phần lớn đóng băng ở hai cực hoặc nằm dưới dạng nước ngầm, còn sông hồ chỉ chiếm phần rất nhỏ.",
+   "en": "The **oceans** hold roughly **$97\\%$** of all water on Earth (salty); only about **$3\\%$** is fresh water, mostly locked in ice caps and groundwater, with rivers and lakes a tiny fraction.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "**Vòng tuần hoàn nước** khép kín qua bốn khâu chính: nắng Mặt Trời làm nước **bốc hơi** từ biển và đất liền, hơi nước lên cao **ngưng tụ** thành mây, rơi xuống dưới dạng **mưa** ($P$), rồi thấm xuống đất hoặc theo sông **chảy tràn** ($Q$) trở về đại dương.",
+   "en": "The **water cycle** runs through four stages: sunlight drives **evaporation** from sea and land, vapour cools and **condenses** into clouds, falls as **precipitation** ($P$), and returns to the ocean as **runoff** ($Q$) and groundwater.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Với một lưu vực sông trong một tháng, phương trình **cân bằng nước** tính theo độ sâu lớp nước ($\\mathrm{mm}$) là $\\Delta S = P - ET - Q$, trong đó $ET$ là tổng bốc hơi từ đất và thoát hơi từ cây, còn $\\Delta S$ là thay đổi lượng nước dự trữ trong đất, hồ và tầng ngầm.",
+   "en": "For a river basin over a month, the **water balance** in millimetres of equivalent water depth is $\\Delta S = P - ET - Q$, where $ET$ is evapotranspiration from soil and plants and $\\Delta S$ is the change in stored water.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Trong ví dụ tháng ở mô hình, ta cố định đầu ra ở mức $ET = 60\\,\\mathrm{mm}$ và $Q = 35\\,\\mathrm{mm}$: nếu mưa vượt $95\\,\\mathrm{mm}$ thì trữ lượng tăng ($\\Delta S > 0$), còn mưa ít hơn thì lưu vực phải rút nước dự trữ ($\\Delta S < 0$).",
+   "en": "In our monthly basin model, outflow is fixed at $ET = 60\\,\\mathrm{mm}$ and $Q = 35\\,\\mathrm{mm}$: rainfall above $95\\,\\mathrm{mm}$ builds storage ($\\Delta S > 0$), while less rain draws stored water down ($\\Delta S < 0$).",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "46.3 Biogeochemical Cycles - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/46-3-biogeochemical-cycles",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "421947ac7fc98f8a7cd1cbb6282704ccae5d42dd8871c1518a3328231603c468",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Thus, less than 1 percent of fresh water is easily accessible from lakes and rivers."
+    },
+    {
+     "point": 2,
+     "quote": "Water from the land and oceans enters the atmosphere by evaporation or sublimation, where it condenses into clouds and falls as rain or snow."
+    },
+    {
+     "point": 2,
+     "quote": "Over time, this water vapor condenses into clouds as liquid or frozen droplets and is eventually followed by precipitation (rain or snow), which returns water to the Earth’s surface."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "The Water Cycle - NASA Science",
+   "url": "https://earthobservatory.nasa.gov/features/Water/page1.php",
+   "read": "full text",
+   "license": "US government work, public domain",
+   "sha256": "52b6d2a29e626340dac7a080e6cb38e82794b3f42048170778438087d00c7b34",
+   "copy": "library/earthobservatory-nasa-gov/earthobservatory-nasa-gov-features-water-page1-php.txt",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Groundwater may constitute anywhere from approximately 22 to 30% of fresh water, with ice (including ice caps, glaciers, permanent snow, ground ice, and permafrost) accounting for most of the remaining 78 to 70%."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Estimates of the Global Water Budget and Its Annual Cycle Using Observational and Model Data",
+   "authors": [
+    "Kevin E. Trenberth",
+    "Lesley Smith",
+    "Taotao Qian",
+    "Aiguo Dai",
+    "John Fasullo"
+   ],
+   "year": 2007,
+   "container": "Journal of Hydrometeorology",
+   "volume": "8",
+   "issue": "4",
+   "pages": "758-769",
+   "url": "https://doi.org/10.1175/jhm600.1",
+   "read": "abstract",
+   "sha256": "3bb3b86574cc64c3bf1fc224f3d2b57f9ae441508ba3e90596aa685a6523d757",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Shift of annual water balance in the Budyko space for catchments with\ngroundwater-dependent evapotranspiration",
+   "authors": [
+    "Xu-Sheng Wang",
+    "Yangxiao Zhou"
+   ],
+   "year": 2016,
+   "container": "Hydrology and Earth System Sciences",
+   "volume": "20",
+   "issue": "9",
+   "pages": "3673-3690",
+   "url": "https://doi.org/10.5194/hess-20-3673-2016",
+   "read": "full text",
+   "textUrl": "https://www.hydrol-earth-syst-sci.net/20/3673/2016/hess-20-3673-2016.pdf",
+   "license": "cc-by",
+   "sha256": "4a55e35701d87e594fd4e7364c577666db51f2a0321806ea97f7da28a79fcbb7",
+   "evidence": []
+  }
+ ]
+}

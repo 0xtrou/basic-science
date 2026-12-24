@@ -1,0 +1,69 @@
+{
+ "lesson": "ton-tai-va-duy-nhat-nghiem",
+ "title": {
+  "vi": "Tồn tại và duy nhất nghiệm",
+  "en": "Existence and uniqueness"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Định lý Picard–Lindelöf cho biết nếu vế phải liên tục theo $(t,y)$ và Lipschitz địa phương theo $y$ (chẳng hạn $\\partial f/\\partial y$ liên tục), bài toán giá trị đầu có đúng một nghiệm địa phương. Khi điều kiện trơn theo $y$ bị vi phạm, nghiệm có thể tách nhánh.",
+   "en": "By the Picard–Lindelöf theorem, if the right-hand side is continuous in $(t,y)$ and locally Lipschitz in $y$ (for instance $\\partial f/\\partial y$ is continuous), the initial value problem has a unique local solution. When smoothness in $y$ fails, solutions can branch.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$y'=2\\sqrt{\\lvert y\\rvert},\\quad y(0)=0$",
+   "en": "$y'=2\\sqrt{\\lvert y\\rvert},\\quad y(0)=0$",
+   "kind": "example"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Basic Analysis: Introduction to Real Analysis",
+   "authors": [
+    "Jiří Lebl"
+   ],
+   "year": 2026,
+   "url": "https://www.jirka.org/ra/realanal.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "3006fcd8fe7cbbf781e451c1e5260da014ea9a6792d4aea4cf516732defb9e44",
+   "copy": "library/books/jirka-org-ra-realanal.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Picard’s theorem gives us certain sufficient conditions for existence and uniqueness.",
+     "page": 246
+    },
+    {
+     "point": 1,
+     "quote": "It is in fact a theorem, the Peano existence theorem, that if 𝐹 is continuous a solution exists (but may not be unique).",
+     "page": 251
+    }
+   ]
+  },
+  {
+   "type": "book",
+   "title": "Notes on Diffy Qs: Differential Equations for Engineers",
+   "authors": [
+    "Jiří Lebl"
+   ],
+   "year": 2026,
+   "url": "https://www.jirka.org/diffyqs/diffyqs.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "82110f69bacf50e48075fa04f7cdd8ac5cdd1bc3960c1d4f4038419b37ac81d9",
+   "copy": "library/books/jirka-org-diffyqs-diffyqs.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "As for single equations, we may not have a solution for all time 𝑡, but it is guaranteed at least for some short period of time.",
+     "page": 125
+    }
+   ]
+  }
+ ]
+}

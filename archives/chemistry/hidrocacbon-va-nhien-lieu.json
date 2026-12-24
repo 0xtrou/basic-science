@@ -1,0 +1,85 @@
+{
+ "lesson": "hidrocacbon-va-nhien-lieu",
+ "title": {
+  "vi": "Hiđrocacbon và nhiên liệu",
+  "en": "Hydrocarbons and fuels"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "**Cacbon hóa trị IV**, tạo được bốn liên kết, nên các nguyên tử cacbon nối thành mạch dài hoặc mạch vòng. Hiđrocacbon chỉ gồm $\\mathrm{C}$ và $\\mathrm{H}$.",
+   "en": "**Carbon has valence IV** and forms four bonds, so carbon atoms link into long chains or rings. Hydrocarbons contain only $\\mathrm{C}$ and $\\mathrm{H}$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Metan $\\mathrm{CH_4}$ có liên kết đơn và góc $109.5^\\circ$; etilen $\\mathrm{C_2H_4}$ có liên kết đôi và góc $120^\\circ$; axetilen $\\mathrm{C_2H_2}$ có liên kết ba và góc $180^\\circ$.",
+   "en": "Methane $\\mathrm{CH_4}$ has single bonds and angles of $109.5^\\circ$; ethylene $\\mathrm{C_2H_4}$ has a double bond and $120^\\circ$ angles; acetylene $\\mathrm{C_2H_2}$ has a triple bond and $180^\\circ$ angles.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Đốt hiđrocacbon hoàn toàn tạo $\\mathrm{CO_2}$, $\\mathrm{H_2O}$ và tỏa nhiệt. Thiếu oxi thì sinh khí $\\mathrm{CO}$ rất độc và muội than.",
+   "en": "Complete combustion of a hydrocarbon gives $\\mathrm{CO_2}$, $\\mathrm{H_2O}$ and heat. Too little oxygen gives toxic $\\mathrm{CO}$ and soot.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Ankan $\\mathrm{C_nH_{2n+2}}$ thải $\\dfrac{44n}{14n + 2}\\,\\mathrm{kg}$ $\\mathrm{CO_2}$ cho mỗi kilôgam nhiên liệu đốt hết; năng lượng trên mỗi kilôgam bằng nhiệt đốt mol chia cho khối lượng mol.",
+   "en": "An alkane $\\mathrm{C_nH_{2n+2}}$ releases $\\dfrac{44n}{14n + 2}\\,\\mathrm{kg}$ of $\\mathrm{CO_2}$ per kilogram of fuel burned; energy per kilogram is the molar heat of combustion divided by the molar mass.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "20.1 Hydrocarbons - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "ca079569e9868b53b61b6d31e7e69081b99ebf65d3f76191672ba0f11d753a4c",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The existence of so many organic molecules is a consequence of the ability of carbon atoms to form up to four strong bonds to other carbon atoms, resulting in chains and rings of many different sizes, shapes, and complexities."
+    },
+    {
+     "point": 2,
+     "quote": "The sp-hybridized carbons involved in the triple bond have bond angles of 180°, giving these types of bonds a linear, rod-like shape."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "8.3 Multiple Bonds - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/8-3-multiple-bonds",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "5bd9ed4011eba2cdd408cef2a3d4a8eb68742e922aec2facab5fb89aa9856e60",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The two carbon atoms of acetylene are thus bound together by one σ bond and two π bonds, giving a triple bond."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Carbon dioxide emissions from fossil fuels: a procedure for estimation\nand results for 1950-1982",
+   "authors": [
+    "Gregg Marland",
+    "Ralph M. Rotty"
+   ],
+   "year": 1984,
+   "container": "Tellus B: Chemical and Physical Meteorology",
+   "volume": "36",
+   "issue": "4",
+   "pages": "232",
+   "url": "https://doi.org/10.3402/tellusb.v36i4.14907",
+   "read": "abstract",
+   "sha256": "bb0900b736a3a79202e7e8f2059839d5c6ecffffe809986891e3bb8ad98ded02",
+   "evidence": []
+  }
+ ]
+}

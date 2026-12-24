@@ -1,0 +1,72 @@
+{
+ "lesson": "van-pham-phi-ngu-canh-va-cay-phan-tich",
+ "title": {
+  "vi": "Văn phạm phi ngữ cảnh và cây phân tích",
+  "en": "Context-free grammars and parse trees"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Văn phạm phi ngữ cảnh sinh chuỗi bằng các quy tắc thay thế biến đệ quy, cho phép ghép cặp lồng nhau tùy ý sâu vượt ngoài sức chứa của ôtômát hữu hạn. Mỗi dẫn xuất ứng với một cây phân tích cấu trúc.",
+   "en": "A context-free grammar generates strings via recursive substitution rules, capturing arbitrarily deep nested matching beyond finite automata. Each derivation corresponds to a hierarchical parse tree.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$S\\to aSb\\mid\\varepsilon$",
+   "en": "$S\\to aSb\\mid\\varepsilon$",
+   "kind": "example"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Foundations of Computation",
+   "authors": [
+    "Carol Critchlow",
+    "David Eck"
+   ],
+   "year": 2011,
+   "url": "https://math.hws.edu/FoundationsOfComputation/FoundationsOfComputation_2.3.2_6x9.pdf",
+   "read": "full text",
+   "license": "CC BY-NC-SA 4.0",
+   "sha256": "72173edd3ae34a1f7587a6cbc294e8b29d13ff4d8fa031a7ce50fe457c6cfd45",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A parse tree displays the generation of a string from the start symbol of a grammar as a two dimensional diagram.",
+     "page": 204
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Context-Free Grammar",
+   "url": "https://mathworld.wolfram.com/Context-FreeGrammar.html",
+   "read": "full text",
+   "sha256": "4ab2122151ce74d8e31b7e3675f7cd7a9623ec122bccf59423099fe2e70dc012",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Repeatedly applying the rules beginning with S and retaining strings containing only terminal symbols generates a formal language, called a context-free language."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Recognition and parsing of context-free languages in time n3",
+   "authors": [
+    "Daniel H. Younger"
+   ],
+   "year": 1967,
+   "container": "Information and Control",
+   "volume": "10",
+   "issue": "2",
+   "pages": "189-208",
+   "url": "https://doi.org/10.1016/s0019-9958(67)80007-x",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

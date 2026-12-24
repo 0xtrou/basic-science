@@ -1,0 +1,100 @@
+{
+ "lesson": "phan-chung-va-tinh-vo-han-cua-so-nguyen-to",
+ "title": {
+  "vi": "Phản chứng và tính vô hạn của số nguyên tố",
+  "en": "Contradiction and infinitely many primes"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Chứng minh phản chứng giả sử điều ngược lại rồi dẫn ra mâu thuẫn. Với số nguyên tố, giả sử chỉ có hữu hạn số $p_1,\\dots,p_n$: số $N=1+\\prod_{i=1}^n p_i$ lớn hơn $1$ nên phải có ước nguyên tố, nhưng lại chia mỗi $p_i$ đều dư $1$.",
+   "en": "Proof by contradiction assumes the negation and derives an impossibility. Assuming only finitely many primes $p_1,\\dots,p_n$, the number $N=1+\\prod_{i=1}^n p_i>1$ must have a prime factor yet leaves remainder $1$ when divided by every $p_i$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$N=1+\\prod_{i=1}^n p_i,\\quad N\\bmod p_i=1$",
+   "en": "$N=1+\\prod_{i=1}^n p_i,\\quad N\\bmod p_i=1$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Book of Proof",
+   "authors": [
+    "Richard Hammack"
+   ],
+   "year": 2018,
+   "url": "https://richardhammack.github.io/BookOfProof/Main.pdf",
+   "read": "full text",
+   "license": "CC BY-NC-ND 4.0",
+   "sha256": "d36cba06e72a00e8646b7472acb9390a0de71fac2ce2e2582a6871e04d5407c7",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "For the sake of contradiction, suppose there are only finitely many prime numbers.",
+     "page": 152
+    },
+    {
+     "point": 1,
+     "quote": "Now a, like any natural number greater than 1, has at least one prime divisor, and that means p k | a for at least one of our n prime numbers p k.",
+     "page": 152
+    },
+    {
+     "point": 2,
+     "quote": "Now consider the number a = (p 1 p 2 p 3 · · · p n ) + 1, that is, a is the product of all prime numbers, plus 1.",
+     "page": 152
+    }
+   ]
+  },
+  {
+   "type": "book",
+   "title": "Discrete Mathematics: An Open Introduction",
+   "authors": [
+    "Oscar Levin"
+   ],
+   "year": 2025,
+   "url": "https://discrete.openmathbooks.org/pdfs/dmoi4.pdf",
+   "read": "full text",
+   "license": "CC BY-NC-SA 4.0",
+   "sha256": "136eb2186bb91d7ecceadf47e6e08fe3b376660dfbbe59ddc989518ad93de37a",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "On the other hand, if we try a proof by contradiction, we get to assume the negation of the statement we are asked to prove.",
+     "page": 93
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Proof by Contradiction",
+   "url": "https://mathworld.wolfram.com/ProofbyContradiction.html",
+   "read": "full text",
+   "sha256": "3b622edd25d98e8c014fa1a47fa1da8477600f9899ed91990325fd520673bed7",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A proof by contradiction establishes the truth of a given proposition by the supposition that it is false and the subsequent drawing of a conclusion that is contradictory"
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "On the Infinitude of Primes",
+   "authors": [
+    "Harry Furstenberg"
+   ],
+   "year": 1955,
+   "container": "The American Mathematical Monthly",
+   "volume": "62",
+   "issue": "5",
+   "pages": "353",
+   "url": "https://doi.org/10.2307/2307043",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

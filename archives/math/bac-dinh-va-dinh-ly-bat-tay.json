@@ -1,0 +1,102 @@
+{
+ "lesson": "bac-dinh-va-dinh-ly-bat-tay",
+ "title": {
+  "vi": "Bậc đỉnh và định lý bắt tay",
+  "en": "Vertex degrees and handshaking"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Mỗi cạnh của đồ thị vô hướng chạm vào đúng hai đầu mút nên tổng bậc của tất cả các đỉnh luôn bằng đúng hai lần số cạnh $2\\#E$. Hệ quả trực tiếp: số đỉnh có bậc lẻ trong mọi đồ thị luôn phải là số chẵn.",
+   "en": "Every edge of an undirected graph has two endpoints, so the sum of all vertex degrees always equals twice the edge count $2\\#E$. Consequently, every graph must have an even number of odd-degree vertices.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\sum_{v\\in V}\\deg(v)=2\\#E$",
+   "en": "$\\sum_{v\\in V}\\deg(v)=2\\#E$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Mathematics for Computer Science",
+   "authors": [
+    "Eric Lehman",
+    "F. Thomson Leighton",
+    "Albert R. Meyer"
+   ],
+   "year": 2018,
+   "url": "https://courses.csail.mit.edu/6.042/spring18/mcs.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "9d830266e4889d9913e6d1d939c0106bd1715adb9280ae987355dcbcbf6312ae",
+   "copy": "library/books/courses-csail-mit-edu-6-042-spring18-mcs.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The sum of the degrees of the vertices in a graph equals twice the number of edges.",
+     "page": 513
+    },
+    {
+     "point": 2,
+     "quote": "The sum of the degrees of the vertices in a graph equals twice the number of edges.",
+     "page": 513
+    }
+   ]
+  },
+  {
+   "type": "book",
+   "title": "Discrete Mathematics: An Open Introduction",
+   "authors": [
+    "Oscar Levin"
+   ],
+   "year": 2025,
+   "url": "https://discrete.openmathbooks.org/pdfs/dmoi4.pdf",
+   "read": "full text",
+   "license": "CC BY-NC-SA 4.0",
+   "sha256": "136eb2186bb91d7ecceadf47e6e08fe3b376660dfbbe59ddc989518ad93de37a",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "In any graph, the number of vertices with odd degree must be even.",
+     "page": 112
+    },
+    {
+     "point": 1,
+     "quote": "The sum of the degrees of all vertices will always be twice the number of edges, since each edge adds to the degree of two vertices.",
+     "page": 128
+    },
+    {
+     "point": 2,
+     "quote": "In any graph, the sum of the degrees of vertices in the graph is always twice the number of edges.",
+     "page": 128
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "12.2 Graph Structures - Contemporary Mathematics",
+   "url": "https://openstax.org/books/contemporary-mathematics/pages/12-2-graph-structures",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "486a2ad1a5c09eb303d8c187a1be3933b20764a125c37fa0991ca52c2f13714e",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "This happens because each edge has two ends and each end increases the degree of one vertex by one unit."
+    },
+    {
+     "point": 1,
+     "quote": "As a result, the sum of the degrees of the vertices on any graph is always twice the number of edges."
+    },
+    {
+     "point": 2,
+     "quote": "As a result, the sum of the degrees of the vertices on any graph is always twice the number of edges."
+    }
+   ]
+  }
+ ]
+}

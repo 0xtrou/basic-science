@@ -1,0 +1,115 @@
+{
+ "lesson": "nhom-mau-va-di-truyen-lien-ket-gioi-tinh",
+ "title": {
+  "vi": "Nhóm máu và di truyền liên kết giới tính",
+  "en": "Blood groups and sex-linked inheritance"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Nhóm máu ABO do ba alen quy định. Hai alen $I^A$ và $I^B$ đều trội so với $i$, và khi có cả hai thì cùng biểu hiện, nên nhóm AB có cả hai loại dấu hiệu trên hồng cầu.",
+   "en": "The ABO group is set by three alleles. $I^A$ and $I^B$ are both dominant over $i$, and when both are present they are expressed together, so group AB carries both kinds of marker on red cells.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Mỗi người nhận một alen từ bố và một alen từ mẹ. Hai bố mẹ cùng mang alen $i$ ẩn có thể sinh con nhóm O dù cả hai đều nhóm A hoặc B, với xác suất $25\\,\\%$.",
+   "en": "Each child receives one allele from each parent. Two parents who each hide an $i$ allele can have an O child even though both are group A or B, with a probability of $25\\,\\%$.",
+   "kind": "example"
+  },
+  {
+   "n": 3,
+   "vi": "Gen mù màu đỏ và lục nằm trên nhiễm sắc thể $X$. Nam có một $X$ nên một alen lặn là đủ gây mù màu; nữ có hai $X$ nên thường cần cả hai alen đều lặn.",
+   "en": "The red-green colour-blindness gene lies on the $X$ chromosome. A man has one $X$, so one recessive allele is enough; a woman has two, so she usually needs both to be recessive.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Nếu tần số alen lặn trong quần thể là $q$, khoảng $q$ nam và $q^2$ nữ mù màu. Vì vậy mù màu hiếm ở nữ hơn nhiều so với nam.",
+   "en": "If the recessive allele has frequency $q$ in a population, about $q$ of men and $q^2$ of women are colour-blind. So it is far rarer in women than in men.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Molecular Genetics of Human Color Vision: The Genes Encoding Blue, Green, and Red Pigments",
+   "authors": [
+    "Jeremy Nathans",
+    "Darcy Thomas",
+    "David S. Hogness"
+   ],
+   "year": 1986,
+   "container": "Science",
+   "volume": "232",
+   "issue": "4747",
+   "pages": "193-202",
+   "url": "https://doi.org/10.1126/science.2937147",
+   "read": "abstract",
+   "sha256": "1fecb3c4af2218368db3605bf408db5db407510408f76158752589f0cd0eb8f6",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "Green pigment genes vary in number among color-normal individuals and, together with a single red pigment gene, are proposed to reside in a head-to-tail tandem array within the X chromosome."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Prevalence and gene frequency of color vision impairments among children of six populations from North Indian region",
+   "authors": [
+    "Mohd Fareed",
+    "Malik Azeem Anwar",
+    "Mohammad Afzal"
+   ],
+   "year": 2015,
+   "container": "Genes & Diseases",
+   "volume": "2",
+   "issue": "2",
+   "pages": "211-218",
+   "url": "https://doi.org/10.1016/j.gendis.2015.02.006",
+   "read": "full text",
+   "textUrl": "https://europepmc.org/articles/PMC6150100",
+   "license": "cc by-nc-nd",
+   "sha256": "01b34f3acf70f47984441e6d47d67b527ca722831bc81d9a9d5d4a7b19820046",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "The blue pigment gene is located on chromosome 7, while the red and green pigment genes are located on long arm of the X-chromosome (Xq28)."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "18.6 Blood Typing - Anatomy and Physiology 2e",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-6-blood-typing",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "01cdbb725cca32e5d547ff05d8b4213818e2a3b3fd6ee10e7b3c0e42b6bf6a03",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "People can also have both A and B antigens on their erythrocytes, in which case they are blood type AB."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "The genetics of normal and defective color vision",
+   "authors": [
+    "Jay Neitz",
+    "Maureen Neitz"
+   ],
+   "year": 2011,
+   "container": "Vision Research",
+   "volume": "51",
+   "issue": "7",
+   "pages": "633-651",
+   "url": "https://doi.org/10.1016/j.visres.2010.12.002",
+   "read": "abstract",
+   "sha256": "7543c802ef8438b36928eeab110b9f06cb80663df823249d7425b8ac12da96a2",
+   "evidence": []
+  }
+ ]
+}

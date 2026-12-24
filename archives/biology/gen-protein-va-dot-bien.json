@@ -1,0 +1,176 @@
+{
+ "lesson": "gen-protein-va-dot-bien",
+ "title": {
+  "vi": "Từ gen đến prôtêin và đột biến",
+  "en": "From gene to protein, and mutation"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "**Gen** là đoạn ADN mã hóa một prôtêin hoặc ARN; thông tin đi theo chiều ADN → mARN → prôtêin.",
+   "en": "A **gene** is a stretch of DNA that codes for a protein or an RNA; information flows DNA → mRNA → protein.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Mã di truyền là bộ ba: $64$ bộ ba, trong đó $61$ mã hóa $20$ axit amin, $3$ là tín hiệu kết thúc; AUG vừa là bộ ba mở đầu vừa mã hóa mêtiônin.",
+   "en": "The code is made of triplets: $64$ in all, $61$ code for $20$ amino acids and $3$ signal the end; AUG is both the start signal and the codon for methionine.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "**Phiên mã** chép ADN thành mARN (T đổi thành U); **dịch mã** đọc mARN từng bộ ba để nối các axit amin thành chuỗi prôtêin.",
+   "en": "**Transcription** copies DNA into mRNA (T becomes U); **translation** reads mRNA triplet by triplet to join amino acids into a protein chain.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "**Đột biến gen** đổi trình tự bazơ: thay một bazơ có thể đồng nghĩa, sai nghĩa hoặc vô nghĩa; thêm hay mất một bazơ làm lệch khung đọc. Đột biến nhiễm sắc thể như hội chứng Đao đổi số lượng nhiễm sắc thể.",
+   "en": "**Gene mutations** change the base sequence: a substitution can be silent, missense or nonsense, and inserting or deleting a base shifts the reading frame. Chromosome mutations such as Down syndrome change the chromosome number.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "The dependence of cell-free protein synthesis in\nE. coli\nupon naturally occurring or synthetic polyribonucleotides",
+   "authors": [
+    "Marshall W. Nirenberg",
+    "J. Heinrich Matthaei"
+   ],
+   "year": 1961,
+   "container": "Proceedings of the National Academy of Sciences",
+   "volume": "47",
+   "issue": "10",
+   "pages": "1588-1602",
+   "url": "https://doi.org/10.1073/pnas.47.10.1588",
+   "read": "abstract",
+   "sha256": "d6929f8e34ef712469f544154c94e941f90720b9d8997d85accc3909263b0565",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The experiment showed that UUU was the codon for phenylalanine and that messenger RNA, which transcribes genetic information from DNA, directs protein synthesis."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "A transgenic mouse model of sickle cell disorder",
+   "authors": [
+    "David R. Greaves",
+    "Peter Fraser",
+    "Miguel A. Vidal",
+    "Michael J. Hedges",
+    "David Ropers",
+    "Lucio Luzzatto",
+    "Frank Grosveld"
+   ],
+   "year": 1990,
+   "container": "Nature",
+   "volume": "343",
+   "issue": "6254",
+   "pages": "183-185",
+   "url": "https://doi.org/10.1038/343183a0",
+   "read": "abstract",
+   "sha256": "fb51f9f3ffc1fbaddd0d7f63083b5dab6c07ff1accbb90cdeedae93f0fb01230",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "A single base-pair mutation (beta s) in codon 6 of the human beta-globin gene, causing a single amino-acid substitution, is the cause of sickle cell anaemia."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "15.1 The Genetic Code - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "fe8ad35942d31b50384537dc1de8c340e69968ba33d02c5fcc06b4208bbde47d",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The flow of genetic information in cells from DNA to mRNA to protein is described by the central dogma (Figure 15.3), which states that genes specify the sequence of mRNAs, which in turn specify the sequence of amino acids making up all proteins."
+    },
+    {
+     "point": 2,
+     "quote": "In addition to specifying the amino acid methionine, it also serves as the start codon to initiate translation."
+    },
+    {
+     "point": 4,
+     "quote": "The deletion of two nucleotides shifts the reading frame of an mRNA and changes the entire protein message, creating a nonfunctional protein or terminating protein synthesis altogether."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "15.2 Prokaryotic Transcription - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/15-2-prokaryotic-transcription",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "5f6d7222d69c598a6051b9fbd72638b6f227e370286ae2bf123f5627443a765d",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Messenger RNA is a copy of protein-coding information in the coding strand of DNA, with the substitution of U in the RNA for T in the coding sequence."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "15.5 Ribosomes and Protein Synthesis - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "edae7441d67f62874fdff941e3da5da1892ddfd774c4bde2c835b17e4001007b",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Of the 64 possible mRNA codons—or triplet combinations of A, U, G, and C—three specify the termination of protein synthesis and 61 specify the addition of amino acids to the polypeptide chain."
+    },
+    {
+     "point": 2,
+     "quote": "Of these 61, one codon (AUG) also encodes the initiation of translation."
+    },
+    {
+     "point": 3,
+     "quote": "Of the 64 possible mRNA codons—or triplet combinations of A, U, G, and C—three specify the termination of protein synthesis and 61 specify the addition of amino acids to the polypeptide chain."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Gene Mutations in Human Hæmoglobin: the Chemical Difference Between Normal and Sickle Cell Hæmoglobin",
+   "authors": [
+    "V. M. INGRAM"
+   ],
+   "year": 1957,
+   "container": "Nature",
+   "volume": "180",
+   "issue": "4581",
+   "pages": "326-328",
+   "url": "https://doi.org/10.1038/180326a0",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "General Nature of the Genetic Code for Proteins",
+   "authors": [
+    "F. H. C. CRICK",
+    "LESLIE BARNETT",
+    "S. BRENNER",
+    "R. J. WATTS-TOBIN"
+   ],
+   "year": 1961,
+   "container": "Nature",
+   "volume": "192",
+   "issue": "4809",
+   "pages": "1227-1232",
+   "url": "https://doi.org/10.1038/1921227a0",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

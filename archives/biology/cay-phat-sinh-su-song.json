@@ -1,0 +1,211 @@
+{
+ "lesson": "cay-phat-sinh-su-song",
+ "title": {
+  "vi": "Phân loại và cây phát sinh sự sống",
+  "en": "Classification and the tree of life"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Phân loại sắp xếp sinh vật thành các nhóm lồng nhau. Trên cây phát sinh, hai loài gần nhau là hai loài có điểm rẽ chung gần đây, không phải hai loài nằm gần nhau trên hình vẽ.",
+   "en": "Classification arranges organisms into nested groups. On a tree, close relatives share a recent branch point, not merely tips drawn side by side.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Không có loài nào đang sống ở vị trí cao hơn các loài khác: các loài đang sống đều đã tiến hóa trong cùng một khoảng thời gian tính từ gốc của cây.",
+   "en": "No living species sits higher than the others: all living species have evolved for the same span of time measured from the root of the tree.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Đồng hồ phân tử ước lượng thời gian: với ADN ti thể của linh trưởng, khác biệt $d$ phần trăm tương ứng với $T = d/2$ triệu năm, trong mô hình đơn giản này.",
+   "en": "A molecular clock estimates time: for primate mitochondrial DNA, a difference of $d$ percent corresponds to $T = d/2$ million years in this simple model.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Đồng hồ chỉ là ước lượng: tốc độ khác nhau giữa gen và nhóm loài, phải hiệu chỉnh bằng hóa thạch, và công thức đơn giản ở trên chỉ dùng được cho các nhánh tách gần đây.",
+   "en": "The clock is only an estimate: rates differ between genes and groups, it must be calibrated with fossils, and the simple formula above works only for recent splits.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Time Dependency of Molecular Rate Estimates and Systematic Overestimation of Recent Divergence Times",
+   "authors": [
+    "Simon Y. W. Ho",
+    "Matthew J. Phillips",
+    "Alan Cooper",
+    "Alexei J. Drummond"
+   ],
+   "year": 2005,
+   "container": "Molecular Biology and Evolution",
+   "volume": "22",
+   "issue": "7",
+   "pages": "1561-1568",
+   "url": "https://doi.org/10.1093/molbev/msi145",
+   "read": "abstract",
+   "sha256": "397bb53454caa1ef29dc28d214fd0225a70870a469d3da18edc40b403e83aa29",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "Our results show that it is invalid to extrapolate molecular rates of change across different evolutionary timescales, which has important consequences for studies of populations, domestication, conservation genetics, and human evolution."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Calibrating the avian molecular clock",
+   "authors": [
+    "J. T. WEIR",
+    "D. SCHLUTER"
+   ],
+   "year": 2008,
+   "container": "Molecular Ecology",
+   "volume": "17",
+   "issue": "10",
+   "pages": "2321-2328",
+   "url": "https://doi.org/10.1111/j.1365-294x.2008.03742.x",
+   "read": "abstract",
+   "sha256": "82c3a70bf7853e2fe0f3546e1c0ee3579b407613f297757bc839ee2a4d87122d",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "Molecular clocks are widely used to date phylogenetic events, yet evidence supporting the rate constancy of molecular clocks through time and across taxonomic lineages is weak."
+    },
+    {
+     "point": 4,
+     "quote": "Minor but significant variance in rates occurred across lineages but was not explained by differences in generation time, body size or latitudinal distribution as previously suggested."
+    },
+    {
+     "point": 3,
+     "quote": "Molecular evolution occurred in an approximately clock-like manner through time for the remaining 74 calibrations of the mitochondrial gene, cytochrome b."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "20.1 Organizing Life on Earth - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/20-1-organizing-life-on-earth",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "49d3a0b8b86134a9f2d90cab2ee910b348885e2c19490fd41eada0d099d3be56",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Organisms in two taxa may have split at a specific branch point, but neither taxon gave rise to the other."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "20.2 Determining Evolutionary Relationships - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/20-2-determining-evolutionary-relationships",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "872e2decc33e0a38806dc786cf752c48c949845da6eb3d18240c136469415f66",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The important factor is that all organisms in the clade or monophyletic group stem from a single point on the tree."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "20.3 Perspectives on the Phylogenetic Tree - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/20-3-perspectives-on-the-phylogenetic-tree",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "4c72a4967478fcf50168476c69d1706a3ed1484bd63d8bc5bb43c4a40299ffd1",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The phylogenetic tree concept with a single trunk representing a shared ancestry, with the branches representing the divergence of species from this ancestry, fits well with the structure of many common trees, such as the oak (Figure 20.12b)."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Phylogenetic Tree",
+   "url": "https://mathworld.wolfram.com/PhylogeneticTree.html",
+   "read": "full text",
+   "sha256": "82758f9c64bfae303f54735c606fcfdfde3ab71a48bddfac2b3c8d237c43e17c",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The root vertex determines an ancestral direction, and internal vertices represent hypothetical common ancestors."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "29.7 The Evolution of Primates - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/29-7-the-evolution-of-primates",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "28493413ff111d6da2c30e439b0af71b4290a186f498950e6cbc82b6d953b6c2",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Evidence from the fossil record and from a comparison of human and chimpanzee DNA suggests that humans and chimpanzees diverged from a common hominoid ancestor approximately six million years ago."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Rapid evolution of animal mitochondrial DNA.",
+   "authors": [
+    "W M Brown",
+    "M George",
+    "A C Wilson"
+   ],
+   "year": 1979,
+   "container": "Proceedings of the National Academy of Sciences",
+   "volume": "76",
+   "issue": "4",
+   "pages": "1967-1971",
+   "url": "https://doi.org/10.1073/pnas.76.4.1967",
+   "read": "abstract",
+   "sha256": "630d1f548e0a92105ad36de7b6b06d53960a81b10aad69d3469dacfc383232c1",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Towards a natural system of organisms: proposal for the domains Archaea, Bacteria, and Eucarya.",
+   "authors": [
+    "C R Woese",
+    "O Kandler",
+    "M L Wheelis"
+   ],
+   "year": 1990,
+   "container": "Proceedings of the National Academy of Sciences",
+   "volume": "87",
+   "issue": "12",
+   "pages": "4576-4579",
+   "url": "https://doi.org/10.1073/pnas.87.12.4576",
+   "read": "abstract",
+   "sha256": "5ee1484ef113d1e626d03f4d6f2d977c059d2dea8c6c4e1d824983b001b2db67",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Initial sequence of the chimpanzee genome and comparison with the human genome",
+   "authors": [
+    "The Chimpanzee Sequencing and Analysis Consortium"
+   ],
+   "year": 2005,
+   "container": "Nature",
+   "volume": "437",
+   "issue": "7055",
+   "pages": "69-87",
+   "url": "https://doi.org/10.1038/nature04072",
+   "read": "abstract",
+   "sha256": "b516127f2246f47109c64cf49f0aef1154cd2d821e97f1cf07b26d86af84b40d",
+   "evidence": []
+  }
+ ]
+}

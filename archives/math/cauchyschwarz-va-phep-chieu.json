@@ -1,0 +1,70 @@
+{
+ "lesson": "cauchyschwarz-va-phep-chieu",
+ "title": {
+  "vi": "Cauchy–Schwarz và phép chiếu",
+  "en": "Cauchy–Schwarz and projection"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Trừ hình chiếu lên vectơ khác không. Bình phương chuẩn phần dư không âm và triệt tiêu đúng khi hai vectơ phụ thuộc tuyến tính.",
+   "en": "Subtract the projection onto a nonzero vector. Squared residual length is nonnegative and vanishes precisely for linearly dependent vectors.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$v\\ne 0\\Rightarrow \\left\\Vert u-\\frac{u\\cdot v}{v\\cdot v}v\\right\\Vert^2\\ge 0\\Rightarrow (u\\cdot v)^2\\le\\Vert u\\Vert^2\\Vert v\\Vert^2$",
+   "en": "$v\\ne 0\\Rightarrow \\left\\Vert u-\\frac{u\\cdot v}{v\\cdot v}v\\right\\Vert^2\\ge 0\\Rightarrow (u\\cdot v)^2\\le\\Vert u\\Vert^2\\Vert v\\Vert^2$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Linear Algebra",
+   "authors": [
+    "Jim Hefferon"
+   ],
+   "year": 2020,
+   "url": "https://jheffero.w3.uvm.edu/linearalgebra/book.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "44893828e0f0abe29b8fe7420a4d08ab7766d22d3ce2a4805aece1344e572907",
+   "copy": "library/books/jheffero-w3-uvm-edu-linearalgebra-book.pdf",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "For any ~u,~v ∈ Rn , | ~u • ~v | ⩽ | ~u | |~v | with equality if and only if one vector is a scalar multiple of the other.",
+     "page": 55
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Cauchy's Inequality",
+   "url": "https://mathworld.wolfram.com/CauchysInequality.html",
+   "read": "full text",
+   "sha256": "9a0b614779685b7b5f03a92483aa58f65756a67e9ebc19858902e4e0f55c4153",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The vector derivation is much simpler, (a·b)^2=a^2b^2cos^2theta<=a^2b^2,"
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Cauchy Schwarz inequality - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Cauchy-Schwarz_inequality",
+   "read": "full text",
+   "sha256": "e68dc69f977e970b445572f1cde1810f779f7cc496c44bd52b5e60d5c5578b2a",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The Cauchy inequality for finite sums of real numbers is the inequality (∑k=1nakbk)2≤∑k=1nak2∑k=1nbk2."
+    }
+   ]
+  }
+ ]
+}

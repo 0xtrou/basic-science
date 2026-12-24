@@ -1,0 +1,93 @@
+{
+ "lesson": "toa-do-barycentric",
+ "title": {
+  "vi": "Tọa độ barycentric",
+  "en": "Barycentric coordinates"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Tổ hợp ba đỉnh với trọng số tổng một không phụ thuộc gốc tọa độ. Trọng số không âm cho điểm trong tam giác kể cả biên.",
+   "en": "Weights summing to one make a vertex combination independent of origin. Nonnegative weights place it in the closed triangle.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$P=uA+vB+wC,\\quad u+v+w=1$",
+   "en": "$P=uA+vB+wC,\\quad u+v+w=1$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "Barycentric coordinates - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Barycentric_coordinates",
+   "read": "full text",
+   "sha256": "396abbac0421a16c2e9b6ad744b8b8853f2874f879fe6c6092e2b77ffa20d031",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Barycentric coordinates are a special case of homogeneous coordinates; they are affine invariants."
+    },
+    {
+     "point": 1,
+     "quote": "The barycentric coordinates of the points of a simplex are non-negative and their sum is equal to one."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Generalized Barycentric Coordinates on Irregular Polygons",
+   "authors": [
+    "Mark Meyer",
+    "Alan Barr",
+    "Haeyoung Lee",
+    "Mathieu Desbrun"
+   ],
+   "year": 2002,
+   "container": "Journal of Graphics Tools",
+   "volume": "7",
+   "issue": "1",
+   "pages": "13-22",
+   "url": "https://doi.org/10.1080/10867651.2002.10487551",
+   "read": "abstract",
+   "sha256": "6eafbd680e57b29c9e959ea19ef143145147c3bd14283caf97d1f562b14aaee4",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Barycentric coordinates for convex sets",
+   "authors": [
+    "Joe Warren",
+    "Scott Schaefer",
+    "Anil N. Hirani",
+    "Mathieu Desbrun"
+   ],
+   "year": 2006,
+   "container": "Advances in Computational Mathematics",
+   "volume": "27",
+   "issue": "3",
+   "pages": "319-338",
+   "url": "https://doi.org/10.1007/s10444-005-9008-6",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Generalized barycentric coordinates and applications",
+   "authors": [
+    "Michael S. Floater"
+   ],
+   "year": 2015,
+   "container": "Acta Numerica",
+   "volume": "24",
+   "pages": "161-214",
+   "url": "https://doi.org/10.1017/s0962492914000129",
+   "read": "abstract",
+   "sha256": "ebb44bdda6c87ce2957120457eac0e27f8f69eccef238ad1afa7e1788ee3ce3a",
+   "evidence": []
+  }
+ ]
+}

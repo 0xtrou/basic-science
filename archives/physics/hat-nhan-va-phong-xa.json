@@ -1,0 +1,156 @@
+{
+ "lesson": "hat-nhan-va-phong-xa",
+ "title": {
+  "vi": "Hạt nhân và phóng xạ",
+  "en": "The nucleus and radioactivity"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Hạt nhân gồm $Z$ proton và $N$ nơtron, nhỏ hơn nguyên tử khoảng $10^5$ lần nhưng chứa gần hết khối lượng nguyên tử. $Z$ quyết định nguyên tố, $N$ quyết định đồng vị.",
+   "en": "A nucleus holds $Z$ protons and $N$ neutrons; it is about $10^5$ times smaller than its atom yet holds nearly all of the atom's mass. $Z$ fixes the element and $N$ fixes the isotope.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Hạt nhân không bền thì tự phân rã và phát tia α, β, γ. Không đoán được lúc nào một hạt nhân cụ thể sẽ phân rã, nhưng với số lượng lớn thì quy luật rất chắc chắn.",
+   "en": "An unstable nucleus decays by itself and emits α, β or γ radiation. You cannot predict when one particular nucleus will decay, but for large numbers the pattern is very reliable.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Chu kì bán rã $T$ là thời gian để còn một nửa: $N = N_0 \\cdot 2^{-t/T}$, nên sau $2T$ còn một phần tư.",
+   "en": "The half-life $T$ is the time for half to remain: $N = N_0 \\cdot 2^{-t/T}$, so after $2T$ one quarter remains.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Định tuổi bằng C-14: đo tỉ lệ còn lại $f = N/N_0$ rồi tính $t = T\\log_2(1/f)$ với $T = 5730$ năm.",
+   "en": "Carbon-14 dating: measure the remaining fraction $f = N/N_0$ and compute $t = T\\log_2(1/f)$ with $T = 5730$ years.",
+   "kind": "general"
+  },
+  {
+   "n": 5,
+   "vi": "Phân hạch và nhiệt hạch biến một phần khối lượng thành năng lượng theo $E = mc^2$: phân hạch tỏa khoảng $200\\,\\mathrm{MeV}$ mỗi hạt nhân urani-235, nhiệt hạch tỏa $17.6\\,\\mathrm{MeV}$ mỗi phản ứng đơteri–triti.",
+   "en": "Fission and fusion turn a small part of the mass into energy via $E = mc^2$: fission releases about $200\\,\\mathrm{MeV}$ per uranium-235 nucleus, and fusion releases $17.6\\,\\mathrm{MeV}$ per deuterium–tritium reaction.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "10.1 Properties of Nuclei - University Physics Volume 3",
+   "url": "https://openstax.org/books/university-physics-volume-3/pages/10-1-properties-of-nuclei",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "3036aae8281d8bc36c0ba7ad3e77622b0ebcc8ea157d54f8ad7eaf9fb724a3eb",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The atomic nucleus is composed of protons and neutrons (Figure 10.2)."
+    },
+    {
+     "point": 1,
+     "quote": "However, it is consistent with earlier comments about the nucleus containing nearly all of the mass of the atom in a tiny region of space."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "10.3 Radioactive Decay - University Physics Volume 3",
+   "url": "https://openstax.org/books/university-physics-volume-3/pages/10-3-radioactive-decay",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "22579dc6288923a940647efce449d567c5567fa5f2502fffe9e1fb5d736bd157",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "Carbon-14 nuclei are produced when high-energy solar radiation strikes 14N nuclei in the upper atmosphere and subsequently decay with a half-life of 5730 years."
+    },
+    {
+     "point": 5,
+     "quote": "Today, this radiation is explained by the conversion of mass into energy deep within the nucleus of an atom."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Half-Life",
+   "url": "https://mathworld.wolfram.com/Half-Life.html",
+   "read": "full text",
+   "sha256": "05f5ada3f7aca3236ab845a862a0d935dba2e770395f829dfdc5c3b8bd2cc2a8",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "N(t)=N_0e^(-lambdat) with decay constant lambda>0 , then the half-life is t_(1/2)=(ln2)/lambda."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "LXXIX.\nThe scattering of α and β particles by matter and the structure of the atom",
+   "authors": [
+    "E. Rutherford"
+   ],
+   "year": 1911,
+   "container": "The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science",
+   "volume": "21",
+   "issue": "125",
+   "pages": "669-688",
+   "url": "https://doi.org/10.1080/14786440508637080",
+   "read": "full text",
+   "textUrl": "https://archive.org/download/crossref-pre-1923-scholarly-works/10.1080%252F14786440308635106.zip/10.1080%252F14786440508637080.pdf",
+   "license": "public-domain",
+   "sha256": "82ba9e28deb02592ca821523e94027e1ef94f845c362a5c9a378a4e1ef0b45c6",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Possible Existence of a Neutron",
+   "authors": [
+    "J. Chadwick"
+   ],
+   "year": 1932,
+   "container": "Nature",
+   "volume": "129",
+   "issue": "3252",
+   "pages": "312-312",
+   "url": "https://doi.org/10.1038/129312a0",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Disintegration of Uranium by Neutrons: a New Type of Nuclear Reaction",
+   "authors": [
+    "Lise Meitner",
+    "O. R. Frisch"
+   ],
+   "year": 1939,
+   "container": "Nature",
+   "volume": "143",
+   "issue": "3615",
+   "pages": "239-240",
+   "url": "https://doi.org/10.1038/143239a0",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Age Determinations by Radiocarbon Content: Checks with Samples of Known Age",
+   "authors": [
+    "J. R. Arnold",
+    "W. F. Libby"
+   ],
+   "year": 1949,
+   "container": "Science",
+   "volume": "110",
+   "issue": "2869",
+   "pages": "678-680",
+   "url": "https://doi.org/10.1126/science.110.2869.678",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

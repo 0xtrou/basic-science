@@ -1,0 +1,92 @@
+{
+ "lesson": "luy-thua-logarit-lai-kep",
+ "title": {
+  "vi": "Lũy thừa, logarit và lãi kép",
+  "en": "Powers, logarithms and compound interest"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Lãi kép tính lãi trên cả gốc lẫn lãi cũ: sau $n$ năm, $A = P(1 + r)^n$. Với $P = 100$ triệu và $r = 0.06$, ta có $A = 100 \\cdot 1.06^n$.",
+   "en": "Compound interest pays interest on both the principal and earlier interest: after $n$ years, $A = P(1 + r)^n$. With $P = 100$ million and $r = 0.06$, $A = 100 \\cdot 1.06^n$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Lãi đơn chỉ tính trên gốc ban đầu, nên sau $12$ năm được $172$ triệu đồng. Lãi kép cho $201.22$ triệu đồng. Phần chênh lệch đến từ lãi của các năm trước.",
+   "en": "Simple interest is paid only on the original sum, so after $12$ years it gives $172$ million VND. Compound interest gives $201.22$ million VND. The difference comes from interest on earlier interest.",
+   "kind": "example"
+  },
+  {
+   "n": 3,
+   "vi": "Logarit là phép ngược của lũy thừa: nó trả lời câu hỏi cần mũ bao nhiêu để có một số. Nếu $a^x = b$ thì $x = \\log_a b$.",
+   "en": "A logarithm reverses a power: it answers how large an exponent is needed to get a number. If $a^x = b$, then $x = \\log_a b$.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Quy tắc $72$ cho ước lượng nhanh: $72/6 = 12$ năm để nhân đôi. Đây chỉ là xấp xỉ, số đúng là khoảng $11.9$ năm.",
+   "en": "The rule of $72$ gives a quick estimate: $72/6 = 12$ years to double. It is only an approximation; the exact figure is about $11.9$ years.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "6.4 Compound Interest - Contemporary Mathematics",
+   "url": "https://openstax.org/books/contemporary-mathematics/pages/6-4-compound-interest",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "3114c586c5b4024368187ed41cd794bc4202a3f8ac71ee6e0a41837478673812",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "After another year, the interest was calculated on the initial principal plus the interest from year 1, or, the interest earned interest."
+    },
+    {
+     "point": 1,
+     "quote": "Note, sometimes the formula is presented with the total number of periods, n , and the interest rate per period, r . In that case the formula becomes A=P(1+r)n ."
+    },
+    {
+     "point": 2,
+     "quote": "Had Abena invested $1,000 in a 4% simple interest CD for 3 years, her CD would have been worth P+P×r×t=1,000+1,000×0.04×3=1,120 , or $1,120.00."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Compound Interest",
+   "url": "https://mathworld.wolfram.com/CompoundInterest.html",
+   "read": "full text",
+   "sha256": "c8d6b55373e9fcdddb5a9598b7ae96d0e6ed069aa4b1642bffe6659cf0564d14",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The total amount of holdings A after a time t when interest is re-invested is then A=P(1+(i^((n)))/n)^(nt)=P(1+r)^(nt)."
+    },
+    {
+     "point": 4,
+     "quote": "The time required for a given principal to double (assuming n=1 conversion period) is given by solving 2P=P(1+r)^t,"
+    },
+    {
+     "point": 4,
+     "quote": "This function can be approximated by the so-called rule of 72: t approx (0.72)/r."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Logarithm",
+   "url": "https://mathworld.wolfram.com/Logarithm.html",
+   "read": "full text",
+   "sha256": "4b8c3f27b1ffd777fec9fdb9947d5d74b2730e8ac4128ee6fc4e197d65f9026c",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "The logarithm log_bx of a positive real number x to a positive base b!=1 is the exponent y for which b^y=x ."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "lesson": "chat-khi-va-nhiet-dong-luc",
+ "title": {
+  "vi": "Chất khí và nhiệt động lực học",
+  "en": "Gases and thermodynamics"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Khí lí tưởng tuân theo $pV = nRT$, với $T$ tính bằng Ken-vin; áp suất là kết quả của vô số phân tử va vào thành bình.",
+   "en": "An ideal gas obeys $pV = nRT$ with $T$ in kelvin; pressure is the result of countless molecules striking the container walls.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Nhiệt độ cao thì phân tử chuyển động nhanh hơn, va vào thành bình mạnh và thường xuyên hơn, nên áp suất tăng.",
+   "en": "At higher temperature molecules move faster and strike the walls harder and more often, so pressure rises.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Nén khí nhanh làm khí nóng lên, giãn khí làm nó lạnh đi. Theo nguyên lí I, $\\Delta U = Q + A$: công nhận vào làm nội năng tăng.",
+   "en": "Compressing a gas quickly warms it, and letting it expand cools it. By the first law, $\\Delta U = Q + A$: work done on the gas raises its internal energy.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Không thể biến toàn bộ nhiệt thành công: hiệu suất tối đa của động cơ nhiệt là $H = 1 - T_{\\mathrm{c}}/T_{\\mathrm{h}}$.",
+   "en": "Not all heat can become work: the maximum efficiency of a heat engine is $H = 1 - T_{\\mathrm{c}}/T_{\\mathrm{h}}$.",
+   "kind": "general"
+  },
+  {
+   "n": 5,
+   "vi": "Từ $pV = nRT$, một mol khí ở $0\\,^\\circ\\mathrm{C}$ và $1\\,\\mathrm{atm}$ chiếm khoảng $22.4\\,\\mathrm{L}$, và thể tích này phụ thuộc vào nhiệt độ tuyệt đối.",
+   "en": "From $pV = nRT$, one mole at $0\\,^\\circ\\mathrm{C}$ and $1\\,\\mathrm{atm}$ occupies about $22.4\\,\\mathrm{L}$, and this volume depends on absolute temperature.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "2.1 Molecular Model of an Ideal Gas - University Physics Volume 2",
+   "url": "https://openstax.org/books/university-physics-volume-2/pages/2-1-molecular-model-of-an-ideal-gas",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "dc5c81340cffe95360f452d2eb2b8889e5bbb2937f8e116d24667dcf038bdc3f",
+   "evidence": [
+    {
+     "point": 5,
+     "quote": "From the molar density, we can easily determine another useful number, the volume of a mole of any ideal gas at STP, which is 22.4 L."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "3.3 First Law of Thermodynamics - University Physics Volume 2",
+   "url": "https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "e7ccc792432c7ed3023205729196b96cffa99bd8af11b7e052979c8c4aec8f90",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "The first law of thermodynamics relates the internal energy change, work done by the system, and the heat transferred to the system in a simple equation."
+    },
+    {
+     "point": 3,
+     "quote": "When a gas expands, it does work and its internal energy decreases."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "4.5 The Carnot Cycle - University Physics Volume 2",
+   "url": "https://openstax.org/books/university-physics-volume-2/pages/4-5-the-carnot-cycle",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "2450f1582ea19da84007f8f3fbea4295c70745895ee057e131355337c7bca313",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "A Carnot engine has the maximum possible efficiency of converting heat into work between two reservoirs, but this does not necessarily mean it is 100% efficient."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen",
+   "authors": [
+    "R. Clausius"
+   ],
+   "year": 1850,
+   "container": "Annalen der Physik",
+   "volume": "155",
+   "issue": "3",
+   "pages": "368-397",
+   "url": "https://doi.org/10.1002/andp.18501550306",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Measurement of the universal gas-constant R using a spherical acoustic resonator",
+   "authors": [
+    "M.R. Moldover",
+    "J.P.M. Trusler",
+    "T.J. Edwards",
+    "J.B. Mehl",
+    "R.S. Davis"
+   ],
+   "year": 1988,
+   "container": "Journal of Research of the National Bureau of Standards",
+   "volume": "93",
+   "issue": "2",
+   "pages": "85",
+   "url": "https://doi.org/10.6028/jres.093.010",
+   "read": "full text",
+   "textUrl": "https://europepmc.org/articles/PMC5179197",
+   "license": "cc0",
+   "sha256": "11f0b5fa60b8093381cea3b23cc05c23436ffe10d090bb4303221d83b5c2ed8f",
+   "evidence": []
+  }
+ ]
+}

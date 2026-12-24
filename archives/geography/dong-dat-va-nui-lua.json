@@ -1,0 +1,103 @@
+{
+ "lesson": "dong-dat-va-nui-lua",
+ "title": {
+  "vi": "Động đất, sóng địa chấn và núi lửa",
+  "en": "Earthquakes, seismic waves and volcanoes"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Khi đá dọc đứt gãy đột ngột trượt gãy, năng lượng giải phóng thành hai sóng khối chính phát đi cùng lúc: **sóng P** (sóng nén, đi nhanh $v_P \\approx 6.0\\,\\mathrm{km/s}$) và **sóng S** (sóng cắt rung ngang mạnh hơn, đi chậm hơn $v_S \\approx 3.5\\,\\mathrm{km/s}$).",
+   "en": "When rock snaps along a fault, it launches two body waves together: fast compressional **P-waves** ($v_P \\approx 6.0\\,\\mathrm{km/s}$) and slower, stronger shaking **S-waves** ($v_S \\approx 3.5\\,\\mathrm{km/s}$).",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Càng ở xa chấn tiêu, sóng S càng bị bỏ lại sau sóng P lâu hơn: độ trễ thời gian $\\Delta t = t_S - t_P$ cho ta ngay khoảng cách tới chấn tiêu $d = \\frac{v_P v_S}{v_P - v_S}\\Delta t$ (với mô hình vỏ đồng nhất, $d = 8.4\\,\\Delta t\\,\\mathrm{km}$).",
+   "en": "The farther a station lies from the focus, the wider the arrival gap $\\Delta t = t_S - t_P$, yielding distance $d = \\frac{v_P v_S}{v_P - v_S}\\Delta t$ (with our uniform-crust speeds, $d = 8.4\\,\\Delta t\\,\\mathrm{km}$).",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Một trạm đo chỉ xác định được **bán kính** vòng tròn chứa tâm động đất; cần ít nhất **ba trạm** giao vòng tròn với nhau mới chốt đúng vị trí chấn tâm trên bản đồ.",
+   "en": "One station gives only a **distance circle** around itself; intersecting circles from at least **three stations** pinpoints the epicentre on a map.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "**Núi lửa** hình thành nơi macma nóng chảy dâng lên qua vết nứt vỏ Trái Đất — chủ yếu tại ranh giới mảng (đặc biệt là **Vành đai lửa Thái Bình Dương**) và các điểm nóng giữa mảng như Hawaii.",
+   "en": "**Volcanoes** form where molten magma rises through Earth's crust — mainly along plate boundaries (especially the **Pacific Ring of Fire**) and mid-plate hotspots like Hawaii.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "8.2 Earth’s Crust - Astronomy 2e",
+   "url": "https://openstax.org/books/astronomy-2e/pages/8-2-earths-crust",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "839a42af32c9c36a6dc133fd477fed6d04158d5fb7691ab3b90093ac5e492251",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "One example is mid ocean ridges, which are long undersea mountain ranges formed by lava rising from Earth’s mantle at plate boundaries."
+    },
+    {
+     "point": 4,
+     "quote": "Directly below the rift zone magma rises up to fill the spaces and cracks between the separating plates, creating mountains and volcanoes."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "13.2 Wave Properties: Speed, Amplitude, Frequency, and Period - Physics",
+   "url": "https://openstax.org/books/physics/pages/13-2-wave-properties-speed-amplitude-frequency-and-period",
+   "read": "full text",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "eb0ec159296d88a83d9644b9fd58ef01b93d75476fb26d0b8ad3d0bfa1ebae11",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The P-wave gets progressively farther ahead of the S-wave as they travel through Earth’s crust."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "The Science of Earthquakes | U.S. Geological Survey",
+   "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes",
+   "read": "full text",
+   "license": "US government work, public domain",
+   "sha256": "28b1cc16666ac4c3b171eb591336fec6feb22373686a87a019d0427e368a9a92",
+   "copy": "library/www-usgs-gov/usgs-gov-programs-earthquake-hazards-science-earthquakes.txt",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "If you draw a circle on a map around three different seismographs where the radius of each is the distance from that station to the earthquake, the intersection of those three circles is the epicenter!"
+    },
+    {
+     "point": 3,
+     "quote": "If they draw a circle on a map around the station where the radius of the circle is the determined distance to the earthquake, they know the earthquake lies somewhere on the circle."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Preliminary reference Earth model",
+   "authors": [
+    "Adam M. Dziewonski",
+    "Don L. Anderson"
+   ],
+   "year": 1981,
+   "container": "Physics of the Earth and Planetary Interiors",
+   "volume": "25",
+   "issue": "4",
+   "pages": "297-356",
+   "url": "https://doi.org/10.1016/0031-9201(81)90046-7",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

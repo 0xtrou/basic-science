@@ -1,0 +1,98 @@
+{
+ "lesson": "tieu-hoa-va-dinh-duong",
+ "title": {
+  "vi": "Tiêu hóa và dinh dưỡng",
+  "en": "Digestion and nutrition"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Thức ăn phải được cắt thành phân tử đủ nhỏ để qua thành ruột: nhai nghiền cơ học, còn enzim cắt từng loại chất.",
+   "en": "Food must be cut into molecules small enough to cross the gut wall: chewing grinds it, and enzymes cut each type of nutrient.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Mỗi chặng có một enzim và một môi trường riêng: miệng ($\\mathrm{pH}$ khoảng $7$) bắt đầu cắt tinh bột, dạ dày ($\\mathrm{pH}$ khoảng $2$) cắt prôtêin, ruột non ($\\mathrm{pH}$ khoảng $6$ đến $7.4$) hoàn tất việc tiêu hóa.",
+   "en": "Each stage has its own enzyme and pH: the mouth ($\\mathrm{pH}$ about $7$) starts on starch, the stomach ($\\mathrm{pH}$ about $2$) breaks down protein, and the small intestine ($\\mathrm{pH}$ about $6$ to $7.4$) finishes the job.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Phần lớn chất dinh dưỡng được hấp thụ ở ruột non: đường và axit amin vào máu, còn mỡ đi vào hệ bạch huyết.",
+   "en": "Most nutrients are absorbed in the small intestine: sugars and amino acids enter the blood, while fats enter the lymph vessels.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Năng lượng bữa ăn bằng tổng khối lượng từng chất nhân với số kcal trên gram: gluxit $4.3$, prôtêin $4.1$, lipit $9.3$.",
+   "en": "A meal's energy is each nutrient's mass times its kcal per gram: carbohydrate $4.3$, protein $4.1$, fat $9.3$.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "23.5 The Small and Large Intestines - Anatomy and Physiology 2e",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "24775a2cdf1bb3497320e6241e325ae7fbf8987bbbd3dc555525627d21974e9f",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "The breakdown products of carbohydrates and proteins (sugars and amino acids) can enter the bloodstream directly, but lipid breakdown products are absorbed by the lacteals and transported to the bloodstream via the lymphatic system."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "23.7 Chemical Digestion and Absorption: A Closer Look - Anatomy and Physiology 2e",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-7-chemical-digestion-and-absorption-a-closer-look",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "7117d07c225f5adc63589a53eb23a5115db475f0e1d487ff4a2471886108bcde",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Large food molecules (for example, proteins, lipids, nucleic acids, and starches) must be broken down into subunits that are small enough to be absorbed by the lining of the alimentary canal."
+    },
+    {
+     "point": 1,
+     "quote": "The mechanical and digestive processes have one goal: to convert food into molecules small enough to be absorbed by the epithelial cells of the intestinal villi."
+    },
+    {
+     "point": 2,
+     "quote": "The digestion of protein starts in the stomach, where HCl and pepsin break proteins into smaller polypeptides, which then travel to the small intestine (Figure 23.30)."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "34.3 Digestive System Processes - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/34-3-digestive-system-processes",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "796a5c96cfbc67a3097187c97d91a6651a14566bcec7a2b454459ca4b6cc0f60",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Digestion begins in the mouth, where chewing and swallowing mechanically breaks down food into smaller particles, and enzymes chemically digest carbohydrates."
+    },
+    {
+     "point": 2,
+     "quote": "Protein digestion begins in the stomach, where pepsin breaks proteins down into fragments, called peptides."
+    },
+    {
+     "point": 3,
+     "quote": "Amino acids are absorbed from the small intestine into the blood stream."
+    },
+    {
+     "point": 3,
+     "quote": "Chylomicrons enter the lymphatic vessels, and then enter the blood in the subclavian vein."
+    }
+   ]
+  }
+ ]
+}

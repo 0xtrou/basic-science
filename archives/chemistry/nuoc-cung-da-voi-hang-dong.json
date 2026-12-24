@@ -1,0 +1,97 @@
+{
+ "lesson": "nuoc-cung-da-voi-hang-dong",
+ "title": {
+  "vi": "Nước cứng, đá vôi và hang động",
+  "en": "Hard water, limestone and caves"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Nước cứng là nước chứa nhiều ion $\\mathrm{Ca^{2+}}$ và $\\mathrm{Mg^{2+}}$, lấy từ đá vôi và các lớp đất đá mà nước chảy qua.",
+   "en": "Hard water contains many $\\mathrm{Ca^{2+}}$ and $\\mathrm{Mg^{2+}}$ ions, picked up from limestone and the rock layers the water flows through.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Nước mưa hấp thụ $\\mathrm{CO_2}$ nên hòa tan đá vôi thành canxi hiđrocacbonat tan trong nước. Khi đun nóng, hoặc khi nước nhỏ giọt trong hang và mất bớt $\\mathrm{CO_2}$, canxi cacbonat kết tủa lại.",
+   "en": "Rainwater takes up $\\mathrm{CO_2}$ and dissolves limestone into calcium bicarbonate, which stays in solution. On heating, or when water drips in a cave and loses $\\mathrm{CO_2}$, calcium carbonate precipitates again.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Độ cứng tạm thời do hiđrocacbonat gây ra, mất khi đun sôi. Độ cứng vĩnh cửu do clorua hoặc sunfat gây ra, đun sôi không bỏ được.",
+   "en": "Temporary hardness comes from bicarbonates and disappears on boiling. Permanent hardness comes from chlorides or sulphates and boiling does not remove it.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Giấm (axit axetic) hòa tan cặn trong ấm vì cặn là $\\mathrm{CaCO_3}$ và axit phản ứng với nó tạo muối tan, $\\mathrm{CO_2}$ và nước.",
+   "en": "Vinegar (acetic acid) dissolves kettle scale because the scale is $\\mathrm{CaCO_3}$, and the acid reacts with it to form a soluble salt, $\\mathrm{CO_2}$ and water.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "18.6 Occurrence, Preparation, and Properties of Carbonates - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/18-6-occurrence-preparation-and-properties-of-carbonates",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "b96ef774cafe87b4ca7f6e5c04b14a99ede37476df0b54710167594c05785e93",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Although they are insoluble in pure water, alkaline earth carbonates dissolve readily in water containing carbon dioxide because hydrogen carbonate salts form."
+    },
+    {
+     "point": 2,
+     "quote": "Stalactites and stalagmites, like those shown in Figure 18.30, form in caves when drops of water containing dissolved calcium hydrogen carbonate evaporate to leave a deposit of calcium carbonate."
+    },
+    {
+     "point": 4,
+     "quote": "Carbonates react with acids to form salts of the metal, gaseous carbon dioxide, and water."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Hardness of Water | U.S. Geological Survey",
+   "url": "https://www.usgs.gov/special-topics/water-science-school/science/hardness-water",
+   "read": "full text",
+   "license": "US government work, public domain",
+   "sha256": "7128834241cbe64596bc9cba12a94a84f4f099584b56a55f66ca2cfa1cda8ab3",
+   "copy": "library/www-usgs-gov/usgs-gov-special-topics-water-science-school-science-hardness-water.txt",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Water systems using groundwater as a source are concerned with water hardness, since as water moves through soil and rock it dissolves small amounts of naturally-occurring minerals and carries them into the groundwater supply."
+    },
+    {
+     "point": 1,
+     "quote": "The simple definition of water hardness is the amount of dissolved calcium and magnesium in the water."
+    },
+    {
+     "point": 2,
+     "quote": "When hard water is heated, such as in a home water heater, solid deposits of calcium carbonate can form."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "The solubilities of calcite, aragonite and vaterite in CO2-H2O solutions between 0 and 90°C, and an evaluation of the aqueous model for the system CaCO3-CO2-H2O",
+   "authors": [
+    "L.Niel Plummer",
+    "Eurybiades Busenberg"
+   ],
+   "year": 1982,
+   "container": "Geochimica et Cosmochimica Acta",
+   "volume": "46",
+   "issue": "6",
+   "pages": "1011-1040",
+   "url": "https://doi.org/10.1016/0016-7037(82)90056-4",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

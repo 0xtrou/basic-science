@@ -1,0 +1,73 @@
+{
+ "lesson": "laze",
+ "title": {
+  "vi": "Phát xạ kích thích và nguyên lý laser",
+  "en": "Stimulated emission and how lasers work"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Khác với phát xạ tự phát (các nguyên tử phát photon ngẫu nhiên mọi hướng như bóng đèn thường), **phát xạ kích thích** xảy ra khi một photon đi qua \"rủ\" nguyên tử đang kích thích phát thêm photon thứ hai giống hệt về bước sóng, hướng và pha.",
+   "en": "Unlike spontaneous emission (atoms emitting photons in random directions as in ordinary bulbs), **stimulated emission** lets a passing photon prompt an excited atom to emit an exact clone with matching wavelength, direction, and phase.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Để số photon nhân bản vượt số photon bị hấp thụ, ta cần bơm năng lượng tạo **đảo mật độ** (số nguyên tử ở mức năng lượng cao nhiều hơn mức thấp).",
+   "en": "For photon cloning to beat absorption, an energy pump must create **population inversion** — more atoms sitting in the upper energy level than the lower one.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Với hệ số khuếch đại ròng một lượt $g$ trên chiều dài môi trường $L$, cường độ ánh sáng tăng theo hàm mũ: $\\frac{I_{\\mathrm{out}}}{I_{\\mathrm{in}}} = e^{gL}$.",
+   "en": "With single-pass net gain coefficient $g$ across medium length $L$, light intensity grows exponentially: $\\frac{I_{\\mathrm{out}}}{I_{\\mathrm{in}}} = e^{gL}$.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Hai gương phản xạ ($R_1, R_2$) giữ ánh sáng phản xạ qua lại nhiều vòng; laser chỉ phát tia ổn định khi hệ số khuếch đại đạt ngưỡng $g_{\\mathrm{th}} > \\alpha$ đủ bù cả suy hao trong môi trường lẫn phần ánh sáng thoát qua gương: $R_1 R_2 e^{2(g_{\\mathrm{th}} - \\alpha)L} = 1$.",
+   "en": "Two cavity mirrors ($R_1, R_2$) bounce light back and forth; lasing starts only when gain reaches threshold $g_{\\mathrm{th}} > \\alpha$ to offset medium loss and mirror output: $R_1 R_2 e^{2(g_{\\mathrm{th}} - \\alpha)L} = 1$.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "8.6 Lasers - University Physics Volume 3",
+   "url": "https://openstax.org/books/university-physics-volume-3/pages/8-6-lasers",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "7a4df55680db84c160506ded64dfaf4d15f3f6a6122ae8fd45508c9aae570219",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Hence, the incoming photon and the photon produced by de-excitation have the same energy, hf."
+    },
+    {
+     "point": 1,
+     "quote": "Two identical, in phase photons of energy h f are emitted and absorbed by more electrons in the metastable state."
+    },
+    {
+     "point": 2,
+     "quote": "It is possible to place a majority of these atoms in a metastable state, a condition called a population inversion."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Stimulated Optical Radiation in Ruby",
+   "authors": [
+    "T. H. MAIMAN"
+   ],
+   "year": 1960,
+   "container": "Nature",
+   "volume": "187",
+   "issue": "4736",
+   "pages": "493-494",
+   "url": "https://doi.org/10.1038/187493a0",
+   "read": "record only",
+   "evidence": []
+  }
+ ]
+}

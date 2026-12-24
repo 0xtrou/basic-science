@@ -1,0 +1,132 @@
+{
+ "lesson": "te-bao",
+ "title": {
+  "vi": "Tế bào và các bào quan",
+  "en": "Cells and organelles"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Tế bào là đơn vị cấu tạo và chức năng cơ bản của mọi cơ thể sống, gồm màng sinh chất, chất tế bào và vùng chứa ADN (ở tế bào nhân thực là nhân có màng bao).",
+   "en": "The cell is the basic unit of structure and function of all living things, built from a cell membrane, cytoplasm and a DNA region (a membrane-bound nucleus in eukaryotes).",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Tế bào nhân sơ (như vi khuẩn) chưa có màng nhân; tế bào nhân thực (động vật, thực vật, nấm) có nhân riêng và nhiều bào quan.",
+   "en": "Prokaryotic cells (such as bacteria) lack a nuclear membrane; eukaryotic cells (animals, plants, fungi) have a true nucleus and many organelles.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Mỗi bào quan giữ một việc riêng: nhân chứa ADN, ti thể hô hấp giải phóng năng lượng vào $\\mathrm{ATP}$, ribôxôm tổng hợp prôtêin.",
+   "en": "Each organelle has a dedicated job: the nucleus holds DNA, mitochondria carry out respiration to store energy in $\\mathrm{ATP}$, and ribosomes build proteins.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Tế bào luôn rất nhỏ (cỡ $10\\,\\mu\\mathrm{m} = 10^{-5}\\,\\mathrm{m}$) để giữ tỉ số diện tích trên thể tích $\\frac{S}{V} = \\frac{3}{r}$ đủ lớn giúp trao đổi chất nhanh.",
+   "en": "Cells stay microscopic (around $10\\,\\mu\\mathrm{m} = 10^{-5}\\,\\mathrm{m}$) so their surface-to-volume ratio $\\frac{S}{V} = \\frac{3}{r}$ stays large enough for fast nutrient exchange.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "4.1 Studying Cells - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/4-1-studying-cells",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "712adddd588b962090add6c9c1ee6da5d8c376b85e18ed75c5cdd60ed8c0363c",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "By the late 1830s, botanist Matthias Schleiden and zoologist Theodor Schwann were studying tissues and proposed the unified cell theory, which states that one or more cells comprise all living things, the cell is the basic unit of life, and new cells arise from existing cells."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "4.2 Prokaryotic Cells - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "7bb8933bdfae718ba844560763706e5f0ddbc523b51a19c0aef04145dd22c6ec",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "All cells share four common components: 1) a plasma membrane, an outer covering that separates the cell’s interior from its surrounding environment; 2) cytoplasm, consisting of a jelly-like cytosol within the cell in which there are other cellular components; 3) DNA, the cell's genetic material; and 4) ribosomes, which synthesize proteins."
+    },
+    {
+     "point": 2,
+     "quote": "We classify only the predominantly single-celled organisms Bacteria and Archaea as prokaryotes (pro- = “before”; -kary- = “nucleus”). Animal cells, plants, fungi, and protists are all eukaryotes (eu- = “true”)."
+    },
+    {
+     "point": 4,
+     "quote": "At 0.1 to 5.0 μm in diameter, prokaryotic cells are significantly smaller than eukaryotic cells, which have diameters ranging from 10 to 100 μm (Figure 4.6)."
+    },
+    {
+     "point": 4,
+     "quote": "Therefore, as a cell increases in size, its surface area-to-volume ratio decreases."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "4.3 Eukaryotic Cells - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "737fcc1e2f3d7b0ed511fe5d0c81d969dcdb8ff17cd67236e8ffb641e273c178",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Unlike prokaryotic cells, eukaryotic cells have: 1) a membrane-bound nucleus; 2) numerous membrane-bound organelles such as the endoplasmic reticulum, Golgi apparatus, chloroplasts, mitochondria, and others; and 3) several, rod-shaped chromosomes."
+    },
+    {
+     "point": 3,
+     "quote": "Scientists often call mitochondria (singular = mitochondrion) “powerhouses” or “energy factories” of both plant and animal cells because they are responsible for making adenosine triphosphate (ATP), the cell’s main energy-carrying molecule."
+    },
+    {
+     "point": 3,
+     "quote": "Ribosomes are the cellular structures responsible for protein synthesis."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "3.2 The Cytoplasm and Cellular Organelles - Anatomy and Physiology 2e",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-2-the-cytoplasm-and-cellular-organelles",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "4bb0f4193ba2cc6f72e5bb59e405bd46f076e6c422ddb4e6467b0addae2d5729",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "A ribosome is an organelle that serves as the site of protein synthesis."
+    },
+    {
+     "point": 3,
+     "quote": "These reactions convert energy stored in nutrient molecules (such as glucose) into adenosine triphosphate (ATP), which provides usable cellular energy to the cell."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "A unifying concept: the history of cell theory",
+   "authors": [
+    "Paolo Mazzarello"
+   ],
+   "year": 1999,
+   "container": "Nature Cell Biology",
+   "volume": "1",
+   "issue": "1",
+   "pages": "E13-E15",
+   "url": "https://doi.org/10.1038/8964",
+   "read": "abstract",
+   "sha256": "c0a10ed626023592214ca2e668a692e00b61f4ef53514f036bfe959ae3c5c35e",
+   "evidence": []
+  }
+ ]
+}

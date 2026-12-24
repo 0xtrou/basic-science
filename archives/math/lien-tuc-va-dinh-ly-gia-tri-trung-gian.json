@@ -1,0 +1,81 @@
+{
+ "lesson": "lien-tuc-va-dinh-ly-gia-tri-trung-gian",
+ "title": {
+  "vi": "Liên tục và định lý giá trị trung gian",
+  "en": "Continuity and intermediate values"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Một hàm thuộc $C([a,b])$, tức liên tục không đứt gãy trên đoạn $[a,b]$, sẽ đi qua mọi giá trị nằm giữa $f(a)$ và $f(b)$. Khi hai đầu mút trái dấu, chắc chắn tồn tại ít nhất một nghiệm bên trong $(a,b)$, dù chưa chắc là duy nhất.",
+   "en": "A function in $C([a,b])$, meaning continuous without breaks on $[a,b]$, hits every value between $f(a)$ and $f(b)$. Opposite endpoint signs guarantee at least one root inside $(a,b)$, though not necessarily a unique one.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$f\\in C([a,b]),\\ f(a)f(b)<0\\Rightarrow\\exists c\\in(a,b):f(c)=0$",
+   "en": "$f\\in C([a,b]),\\ f(a)f(b)<0\\Rightarrow\\exists c\\in(a,b):f(c)=0$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Basic Analysis: Introduction to Real Analysis",
+   "authors": [
+    "Jiří Lebl"
+   ],
+   "year": 2026,
+   "url": "https://www.jirka.org/ra/realanal.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "3006fcd8fe7cbbf781e451c1e5260da014ea9a6792d4aea4cf516732defb9e44",
+   "copy": "library/books/jirka-org-ra-realanal.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The theorem says that a continuous function on a closed interval achieves all the values between the values at the endpoints.",
+     "page": 133
+    },
+    {
+     "point": 2,
+     "quote": "Let 𝑓 : [𝑎, 𝑏] → ℝ be a continuous function. Suppose 𝑓 (𝑎) < 0 and 𝑓 (𝑏) > 0. Then there exists a number 𝑐 ∈ (𝑎, 𝑏) such that 𝑓 (𝑐) = 0.",
+     "page": 132
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "2.4 Continuity - Calculus Volume 1",
+   "url": "https://openstax.org/books/calculus-volume-1/pages/2-4-continuity",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "90464c05b621d6365831e0706c9fb6e3c06036ab1258f19da6b32ad6f5e3c3fb",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Let f be continuous over a closed, bounded interval [a,b]. If z is any real number between f(a) and f(b), then there is a number c in [a,b] satisfying f(c)=z in Figure 2.38."
+    },
+    {
+     "point": 2,
+     "quote": "If you can find an interval [a,b] such that f(a) and f(b) have opposite signs, you can use the Intermediate Value Theorem to conclude there must be a real number c in (a,b) that satisfies f(c)=0."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "2.4: Continuity - Mathematics LibreTexts",
+   "url": "https://math.libretexts.org/Bookshelves/Calculus/Calculus_(OpenStax)/02%3A_Limits/2.04%3A_Continuity",
+   "read": "full text",
+   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "2759e4fc6b9fc905cd9788b6765cd8ecb21d3979de7b99c75d7c7fd6e07f4461",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The Intermediate Value Theorem guarantees that if a function is continuous over a closed interval, then the function takes on every value between the values at its endpoints."
+    }
+   ]
+  }
+ ]
+}

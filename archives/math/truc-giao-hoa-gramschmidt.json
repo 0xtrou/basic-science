@@ -1,0 +1,99 @@
+{
+ "lesson": "truc-giao-hoa-gramschmidt",
+ "title": {
+  "vi": "Trực giao hóa Gram–Schmidt",
+  "en": "Gram–Schmidt orthogonalization"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Trừ từng hình chiếu lên các hướng trực chuẩn đã có. Chỉ chuẩn hóa phần dư khi nó khác không.",
+   "en": "Subtract projections onto existing orthonormal directions. Normalize only a nonzero residual.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$w=v-\\frac{v\\cdot u}{u\\cdot u}u\\ (u\\ne 0),\\quad w\\cdot u=0$",
+   "en": "$w=v-\\frac{v\\cdot u}{u\\cdot u}u\\ (u\\ne 0),\\quad w\\cdot u=0$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Linear Algebra",
+   "authors": [
+    "Jim Hefferon"
+   ],
+   "year": 2020,
+   "url": "https://jheffero.w3.uvm.edu/linearalgebra/book.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "44893828e0f0abe29b8fe7420a4d08ab7766d22d3ce2a4805aece1344e572907",
+   "copy": "library/books/jheffero-w3-uvm-edu-linearalgebra-book.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "In addition to having the vectors in the basis be orthogonal, we can also normalize each vector by dividing by its length, to end with an orthonormal basis.",
+     "page": 293
+    },
+    {
+     "point": 2,
+     "quote": "The second member of the new basis, we subtract from β ~ 2 that is orthogonal to ~κ1 . direction of ~κ1 . This leaves the part of β",
+     "page": 291
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Numerics of Gram-Schmidt orthogonalization",
+   "authors": [
+    "Å. Björck"
+   ],
+   "year": 1994,
+   "container": "Linear Algebra and its Applications",
+   "volume": "197-198",
+   "pages": "297-316",
+   "url": "https://doi.org/10.1016/0024-3795(94)90493-6",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Rounding error analysis of the classical Gram-Schmidt orthogonalization process",
+   "authors": [
+    "Luc Giraud",
+    "Julien Langou",
+    "Miroslav Rozložník",
+    "Jasper van den Eshof"
+   ],
+   "year": 2005,
+   "container": "Numerische Mathematik",
+   "volume": "101",
+   "issue": "1",
+   "pages": "87-100",
+   "url": "https://doi.org/10.1007/s00211-005-0615-4",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Gram‐Schmidt orthogonalization: 100 years and more",
+   "authors": [
+    "Steven J. Leon",
+    "Åke Björck",
+    "Walter Gander"
+   ],
+   "year": 2012,
+   "container": "Numerical Linear Algebra with Applications",
+   "volume": "20",
+   "issue": "3",
+   "pages": "492-532",
+   "url": "https://doi.org/10.1002/nla.1839",
+   "read": "abstract",
+   "sha256": "759a03be9b670c8b3f136730afc5cd354d9be988d0846c85c91960a74b6bc38b",
+   "evidence": []
+  }
+ ]
+}

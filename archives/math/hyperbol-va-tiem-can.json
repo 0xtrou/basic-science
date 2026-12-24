@@ -1,0 +1,64 @@
+{
+ "lesson": "hyperbol-va-tiem-can",
+ "title": {
+  "vi": "Hyperbol và tiệm cận",
+  "en": "Hyperbolas and asymptotes"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Hiệu tuyệt đối hai khoảng cách tới tiêu điểm là hằng số. Ở xa tâm, phần bậc hai cho hai hướng tiệm cận.",
+   "en": "The absolute focal distance difference is constant. Far from the centre the quadratic terms determine asymptotic directions.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1\\ (a,b>0),\\quad y=\\pm\\frac{b}{a}x$",
+   "en": "$\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1\\ (a,b>0),\\quad y=\\pm\\frac{b}{a}x$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "7.5 Conic Sections - Calculus Volume 2",
+   "url": "https://openstax.org/books/calculus-volume-2/pages/7-5-conic-sections",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "769ad7d81004a6d0edcf702586a98192ff55664d13a9099aeca2830717b72978",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A hyperbola is the set of all points where the difference between their distances from two fixed points (the foci) is constant."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Hyperbola - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Hyperbola",
+   "read": "full text",
+   "sha256": "ecdca399f9c0bc4edb2cbecb1b87c78c7566b80f7a4161d4a85851d9ed9bd6cc",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A hyperbola is the set of points M of the surface (see Fig.) for which the modulus of the difference of the distance to two given points F1 and F2 (the foci of the hyperbola) is constant and equal to 2a<F1F2."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Conic Section",
+   "url": "https://mathworld.wolfram.com/ConicSection.html",
+   "read": "full text",
+   "sha256": "82e20c98465af3928b98c091002fb062cd6e3f5cf14b266c1b084ba6ae570a9b",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "hyperbola (x^2)/(a^2)-(y^2)/(b^2)=1 e>1 |d_1-d_2|=2a"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "lesson": "vi-sao-may-bay-bay-duoc",
+ "title": {
+  "vi": "Vì sao máy bay bay được",
+  "en": "Why aeroplanes fly"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Cánh máy bay làm lệch luồng khí đi xuống phía sau. Theo định luật III Niu-tơn, không khí bị đẩy xuống thì đẩy cánh đi lên.",
+   "en": "The wing bends the airflow downward behind it. By Newton's third law, air pushed down pushes the wing up.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Lực nâng $L = \\frac{1}{2}\\rho v^2 S C$ tăng theo bình phương tốc độ $v$: nhanh gấp đôi thì lực nâng gấp bốn.",
+   "en": "Lift $L = \\frac{1}{2}\\rho v^2 S C$ grows with the square of the speed $v$: twice as fast gives four times the lift.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Với cánh $120\\,\\mathrm{m^2}$, hệ số nâng $1.5$ và không khí mực nước biển, máy bay ở $70\\,\\mathrm{m/s}$ có lực nâng khoảng $540\\,\\mathrm{kN}$, đủ đỡ khoảng $55$ tấn.",
+   "en": "With a $120\\,\\mathrm{m^2}$ wing, lift coefficient $1.5$ and sea-level air, an aircraft at $70\\,\\mathrm{m/s}$ has about $540\\,\\mathrm{kN}$ of lift, enough to hold up about $55$ tonnes.",
+   "kind": "example"
+  },
+  {
+   "n": 4,
+   "vi": "Lực nâng phụ thuộc vào tốc độ, nên máy bay phải đạt đủ tốc độ mới cất cánh được; đó là lý do đường băng phải dài.",
+   "en": "Lift depends on speed, so an aircraft must reach enough speed before it can leave the ground; that is why runways are long.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "5.5 Newton’s Third Law - University Physics Volume 1",
+   "url": "https://openstax.org/books/university-physics-volume-1/pages/5-5-newtons-third-law",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "dbd2cbe25a1c7c2c8ce0902c75236db3c60eca4369e46ea6bd730399a0b581e0",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Helicopters create lift by pushing air down, thereby experiencing an upward reaction force."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "How do wings work?",
+   "authors": [
+    "Holger Babinsky"
+   ],
+   "year": 2003,
+   "container": "Physics Education",
+   "volume": "38",
+   "issue": "6",
+   "pages": "497-503",
+   "url": "https://doi.org/10.1088/0031-9120/38/6/001",
+   "read": "abstract",
+   "sha256": "b80aef7d3a90d53ebf98a740ba868dad180ffbddcfaf985e116ba9454f6bb388",
+   "evidence": []
+  }
+ ]
+}

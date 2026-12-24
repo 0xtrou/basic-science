@@ -1,0 +1,110 @@
+{
+ "lesson": "anh-xa-song-anh-va-luc-luong",
+ "title": {
+  "vi": "Ánh xạ, song ánh và lực lượng",
+  "en": "Bijections and cardinality"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Một song ánh ghép cặp $1$–$1$ không bỏ sót giữa hai tập hợp, nghĩa là hai tập có cùng lực lượng. Khác với tập hữu hạn, một tập vô hạn có thể song ánh trọn vẹn với chính tập con thực sự của nó.",
+   "en": "A bijection pairs two sets one-to-one without leftovers, meaning they share the same cardinality. Unlike finite sets, an infinite set can be placed in exact bijection with a proper subset of itself.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$f:\\mathbb N\\to 2\\mathbb N,\\quad f(n)=2n$",
+   "en": "$f:\\mathbb N\\to 2\\mathbb N,\\quad f(n)=2n$",
+   "kind": "example"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Untersuchungen aus der Mengenlehre",
+   "authors": [
+    "Felix Bernstein"
+   ],
+   "year": 1905,
+   "container": "Mathematische Annalen",
+   "volume": "61",
+   "issue": "1",
+   "pages": "117-155",
+   "url": "https://doi.org/10.1007/bf01457734",
+   "read": "full text",
+   "textUrl": "https://archive.org/download/crossref-pre-1909-scholarly-works/10.1007%252Fbf01451880.zip/10.1007%252Fbf01457734.pdf",
+   "license": "public-domain",
+   "sha256": "2485792100049a6a6923778ad4f183c1a6c2507e9cb1ff0f7a984d270dc7e87f",
+   "copy": "library/papers/10-1007-bf01457734.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Bezeichnet man zwei aus irgend welchen Dingen bestehende Mengen, welche aufeinander umkehrbar eindeutig abbildbar sind, als ~iquivalentoder yon gle~clwrM~htigk~it",
+     "page": 2
+    }
+   ]
+  },
+  {
+   "type": "book",
+   "title": "Mathematics for Computer Science",
+   "authors": [
+    "Eric Lehman",
+    "F. Thomson Leighton",
+    "Albert R. Meyer"
+   ],
+   "year": 2018,
+   "url": "https://courses.csail.mit.edu/6.042/spring18/mcs.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "9d830266e4889d9913e6d1d939c0106bd1715adb9280ae987355dcbcbf6312ae",
+   "copy": "library/books/courses-csail-mit-edu-6-042-spring18-mcs.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "he regarded two infinite sets as having the “same size” when there was a bijection between them.",
+     "page": 304
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Cardinality - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Cardinality",
+   "read": "full text",
+   "sha256": "8dde4d1aeb31a6022d15ef52c4cdc470d19745fe4265f71c83cc949ba12930f7",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Here two sets are called equivalent (or equipotent or of the same cardinality) if it is possible to construct a bijection (one-to-one correspondence) between them."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Bijection - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Bijection",
+   "read": "full text",
+   "sha256": "1bce7ddccb3e426d49399579183229fb0c268d3ac790a3b56dc220c7f07d47c4",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Two sets have the same number of elements (the same cardinality), if there is a bijective mapping between them."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Bijection",
+   "url": "https://mathworld.wolfram.com/Bijection.html",
+   "read": "full text",
+   "sha256": "8363e7cf8431c5c55d54c235375a339a7f0e76d4c382808ddb1977559ad5d4f6",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A bijection is a transformation which is one-to-one and a surjection (i.e., \"onto\")."
+    }
+   ]
+  }
+ ]
+}

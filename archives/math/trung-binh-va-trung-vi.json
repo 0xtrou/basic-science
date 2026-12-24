@@ -1,0 +1,163 @@
+{
+ "lesson": "trung-binh-va-trung-vi",
+ "title": {
+  "vi": "Trung bình, trung vị và ngoại lệ",
+  "en": "Mean, median and outliers"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Số trung bình cộng là tổng chia cho số lượng, nhưng một giá trị rất lớn kéo nó lên. Với chín người $10$ và một người $110$, trung bình là $20$ triệu đồng.",
+   "en": "The mean is the total divided by the count, but one very large value pulls it up. With nine values of $10$ and one of $110$, the mean is $20$ million VND.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Số trung vị là giá trị đứng giữa khi xếp dãy theo thứ tự. Trong nhóm trên, trung vị là $10$ triệu đồng, và nó không đổi dù người thứ mười kiếm bao nhiêu.",
+   "en": "The median is the value in the middle once the list is sorted. In the group above the median is $10$ million VND, and it does not change however much the tenth person earns.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Mốt là giá trị xuất hiện nhiều nhất. Nhóm trên có mốt là $10$ triệu đồng.",
+   "en": "The mode is the value that appears most often. The group above has mode $10$ million VND.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Chọn số đặc trưng tùy câu hỏi: muốn biết tổng chia đều thì dùng trung bình; muốn biết người ở giữa thì dùng trung vị.",
+   "en": "Choose the summary to fit the question: use the mean to see the total shared evenly, and the median to see the person in the middle.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "MAD (about median) vs. quantile-based alternatives for classical standard deviation, skewness, and kurtosis",
+   "authors": [
+    "Eugene Pinsky",
+    "Sidney Klawansky"
+   ],
+   "year": 2023,
+   "container": "Frontiers in Applied Mathematics and Statistics",
+   "volume": "9",
+   "pages": "1206537",
+   "url": "https://doi.org/10.3389/fams.2023.1206537",
+   "read": "full text",
+   "textUrl": "https://www.frontiersin.org/articles/10.3389/fams.2023.1206537/pdf",
+   "license": "cc-by",
+   "sha256": "06f2f3d3986a16624f6bbb02950d192c85cd0df1f735f18845602d3c1529cf7b",
+   "copy": "library/papers/10-3389-fams-2023-1206537.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "In classical probability and statistics, one computes many measures of interest from mean and standard deviation. However, mean, and especially standard deviation, are overly sensitive to outliers.",
+     "page": 1
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "2.5 Measures of the Center of the Data - Introductory Statistics 2e",
+   "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "539bfdce926c9f0bd8b7b6c62aefc9dbd9efe521f6119774fdeec87b63679e58",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "To calculate the mean weight of 50 people, add the 50 weights together and divide by 50."
+    },
+    {
+     "point": 2,
+     "quote": "The median is generally a better measure of the center when there are extreme values or outliers because it is not affected by the precise numerical values of the outliers."
+    },
+    {
+     "point": 2,
+     "quote": "If n is an odd number, the median is the middle value of the ordered data (ordered smallest to largest)."
+    },
+    {
+     "point": 3,
+     "quote": "Another measure of the center is the mode. The mode is the most frequent value."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "2.6 Skewness and the Mean, Median, and Mode - Introductory Statistics 2e",
+   "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-6-skewness-and-the-mean-median-and-mode",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "3d27aa29968fa5ac1e8dc75e8a8a500b8282ee4105099c39ba540553d11409cb",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The mean is affected by outliers that do not influence the median."
+    },
+    {
+     "point": 2,
+     "quote": "The mean is affected by outliers that do not influence the median."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Median",
+   "url": "https://mathworld.wolfram.com/Median.html",
+   "read": "full text",
+   "sha256": "c83a900a84c73ce9bba04611006d3db0eef711c61262881727b938d140cd9fd6",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The statistical median is an order statistic that gives the \"middle\" value x^~ of a sample."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Mode",
+   "url": "https://mathworld.wolfram.com/Mode.html",
+   "read": "full text",
+   "sha256": "20dd135b65ee9d2ddce02153dbeb6770f0aa848f11cd5a4c1f4ed13b65b423be",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "The mode of a set of observations is a value or category occurring with greatest frequency."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Robust Estimation of a Location Parameter",
+   "authors": [
+    "Peter J. Huber"
+   ],
+   "year": 1964,
+   "container": "The Annals of Mathematical Statistics",
+   "volume": "35",
+   "issue": "1",
+   "pages": "73-101",
+   "url": "https://doi.org/10.1214/aoms/1177703732",
+   "read": "abstract",
+   "sha256": "ab075171dbb8ac6fccfda9e21890ffc5d516949678adc1f53a6899e9112bf948",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "The Influence Curve and its Role in Robust Estimation",
+   "authors": [
+    "Frank R. Hampel"
+   ],
+   "year": 1974,
+   "container": "Journal of the American Statistical Association",
+   "volume": "69",
+   "issue": "346",
+   "pages": "383-393",
+   "url": "https://doi.org/10.1080/01621459.1974.10482962",
+   "read": "abstract",
+   "sha256": "169ee6726e3b4043a341bb7e6abea966e4ebb38ac17994151cc3c2991283f750",
+   "evidence": []
+  }
+ ]
+}

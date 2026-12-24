@@ -1,0 +1,86 @@
+{
+ "lesson": "truong-huong-va-bai-toan-gia-tri-dau",
+ "title": {
+  "vi": "Trường hướng và bài toán giá trị đầu",
+  "en": "Slope fields and initial values"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Phương trình vi phân cấp một gán cho mỗi điểm trên mặt phẳng một mũi tên độ dốc. Tích phân tạo ra cả họ đường cong dịch chuyển theo hằng số $C$, và điều kiện đầu chọn ra đúng một đường đi qua trạng thái ban đầu.",
+   "en": "A first-order differential equation assigns a tangent slope to every point in the plane. Integrating yields a whole family shifted by a constant $C$, and the initial condition pins down the unique curve through the starting state.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$y'=2t,\\quad y(0)=3$",
+   "en": "$y'=2t,\\quad y(0)=3$",
+   "kind": "example"
+  }
+ ],
+ "sources": [
+  {
+   "type": "book",
+   "title": "Notes on Diffy Qs: Differential Equations for Engineers",
+   "authors": [
+    "Jiří Lebl"
+   ],
+   "year": 2026,
+   "url": "https://www.jirka.org/diffyqs/diffyqs.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "82110f69bacf50e48075fa04f7cdd8ac5cdd1bc3960c1d4f4038419b37ac81d9",
+   "copy": "library/books/jirka-org-diffyqs-diffyqs.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The equation 𝑦 ′ = 𝑓 (𝑥, 𝑦) gives you a slope at each point in the (𝑥, 𝑦)-plane.",
+     "page": 27
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "4.1 Basics of Differential Equations - Calculus Volume 2",
+   "url": "https://openstax.org/books/calculus-volume-2/pages/4-1-basics-of-differential-equations",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "6938bfbee7bfe1455781c46fa247165158d01b5257ccd581544d09370b3e12c4",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The differential equation has a family of solutions, and the initial condition determines the value of C."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "4.2 Direction Fields and Numerical Methods - Calculus Volume 2",
+   "url": "https://openstax.org/books/calculus-volume-2/pages/4-2-direction-fields-and-numerical-methods",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "e31d829a64c73a73517415f7e8cb15ae4d5226cc010b462e0c4e79b85b176c28",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "At each point in a direction field, a line segment appears whose slope is equal to the slope of a solution to the differential equation passing through that point."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "4.3 Separable Equations - Calculus Volume 2",
+   "url": "https://openstax.org/books/calculus-volume-2/pages/4-3-separable-equations",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "0166fbee36a615f7c5de84eb24f7865bb143d79ab4c1c9224dd42b6b02ddfeee",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "If an initial condition exists, substitute the appropriate values for x and y into the equation and solve for the constant."
+    }
+   ]
+  }
+ ]
+}

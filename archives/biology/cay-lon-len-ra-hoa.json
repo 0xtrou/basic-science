@@ -1,0 +1,189 @@
+{
+ "lesson": "cay-lon-len-ra-hoa",
+ "title": {
+  "vi": "Cây lớn lên, ra hoa và kết quả",
+  "en": "How plants grow, flower and fruit"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Cây dài ra nhờ mô phân sinh ở đầu chồi và đầu rễ, còn tăng bề dày nhờ tầng sinh mạch, tạo nên các vòng gỗ hằng năm.",
+   "en": "Plants grow longer from meristems at shoot and root tips, and gain girth from the vascular cambium, which lays down the yearly growth rings.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Auxin dồn về phía tối của thân, làm tế bào phía đó dài ra nhanh hơn, nên thân cong về phía ánh sáng.",
+   "en": "Auxin gathers on the shaded side of a stem, so cells there elongate faster and the stem bends toward light.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Cây cần một tổng nhiệt nhất định trên một ngưỡng để chín. Ấm hơn thì đạt tổng đó sớm hơn, nên chín sớm hơn.",
+   "en": "A plant needs a fixed total of heat above a threshold to ripen. Warmer weather reaches that total sooner, so it ripens sooner.",
+   "kind": "example"
+  },
+  {
+   "n": 4,
+   "vi": "Hoa thường cần thụ phấn; sau đó noãn thành hạt, bầu nhụy thành quả. Ở nhiều loại quả, etilen thúc quả chín, nên chuối để trong túi kín chín nhanh hơn.",
+   "en": "Flowers usually need pollination; afterwards the ovule becomes a seed and the ovary becomes the fruit. In many fruits ethylene drives ripening, so bananas in a closed bag ripen faster.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "30.1 The Plant Body - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/30-1-the-plant-body",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "ed74a4b1dd7072c081e50a50a7e84509656f3217d51a6ab67e481c2ffbc370ef",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Apical meristems contain meristematic tissue located at the tips of stems and roots, which enable a plant to extend in length."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "30.2 Stems - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/30-2-stems",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "7c7130b25fd76070f29a2f43a3c9dbd03f0104df01f3a453507c685cd0330052",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The increase in length of the shoot and the root is referred to as primary growth, and is the result of cell division in the shoot apical meristem."
+    },
+    {
+     "point": 1,
+     "quote": "The increase in stem thickness that results from secondary growth is due to the activity of the lateral meristems, which are lacking in herbaceous plants."
+    },
+    {
+     "point": 1,
+     "quote": "The rate of wood growth increases in summer and decreases in winter, producing a characteristic ring for each year of growth."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "30.6 Plant Sensory Systems and Responses - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "f60516f15f22ebef4c4df01d5063d5a48f8440516fca22bf651816d897b66be0",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Most activation occurs on the lit side, causing the plant hormone indole acetic acid (IAA) to accumulate on the shaded side."
+    },
+    {
+     "point": 2,
+     "quote": "Therefore, the chemical signal was a growth stimulant because the phototropic response involved faster cell elongation on the shaded side than on the illuminated side."
+    },
+    {
+     "point": 4,
+     "quote": "Some people store unripe fruit, such as avocadoes, in a sealed paper bag to accelerate ripening; the gas released by the first fruit to mature will speed up the maturation of the remaining fruit."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "32.1 Reproductive Development and Structure - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/32-1-reproductive-development-and-structure",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "0da9543a8db10701316d8028f88b02b2498fd5568c570ece1b92b80b40f14567",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "Once fertilization is complete, the resulting diploid zygote develops into the embryo, and the fertilized ovule forms the other tissues of the seed."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "32.2 Pollination and Fertilization - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "93c7652649c0ac98c220ae765bd3d2fde091cfa16a9a2e27a3bba0e064eb3ccd",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "Many flowers will remain unpollinated and not bear seed if honeybees disappear."
+    },
+    {
+     "point": 4,
+     "quote": "The fertilized ovule forms the seed, whereas the tissues of the ovary become the fruit, usually enveloping the seed."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "EFFECT OF THE RELATIVE LENGTH OF DAY AND NIGHT AND OTHER FACTORS OF THE ENVIRONMENT ON GROWTH AND REPRODUCTION IN PLANTS1",
+   "authors": [
+    "W. W. GARNER",
+    "H. A. ALLARD"
+   ],
+   "year": 1920,
+   "container": "Monthly Weather Review",
+   "volume": "48",
+   "issue": "7",
+   "pages": "415-415",
+   "url": "https://doi.org/10.1175/1520-0493(1920)48<415b:eotrlo>2.0.co;2",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Production of Ethylene by Some Ripening Fruits",
+   "authors": [
+    "R. GANE"
+   ],
+   "year": 1934,
+   "container": "Nature",
+   "volume": "134",
+   "issue": "3400",
+   "pages": "1008-1008",
+   "url": "https://doi.org/10.1038/1341008a0",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Growing degree-days: one equation, two interpretations",
+   "authors": [
+    "G MCMASTER"
+   ],
+   "year": 1997,
+   "container": "Agricultural and Forest Meteorology",
+   "volume": "87",
+   "issue": "4",
+   "pages": "291-300",
+   "url": "https://doi.org/10.1016/s0168-1923(97)00027-0",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Phototropism: Bending towards Enlightenment",
+   "authors": [
+    "Craig W. Whippo",
+    "Roger P. Hangarter"
+   ],
+   "year": 2006,
+   "container": "The Plant Cell",
+   "volume": "18",
+   "issue": "5",
+   "pages": "1110-1119",
+   "url": "https://doi.org/10.1105/tpc.105.039669",
+   "read": "abstract",
+   "sha256": "48bb22bc4886176d2267b766221f03b6bd86e1e3dfe2521bbd3be6290ae0f77c",
+   "evidence": []
+  }
+ ]
+}

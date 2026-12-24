@@ -1,0 +1,127 @@
+{
+ "lesson": "dao-dong-va-cong-huong",
+ "title": {
+  "vi": "Dao động và cộng hưởng",
+  "en": "Oscillation and resonance"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Mọi hệ dao động có một tần số riêng $f_0$, do cấu tạo của nó quyết định. Con lắc đơn có $T = 2\\pi\\sqrt{l/g}$ và chu kì không phụ thuộc khối lượng.",
+   "en": "Every oscillating system has a natural frequency $f_0$ set by its structure. A simple pendulum has period $T = 2\\pi\\sqrt{l/g}$, independent of its mass.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Khi lực cưỡng bức có tần số $f$ gần $f_0$, mỗi cú đẩy đến đúng lúc và cộng dồn năng lượng, nên biên độ tăng mạnh. Đó là cộng hưởng.",
+   "en": "When the driving frequency $f$ is near $f_0$, each push arrives in step and adds to the motion, so the amplitude grows sharply. That is resonance.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Cộng hưởng không tự sinh năng lượng: năng lượng đến từ người hoặc máy đang đẩy, và chỉ tích lũy khi nhịp đẩy đúng.",
+   "en": "Resonance creates no energy of its own: the energy comes from whatever pushes, and it accumulates only when the timing is right.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Lực cản làm đỉnh cộng hưởng thấp hơn và rộng hơn. Với hệ số tắt $0.1$, biên độ khi đẩy đúng $f_0$ gấp $5$ lần biên độ khi đẩy rất chậm.",
+   "en": "Damping lowers and widens the resonance peak. With damping ratio $0.1$, the amplitude at $f_0$ is $5$ times the amplitude from a very slow push.",
+   "kind": "example"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "15.4 Pendulums - University Physics Volume 1",
+   "url": "https://openstax.org/books/university-physics-volume-1/pages/15-4-pendulums",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "8727f6f8798329c679c5607d28e735325131cb9e846d76e5e6d6bb3376fa9474",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The period of a simple pendulum depends on its length and the acceleration due to gravity."
+    },
+    {
+     "point": 1,
+     "quote": "The period is completely independent of other factors, such as mass and the maximum displacement."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "15.6 Forced Oscillations - University Physics Volume 1",
+   "url": "https://openstax.org/books/university-physics-volume-1/pages/15-6-forced-oscillations",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "7479ba82550824fb433290d28a8436b5cfaeb40b125d603f4526a215b480facf",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "When you drive the ball at its natural frequency, the ball’s oscillations increase in amplitude with each oscillation for as long as you drive it."
+    },
+    {
+     "point": 3,
+     "quote": "The driving force puts energy into the system at a certain frequency, not necessarily the same as the natural frequency of the system."
+    },
+    {
+     "point": 4,
+     "quote": "The highest peak, or greatest response, is for the least amount of damping, because less energy is removed by the damping force."
+    },
+    {
+     "point": 4,
+     "quote": "The widths of the resonance curves shown in Figure 15.31 depend on damping: the less the damping, the narrower the resonance."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Resonance - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Resonance",
+   "read": "full text",
+   "sha256": "b3717de28246ee119a660ea102a0359c1dd86cc8e9d6014570fe1a2edf9c39f5",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The phenomenon of increasing amplitudes of forced oscillations when the frequency of the external action approximates one of the frequencies of the eigenoscillations (cf. Eigen oscillation) of a dynamical system."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Resonance, Tacoma Narrows bridge failure, and undergraduate physics textbooks",
+   "authors": [
+    "K. Yusuf Billah",
+    "Robert H. Scanlan"
+   ],
+   "year": 1991,
+   "container": "American Journal of Physics",
+   "volume": "59",
+   "issue": "2",
+   "pages": "118-124",
+   "url": "https://doi.org/10.1119/1.16590",
+   "read": "abstract",
+   "sha256": "6f2a8477d3c5f5b67ca109c33b8f9c283fda8de4e0c9d5a093e0e1f899c18247",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "The failure of the Tacoma Bridge: A physical model",
+   "authors": [
+    "Daniel Green",
+    "William G. Unruh"
+   ],
+   "year": 2006,
+   "container": "American Journal of Physics",
+   "volume": "74",
+   "issue": "8",
+   "pages": "706-716",
+   "url": "https://doi.org/10.1119/1.2201854",
+   "read": "abstract",
+   "sha256": "52c62cfc5dbd13bf625521a97439e80b195a6ed0b4bda3048f8dea5ce61a39b0",
+   "evidence": []
+  }
+ ]
+}

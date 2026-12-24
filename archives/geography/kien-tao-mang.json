@@ -1,0 +1,122 @@
+{
+ "lesson": "kien-tao-mang",
+ "title": {
+  "vi": "Cấu tạo Trái Đất và kiến tạo mảng",
+  "en": "Earth's layers and plate tectonics"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Từ ngoài vào tâm, Trái Đất gồm **lớp vỏ** rắn rất mỏng (khoảng $5$–$70\\,\\mathrm{km}$), **lớp manti** dày khoảng $2900\\,\\mathrm{km}$, **nhân ngoài** lỏng và **nhân trong** rắn chủ yếu là sắt và niken.",
+   "en": "From surface to centre, Earth consists of a thin solid **crust** ($5$–$70\\,\\mathrm{km}$), a thick **mantle** ($\\sim 2900\\,\\mathrm{km}$), a liquid **outer core** and a solid iron–nickel **inner core**.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Lớp vỏ cùng phần trên cứng của manti vỡ thành nhiều **mảng kiến tạo** lớn trôi trên tầng mềm dẻo bên dưới nhờ các dòng đối lưu nhiệt trong manti.",
+   "en": "The crust and rigid upper mantle form rigid **tectonic plates** that drift atop the softer layer beneath, driven by slow heat convection and slab pull.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Tại sống núi giữa đại dương, macma dâng lên tạo vỏ đại dương mới và đẩy hai mảng tách xa nhau với tốc độ toàn phần $v$: khoảng cách mở rộng giữa hai mảng sau thời gian $t$ là $d = v t$.",
+   "en": "At mid-ocean ridges, rising magma builds new oceanic crust and pushes two plates apart at full spreading rate $v$, opening a total separation $d = v t$ over time $t$.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Đổi đơn vị rất gọn: $1\\,\\mathrm{cm/yr} = 10\\,\\mathrm{km/Myr}$ (với $1\\,\\mathrm{Myr} = 1$ triệu năm), nên tốc độ tách $v = 3\\,\\mathrm{cm/yr}$ tương đương đúng $30\\,\\mathrm{km/Myr}$.",
+   "en": "The unit conversion is neat: $1\\,\\mathrm{cm/yr} = 10\\,\\mathrm{km/Myr}$ (where $1\\,\\mathrm{Myr} = 1$ million years), so a spreading rate of $v = 3\\,\\mathrm{cm/yr}$ equals $30\\,\\mathrm{km/Myr}$.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "8.2 Earth’s Crust - Astronomy 2e",
+   "url": "https://openstax.org/books/astronomy-2e/pages/8-2-earths-crust",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "839a42af32c9c36a6dc133fd477fed6d04158d5fb7691ab3b90093ac5e492251",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Plate tectonics is an idea that explains how slow motions within the mantle of Earth move large segments of the crust, resulting in a gradual “drifting” of the continents as well as the formation of mountains and other large-scale geological features."
+    },
+    {
+     "point": 2,
+     "quote": "Plates pull apart from each other along rift zones, such as the Mid-Atlantic ridge, driven by upwelling currents in the mantle (Figure 8.9)."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Understanding plate motions [This Dynamic Earth, USGS]",
+   "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html",
+   "read": "full text",
+   "license": "US government work, public domain",
+   "sha256": "05da0cf843011546c8c3a0abe0bc26f69e892f6c1ac289f152495abeeae377d3",
+   "copy": "library/pubs-usgs-gov/pubs-usgs-gov-gip-dynamic-understanding-html.txt",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "Divergent boundaries occur along spreading centers where plates are moving apart and new crust is created by magma pushing up from the mantle."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "The Interior of the Earth",
+   "url": "https://pubs.usgs.gov/gip/interior/",
+   "read": "full text",
+   "license": "US government work, public domain",
+   "sha256": "6b9eaa246ddad8b7fddede89a0f75166266e6250e6077836958922dcd77158bd",
+   "copy": "library/pubs-usgs-gov/pubs-usgs-gov-gip-interior.txt",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The planet Earth is made up of three main shells: the very thin, brittle crust, the mantle, and the core; the mantle and core are each divided into two parts."
+    },
+    {
+     "point": 2,
+     "quote": "The plates include the crust and part of the upper mantle, and they move over a hot, yielding upper mantle zone at very slow rates of a few centimeters per year, slower than the rate at which fingernails grow."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Rises, trenches, great faults, and crustal blocks",
+   "authors": [
+    "W. Jason Morgan"
+   ],
+   "year": 1968,
+   "container": "Journal of Geophysical Research",
+   "volume": "73",
+   "issue": "6",
+   "pages": "1959-1982",
+   "url": "https://doi.org/10.1029/jb073i006p01959",
+   "read": "abstract",
+   "sha256": "b8f9b78b150835fd0e5199e6b95449f12637a78e7ccd27e5f4ff5a2994967801",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Geologically current plate motions",
+   "authors": [
+    "Charles DeMets",
+    "Richard G. Gordon",
+    "Donald F. Argus"
+   ],
+   "year": 2010,
+   "container": "Geophysical Journal International",
+   "volume": "181",
+   "issue": "1",
+   "pages": "1-80",
+   "url": "https://doi.org/10.1111/j.1365-246x.2009.04491.x",
+   "read": "abstract",
+   "sha256": "415a4c97e4f168ebddffc69de5d3888c4ef8e12e568fd05248a1e4b0719974b2",
+   "evidence": []
+  }
+ ]
+}

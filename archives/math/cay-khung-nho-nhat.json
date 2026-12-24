@@ -1,0 +1,198 @@
+{
+ "lesson": "cay-khung-nho-nhat",
+ "title": {
+  "vi": "Cây khung nhỏ nhất",
+  "en": "Minimum spanning trees"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Cây khung của đồ thị liên thông $V$ đỉnh dùng đúng $V-1$ cạnh để nối mọi đỉnh mà không tạo chu trình. Thuật toán Kruskal duyệt cạnh từ nhẹ đến nặng và luôn bỏ cạnh khép kín chu trình để đạt tổng trọng số nhỏ nhất.",
+   "en": "A spanning tree of a connected $V$-vertex graph uses exactly $V-1$ edges to connect all vertices without cycles. Kruskal’s algorithm scans edges from lightest to heaviest, skipping any edge that closes a cycle to minimize total weight.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\#E_T=\\#V-1,\\quad w(T)=\\sum_{e\\in E_T}w(e)$",
+   "en": "$\\#E_T=\\#V-1,\\quad w(T)=\\sum_{e\\in E_T}w(e)$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Power system restoration in distribution network using minimum spanning tree - Kruskal’s algorithm",
+   "authors": [
+    "Hasmaini Mohamad",
+    "Wan Iqmal Faezy Wan Zalnidzham",
+    "Nur Ashida Salim",
+    "Shahrani Shahbudin",
+    "Zuhaila Mat Yasin"
+   ],
+   "year": 2019,
+   "container": "Indonesian Journal of Electrical Engineering and Computer Science",
+   "volume": "16",
+   "issue": "1",
+   "pages": "1",
+   "url": "https://doi.org/10.11591/ijeecs.v16.i1.pp1-8",
+   "read": "full text",
+   "textUrl": "https://ijeecs.iaescore.com/index.php/IJEECS/article/download/19928/12892",
+   "license": "cc-by-nc",
+   "sha256": "ddda6a876970d84880b2ffcdb30c9d56cc5bb9f4930044d08e57e51b957baad0",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A minimum spanning tree (MST) is a subset of the edges of a connected, undirected graph that connects all the vertices together, without forming any cycles and with the minimum total edge weight.",
+     "page": 2
+    },
+    {
+     "point": 1,
+     "quote": "In Kruskal, the edge will be sorted in ascending order based on the line impedance.",
+     "page": 4
+    },
+    {
+     "point": 1,
+     "quote": "This algorithm will highlight the edge of the graph starting from the edge that has the least weight until it gains a minimum total edge weight as long as it does not form any cycle.",
+     "page": 4
+    }
+   ]
+  },
+  {
+   "type": "book",
+   "title": "Mathematics for Computer Science",
+   "authors": [
+    "Eric Lehman",
+    "F. Thomson Leighton",
+    "Albert R. Meyer"
+   ],
+   "year": 2018,
+   "url": "https://courses.csail.mit.edu/6.042/spring18/mcs.pdf",
+   "read": "full text",
+   "license": "CC BY-SA",
+   "sha256": "9d830266e4889d9913e6d1d939c0106bd1715adb9280ae987355dcbcbf6312ae",
+   "copy": "library/books/courses-csail-mit-edu-6-042-spring18-mcs.pdf",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Construct a minimum weight spanning tree (MST) for G by initially selecting the minimum weight edge, and then successively selecting the minimum weight edge that does not create a cycle with the previously selected edges.",
+     "page": 577
+    }
+   ]
+  },
+  {
+   "type": "book",
+   "title": "Discrete Mathematics: An Open Introduction",
+   "authors": [
+    "Oscar Levin"
+   ],
+   "year": 2025,
+   "url": "https://discrete.openmathbooks.org/pdfs/dmoi4.pdf",
+   "read": "full text",
+   "license": "CC BY-NC-SA 4.0",
+   "sha256": "136eb2186bb91d7ecceadf47e6e08fe3b376660dfbbe59ddc989518ad93de37a",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A connected graph with no cycles. (If we remove the requirement that the graph is connected, the graph is called a forest.)",
+     "page": 131
+    },
+    {
+     "point": 1,
+     "quote": "Here every edge has some weight or cost assigned to it. The goal is to find a spanning tree that has the smallest possible combined weight.",
+     "page": 143
+    },
+    {
+     "point": 1,
+     "quote": "If you add the smallest edge in the entire graph, you are following Kruskal’s algorithm.",
+     "page": 143
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "12.10 Trees - Contemporary Mathematics",
+   "url": "https://openstax.org/books/contemporary-mathematics/pages/12-10-trees",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "399894921c1c0c63b9c5a9bcfc2034c36dab82a4028d1429539306c7dacb3725",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "By definition, spanning trees must span the whole graph by visiting all the vertices. Since spanning trees are subgraphs, they may only have edges between vertices that were adjacent in the original graph."
+    },
+    {
+     "point": 1,
+     "quote": "Since spanning trees are trees, they are connected and they are acyclic."
+    },
+    {
+     "point": 1,
+     "quote": "Step 3: Choose another edge of minimum weight from the remaining edges, but do not select any edge that creates a cycle in the subgraph you are creating."
+    },
+    {
+     "point": 2,
+     "quote": "A very useful characteristic of tree graphs is that the number of edges is always one less than the number of vertices."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Minimum Spanning Tree",
+   "url": "https://mathworld.wolfram.com/MinimumSpanningTree.html",
+   "read": "full text",
+   "sha256": "5842837cd18104dd4095f6a2d95fb7153538c345280d7a4554ff3141d3bd716f",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The minimum spanning tree of a weighted graph is a set of edges of minimum total weight which form a spanning tree of the graph."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Kruskal's Algorithm",
+   "url": "https://mathworld.wolfram.com/KruskalsAlgorithm.html",
+   "read": "full text",
+   "sha256": "4aa169cbe5ab6c8ed2f5a1b2a1fa09d1983d0e6ec311fa1bfa54996fc78f48a7",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "An algorithm for finding a graph's spanning tree of minimum length. It sorts the edges of a graph in order of increasing cost and then repeatedly adds edges that bridge separate components until the graph is fully connected."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Shortest Connection Networks And Some Generalizations",
+   "authors": [
+    "R. C. Prim"
+   ],
+   "year": 1957,
+   "container": "Bell System Technical Journal",
+   "volume": "36",
+   "issue": "6",
+   "pages": "1389-1401",
+   "url": "https://doi.org/10.1002/j.1538-7305.1957.tb01515.x",
+   "read": "abstract",
+   "sha256": "ecc7694a354f4b0266ddc9f4c66df9f873d88e4f681c8661bbaa3ec368cf7b80",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "On the History of the Minimum Spanning Tree Problem",
+   "authors": [
+    "R.L. Graham",
+    "Pavol Hell"
+   ],
+   "year": 1985,
+   "container": "IEEE Annals of the History of Computing",
+   "volume": "7",
+   "issue": "1",
+   "pages": "43-57",
+   "url": "https://doi.org/10.1109/mahc.1985.10011",
+   "read": "abstract",
+   "sha256": "b3811d7d9edaa33f659d478195b46ac9ed16682d7b0d3886959bfdf5a56bc84d",
+   "evidence": []
+  }
+ ]
+}

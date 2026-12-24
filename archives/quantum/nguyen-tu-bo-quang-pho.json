@@ -1,0 +1,86 @@
+{
+ "lesson": "nguyen-tu-bo-quang-pho",
+ "title": {
+  "vi": "Nguyên tử Bohr và quang phổ vạch Hydro",
+  "en": "The Bohr atom and hydrogen spectra"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Electron trong nguyên tử hydro không thể mang năng lượng tùy ý mà chỉ đứng trên các bậc rời rạc: $E_n = -\\frac{13.6\\,\\mathrm{eV}}{n^2}$ ($n = 1, 2, 3, \\ldots$).",
+   "en": "An electron in hydrogen cannot hold arbitrary energy; it sits only on discrete rungs: $E_n = -\\frac{13.6\\,\\mathrm{eV}}{n^2}$ ($n = 1, 2, 3, \\ldots$).",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Dấu âm cho biết electron đang bị hạt nhân hút giữ; mốc $0\\,\\mathrm{eV}$ là lúc electron vừa thoát hẳn khỏi nguyên tử (ion hóa).",
+   "en": "The minus sign means the electron is bound to the nucleus; $0\\,\\mathrm{eV}$ is the escape level where the electron breaks free (ionization).",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Khi electron nhảy từ bậc cao $n$ xuống bậc thấp $m$, nguyên tử phát ra đúng một photon mang năng lượng chênh lệch $\\Delta E = E_n - E_m = \\frac{hc}{\\lambda}$.",
+   "en": "When an electron drops from a higher rung $n$ to a lower rung $m$, the atom emits one photon carrying the exact energy gap $\\Delta E = E_n - E_m = \\frac{hc}{\\lambda}$.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Các bước nhảy về bậc $n = 2$ tạo nên dãy Balmer: $\\frac{hc}{\\lambda} = 13.6\\,\\mathrm{eV}\\left(\\frac{1}{4} - \\frac{1}{n^2}\\right)$, cho các vạch màu đỏ, lam, chàm, tím quen thuộc của hydro.",
+   "en": "Transitions ending on $n = 2$ form the Balmer series: $\\frac{hc}{\\lambda} = 13.6\\,\\mathrm{eV}\\left(\\frac{1}{4} - \\frac{1}{n^2}\\right)$, producing hydrogen's red, cyan, blue, and violet lines.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "6.4 Bohr’s Model of the Hydrogen Atom - University Physics Volume 3",
+   "url": "https://openstax.org/books/university-physics-volume-3/pages/6-4-bohrs-model-of-the-hydrogen-atom",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "2f0f5f23395c77991f332c2e4e1c6fea6794f9989e9045389668ec69304bab4a",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Now we can see that the electron energies in the hydrogen atom are quantized because they can have only discrete values of −E0,−E0/4,−E0/9,−E0/16,... given by Equation 6.45, and no other energy values are allowed."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "6.2 The Bohr Model - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/6-2-the-bohr-model",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "5a572606a3845079b5d6c980c873bd4eb57966cad0df4f745c898caed6f28627",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Note that as n gets larger and the orbits get larger, their energies get closer to zero, and so the limits n⟶∞ and r⟶∞ imply that E = 0 corresponds to the ionization limit where the electron is completely removed from the nucleus."
+    },
+    {
+     "point": 3,
+     "quote": "When an electron transitions from an excited state (higher energy orbit) to a less excited state, or ground state, the difference in energy is emitted as a photon."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "XXXVII.\nOn the constitution of atoms and molecules",
+   "authors": [
+    "N. Bohr"
+   ],
+   "year": 1913,
+   "container": "The London, Edinburgh, and Dublin Philosophical Magazine and Journal of Science",
+   "volume": "26",
+   "issue": "153",
+   "pages": "476-502",
+   "url": "https://doi.org/10.1080/14786441308634993",
+   "read": "full text",
+   "textUrl": "https://archive.org/download/crossref-pre-1923-scholarly-works/10.1080%252F14786441108637173.zip/10.1080%252F14786441308634993.pdf",
+   "license": "public-domain",
+   "sha256": "3537b428fd84ffa88d6af00e138cbf6067ad22a0de7b9bcc11f4711939d674d7",
+   "evidence": []
+  }
+ ]
+}

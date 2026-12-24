@@ -1,0 +1,100 @@
+{
+ "lesson": "quang-hop",
+ "title": {
+  "vi": "Quang hợp",
+  "en": "Photosynthesis"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Lục lạp trong lá dùng ánh sáng để biến $\\mathrm{CO_2}$ và $\\mathrm{H_2O}$ thành glucôzơ và oxi: $6\\,\\mathrm{CO_2} + 6\\,\\mathrm{H_2O} \\rightarrow \\mathrm{C_6H_{12}O_6} + 6\\,\\mathrm{O_2}$.",
+   "en": "Chloroplasts in leaves use light to turn $\\mathrm{CO_2}$ and $\\mathrm{H_2O}$ into glucose and oxygen: $6\\,\\mathrm{CO_2} + 6\\,\\mathrm{H_2O} \\rightarrow \\mathrm{C_6H_{12}O_6} + 6\\,\\mathrm{O_2}$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Cân khối lượng: $264\\,\\mathrm{g}$ $\\mathrm{CO_2}$ và $108\\,\\mathrm{g}$ nước tạo ra $180\\,\\mathrm{g}$ glucôzơ và $192\\,\\mathrm{g}$ oxi.",
+   "en": "Mass balance: $264\\,\\mathrm{g}$ of $\\mathrm{CO_2}$ and $108\\,\\mathrm{g}$ of water give $180\\,\\mathrm{g}$ of glucose and $192\\,\\mathrm{g}$ of oxygen.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "**Diệp lục** hấp thụ mạnh ánh sáng đỏ và xanh tím, ít hấp thụ ánh sáng lục, nên lá có màu xanh lục.",
+   "en": "**Chlorophyll** absorbs red and blue-violet light strongly but little green, which is why leaves look green.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Tốc độ quang hợp bị giới hạn bởi nhân tố thiếu nhất trong ánh sáng, $\\mathrm{CO_2}$ và nhiệt độ; đó là nguyên tắc nhân tố giới hạn.",
+   "en": "Photosynthesis is capped by the scarcest factor among light, $\\mathrm{CO_2}$ and temperature; this is the limiting-factor principle.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "8.2 The Light-Dependent Reactions of Photosynthesis - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "2d888252c67bd7e06704163dac6229d331eaacd636e73bc62de15c78b2471413",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "Chlorophyll a absorbs wavelengths from either end of the visible spectrum (blue and red), but not green."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "8.3 Using Light Energy to Make Organic Molecules - Biology 2e",
+   "url": "https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "6230964f097c013245ff6066864b0b8c1e0cc22ff64e9e502a14156304425b8a",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "Photosynthesis absorbs light energy to build carbohydrates in chloroplasts, and aerobic cellular respiration releases energy by using oxygen to metabolize carbohydrates in the cytoplasm and mitochondria."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Optima and Limiting Factors",
+   "authors": [
+    "F. F. BLACKMAN"
+   ],
+   "year": 1905,
+   "container": "Annals of Botany",
+   "volume": "os-19",
+   "issue": "2",
+   "pages": "281-296",
+   "url": "https://doi.org/10.1093/oxfordjournals.aob.a089000",
+   "read": "full text",
+   "textUrl": "https://archive.org/download/crossref-pre-1909-scholarly-works/10.1093%252Foxfordjournals.aob.a088669.zip/10.1093%252Foxfordjournals.aob.a089000.pdf",
+   "license": "public-domain",
+   "sha256": "aa3d0303d07ff38625f1968bfb9a869da75aaa1bcc2b85dfad0350a8affad1d0",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "A biochemical model of photosynthetic CO2 assimilation in leaves of C3 species",
+   "authors": [
+    "G. D. Farquhar",
+    "S. von Caemmerer",
+    "J. A. Berry"
+   ],
+   "year": 1980,
+   "container": "Planta",
+   "volume": "149",
+   "issue": "1",
+   "pages": "78-90",
+   "url": "https://doi.org/10.1007/bf00386231",
+   "read": "abstract",
+   "sha256": "b26e72dc032754511e6a9dca502bc0b0abf6f64713ac3d502198df7b0e38c89f",
+   "evidence": []
+  }
+ ]
+}

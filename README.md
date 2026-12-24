@@ -4,7 +4,7 @@ Free bilingual (Vietnamese and English) courses in mathematics, physics, chemist
 
 ## How it works
 
-The Lean 4 files in `Knowledge/` contain lesson content. Prediction questions and suggested readings are keyed by lesson slug in `scripts/practice.mjs` and `scripts/readings.mjs`. `lake exe export` writes `build/knowledge.json`, and `scripts/render.mjs` turns that into static HTML in `dist/`. Use `$...$` for LaTeX in lesson prose. KaTeX renders HTML and MathML at build time and rejects invalid expressions.
+The Lean 4 files in `Knowledge/` contain lesson content. Prediction questions are keyed by lesson slug in `scripts/practice.mjs`. The checked sources of each lesson are in `archives/` (see its README) and appear on the lesson's own sources page. `lake exe export` writes `build/knowledge.json`, and `scripts/render.mjs` turns that into static HTML in `dist/`. Use `$...$` for LaTeX in lesson prose. KaTeX renders HTML and MathML at build time and rejects invalid expressions.
 
 ## Commands
 
@@ -22,7 +22,8 @@ node scripts/render.mjs --selftest
 
 1. Fill `Knowledge/Data/Lessons/<Module>.lean` with the facts and the lesson text (both `vi` and `en`).
 2. Add the scene `web/static/assets/scenes/<slug>.js` (the `ctx` API is in `web/static/assets/js/scene-runner.js`).
-3. Run `npm run release`.
+3. Run `node scripts/sources.mjs --only <slug>` to check its sources (needs the two `SOLO_ENGINEER_API_*` variables below and `pdftotext`).
+4. Run `npm run release`.
 
 ## Deploy
 

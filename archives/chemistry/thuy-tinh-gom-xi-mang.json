@@ -1,0 +1,142 @@
+{
+ "lesson": "thuy-tinh-gom-xi-mang",
+ "title": {
+  "vi": "Thủy tinh, gốm và xi măng",
+  "en": "Glass, ceramics and cement"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Thủy tinh là chất rắn vô định hình: các nguyên tử không xếp thành mạng tinh thể, nên nó mềm dần qua một khoảng nhiệt độ thay vì nóng chảy ở một điểm.",
+   "en": "Glass is an amorphous solid: its atoms do not form a crystal lattice, so it softens across a range of temperatures instead of melting at one point.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Gốm là đất sét nung: khi đủ nóng, các hạt đất dính lại với nhau, tạo vật liệu cứng và bền.",
+   "en": "Ceramics are fired clay: when hot enough, the grains fuse together into a hard, durable material.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Xi măng cứng lại nhờ phản ứng với nước, không phải do khô đi; vì vậy bê tông tươi phải được giữ ẩm.",
+   "en": "Cement hardens by reacting with water, not by drying, so fresh concrete must be kept wet.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Nung đá vôi tạo vôi sống và $\\mathrm{CO_2}$: mỗi $1000\\,\\mathrm{kg}$ đá vôi nguyên chất cho tối đa $440\\,\\mathrm{kg}$ $\\mathrm{CO_2}$.",
+   "en": "Burning limestone gives quicklime and $\\mathrm{CO_2}$: each $1000\\,\\mathrm{kg}$ of pure limestone gives at most $440\\,\\mathrm{kg}$ of $\\mathrm{CO_2}$.",
+   "kind": "general"
+  },
+  {
+   "n": 5,
+   "vi": "Vôi sống gặp nước tạo vôi tôi và tỏa nhiệt mạnh.",
+   "en": "Quicklime with water makes slaked lime and gives off a lot of heat.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Amorphous silica wastes for reusing in highly porous ceramics",
+   "authors": [
+    "Aleksandr Ketov",
+    "Vladimir Korotaev",
+    "Larisa Rudakova",
+    "Iakov Vaisman",
+    "Luisa Barbieri",
+    "Isabella Lancellotti"
+   ],
+   "year": 2020,
+   "container": "International Journal of Applied Ceramic Technology",
+   "volume": "18",
+   "issue": "2",
+   "pages": "394-404",
+   "url": "https://doi.org/10.1111/ijac.13654",
+   "read": "abstract",
+   "sha256": "5e7b1ce21c671ba7791894bdeddbe7dfcaa673d6e9377ce3ce1ae18818fa190c",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Clay sintering and the formation of ceramic were followed with the coalescence of cellular structure of glass granules and with the formation of spherical hollows inside the matrix."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "10.5 The Solid State of Matter - Chemistry 2e",
+   "url": "https://openstax.org/books/chemistry-2e/pages/10-5-the-solid-state-of-matter",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "0ff49a53d3a12c4beaed020d96e2df4e7b2bb3feacb606341e5cb7d40a5259e1",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The gradual softening of an amorphous material differs dramatically from the distinct melting of a crystalline solid."
+    },
+    {
+     "point": 1,
+     "quote": "Thus amorphous materials soften over a range of temperatures."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Do cathedral glasses flow?",
+   "authors": [
+    "Edgar Dutra Zanotto"
+   ],
+   "year": 1998,
+   "container": "American Journal of Physics",
+   "volume": "66",
+   "issue": "5",
+   "pages": "392-395",
+   "url": "https://doi.org/10.1119/1.19026",
+   "read": "abstract",
+   "sha256": "a72f83f5e8cde778bd1c2167857170206b999c47a0ac30f4b348ab5ef9403611",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Mechanisms of cement hydration",
+   "authors": [
+    "Jeffrey W. Bullard",
+    "Hamlin M. Jennings",
+    "Richard A. Livingston",
+    "Andre Nonat",
+    "George W. Scherer",
+    "Jeffrey S. Schweitzer",
+    "Karen L. Scrivener",
+    "Jeffrey J. Thomas"
+   ],
+   "year": 2011,
+   "container": "Cement and Concrete Research",
+   "volume": "41",
+   "issue": "12",
+   "pages": "1208-1223",
+   "url": "https://doi.org/10.1016/j.cemconres.2010.09.011",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Global CO\n2\nemissions from cement production",
+   "authors": [
+    "Robbie M. Andrew"
+   ],
+   "year": 2018,
+   "container": "Earth System Science Data",
+   "volume": "10",
+   "issue": "1",
+   "pages": "195-217",
+   "url": "https://doi.org/10.5194/essd-10-195-2018",
+   "read": "full text",
+   "textUrl": "https://www.earth-syst-sci-data.net/10/195/2018/essd-10-195-2018.pdf",
+   "license": "cc-by",
+   "sha256": "145631b8764c0d77b78d29b83e4f18991e9858cc54cec1f73d62023036d6f4a1",
+   "evidence": []
+  }
+ ]
+}

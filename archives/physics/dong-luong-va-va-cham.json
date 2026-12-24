@@ -1,0 +1,124 @@
+{
+ "lesson": "dong-luong-va-va-cham",
+ "title": {
+  "vi": "Động lượng và va chạm",
+  "en": "Momentum and collisions"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Động lượng $p = mv$ đo mức khó dừng của một vật đang chuyển động: vật càng nặng hoặc càng nhanh thì động lượng càng lớn.",
+   "en": "Momentum $p = mv$ measures how hard a moving body is to stop: the heavier or faster it is, the larger its momentum.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Hai vật tác dụng lên nhau những lực luôn bằng nhau về độ lớn và ngược chiều. Vì vậy hai xe trong va chạm nhận cùng một lực.",
+   "en": "Two bodies always act on each other with equal forces in opposite directions. So the two cars in a collision feel the same force.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Nếu ngoại lực không đáng kể trong lúc va chạm, tổng động lượng không đổi: $p_{\\mathrm{i}} = p_{\\mathrm{f}}$, với chỉ số i chỉ lúc trước va chạm và f chỉ lúc sau va chạm.",
+   "en": "If outside forces are negligible during the collision, the total momentum does not change: $p_{\\mathrm{i}} = p_{\\mathrm{f}}$, where i marks the time before the collision and f the time after it.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Va chạm mềm, khi hai vật dính vào nhau, vẫn bảo toàn động lượng; một phần động năng biến thành nhiệt và làm biến dạng kim loại.",
+   "en": "In a soft collision, where the two bodies lock together, momentum is still conserved; part of the kinetic energy turns into heat and bends the metal.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "9.1 Linear Momentum - University Physics Volume 1",
+   "url": "https://openstax.org/books/university-physics-volume-1/pages/9-1-linear-momentum",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "16a1eb4239aef5eaad0ed20b199872298ea6aa5d926950f136f675c046de47c0",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The momentum p of an object is the product of its mass and its velocity:"
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "9.3 Conservation of Linear Momentum - University Physics Volume 1",
+   "url": "https://openstax.org/books/university-physics-volume-1/pages/9-3-conservation-of-linear-momentum",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "19d7b4d37e637c8ccdb0346b2995ecf09e49c39cf75af1a71a28541a418b869f",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Recall Newton’s third law: When two objects of masses m1 and m2 interact (meaning that they apply forces on each other), the force that object 2 applies to object 1 is equal in magnitude and opposite in direction to the force that object 1 applies on object 2."
+    },
+    {
+     "point": 3,
+     "quote": "The total momentum of a closed system is conserved:"
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "9.4 Types of Collisions - University Physics Volume 1",
+   "url": "https://openstax.org/books/university-physics-volume-1/pages/9-4-types-of-collisions",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "53014560b75d4cf34f1440844f45b12e0e7af1c77f7e75cdb5dfc71c7b444c29",
+   "evidence": [
+    {
+     "point": 4,
+     "quote": "One such case is where the two objects stick together, forming a single object."
+    },
+    {
+     "point": 4,
+     "quote": "However, it turns out again that, although the total momentum of the system of objects remains constant, the kinetic energy doesn’t; but this time, the kinetic energy decreases."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Coefficient of Restitution Interpreted as Damping in Vibroimpact",
+   "authors": [
+    "K. H. Hunt",
+    "F. R. E. Crossley"
+   ],
+   "year": 1975,
+   "container": "Journal of Applied Mechanics",
+   "volume": "42",
+   "issue": "2",
+   "pages": "440-445",
+   "url": "https://doi.org/10.1115/1.3423596",
+   "read": "abstract",
+   "sha256": "106e15ffb1e8aec26c2e1df75f4b96a764affe44740437fe110b80b3272ba09f",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Model for collisions in granular gases",
+   "authors": [
+    "Nikolai V. Brilliantov",
+    "Frank Spahn",
+    "Jan-Martin Hertzsch",
+    "Thorsten Pöschel"
+   ],
+   "year": 1996,
+   "container": "Physical Review E",
+   "volume": "53",
+   "issue": "5",
+   "pages": "5382-5392",
+   "url": "https://doi.org/10.1103/physreve.53.5382",
+   "read": "full text",
+   "textUrl": "https://arxiv.org/pdf/cond-mat/0203598",
+   "license": null,
+   "sha256": "56051fd92bc8af7a2cc67b0b80549c7c4c16f92c122f5994b88b517315d99a3d",
+   "evidence": []
+  }
+ ]
+}

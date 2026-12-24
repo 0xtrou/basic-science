@@ -1,0 +1,54 @@
+{
+ "lesson": "ham-sinh-thuong",
+ "title": {
+  "vi": "Hàm sinh thường",
+  "en": "Ordinary generating functions"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Hàm sinh biến một dãy số $(a_n)$ thành hệ số của chuỗi lũy thừa hình thức $\\sum a_n z^n$. Khi nhân hai hàm sinh, hệ số của $z^n$ tự động cộng gộp mọi cách chia $n$ thành tổng $j+k$ từ hai thành phần.",
+   "en": "A generating function packages a sequence $(a_n)$ as coefficients of a formal power series $\\sum a_n z^n$. Multiplying two generating functions automatically sums over every way $n$ splits as $j+k$ across two choices.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "$\\left(\\sum_{k\\ge 0}z^k\\right)^2=\\frac{1}{(1-z)^2}=\\sum_{n\\ge 0}(n+1)z^n$",
+   "en": "$\\left(\\sum_{k\\ge 0}z^k\\right)^2=\\frac{1}{(1-z)^2}=\\sum_{n\\ge 0}(n+1)z^n$",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "Generating Function",
+   "url": "https://mathworld.wolfram.com/GeneratingFunction.html",
+   "read": "full text",
+   "sha256": "0cbf021e51e27a28d261c6369bcc3c4c35db65327c2015bb16ced9fa87794a65",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A generating function f(x) is a formal power series"
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Singularity Analysis of Generating Functions",
+   "authors": [
+    "Philippe Flajolet",
+    "Andrew Odlyzko"
+   ],
+   "year": 1990,
+   "container": "SIAM Journal on Discrete Mathematics",
+   "volume": "3",
+   "issue": "2",
+   "pages": "216-240",
+   "url": "https://doi.org/10.1137/0403019",
+   "read": "abstract",
+   "sha256": "00c89f2e77d958ff8007cf61810791efd290735734823f27314405ad31cbbe11",
+   "evidence": []
+  }
+ ]
+}

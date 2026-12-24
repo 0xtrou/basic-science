@@ -1,0 +1,163 @@
+{
+ "lesson": "ham-so-bac-nhat-va-do-thi",
+ "title": {
+  "vi": "Hàm số bậc nhất và đồ thị",
+  "en": "Linear functions and graphs"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Hàm số bậc nhất có dạng $y = ax + b$ với $a \\ne 0$, và đồ thị là một đường thẳng. Mỗi giá trị $x$ cho đúng một giá trị $y$.",
+   "en": "A linear function has the form $y = ax + b$ with $a \\ne 0$, and its graph is a straight line. Each value of $x$ gives exactly one value of $y$.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Hệ số $b$ là giá trị của $y$ khi $x = 0$, tức phần cố định. Hệ số $a$ là độ dốc: khi $x$ tăng $1$ thì $y$ tăng $a$.",
+   "en": "The coefficient $b$ is the value of $y$ when $x = 0$, the fixed part. The coefficient $a$ is the slope: when $x$ rises by $1$, $y$ rises by $a$.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Hai đường thẳng cắt nhau tại điểm mà cả hai công thức cho cùng một $y$. Đó là câu trả lời cho câu hỏi hãng nào rẻ hơn ở quãng đường nào.",
+   "en": "Two lines cross where both formulas give the same $y$. That answers the question of which company is cheaper at which distance.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Khi $b = 0$, $y = ax$ là trường hợp tỉ lệ thuận, đường thẳng đi qua gốc tọa độ.",
+   "en": "When $b = 0$, $y = ax$ is the proportional case, and the line passes through the origin.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "page",
+   "title": "4.1 Linear Functions - Algebra and Trigonometry 2e",
+   "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/4-1-linear-functions",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "dddb981434b4c30f0f24f7fcd79fb1ac8c9c24fadae237b58eaf16ca31a5d266",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A linear function is a function whose graph is a line."
+    },
+    {
+     "point": 2,
+     "quote": "The initial value, 14.696, is the pressure in PSI on the diver at a depth of 0 feet, which is the surface of the water."
+    },
+    {
+     "point": 2,
+     "quote": "The rate of change, or slope, is 0.434 PSI per foot."
+    },
+    {
+     "point": 4,
+     "quote": "This graph shows two functions on an x, y coordinate plane. One shows an increasing function of y = x divided by 2 that runs through the points (0, 0) and (2, 1)."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "4.2 Modeling with Linear Functions - Algebra and Trigonometry 2e",
+   "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/4-2-modeling-with-linear-functions",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "b6b58e83dac0d1649dc36ba2a1a3717834e8a573ecbf5ed4864e73e0d13e172c",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "The y-intercept is the initial amount of her debt, or $1,000."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "2.2 Graphs of Linear Functions - Precalculus 2e",
+   "url": "https://openstax.org/books/precalculus-2e/pages/2-2-graphs-of-linear-functions",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "3f3b8d3f9c7672630b5bb670b61b35aab03f371f4c0207ed49e5c5d49b4b76c1",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "In Linear Functions, we saw that that the graph of a linear function is a straight line."
+    },
+    {
+     "point": 2,
+     "quote": "The output value when x=0 is 5, so the graph will cross the y-axis at (0,5)."
+    },
+    {
+     "point": 3,
+     "quote": "To find this point when the equations are given as functions, we can solve for an input value so that f(x)=g(x)."
+    },
+    {
+     "point": 4,
+     "quote": "A graph displays eight different linear functions plotted on a Cartesian coordinate system. All lines pass through the origin (0,0)."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "11.4 Understand Slope of a Line - Prealgebra 2e",
+   "url": "https://openstax.org/books/prealgebra-2e/pages/11-4-understand-slope-of-a-line",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "fd35709f7bb1fd69b387678399a9fbc380edfed5077096d508332e7ce6b76768",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "We’ve shown that m=y2−y1x2−x1 is really another version of m=riserun."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Linear Function",
+   "url": "https://mathworld.wolfram.com/LinearFunction.html",
+   "read": "full text",
+   "sha256": "3fe638ee9edd2d44089a95d06993694ca506e44d60863e0ecb87c35759ba10cd",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "In calculus, geometry, and plotting contexts, the term \"linear function\" means a function whose graph is a straight line, i.e., a polynomial function of degree 0 or 1."
+    },
+    {
+     "point": 1,
+     "quote": "A linear function in one variable x therefore has the form f(x)=ax+b,"
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Line",
+   "url": "https://mathworld.wolfram.com/Line.html",
+   "read": "full text",
+   "sha256": "fff58ead1db6396ddd3d230c8fbead6d6c795e4c54c0839f161c00ed3fe36d61",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "The line with y-intercept b and slope m is given by the slope-intercept form y=mx+b."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "Linear function - Encyclopedia of Mathematics",
+   "url": "https://encyclopediaofmath.org/wiki/Linear_function",
+   "read": "full text",
+   "sha256": "a5a6261dc195030401e0130bf13ef56f886b25b6486bf2df742a74ca1d218cf1",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "A function of the form y=kx+b. The main property of a linear function is:"
+    },
+    {
+     "point": 1,
+     "quote": "Graphically a linear function is represented by a straight line."
+    }
+   ]
+  }
+ ]
+}

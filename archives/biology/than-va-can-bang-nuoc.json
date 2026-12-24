@@ -1,0 +1,202 @@
+{
+ "lesson": "than-va-can-bang-nuoc",
+ "title": {
+  "vi": "Thận và cân bằng nước",
+  "en": "The kidneys and water balance"
+ },
+ "checkedOn": "2026-12-24",
+ "points": [
+  {
+   "n": 1,
+   "vi": "Mỗi phút hai thận tạo ra khoảng $125\\,\\mathrm{mL}$ dịch lọc từ máu. Trong một ngày, con số đó thành khoảng $180\\,\\mathrm{L}$ dịch lọc: tương đương toàn bộ huyết tương của cơ thể được lọc khoảng $60$ lần.",
+   "en": "Each minute the two kidneys make about $125\\,\\mathrm{mL}$ of filtrate from the blood. Over a day that becomes about $180\\,\\mathrm{L}$ of filtrate: as if the body's whole plasma were filtered about $60$ times.",
+   "kind": "general"
+  },
+  {
+   "n": 2,
+   "vi": "Phần lớn chất có ích, như glucose, được tái hấp thu gần hết trong ống thận. Nước và muối cũng được lấy lại theo nhu cầu của cơ thể.",
+   "en": "Most useful substances, such as glucose, are almost fully reabsorbed in the kidney tubules. Water and salts are also taken back as the body needs.",
+   "kind": "general"
+  },
+  {
+   "n": 3,
+   "vi": "Lượng nước giữ lại được điều chỉnh: khi thiếu nước, ADH tăng, nước tiểu ít và sẫm màu hơn. Khát nước là tín hiệu để uống.",
+   "en": "The amount of water kept is adjusted: when water is short, ADH rises and urine becomes smaller and darker. Thirst is the signal to drink.",
+   "kind": "general"
+  },
+  {
+   "n": 4,
+   "vi": "Khi chức năng thận giảm, GFR thấp đi và dịch lọc ít hơn. Lọc máu nhân tạo có thể thay một phần chức năng này.",
+   "en": "When kidney function falls, GFR drops and less filtrate is made. Artificial blood filtration (dialysis) can replace part of this function.",
+   "kind": "general"
+  }
+ ],
+ "sources": [
+  {
+   "type": "paper",
+   "title": "Aquaporins in the Kidney: From Molecules to Medicine",
+   "authors": [
+    "Søren Nielsen",
+    "Jørgen Frøkiær",
+    "David Marples",
+    "Tae-Hwan Kwon",
+    "Peter Agre",
+    "Mark A. Knepper"
+   ],
+   "year": 2002,
+   "container": "Physiological Reviews",
+   "volume": "82",
+   "issue": "1",
+   "pages": "205-244",
+   "url": "https://doi.org/10.1152/physrev.00024.2001",
+   "read": "abstract",
+   "sha256": "2db97a7af730e296be6e26f98ac32d3da4caf694ad46ae8c47a3949ff2ff6851",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "Body water balance is tightly regulated by vasopressin, and multiple studies now have underscored the essential roles of AQP2 in this."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "Effects of sildenafil, metformin, and simvastatin on ADH-independent urine concentration in healthy volunteers",
+   "authors": [
+    "Anneke P. Bech",
+    "Jack F. M. Wetzels",
+    "Tom Nijenhuis"
+   ],
+   "year": 2018,
+   "container": "Physiological Reports",
+   "volume": "6",
+   "issue": "7",
+   "pages": "e13665",
+   "url": "https://doi.org/10.14814/phy2.13665",
+   "read": "full text",
+   "textUrl": "https://europepmc.org/articles/PMC5880873",
+   "license": "cc by",
+   "sha256": "75ba37373640fc7709e7c46a65357b0e09337dfd2f771286587bb41ba168d11d",
+   "copy": "library/papers/10-14814-phy2-13665.xml",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "Water reabsorption in the collecting duct is initiated by ADH that binds to its receptor (type 2 vasopressin receptor, V2R) in the collecting duct principal cells."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "25.5 Physiology of Urine Formation - Anatomy and Physiology 2e",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-5-physiology-of-urine-formation",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "eaf136f3848eba0078148133c89a3af35930d777be2543266c13fb79a9ceaf7c",
+   "evidence": [
+    {
+     "point": 1,
+     "quote": "This amount equates to a volume of about 180 L/day in males and 150 L/day in females."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "25.6 Tubular Reabsorption - Anatomy and Physiology 2e",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "efe2283be03fc3c4b7a0eb55c9b03cc5c2f31600f7f275b55d4c6e88617d5c3f",
+   "evidence": [
+    {
+     "point": 2,
+     "quote": "Almost 100 percent of glucose, amino acids, and other organic substances such as vitamins are normally recovered here."
+    },
+    {
+     "point": 3,
+     "quote": "The collecting ducts, under the influence of ADH, can recover almost all of the water passing through them, in cases of dehydration, or almost none of the water, in cases of over-hydration."
+    }
+   ]
+  },
+  {
+   "type": "page",
+   "title": "25.8 Endocrine Regulation of Kidney Function - Anatomy and Physiology 2e",
+   "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-8-endocrine-regulation-of-kidney-function",
+   "read": "full text",
+   "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+   "sha256": "e1255b8992cefd7963ba5d481a86c10a948fee0acf35a8b685f4c8665ac01c48",
+   "evidence": [
+    {
+     "point": 3,
+     "quote": "It promotes the recovery of water, decreases urine volume, and maintains plasma osmolarity and blood pressure."
+    }
+   ]
+  },
+  {
+   "type": "paper",
+   "title": "“Drink at least eight glasses of water a day.” Really? Is there scientific evidence for “8 × 8”?",
+   "authors": [
+    "Heinz Valtin",
+    "(With the Technical Assistance of Sheila A. Gorman)"
+   ],
+   "year": 2002,
+   "container": "American Journal of Physiology-Regulatory, Integrative and Comparative Physiology",
+   "volume": "283",
+   "issue": "5",
+   "pages": "R993-R1004",
+   "url": "https://doi.org/10.1152/ajpregu.00365.2002",
+   "read": "abstract",
+   "sha256": "ea1c1565f95cd1049eac6fd5effc7a5694ad1d985523dcc094933c701ac83d80",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Properties of the Glomerular Barrier and Mechanisms of Proteinuria",
+   "authors": [
+    "Börje Haraldsson",
+    "Jenny Nyström",
+    "William M. Deen"
+   ],
+   "year": 2008,
+   "container": "Physiological Reviews",
+   "volume": "88",
+   "issue": "2",
+   "pages": "451-487",
+   "url": "https://doi.org/10.1152/physrev.00055.2006",
+   "read": "abstract",
+   "sha256": "245260a03ec3cdfe4af7ca9033a1a803b4f170eda5025cb763abaa4d1a2f5768",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Comments on ‘KDIGO 2012 clinical practice guideline for the evaluation and management of chronic kidney disease’",
+   "authors": [
+    "Konrad M. Andrassy"
+   ],
+   "year": 2013,
+   "container": "Kidney International",
+   "volume": "84",
+   "issue": "3",
+   "pages": "622-623",
+   "url": "https://doi.org/10.1038/ki.2013.243",
+   "read": "record only",
+   "evidence": []
+  },
+  {
+   "type": "paper",
+   "title": "Molecular Physiology of Water Balance",
+   "authors": [
+    "Mark A. Knepper",
+    "Tae-Hwan Kwon",
+    "Soren Nielsen"
+   ],
+   "year": 2015,
+   "container": "New England Journal of Medicine",
+   "volume": "372",
+   "issue": "14",
+   "pages": "1349-1358",
+   "url": "https://doi.org/10.1056/nejmra1404726",
+   "read": "abstract",
+   "sha256": "cb268d636579e6f9a78307365295e5149883a5e072f537db9aabd8518f301ff7",
+   "evidence": []
+  }
+ ]
+}
