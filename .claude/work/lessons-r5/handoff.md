@@ -21,8 +21,8 @@
 - **Phải đúng:** cột phải thấp hơn cột trái một chút; cột giữa thấp nhất.
 
 ### `ham-so-bac-nhat-va-do-thi`: Hàm số bậc nhất và đồ thị
-- **Ảnh:** sáu cột kính cao dần đều trên khối đế bằng nhau, thanh đồng thẳng đặt lên các đỉnh, cạnh đó là taxi đồ chơi.
-- **Prompt:** A row of six slim glass columns whose tops rise by equal steps, with a straight brass rod resting along the tops; every column stands on the same small terracotta base block. A toy taxi beside them.
+- **Ảnh:** sáu cột kính cao dần đều trên khối đế bằng nhau, thanh đồng thẳng đặt lên các đỉnh, cạnh đó là mô hình taxi kim loại nhỏ.
+- **Prompt:** A row of six slim glass columns whose tops rise by equal steps, with a straight brass rod resting along the tops; every column stands on the same small terracotta base block. A small brushed-metal model taxi beside them.
 - **Phải đúng:** bậc tăng đều nhau; thanh đồng thẳng; khối đế bằng nhau.
 
 ### `dinh-ly-pytago`: Định lý Pytago
