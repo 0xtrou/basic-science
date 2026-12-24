@@ -1,4 +1,4 @@
-// Self-contained bilingual True/False checks for each of the 43 core lessons.
+// Self-contained bilingual True/False checks for each core science and maths lesson.
 export const practice = {
   'dao-ham': [false, {
     vi: 'Với $f(t)=t^2$, độ dốc cát tuyến từ $t=2$ đến $t=2+h$ là $D(h)=4+h$, nên tại $h=0{,}1$ ta có $D(0{,}1)=4{,}01$.',
@@ -171,5 +171,129 @@ export const practice = {
   'adn-di-truyen': [true, {
     vi: 'Trên chuỗi xoắn kép ADN, bazơ $\\mathrm{A}$ luôn bắt cặp bổ sung với $\\mathrm{T}$, còn $\\mathrm{G}$ bắt cặp với $\\mathrm{C}$.',
     en: 'In a DNA double helix, base $\\mathrm{A}$ always pairs with $\\mathrm{T}$, and $\\mathrm{G}$ always pairs with $\\mathrm{C}$.',
+  }],
+  'ap-suat-va-luc-day': [true, {
+    vi: 'Ở độ sâu $h = 20\\,\\mathrm{m}$ trong nước đứng yên, áp suất cao hơn mặt thoáng $196\\,000\\,\\mathrm{Pa}$.',
+    en: 'At a depth of $h = 20\\,\\mathrm{m}$ in still water, the pressure is $196\\,000\\,\\mathrm{Pa}$ higher than at the surface.',
+  }],
+  'nhiet-va-nhiet-do': [false, {
+    vi: 'Đun $1\\,\\mathrm{kg}$ nước đá từ $-10\\,^\\circ\\mathrm{C}$ đến khi tan hết cần $355\\,\\mathrm{kJ}$, và nhiệt độ đứng yên ở $0\\,^\\circ\\mathrm{C}$ trong suốt quá trình đó.',
+    en: 'Heating $1\\,\\mathrm{kg}$ of ice from $-10\\,^\\circ\\mathrm{C}$ until it is fully melted takes $355\\,\\mathrm{kJ}$, and the temperature stays at $0\\,^\\circ\\mathrm{C}$ throughout.',
+  }],
+  'mach-dien-noi-tiep-song-song': [true, {
+    vi: 'Hai điện trở $60\\,\\Omega$ mắc song song có điện trở tương đương $30\\,\\Omega$.',
+    en: 'Two $60\\,\\Omega$ resistors connected in parallel have an equivalent resistance of $30\\,\\Omega$.',
+  }],
+  'thau-kinh-va-mat': [false, {
+    vi: 'Với thấu kính hội tụ $f = 10\\,\\mathrm{cm}$, vật đặt cách thấu kính $5\\,\\mathrm{cm}$ cho ảnh thật, ngược chiều và lớn hơn vật.',
+    en: 'For a converging lens with $f = 10\\,\\mathrm{cm}$, an object placed $5\\,\\mathrm{cm}$ from the lens gives a real, inverted image larger than the object.',
+  }],
+  'song-va-am-thanh': [true, {
+    vi: 'Âm có tần số $1000\\,\\mathrm{Hz}$ truyền trong không khí có bước sóng khoảng $0.34\\,\\mathrm{m}$.',
+    en: 'A sound of frequency $1000\\,\\mathrm{Hz}$ travelling in air has a wavelength of about $0.34\\,\\mathrm{m}$.',
+  }],
+  'chat-khi-va-nhiet-dong-luc': [false, {
+    vi: 'Ở thể tích không đổi, nếu nhiệt độ khí lí tưởng tăng từ $27\\,^\\circ\\mathrm{C}$ lên $54\\,^\\circ\\mathrm{C}$ thì áp suất cũng tăng gấp đôi.',
+    en: 'At constant volume, if the temperature of an ideal gas rises from $27\\,^\\circ\\mathrm{C}$ to $54\\,^\\circ\\mathrm{C}$, its pressure doubles.',
+  }],
+  'song-dien-tu-va-quang-pho': [true, {
+    vi: 'Tia X có bước sóng nằm trong khoảng $10^{-11}\\,\\mathrm{m}$ đến $10^{-8}\\,\\mathrm{m}$, nên mọi tia X đều có tần số cao hơn ánh sáng tím.',
+    en: 'X-rays have wavelengths between $10^{-11}\\,\\mathrm{m}$ and $10^{-8}\\,\\mathrm{m}$, so every X-ray has a higher frequency than violet light.',
+  }],
+  'hat-nhan-va-phong-xa': [false, {
+    vi: 'Sau $4$ chu kì bán rã, mẫu phóng xạ còn lại khoảng $25\\%$ số hạt nhân ban đầu.',
+    en: 'After $4$ half-lives, a radioactive sample retains about $25\\%$ of its original nuclei.',
+  }],
+  'phan-ung-hoa-hoc': [false, {
+    vi: 'Khi cân bằng phương trình, có thể đổi chỉ số dưới để $\\mathrm{H_2O}$ thành $\\mathrm{H_2O_2}$ khi cần cho hai vế bằng nhau.',
+    en: 'When balancing an equation, you may change a subscript, turning $\\mathrm{H_2O}$ into $\\mathrm{H_2O_2}$ if that makes both sides equal.',
+  }],
+  'mol-va-tinh-toan-hoa-hoc': [true, {
+    vi: 'Ở điều kiện tiêu chuẩn, $2.24\\,\\mathrm{L}$ khí bất kì chứa $0.1\\,\\mathrm{mol}$ phân tử.',
+    en: 'At standard conditions, $2.24\\,\\mathrm{L}$ of any gas contains $0.1\\,\\mathrm{mol}$ of molecules.',
+  }],
+  'oxi-khong-khi-su-chay': [true, {
+    vi: 'Nếu cắt được hết chất cháy, đám cháy tắt dù vẫn còn đủ oxi và nhiệt độ vẫn cao.',
+    en: 'If all the fuel is cut off, the fire goes out even though there is still enough oxygen and the temperature is high.',
+  }],
+  'nuoc-va-dung-dich': [false, {
+    vi: 'Ở $20\\,^\\circ\\mathrm{C}$, $100\\,\\mathrm{g}$ nước hòa tan được tối đa khoảng $50\\,\\mathrm{g}$ NaCl.',
+    en: 'At $20\\,^\\circ\\mathrm{C}$, $100\\,\\mathrm{g}$ of water dissolves at most about $50\\,\\mathrm{g}$ of NaCl.',
+  }],
+  'hidrocacbon-va-nhien-lieu': [true, {
+    vi: 'Với mọi ankan $\\mathrm{C_nH_{2n+2}}$ có $n \\geq 1$, đốt cháy hoàn toàn $1\\,\\mathrm{kg}$ nhiên liệu thải ra ít hơn $3.14\\,\\mathrm{kg}$ $\\mathrm{CO_2}$.',
+    en: 'For every alkane $\\mathrm{C_nH_{2n+2}}$ with $n \\geq 1$, complete combustion of $1\\,\\mathrm{kg}$ of fuel releases less than $3.14\\,\\mathrm{kg}$ of $\\mathrm{CO_2}$.',
+  }],
+  'toc-do-phan-ung-va-can-bang': [false, {
+    vi: 'Chất xúc tác làm tăng hằng số cân bằng $K$, nên hiệu suất của phản ứng thuận nghịch cao hơn.',
+    en: 'A catalyst raises the equilibrium constant $K$, so the yield of a reversible reaction is higher.',
+  }],
+  'oxi-hoa-khu-va-pin-dien': [false, {
+    vi: 'Trong điện phân, anot là cực âm và là nơi xảy ra quá trình khử.',
+    en: 'In electrolysis the anode is the negative electrode and is where reduction happens.',
+  }],
+  'ancol-axit-este': [true, {
+    vi: 'Trong cân bằng este hóa của $1$ mol axit axetic với $1$ mol etanol, khoảng một phần ba lượng axit còn lại khi đạt cân bằng.',
+    en: 'In the esterification of $1$ mol of acetic acid with $1$ mol of ethanol, about one third of the acid is left at equilibrium.',
+  }],
+  'polime-va-vat-lieu': [false, {
+    vi: 'Cao su được lưu hóa bằng cách cắt ngắn các mạch polime để cao su mềm hơn.',
+    en: 'Rubber is vulcanised by cutting the polymer chains short so that the rubber becomes softer.',
+  }],
+  'phan-tu-cua-su-song': [true, {
+    vi: 'Nối hai glucôzơ thành mantôzơ làm mất một phân tử nước, nên khối lượng mantôzơ là $2 \\times 180 - 18 = 342\\,\\mathrm{g/mol}$.',
+    en: 'Joining two glucose units into maltose releases one water molecule, so maltose has a mass of $2 \\times 180 - 18 = 342\\,\\mathrm{g/mol}$.',
+  }],
+  'van-chuyen-qua-mang': [false, {
+    vi: 'Trong dung dịch NaCl $0.9\\,\\%$, hồng cầu phồng lên vì bên trong tế bào đặc hơn dung dịch.',
+    en: 'In $0.9\\,\\%$ NaCl, red cells swell because the inside of the cell is more concentrated than the solution.',
+  }],
+  'enzim-va-atp': [true, {
+    vi: 'Theo phương trình Michaelis–Menten với $K_m = 2\\,\\mathrm{mM}$, khi $[S] = 2\\,\\mathrm{mM}$ enzim đạt đúng một nửa tốc độ tối đa.',
+    en: 'In the Michaelis–Menten equation with $K_m = 2\\,\\mathrm{mM}$, at $[S] = 2\\,\\mathrm{mM}$ the enzyme reaches exactly half its maximum rate.',
+  }],
+  'quang-hop': [false, {
+    vi: 'Theo mô hình $A = 30I/(I + 200) - 2$, khi không có ánh sáng ($I = 0$) lá có tốc độ quang hợp ròng dương bằng $2$.',
+    en: 'In the model $A = 30I/(I + 200) - 2$, with no light ($I = 0$) the leaf has a positive net photosynthesis rate of $2$.',
+  }],
+  'ho-hap-te-bao': [true, {
+    vi: 'Khi tỉ lệ hiếu khí là $100\\,\\%$, mô hình cho khoảng $31$ ATP mỗi glucôzơ.',
+    en: 'When the aerobic share is $100\\,\\%$, the model gives about $31$ ATP per glucose.',
+  }],
+  'phan-bao': [false, {
+    vi: 'Sau $3$ lần nguyên phân liên tiếp từ một tế bào, số tế bào con là $6$.',
+    en: 'After $3$ successive rounds of mitosis from one cell, there are $6$ daughter cells.',
+  }],
+  'gen-protein-va-dot-bien': [true, {
+    vi: 'Một đoạn mARN gồm $12$ bazơ tính từ bộ ba AUG, kể cả bộ ba kết thúc ở cuối, mã hóa $3$ axit amin.',
+    en: 'An mRNA stretch of $12$ bases counted from the AUG codon, including the final stop codon, codes for $3$ amino acids.',
+  }],
+  'thuc-vat-nuoc-va-khoang': [false, {
+    vi: 'Theo mô hình, không khí càng khô thì $\\mathrm{VPD}$ càng nhỏ và lá thoát hơi nước càng ít.',
+    en: 'In the model, drier air gives a smaller $\\mathrm{VPD}$, and the leaf loses less water.',
+  }],
+  'tieu-hoa-va-dinh-duong': [true, {
+    vi: 'Theo hệ số làm tròn trên nhãn ($4$, $4$, $9$), $25\\,\\mathrm{g}$ gluxit và $10\\,\\mathrm{g}$ lipit cho $190\\,\\mathrm{kcal}$.',
+    en: 'With the label factors ($4$, $4$, $9$), $25\\,\\mathrm{g}$ of carbohydrate and $10\\,\\mathrm{g}$ of lipid give $190\\,\\mathrm{kcal}$.',
+  }],
+  'tuan-hoan-va-ho-hap': [false, {
+    vi: 'Với nhịp tim $75$ nhịp mỗi phút và $70\\,\\mathrm{mL}$ mỗi nhịp, lưu lượng tim là $7.5\\,\\text{L/phút}$.',
+    en: 'With a heart rate of $75$ beats per minute and $70\\,\\mathrm{mL}$ per beat, cardiac output is $7.5\\,\\text{L/min}$.',
+  }],
+  'than-kinh-va-giac-quan': [true, {
+    vi: 'Với sợi có bao miêlin dẫn xung $100\\,\\mathrm{m/s}$, xung đi hết $1\\,\\mathrm{m}$ trong khoảng $10\\,\\mathrm{ms}$.',
+    en: 'In a myelinated fibre conducting at $100\\,\\mathrm{m/s}$, an impulse crosses $1\\,\\mathrm{m}$ in about $10\\,\\mathrm{ms}$.',
+  }],
+  'vi-sinh-vat-va-mien-dich': [false, {
+    vi: 'Một vi khuẩn phân đôi mỗi $20$ phút, sau $1$ giờ có $6$ con.',
+    en: 'One bacterium that divides every $20$ minutes has $6$ cells after $1$ hour.',
+  }],
+  'tien-hoa': [true, {
+    vi: 'Với $q_0 = 0.5$, sau $4$ thế hệ tần số alen lặn gây chết là khoảng $0.167$.',
+    en: 'With $q_0 = 0.5$, the lethal recessive frequency after $4$ generations is about $0.167$.',
+  }],
+  'he-sinh-thai': [false, {
+    vi: 'Nếu hiệu suất truyền là $20\\%$, năng lượng ở bậc $4$ của chuỗi bắt đầu từ $10\\,000\\,\\mathrm{kcal}$ ở cỏ chỉ còn $10\\,\\mathrm{kcal}$.',
+    en: 'If transfer efficiency is $20\\%$, the energy at level $4$ of a chain starting with $10\\,000\\,\\mathrm{kcal}$ of grass is only $10\\,\\mathrm{kcal}$.',
   }],
 };
