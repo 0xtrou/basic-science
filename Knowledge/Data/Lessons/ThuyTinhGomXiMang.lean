@@ -62,7 +62,7 @@ def lesson : Option Lesson := some {
   confusions := [
     ⟨"Thủy tinh là chất lỏng chảy rất chậm: thực ra nó là chất rắn vô định hình, và tính toán cho thấy nó không chảy đủ nhanh để làm kính cổ dày ở đáy.", "Glass is a very slow liquid: in fact it is an amorphous solid, and calculations show it does not flow fast enough to make old glass thicker at the bottom."⟩,
     ⟨"Bê tông cứng lại vì khô đi: thực ra nó cứng nhờ phản ứng với nước, nên khô quá sớm sẽ làm bê tông yếu.", "Concrete hardens by drying: in fact it hardens by reacting with water, so drying too early leaves it weak."⟩,
-    ⟨"Chỉ nhiên liệu đốt lò mới thải $\\mathrm{CO_2}$: phản ứng phân hủy đá vôi cũng thải $\\mathrm{CO_2}$ mà không cần đốt.", "Only the fuel burnt in the kiln releases $\\mathrm{CO_2}$: the limestone decomposition releases $\\mathrm{CO_2}$ too, with no burning needed."⟩]
+    ⟨"Chỉ nhiên liệu đốt lò mới thải $\\mathrm{CO_2}$: phản ứng phân hủy đá vôi cũng thải $\\mathrm{CO_2}$, dù khí này không sinh ra từ nhiên liệu cháy.", "Only the fuel burnt in the kiln releases $\\mathrm{CO_2}$: the limestone decomposition releases $\\mathrm{CO_2}$ too, although this gas does not come from burning fuel."⟩]
   selfCheck := [
     { q := ⟨"Một nhà máy nung $2000\\,\\mathrm{kg}$ đá vôi nguyên chất. Phản ứng phân hủy thải tối đa bao nhiêu kg $\\mathrm{CO_2}$?", "A plant heats $2000\\,\\mathrm{kg}$ of pure limestone. At most how many kg of $\\mathrm{CO_2}$ does the decomposition release?"⟩,
       a := ⟨"$m_{\\mathrm{CO_2}} = 0.44 \\times 2000 = 880\\,\\mathrm{kg}$, nên tối đa $880\\,\\mathrm{kg}$ $\\mathrm{CO_2}$.", "$m_{\\mathrm{CO_2}} = 0.44 \\times 2000 = 880\\,\\mathrm{kg}$, so at most $880\\,\\mathrm{kg}$ of $\\mathrm{CO_2}$."⟩ },

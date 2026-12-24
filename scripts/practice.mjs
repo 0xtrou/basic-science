@@ -401,8 +401,8 @@ export const practice = {
     en: 'With a $5\\,\\mathrm{kg}$ load, $L = 35\\,\\mathrm{cm}$ and $d = 7\\,\\mathrm{cm}$, the muscle force is about $300\\,\\mathrm{N}$.',
   }],
   'chuoi-fourier': [true, {
-    vi: 'Tổng $10$ số hạng đầu $S_{10}(\\frac{\\pi}{2}) \\approx 0.9682$ nhỏ hơn $1$, nên tại điểm giữa đỉnh phẳng tổng riêng vẫn nằm dưới mức $1$.',
-    en: 'The sum of the first $10$ terms, $S_{10}(\\frac{\\pi}{2}) \\approx 0.9682$, is below $1$, so at the middle of the flat top the partial sum still sits under the level $1$.',
+    vi: 'Tổng $10$ số hạng đầu $S_{10}(\\frac{\\pi}{2}) \\approx 0.9682$ nhỏ hơn $1$, nên riêng tổng này nằm dưới mức $1$ ở điểm giữa đỉnh phẳng.',
+    en: 'The sum of the first $10$ terms, $S_{10}(\\frac{\\pi}{2}) \\approx 0.9682$, is below $1$, so this particular sum sits under the level $1$ at the middle of the flat top.',
   }],
   'xich-markov': [false, {
     vi: 'Hôm nay nắng thì xác suất nắng sau $2$ ngày bằng $0.8$, vì xác suất nắng giữ nguyên $0.8$ qua mỗi ngày.',

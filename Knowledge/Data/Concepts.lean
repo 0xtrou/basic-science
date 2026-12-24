@@ -595,10 +595,10 @@ def concepts : List Concept := [
     summary := ⟨"Người không tiến hóa từ tinh tinh: hai loài là anh em họ có chung một tổ tiên đã mất.", "Humans did not evolve from chimpanzees: the two are cousins that share a vanished ancestor."⟩,
     prereqs := ["bang-chung-tien-hoa","adn"], sources := [sinh 10, sinh 12] },
   { id := "chu-trinh-sinh-dia-hoa", name := ⟨"Chu trình cacbon và nitơ", "The carbon and nitrogen cycles"⟩, subject := .sinh, stage := .s3,
-    summary := ⟨"Thân cây nặng lên chủ yếu nhờ cacbon lấy từ không khí, không phải từ đất.", "A tree gains its weight mostly from carbon in the air, not from the soil."⟩,
+    summary := ⟨"Thân cây nặng lên chủ yếu nhờ CO₂ trong không khí và nước, không phải nhờ chất trong đất.", "A tree gains its weight mostly from CO₂ in the air and water, not from substances in the soil."⟩,
     prereqs := ["he-sinh-thai","quang-hop","ho-hap-te-bao"], sources := [sinh 12] },
   { id := "da-dang-sinh-hoc", name := ⟨"Đa dạng sinh học và bảo tồn", "Biodiversity and conservation"⟩, subject := .sinh, stage := .s3,
-    summary := ⟨"Mất 90 % rừng không làm mất ngay 90 % số loài, nhưng nhiều loài còn lại đang sống nhờ thời gian vay.", "Losing 90 % of a forest does not at once remove 90 % of its species, but many survivors live on borrowed time."⟩,
+    summary := ⟨"Mất 90 % rừng không làm mất ngay 90 % số loài, nhưng nhiều loài còn lại đang trên đà biến mất dần.", "Losing 90 % of a forest does not at once remove 90 % of its species, but many survivors live on borrowed time."⟩,
     prereqs := ["he-sinh-thai","quan-the-sinh-vat"], sources := [sinh 9, sinh 12] }
 ]
 

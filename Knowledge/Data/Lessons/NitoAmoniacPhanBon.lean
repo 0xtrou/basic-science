@@ -64,7 +64,7 @@ def lesson : Option Lesson := some {
   confusions := [
     ⟨"Bón đạm càng nhiều cây càng tốt: quá liều làm rễ mất nước và nitrat trôi gây hại cho hồ.", "The more nitrogen fertiliser, the better the plant: too much dries out roots and washed nitrate harms lakes."⟩,
     ⟨"Cây lấy đạm thẳng từ khí nitơ trong không khí: cây hút đạm dưới dạng ion, còn nitơ khí phải được biến đổi trước, nhờ vi khuẩn hoặc nhờ công nghiệp.", "Plants take nitrogen straight from the air: plants take up nitrogen as ions, and nitrogen gas must first be converted, by bacteria or by industry."⟩,
-    ⟨"Phân hóa học khác hẳn ion nitrat trong phân chuồng: cây hấp thu cùng dạng ion dù nguồn là phân hóa học hay phân chuồng; khác nhau chủ yếu ở tốc độ nhả đạm.", "Chemical fertiliser is entirely different from the nitrate ions in manure: plants take up the same ions from either source; the main difference is how fast nitrogen is released."⟩]
+    ⟨"Nitrat từ phân hóa học và nitrat từ phân chuồng là cùng một ion đối với cây; khác nhau chủ yếu ở tốc độ nhả đạm.", "Nitrate from chemical fertiliser and nitrate from manure are the same ion to a plant; the main difference is how fast nitrogen is released."⟩]
   selfCheck := [
     { q := ⟨"Một bao urê $50\\,\\mathrm{kg}$ nguyên chất chứa khoảng bao nhiêu kg nitơ?", "About how many kg of nitrogen does a $50\\,\\mathrm{kg}$ bag of pure urea contain?"⟩,
       a := ⟨"$m_{\\mathrm{N}} = 28 \\times 50 / 60 \\approx 23.3\\,\\mathrm{kg}$.", "$m_{\\mathrm{N}} = 28 \\times 50 / 60 \\approx 23.3\\,\\mathrm{kg}$."⟩ },

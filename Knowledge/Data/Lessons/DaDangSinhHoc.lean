@@ -18,7 +18,7 @@ def facts : List Fact := [
     quantity := some ⟨56, 0, "%"⟩,
     sources := [ext "Arrhenius, O. (1921). Species and area. Journal of Ecology 9(1), 95-99."] },
   { id := "dd-tranh-luan", concept := "da-dang-sinh-hoc",
-    statement := ⟨"Một nghiên cứu năm 2011 chỉ ra rằng cách suy ngược từ quan hệ loài và diện tích ước lượng quá cao tốc độ tuyệt chủng do mất nơi sống.", "A 2011 study showed that inferring extinction from the species-area relationship overestimates extinction rates from habitat loss."⟩,
+    statement := ⟨"Một nghiên cứu năm 2011 lập luận rằng cách suy ngược từ quan hệ loài và diện tích ước lượng quá cao tốc độ tuyệt chủng do mất nơi sống.", "A 2011 study argued that inferring extinction from the species-area relationship overestimates extinction rates from habitat loss."⟩,
     sources := [ext "He, F. and Hubbell, S. P. (2011). Species-area relationships always overestimate extinction rates from habitat loss. Nature 473, 368-371."] },
   { id := "dd-nguyen-nhan", concept := "da-dang-sinh-hoc",
     statement := ⟨"Trên đất liền, thay đổi cách sử dụng đất là tác động trực tiếp lớn nhất lên thiên nhiên từ năm 1970.", "On land, changes in how land is used have been the largest direct pressure on nature since 1970."⟩,
@@ -66,7 +66,7 @@ def lesson : Option Lesson := some {
        "Saving a species also means keeping enough genetic variety for it to adapt as conditions change. Planting a forest of one tree species does not restore ecosystem diversity. According to IPBES, on land, changes in land use have been the largest direct pressure on nature since 1970."⟩] }
   ]
   confusions := [
-    ⟨"Mất $90\\%$ rừng là mất $90\\%$ số loài: không theo mô hình này. Còn $10\\%$ diện tích vẫn giữ khoảng $56\\%$ số loài, nhưng phần còn lại có thể đang sống nhờ thời gian vay.", "Losing $90\\%$ of a forest means losing $90\\%$ of its species: not under this model. With $10\\%$ of the area left it still keeps about $56\\%$ of species, but the survivors may be living on borrowed time."⟩,
+    ⟨"Mất $90\\%$ rừng là mất $90\\%$ số loài: không theo mô hình này. Còn $10\\%$ diện tích vẫn giữ khoảng $56\\%$ số loài, nhưng phần còn lại có thể đang trên đà biến mất dần.", "Losing $90\\%$ of a forest means losing $90\\%$ of its species: not under this model. With $10\\%$ of the area left it still keeps about $56\\%$ of species, but the survivors may be living on borrowed time."⟩,
     ⟨"Loài còn sót lại là đã an toàn: không, quần thể nhỏ có thể đang trên đường biến mất.", "Species still surviving are safe: no, small populations may be on their way to disappearing."⟩,
     ⟨"Trồng rừng một loài cây là khôi phục được đa dạng: không, cần nhiều loài, môi trường sống và đa dạng gen.", "Planting one tree species restores diversity: no, it needs many species, habitat and genetic variety."⟩]
   selfCheck := [

@@ -27,7 +27,7 @@ def lesson : Option Lesson := some {
   lead := ⟨"Vì sao tế bào da và tế bào gan của bạn trông và làm việc khác hẳn nhau, dù cả hai đều mang cùng một bộ ADN? Câu trả lời là mỗi loại tế bào bật một nhóm gen khác nhau, và việc bật gen thường đổi mạnh quanh một ngưỡng nồng độ.", "Why do your skin and liver cells look and work so differently when both carry the same DNA? Each cell type switches on a different set of genes, and switching often changes sharply around a concentration threshold."⟩
   concepts := ["dieu-hoa-gen"]
   core := [
-    ⟨"Mọi tế bào trong cơ thể có cùng bộ gen; khác biệt đến từ việc gen nào được bật. Gen được bật thì được phiên mã thành ARN rồi dịch thành prôtêin, gen tắt thì không.", "All cells share one genome; what differs is which genes are switched on. A switched-on gene is transcribed into RNA and then translated into protein; a switched-off gene is not."⟩,
+    ⟨"Hầu hết tế bào trong cơ thể có cùng bộ gen; khác biệt đến từ việc gen nào được bật. Gen được bật thì được phiên mã thành ARN rồi dịch thành prôtêin, gen tắt thì không.", "Most cells share one genome; what differs is which genes are switched on. A switched-on gene is transcribed into RNA and then translated into protein; a switched-off gene is not."⟩,
     ⟨"Mức bật của gen thường tăng nhanh quanh một ngưỡng nồng độ chất hoạt hóa, nên một thay đổi nhỏ gần ngưỡng có thể làm mức bật đổi nhiều nhất.", "Gene activity often rises steeply around an activator threshold, so a small change near the threshold can change activity the most."⟩,
     ⟨"Điều hòa gen diễn ra ở nhiều bước: cách ADN được cuộn gói, phiên mã, xử lí ARN và tổng hợp prôtêin, không chỉ ở một công tắc duy nhất.", "Control happens at many steps: how DNA is packed, transcription, RNA processing and protein making, not only at one switch."⟩,
     ⟨"Vẫn có ngoại lệ với cùng một bộ gen: tế bào trứng và tinh trùng chỉ mang một nửa bộ gen, còn hồng cầu người trưởng thành không có nhân.", "There are exceptions to the one-genome rule: egg and sperm cells carry half a genome, and mature human red blood cells have no nucleus."⟩]
@@ -61,7 +61,7 @@ def lesson : Option Lesson := some {
   ]
   confusions := [
     ⟨"Tế bào da và tế bào gan mang bộ gen khác nhau: không, chúng có cùng bộ gen; khác nhau ở những gen nào được bật.", "Skin and liver cells carry different genomes: no, they share one genome; they differ in which genes are switched on."⟩,
-    ⟨"Gen đã có trong tế bào thì luôn hoạt động: không, gen còn phải được bật, và phần lớn gen đang tắt trong mỗi tế bào.", "A gene that is present is always active: no, it must still be switched on, and most genes are off in any given cell."⟩,
+    ⟨"Gen đã có trong tế bào thì luôn hoạt động: không, gen còn phải được bật, và trong mỗi tế bào có rất nhiều gen đang tắt.", "A gene that is present is always active: no, it must still be switched on, and in any given cell many genes are off."⟩,
     ⟨"Tế bào đã biệt hóa không bao giờ đổi được: không, năm 2006 bốn yếu tố điều hòa đã đưa tế bào chuột trở lại trạng thái giống tế bào gốc phôi.", "A specialised cell can never change: no, in 2006 four regulatory factors returned mouse cells to a state like embryonic stem cells."⟩]
   selfCheck := [
     { q := ⟨"Theo mô hình trên, nồng độ chất hoạt hóa tăng từ $1$ lên $2$ lần ngưỡng thì mức bật tăng từ bao nhiêu lên bao nhiêu?", "In this model, if the activator concentration rises from $1$ to $2$ threshold units, how far does activity rise?"⟩,

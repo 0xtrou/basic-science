@@ -10,7 +10,7 @@ def facts : List Fact := [
     statement := ⟨"Mỗi chu kì PCR gồm tách mạch ở khoảng $95\\,^\\circ\\mathrm{C}$, gắn mồi, rồi kéo dài ở khoảng $72\\,^\\circ\\mathrm{C}$ bằng enzim chịu nhiệt.", "Each PCR cycle has a melting step at about $95\\,^\\circ\\mathrm{C}$, primer binding, then extension at about $72\\,^\\circ\\mathrm{C}$ by a heat-stable enzyme."⟩,
     sources := [ext "Saiki, R. K. et al. (1988). Primer-directed enzymatic amplification of DNA with a thermostable DNA polymerase. Science 239, 487-491."] },
   { id := "cg-30", concept := "cong-nghe-gen",
-    statement := ⟨"Hiệu suất $90\\%$ trong $30$ chu kì cho khoảng $230$ triệu bản từ một phân tử.", "An efficiency of $90\\%$ over $30$ cycles gives about $230$ million copies from one molecule."⟩,
+    statement := ⟨"Theo công thức, hiệu suất $90\\%$ trong $30$ chu kì cho khoảng $230$ triệu bản từ một phân tử.", "By the formula, an efficiency of $90\\%$ over $30$ cycles gives about $230$ million copies from one molecule."⟩,
     quantity := some ⟨230, 6, "bản"⟩,
     sources := [ext "Saiki, R. K. et al. (1988). Primer-directed enzymatic amplification of DNA with a thermostable DNA polymerase. Science 239, 487-491."] },
   { id := "cg-crispr", concept := "cong-nghe-gen",
@@ -41,8 +41,8 @@ def lesson : Option Lesson := some {
       ⟨"Ví dụ: với $E = 90$, $N = 1.9^{30} \\approx 2.3047 \\times 10^8$, tức khoảng $230$ triệu bản; $\\log_{10} N \\approx 8.3626$. So với $2^{30} = 1\\,073\\,741\\,824$ bản khi hiệu suất hoàn hảo, con số này chỉ bằng khoảng $21\\%$.",
        "Example: with $E = 90$, $N = 1.9^{30} \\approx 2.3047 \\times 10^8$, about $230$ million copies; $\\log_{10} N \\approx 8.3626$. Compared with $2^{30} = 1\\,073\\,741\\,824$ copies at perfect efficiency, this is only about $21\\%$."⟩] },
     { heading := ⟨"Vài giá trị hiệu suất", "A few efficiency values"⟩, paras := [
-      ⟨"Bảng dưới đây cho số bản sau $30$ chu kì từ một phân tử. Mất $10\\%$ mỗi chu kì không dừng ở $10\\%$ khi kết thúc: nó cộng dồn qua $30$ chu kì.",
-       "The table gives the copies after $30$ cycles from one molecule. A $10\\%$ loss per cycle does not stay at $10\\%$ at the end: it compounds over $30$ rounds."⟩],
+      ⟨"Bảng dưới đây cho số bản sau $30$ chu kì từ một phân tử. Ở hiệu suất $90\\%$, mỗi chu kì chỉ hụt $5\\%$ so với nhân đôi, nhưng qua $30$ chu kì phần hụt cộng dồn thành gần $80\\%$.",
+       "The table gives the copies after $30$ cycles from one molecule. At $90\\%$ efficiency each cycle falls only $5\\%$ short of doubling, but over $30$ cycles the shortfall compounds to nearly $80\\%$."⟩],
       table := some {
         caption := ⟨"Số bản sau $30$ chu kì ứng với các hiệu suất", "Copies after $30$ cycles at each efficiency"⟩,
         header := [⟨"Hiệu suất (%)", "Efficiency (%)"⟩, ⟨"Số bản (xấp xỉ)", "Copies (approx.)"⟩, ⟨"So với hoàn hảo", "Share of perfect"⟩],

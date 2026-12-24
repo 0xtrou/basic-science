@@ -55,14 +55,14 @@ def lesson : Option Lesson := some {
           [⟨"Môđun $n = pq$", "Modulus $n = pq$"⟩, ⟨"$33$", "$33$"⟩, ⟨"Hàng trăm chữ số", "Hundreds of digits"⟩],
           [⟨"Đệm ngẫu nhiên", "Random padding"⟩, ⟨"Không có", "None"⟩, ⟨"Có", "Yes"⟩]] } },
     { heading := ⟨"RSA dùng trên mạng như thế nào?", "How RSA is used on the internet"⟩, paras := [
-      ⟨"Trình duyệt dùng khóa công khai để thỏa thuận một khóa chung ngắn, rồi mã hóa phần dữ liệu lớn bằng khóa chung đó vì cách này nhanh hơn. Chữ ký số làm ngược lại: người ký dùng khóa riêng, còn ai cũng kiểm tra được bằng khóa công khai.",
-       "A browser uses the public key to agree on a short shared key, then encrypts the bulk of the data with that shared key because it is faster. Digital signatures work the other way round: the signer uses the private key, and anyone can check with the public key."⟩,
+      ⟨"Trên web ngày nay, hai bên thường thỏa thuận khóa chung bằng một phương pháp khóa công khai khác (Diffie-Hellman), còn RSA chủ yếu dùng cho chữ ký số để máy chủ chứng minh mình là ai. Phần dữ liệu lớn được mã hóa bằng khóa chung vì cách này nhanh hơn. Khi ký, người ký dùng khóa riêng, còn ai cũng kiểm tra được bằng khóa công khai.",
+       "On today's web the two sides usually agree on a shared key with a different public-key method (Diffie-Hellman), while RSA is mainly used for digital signatures that let a server prove who it is. The bulk of the data is encrypted with the shared key because that is faster. To sign, the signer uses the private key, and anyone can check with the public key."⟩,
       ⟨"Một máy tính lượng tử đủ lớn về lý thuyết có thể phân tích $n$ nhanh, và khi đó RSA với khóa đủ dài không còn an toàn.", "A large enough quantum computer could in principle factor $n$ quickly, and then RSA would no longer be secure."⟩] }
   ]
   confusions := [
     ⟨"Biết cách khóa không có nghĩa là biết cách mở: khóa công khai $(n, e)$ chỉ dùng để khóa, muốn mở phải có $d$, mà tìm $d$ đòi hỏi phân tích $n$.", "Knowing how the lock works does not mean you can open it: the public key $(n, e)$ only locks, and opening needs $d$, which requires factoring $n$."⟩,
     ⟨"Giấu thuật toán không phải là mã hóa: thuật toán RSA được công bố từ năm $1978$, còn bí mật chỉ nằm ở khóa riêng $d$.", "Hiding the algorithm is not encryption: RSA was published in $1978$, and its secret lies only in the private key $d$."⟩,
-    ⟨"RSA không mã hóa toàn bộ dữ liệu trang web: nó chủ yếu thỏa thuận khóa chung, còn phần dữ liệu lớn được mã hóa bằng khóa chung vì cách đó nhanh hơn.", "RSA does not encrypt all website data: it mainly agrees on a shared key, and the bulk of the data is encrypted with that shared key because it is faster."⟩]
+    ⟨"RSA không mã hóa toàn bộ dữ liệu trang web: trên web nó chủ yếu dùng để ký, còn dữ liệu được mã hóa bằng một khóa chung vì cách đó nhanh hơn nhiều.", "RSA does not encrypt all website data: on the web it is mainly used for signatures, and the data is encrypted with a shared key because that is much faster."⟩]
   selfCheck := [
     { q := ⟨"Với $n = 33$ và $e = 3$, tin $m = 2$ được mã thành $c$ bằng bao nhiêu?", "With $n = 33$ and $e = 3$, what is the code $c$ for the message $m = 2$?"⟩,
       a := ⟨"$c = 2^{3} \\bmod 33 = 8$, vì $8 < 33$ nên không cần rút gọn thêm.", "$c = 2^{3} \\bmod 33 = 8$, since $8 < 33$ needs no further reduction."⟩ },

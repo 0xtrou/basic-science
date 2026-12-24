@@ -157,8 +157,8 @@
 
 ### `chuoi-fourier`: Chuỗi Fourier
 - **Ảnh:** tấm thép khắc rãnh sóng vuông, phía trên là ba sợi dây đồng uốn hình sin ngày càng ngắn và thấp.
-- **Prompt:** A brushed steel plate with a groove shaped like a square wave; above it three separate brass wires bent into smooth sine waves, each with a shorter wavelength and a smaller height than the one before.
-- **Phải đúng:** ba dây có 1, 3 và 5 chu kì trên cùng chiều dài; biên độ giảm dần.
+- **Prompt:** A brushed steel plate with a groove shaped like exactly one period of a square wave; above it three separate brass wires bent into smooth sine waves, each with a shorter wavelength and a smaller height than the one before.
+- **Phải đúng:** rãnh chỉ một chu kì; ba dây có 1, 3 và 5 chu kì trên cùng chiều dài; biên độ giảm dần.
 
 ### `xich-markov`: Xích Markov
 - **Ảnh:** hai đĩa gốm, một đựng mặt trời, một đựng đám mây mưa, nối nhau bằng các đường ray cong.
@@ -258,12 +258,12 @@
 
 ### `cay-phat-sinh-su-song`: Phân loại và cây phát sinh sự sống
 - **Ảnh:** cây phân nhánh bằng đồng, người và tinh tinh ở hai nhánh chung một chạc; chạc thấp hơn dẫn tới chim, cá, nấm.
-- **Prompt:** A branching brass tree on a stone base; from one fork near the top two branches of equal height carry a small human figure and a small chimpanzee figure, while lower forks lead to a bird, a fish and a mushroom.
-- **Phải đúng:** người và tinh tinh tách từ cùng một chạc, cao bằng nhau; nấm tách ra trước mọi động vật.
+- **Prompt:** A branching brass tree on a stone base in which every branch tip ends at the same height; a small human figure and a small chimpanzee figure share the most recent fork, while earlier, deeper forks lead to a bird, a fish and a mushroom.
+- **Phải đúng:** mọi đầu nhánh cao bằng nhau; người và tinh tinh tách từ cùng một chạc gần đây nhất; nấm tách ra trước mọi động vật.
 
 ### `chu-trinh-cacbon-va-nito`: Chu trình cacbon và nitơ
 - **Ảnh:** bể kính kín có cây nhỏ, lá rụng, đất cắt dọc thấy rễ có nốt sần và cục than ở đáy.
-- **Prompt:** A sealed glass terrarium with a small tree, fallen leaves, soil in cutaway with roots carrying small round nodules, and a lump of coal deep in the bottom layer.
+- **Prompt:** A sealed glass terrarium with a small legume tree, fallen leaves, soil in cutaway with roots carrying small round nodules, and a lump of coal deep in the bottom layer.
 - **Phải đúng:** nốt sần nằm trên rễ; than ở lớp sâu nhất.
 
 ### `da-dang-sinh-hoc`: Đa dạng sinh học và bảo tồn

@@ -31,10 +31,10 @@ def lesson : Option Lesson := some {
     ⟨"Lực nâng phụ thuộc vào tốc độ, nên máy bay phải đạt đủ tốc độ mới cất cánh được; đó là lý do đường băng phải dài.", "Lift depends on speed, so an aircraft must reach enough speed before it can leave the ground; that is why runways are long."⟩]
   sections := [
     { heading := ⟨"Cánh đẩy không khí đi xuống", "The wing pushes air downward"⟩, paras := [
-      ⟨"Hãy đưa tay ra cửa sổ xe đang chạy, nghiêng nhẹ lòng bàn tay sao cho mép trước hơi chếch lên: tay sẽ bị đẩy lên. Cánh máy bay làm việc theo cách đó, chỉ lớn hơn và mạnh hơn rất nhiều. Mặt dưới cánh nghiêng nên bẻ luồng khí đi xuống phía sau.",
-       "Put your hand out of a moving car's window and tilt the palm slightly, leading edge up: the hand is pushed upward. A wing works the same way, only far larger. Its underside is tilted, so it bends the passing air downward."⟩,
-      ⟨"Không khí bị bẻ xuống thì đẩy ngược lại cánh đi lên. Lực đó gọi là lực nâng: tổng lực của không khí tác dụng lên cánh, hướng lên và vuông góc với luồng khí tới.",
-       "Air bent downward pushes the wing upward. That push is lift: the total air force on the wing, pointing up and perpendicular to the oncoming flow."⟩] },
+      ⟨"Hãy đưa tay ra cửa sổ xe đang chạy, nghiêng nhẹ lòng bàn tay sao cho mép trước hơi chếch lên: tay sẽ bị đẩy lên. Cánh máy bay làm việc theo cách đó, chỉ lớn hơn và mạnh hơn rất nhiều. Cả mặt trên lẫn mặt dưới cánh đều bẻ luồng khí đi xuống phía sau. Ở mặt trên, dòng khí bị uốn cong theo cánh nên áp suất ở đó thấp hơn ở mặt dưới. Chênh lệch áp suất và việc khí bị đẩy xuống là hai cách nhìn cùng một lực.",
+       "Put your hand out of a moving car's window and tilt the palm slightly, leading edge up: the hand is pushed upward. A wing works the same way, only far larger. Both the upper and lower surfaces turn the air downward behind the wing. Over the top the flow curves along the wing, so the pressure there is lower than underneath. The pressure difference and the downward push on the air are two views of the same force."⟩,
+      ⟨"Không khí bị bẻ xuống thì đẩy ngược lại cánh đi lên. Lực đó gọi là lực nâng: phần lực của không khí tác dụng lên cánh theo phương vuông góc với luồng khí tới.",
+       "Air bent downward pushes the wing upward. That push is lift: the part of the air's force on the wing that is perpendicular to the oncoming flow."⟩] },
     { heading := ⟨"Công thức lực nâng và ví dụ $70\\,\\mathrm{m/s}$", "The lift formula and an example at $70\\,\\mathrm{m/s}$"⟩, paras := [
       ⟨"Độ lớn lực nâng được ước lượng bằng:", "The size of the lift is estimated by:"⟩,
       ⟨"$L = \\frac{1}{2}\\rho v^2 S C$", "$L = \\frac{1}{2}\\rho v^2 S C$"⟩,

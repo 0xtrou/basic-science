@@ -20,8 +20,8 @@ def facts : List Fact := [
 
 def lesson : Option Lesson := some {
   slug := "xich-markov"
-  description := ⟨"Vì sao biết thời tiết hôm nay là đủ để dự đoán ngày mai, và vì sao xác suất nắng tiến về 2/3 dù bắt đầu từ đâu.", "Why knowing today is enough to forecast tomorrow, and why the chance of sun settles near 2/3 whatever the start."⟩
-  lead := ⟨"Một cách đơn giản để đoán thời tiết ngày mai là chỉ nhìn hôm nay, không nhớ cả tháng trước. Cách đơn giản này có đủ không? Xích Markov cho biết khi nào hôm nay chứa đủ thông tin để đoán ngày mai, và điều gì xảy ra về lâu dài.", "A simple way to guess tomorrow's weather is to look only at today and ignore last month. Is that enough? A Markov chain shows when today holds all the useful information, and what happens in the long run."⟩
+  description := ⟨"Trong mô hình chỉ cần biết thời tiết hôm nay để đoán ngày mai, và vì sao xác suất nắng tiến về 2/3 dù bắt đầu từ đâu.", "A model that needs only today to forecast tomorrow, and why the chance of sun settles near 2/3 whatever the start."⟩
+  lead := ⟨"Một cách đơn giản để đoán thời tiết ngày mai là chỉ nhìn hôm nay, không nhớ cả tháng trước. Cách đơn giản này có đủ không? Xích Markov là mô hình giả định hôm nay đã đủ để đoán ngày mai, và cho biết điều gì xảy ra về lâu dài.", "A simple way to guess tomorrow's weather is to look only at today and ignore last month. Is that enough? A Markov chain assumes today holds all the useful information, and shows what happens in the long run."⟩
   concepts := ["xich-markov"]
   core := [
     ⟨"Xích Markov là dãy trạng thái mà xác suất của trạng thái kế tiếp chỉ phụ thuộc vào trạng thái hiện tại, không phụ thuộc các ngày trước đó.", "A Markov chain is a sequence of states in which the chance of the next state depends only on the current state, not on earlier days."⟩,

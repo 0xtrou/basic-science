@@ -26,10 +26,10 @@ def lesson : Option Lesson := some {
   lead := ⟨"Vì sao rượu etylic trong ly và đimetyl ete trong bình khí có cùng công thức $\\mathrm{C_2H_6O}$ mà lại khác hẳn nhau?", "Why do ethanol in a glass and dimethyl ether in a gas can, both $\\mathrm{C_2H_6O}$, behave so differently?"⟩
   concepts := ["dong-phan"]
   core := [
-    ⟨"Đồng phân là các chất có cùng số nguyên tử mỗi loại nhưng nối khác nhau, nên tính chất khác nhau.", "Isomers have the same numbers of each kind of atom but join them differently, so their properties differ."⟩,
+    ⟨"Đồng phân là các chất có cùng số nguyên tử mỗi loại nhưng khác cách nối hoặc cách sắp xếp trong không gian.", "Isomers have the same numbers of each kind of atom but differ in how the atoms are joined or arranged in space."⟩,
     ⟨"Số đồng phân tăng rất nhanh theo số cacbon: ankan $\\mathrm{C_nH_{2n+2}}$ có $1$ đồng phân khi $n \\le 3$, $3$ khi $n = 5$ và $75$ khi $n = 10$.", "The count rises fast with carbon number: alkanes $\\mathrm{C_nH_{2n+2}}$ have $1$ isomer for $n \\le 3$, $3$ for $n = 5$ and $75$ for $n = 10$."⟩,
     ⟨"Cách nối khác nhau đổi nhiệt độ sôi: ba pentan sôi ở khoảng $36\\,^\\circ\\mathrm{C}$, $28\\,^\\circ\\mathrm{C}$ và $9.5\\,^\\circ\\mathrm{C}$.", "Different joins change the boiling point: the three pentanes boil at about $36\\,^\\circ\\mathrm{C}$, $28\\,^\\circ\\mathrm{C}$ and $9.5\\,^\\circ\\mathrm{C}$."⟩,
-    ⟨"Xoay một liên kết đơn không tạo đồng phân mới; chỉ khi thứ tự nối nguyên tử thay đổi thì mới có chất khác.", "Rotating a single bond creates no new isomer; only a change in how the atoms are joined gives a different substance."⟩,
+    ⟨"Xoay một liên kết đơn không tạo đồng phân mới. Đổi thứ tự nối nguyên tử thì được đồng phân cấu tạo khác.", "Rotating a single bond creates no new isomer. Changing the order in which atoms are joined gives a different structural isomer."⟩,
     ⟨"Hai dạng ảnh gương của một phân tử, như hai dạng của axit amin, không chồng khít lên nhau và cơ thể vẫn phân biệt được chúng.", "Mirror-image molecules, such as the two forms of an amino acid, do not overlap, and the body tells them apart."⟩]
   sections := [
     { heading := ⟨"Cùng công thức, khác cấu tạo", "Same formula, different structure"⟩, paras := [

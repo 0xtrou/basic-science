@@ -30,13 +30,13 @@ def facts : List Fact := [
 def lesson : Option Lesson := some {
   slug := "cay-phat-sinh-su-song"
   description := ⟨"Giải thích cách đọc cây phát sinh sự sống, vì sao hai loài gần nhau có điểm rẽ chung gần đây, và cách đồng hồ phân tử ước lượng thời gian tách loài.", "Explain how to read the tree of life, why close relatives share a recent branch point, and how a molecular clock estimates when lineages split."⟩
-  lead := ⟨"Người và tinh tinh có chung tổ tiên, vậy vì sao ta nói chúng là anh em họ chứ không phải loài này tiến hóa từ loài kia? Và làm sao các nhà khoa học ước lượng hai nhánh đã tách nhau bao lâu?", "Humans and chimpanzees share an ancestor, so why do we call them cousins rather than one evolving from the other? And how do scientists estimate how long two branches have been apart?"⟩
+  lead := ⟨"Người và tinh tinh có chung tổ tiên, vậy vì sao ta nói hai loài là anh em họ chứ không phải loài này tiến hóa từ loài kia? Và làm sao các nhà khoa học ước lượng hai nhánh đã tách nhau bao lâu?", "Humans and chimpanzees share an ancestor, so why do we call them cousins rather than one evolving from the other? And how do scientists estimate how long two branches have been apart?"⟩
   concepts := ["phan-loai"]
   core := [
     ⟨"Phân loại sắp xếp sinh vật thành các nhóm lồng nhau. Trên cây phát sinh, hai loài gần nhau là hai loài có điểm rẽ chung gần đây, không phải hai loài nằm gần nhau trên hình vẽ.", "Classification arranges organisms into nested groups. On a tree, close relatives share a recent branch point, not merely tips drawn side by side."⟩,
     ⟨"Không có loài nào đang sống ở vị trí cao hơn các loài khác: các loài đang sống đều đã tiến hóa trong cùng một khoảng thời gian tính từ gốc của cây.", "No living species sits higher than the others: all living species have evolved for the same span of time measured from the root of the tree."⟩,
     ⟨"Đồng hồ phân tử ước lượng thời gian: với ADN ti thể của linh trưởng, khác biệt $d$ phần trăm tương ứng với $T = d/2$ triệu năm, trong mô hình đơn giản này.", "A molecular clock estimates time: for primate mitochondrial DNA, a difference of $d$ percent corresponds to $T = d/2$ million years in this simple model."⟩,
-    ⟨"Đồng hồ chỉ là ước lượng: tốc độ khác nhau giữa gen và nhóm loài, phải hiệu chỉnh bằng hóa thạch, và chỉ đáng tin cho các nhánh tách gần đây.", "The clock is only an estimate: rates differ between genes and groups, it must be calibrated with fossils, and it is reliable only for recent splits."⟩]
+    ⟨"Đồng hồ chỉ là ước lượng: tốc độ khác nhau giữa gen và nhóm loài, phải hiệu chỉnh bằng hóa thạch, và công thức đơn giản ở trên chỉ dùng được cho các nhánh tách gần đây.", "The clock is only an estimate: rates differ between genes and groups, it must be calibrated with fossils, and the simple formula above works only for recent splits."⟩]
   sections := [
     { heading := ⟨"Đồng hồ phân tử: công thức và giả định", "The molecular clock: formula and assumptions"⟩, paras := [
       ⟨"Hai nhánh tiến hóa độc lập nên các vị trí ADN dần khác nhau. Nếu tốc độ khác biệt đều, tổng khác biệt tỉ lệ với thời gian tách. Với ADN ti thể của linh trưởng, mô hình đơn giản viết:",
@@ -75,8 +75,8 @@ def lesson : Option Lesson := some {
     { q := ⟨"Nấm gần động vật hơn thực vật, điều đó nghĩa là gì trên cây phát sinh?", "Fungi are closer to animals than to plants: what does that mean on the tree?"⟩,
       a := ⟨"Nghĩa là nấm và động vật có điểm rẽ chung gần hơn so với điểm rẽ chung với thực vật.", "It means fungi and animals share a more recent branch point than either shares with plants."⟩ }]
   scene := {
-    alt := ⟨"Hai nhánh cam và xanh tách từ tổ tiên hồng; điểm rẽ cao dần khi độ khác biệt tăng, cạnh đồ thị T theo d.", "Amber and cyan branches split from a pink ancestor, the fork rising with divergence, beside a graph of T against d."⟩
-    altLong := ⟨"Cây phát sinh với hai nhánh cam và xanh tách từ một tổ tiên hồng; điểm rẽ cao dần khi d tăng, các hạt trắng là vị trí ADN khác nhau, cạnh đồ thị T theo d.", "A tree with amber and cyan branches splitting from a pink ancestor; the fork rises as d grows, white beads mark differing DNA sites, beside a graph of T against d."⟩
+    alt := ⟨"Hai nhánh cam và xanh tách từ tổ tiên hồng; điểm rẽ hạ thấp dần khi độ khác biệt tăng, cạnh đồ thị T theo d.", "Amber and cyan branches split from a pink ancestor, the fork sinking deeper with divergence, beside a graph of T against d."⟩
+    altLong := ⟨"Cây phát sinh với hai nhánh cam và xanh tách từ một tổ tiên hồng; điểm rẽ hạ thấp dần khi d tăng, các hạt trắng là vị trí ADN khác nhau, cạnh đồ thị T theo d.", "A tree with amber and cyan branches splitting from a pink ancestor; the fork moves down as d grows, white beads mark differing DNA sites, beside a graph of T against d."⟩
     caption := ⟨"Kéo độ khác biệt $d$ từ $0$ đến $10\\%$ để thấy $T = d/2$; tại $d = 2\\%$, $T = 1$ triệu năm. Hai nhánh và tổ tiên chỉ là minh họa. Công thức giả định tốc độ đều và chỉ dùng cho các nhánh tách gần đây.", "Drag the difference $d$ from $0$ to $10\\%$ to see $T = d/2$; at $d = 2\\%$, $T = 1$ million years. The branches and ancestor are illustrations. The formula assumes a steady rate and applies only to recent splits."⟩
     labels := [⟨"first", ⟨"d (%)", "d (%)"⟩⟩, ⟨"result", ⟨"T (triệu năm)", "T (million years)"⟩⟩]
     data := []

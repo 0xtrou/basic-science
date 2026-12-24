@@ -2,8 +2,8 @@ import { graph } from '../js/diagram.js';
 
 export const evaluate = (h) => Math.sqrt(398600 / (6371 + h));
 export const key = [
-  "Quả cầu xanh là Trái Đất, vòng trắng là quỹ đạo vẽ đúng tỉ lệ. Mũi tên hồng là vận tốc, mũi tên cam là lực hấp dẫn.",
-  "The blue ball is the Earth and the white ring the orbit, drawn to scale. The pink arrow is velocity, the amber arrow gravity.",
+  "Quả cầu xanh là Trái Đất, vòng trắng là quỹ đạo. Mũi tên hồng là vận tốc, mũi tên cam là lực hấp dẫn.",
+  "The blue ball is the Earth and the white ring the orbit. The pink arrow is velocity, the amber arrow gravity.",
 ];
 const draw = (k, { x, y, u, v }) => {
   const m = 2.1 / 42371, R = m * (6371 + x), a = 0.7;
