@@ -256,5 +256,191 @@
     "authors": "Charles H. Bennett, Gilles Brassard, Claude Crépeau et al.",
     "year": 1993,
     "doi": "10.1103/physrevlett.70.1895"
+  },
+  "ap-suat-va-luc-day": {
+    "title": "Archimedes' Principle and the Hydrostatic Paradox—Simple Demonstrations",
+    "authors": "George M. Koehl",
+    "year": 1949,
+    "doi": "10.1119/1.1989699"
+  },
+  "nhiet-va-nhiet-do": {
+    "title": "Measurements of heat capacity and heat of vaporization of water in the range 0 degrees to 100 degrees C",
+    "authors": "N.S. Osborne, H.F. Stimson, D.C. Ginnings",
+    "year": 1939,
+    "doi": "10.6028/jres.023.008"
+  },
+  "mach-dien-noi-tiep-song-song": {
+    "title": "Students’ understanding of direct current resistive electrical circuits",
+    "authors": "Paula Vetter Engelhardt, Robert J. Beichner",
+    "year": 2003,
+    "doi": "10.1119/1.1614813"
+  },
+  "thau-kinh-va-mat": {
+    "title": "Global Prevalence of Myopia and High Myopia and Temporal Trends from 2000 through 2050",
+    "authors": "Brien A. Holden, Timothy R. Fricke, David A. Wilson, Monica Jong, Kovin S. Naidoo, Padmaja Sankaridurg",
+    "year": 2016,
+    "doi": "10.1016/j.ophtha.2016.01.006"
+  },
+  "song-va-am-thanh": {
+    "title": "The speed of sound in air as a function of temperature",
+    "authors": "Rand S. Worland, D. David Wilson",
+    "year": 1999,
+    "doi": "10.1119/1.880153"
+  },
+  "chat-khi-va-nhiet-dong-luc": {
+    "title": "Measurement of the universal gas-constant R using a spherical acoustic resonator",
+    "authors": "M.R. Moldover, J.P.M. Trusler, T.J. Edwards, J.B. Mehl, R.S. Davis",
+    "year": 1988,
+    "doi": "10.6028/jres.093.010"
+  },
+  "phan-ung-hoa-hoc": {
+    "title": "Experimental Study on Eliminating Misconceptions Regarding the Law of Conservation of Mass in Chemical Reactions in Gifted Student",
+    "authors": "Elif Öznur Tokgöz, Mustafa Sarıkaya",
+    "year": 2025,
+    "doi": "10.1021/acs.jchemed.4c01285"
+  },
+  "mol-va-tinh-toan-hoa-hoc": {
+    "title": "Definition of the mole (IUPAC Recommendation 2017)",
+    "authors": "Roberto Marquardt, Juris Meija, Zoltán Mester, Marcy Towns, Ron Weir, Richard Davis",
+    "year": 2018,
+    "doi": "10.1515/pac-2017-0106"
+  },
+  "oxi-khong-khi-su-chay": {
+    "title": "Seasonal and interannual variations in atmospheric oxygen and implications for the global carbon cycle",
+    "authors": "Ralph F. Keeling, Stephen R. Shertz",
+    "year": 1992,
+    "doi": "10.1038/358723a0"
+  },
+  "nuoc-va-dung-dich": {
+    "title": "Solubility of NaCl, NaBr, and KCl in Water, Methanol, Ethanol, and Their Mixed Solvents",
+    "authors": "Simão P. Pinho, Eugénia A. Macedo",
+    "year": 2005,
+    "doi": "10.1021/je049922y"
+  },
+  "toc-do-phan-ung-va-can-bang": {
+    "title": "The development of the Arrhenius equation",
+    "authors": "Keith J. Laidler",
+    "year": 1984,
+    "doi": "10.1021/ed061p494"
+  },
+  "oxi-hoa-khu-va-pin-dien": {
+    "title": "Experimental researches in electricity. Seventh Series",
+    "authors": "Michael Faraday",
+    "year": 1834,
+    "doi": "10.1098/rstl.1834.0008"
+  },
+  "ancol-axit-este": {
+    "title": "Kinetics of Esterification of Acetic Acid and Ethanol with a Homogeneous Acid Catalyst",
+    "authors": "C. Beula, P.S.T. Sai",
+    "year": 2014,
+    "doi": "10.1080/00194506.2014.975761"
+  },
+  "polime-va-vat-lieu": {
+    "title": "Production, use, and fate of all plastics ever made",
+    "authors": "Roland Geyer, Jenna R. Jambeck, Kara Lavender Law",
+    "year": 2017,
+    "doi": "10.1126/sciadv.1700782"
+  },
+  "phan-tu-cua-su-song": {
+    "title": "The structure of proteins: Two hydrogen-bonded helical configurations of the polypeptide chain",
+    "authors": "Linus Pauling, Robert B. Corey, H. R. Branson",
+    "year": 1951,
+    "doi": "10.1073/pnas.37.4.205"
+  },
+  "van-chuyen-qua-mang": {
+    "title": "Appearance of Water Channels in Xenopus Oocytes Expressing Red Cell CHIP28 Protein",
+    "authors": "Gregory M. Preston, Tiziana Piazza Carroll, William B. Guggino, Peter Agre",
+    "year": 1992,
+    "doi": "10.1126/science.256.5055.385"
+  },
+  "enzim-va-atp": {
+    "title": "The Original Michaelis Constant: Translation of the 1913 Michaelis–Menten Paper",
+    "authors": "Kenneth A. Johnson, Roger S. Goody",
+    "year": 2011,
+    "doi": "10.1021/bi201284u"
+  },
+  "quang-hop": {
+    "title": "A biochemical model of photosynthetic CO2 assimilation in leaves of C3 species",
+    "authors": "G. D. Farquhar, S. von Caemmerer, J. A. Berry",
+    "year": 1980,
+    "doi": "10.1007/bf00386231"
+  },
+  "ho-hap-te-bao": {
+    "title": "P/O ratios of mitochondrial oxidative phosphorylation",
+    "authors": "Peter C. Hinkle",
+    "year": 2005,
+    "doi": "10.1016/j.bbabio.2004.09.004"
+  },
+  "phan-bao": {
+    "title": "An estimation of the number of cells in the human body",
+    "authors": "Eva Bianconi, Allison Piovesan, Federica Facchin, Alina Beraudi, Raffaella Casadei, Flavia Frabetti",
+    "year": 2013,
+    "doi": "10.3109/03014460.2013.807878"
+  },
+  "gen-protein-va-dot-bien": {
+    "title": "General Nature of the Genetic Code for Proteins",
+    "authors": "F. H. C. Crick, Leslie Barnett, S. Brenner, R. J. Watts-Tobin",
+    "year": 1961,
+    "doi": "10.1038/1921227a0"
+  },
+  "thuc-vat-nuoc-va-khoang": {
+    "title": "On the ascent of sap",
+    "authors": "Henry Horatio Dixon, John Joly",
+    "year": 1895,
+    "doi": "10.1098/rstb.1895.0012"
+  },
+  "tieu-hoa-va-dinh-duong": {
+    "title": "What is the required energy deficit per unit weight loss?",
+    "authors": "K D Hall",
+    "year": 2007,
+    "doi": "10.1038/sj.ijo.0803720"
+  },
+  "than-kinh-va-giac-quan": {
+    "title": "A quantitative description of membrane current and its application to conduction and excitation in nerve",
+    "authors": "A. L. Hodgkin, A. F. Huxley",
+    "year": 1952,
+    "doi": "10.1113/jphysiol.1952.sp004764"
+  },
+  "he-sinh-thai": {
+    "title": "The Trophic‐Dynamic Aspect of Ecology",
+    "authors": "Raymond L. Lindeman",
+    "year": 1942,
+    "doi": "10.2307/1930126"
+  },
+  "song-dien-tu-va-quang-pho": {
+    "title": "A dynamical theory of the electromagnetic field",
+    "authors": "James Clerk Maxwell",
+    "year": 1865,
+    "doi": "10.1098/rstl.1865.0008"
+  },
+  "hidrocacbon-va-nhien-lieu": {
+    "title": "Carbon dioxide emissions from fossil fuels: a procedure for estimation and results for 1950–1982",
+    "authors": "Gregg Marland, Ralph M. Rotty",
+    "year": 1984,
+    "doi": "10.3402/tellusb.v36i4.14907"
+  },
+  "tuan-hoan-va-ho-hap": {
+    "title": "Regulation of stroke volume during submaximal and maximal upright exercise in normal man",
+    "authors": "M. B. Higginbotham, K. G. Morris, R. S. Williams, P. A. McHale, R. E. Coleman, F. R. Cobb",
+    "year": 1986,
+    "doi": "10.1161/01.res.58.2.281"
+  },
+  "vi-sinh-vat-va-mien-dich": {
+    "title": "The Growth of Bacterial Cultures",
+    "authors": "Jacques Monod",
+    "year": 1949,
+    "doi": "10.1146/annurev.mi.03.100149.002103"
+  },
+  "tien-hoa": {
+    "title": "Mendelian Proportions in a Mixed Population",
+    "authors": "G. H. Hardy",
+    "year": 1908,
+    "doi": "10.1126/science.28.706.49"
+  },
+  "hat-nhan-va-phong-xa": {
+    "title": "Age Determinations by Radiocarbon Content: Checks with Samples of Known Age",
+    "authors": "J. R. Arnold, W. F. Libby",
+    "year": 1949,
+    "doi": "10.1126/science.110.2869.678"
   }
 }

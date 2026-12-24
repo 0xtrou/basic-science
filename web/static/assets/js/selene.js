@@ -686,6 +686,10 @@ export function bench(ctx, plot) {
       }
       default: {
         if (!plot) throw Error('Unknown experiment ' + id);
+        if (plot.draw) {
+          plot.draw({ box, ball, dot, line, path, ring, bars, cyan, amber, pink, white, blue, dark }, { x, y, u, v });
+          break;
+        }
         const {values,low,high,discrete}=plot;
         const n=values.length-1;
         const height=z=>3*(z-low)/(high-low || 1);

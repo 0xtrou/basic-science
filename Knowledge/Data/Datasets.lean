@@ -165,7 +165,7 @@ def isotopes : List Isotope := [
 def specificHeats : List SpecificHeat := [
   ⟨"nuoc", ⟨"Nước", "Water"⟩, ⟨42, 2, "J/(kg·K)"⟩⟩,
   ⟨"ruou", ⟨"Rượu", "Alcohol"⟩, ⟨25, 2, "J/(kg·K)"⟩⟩,
-  ⟨"nuoc-da", ⟨"Nước đá", "Ice"⟩, ⟨18, 2, "J/(kg·K)"⟩⟩,
+  ⟨"nuoc-da", ⟨"Nước đá", "Ice"⟩, ⟨21, 2, "J/(kg·K)"⟩⟩,
   ⟨"nhom", ⟨"Nhôm", "Aluminium"⟩, ⟨88, 1, "J/(kg·K)"⟩⟩,
   ⟨"thep", ⟨"Thép", "Steel"⟩, ⟨46, 1, "J/(kg·K)"⟩⟩,
   ⟨"dong", ⟨"Đồng", "Copper"⟩, ⟨38, 1, "J/(kg·K)"⟩⟩,
