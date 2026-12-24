@@ -3,6 +3,28 @@ import Knowledge.Data.Lessons.PhanSo
 import Knowledge.Data.Lessons.PhanTram
 import Knowledge.Data.Lessons.HinhChuNhat
 import Knowledge.Basic
+import Knowledge.Data.Lessons.ChuoiFourier
+import Knowledge.Data.Lessons.XichMarkov
+import Knowledge.Data.Lessons.MatMaKhoaCongKhai
+import Knowledge.Data.Lessons.EntropyVaThongTin
+import Knowledge.Data.Lessons.ChuyenDongTronVaVeTinh
+import Knowledge.Data.Lessons.ViSaoMayBayBayDuoc
+import Knowledge.Data.Lessons.TanSacVaMauSac
+import Knowledge.Data.Lessons.DaoDongVaCongHuong
+import Knowledge.Data.Lessons.DongCoNhietVaTuLanh
+import Knowledge.Data.Lessons.ThuyetTuongDoiHep
+import Knowledge.Data.Lessons.CloIotVaHalogen
+import Knowledge.Data.Lessons.LuuHuynhVaMuaAxit
+import Knowledge.Data.Lessons.ThuyTinhGomXiMang
+import Knowledge.Data.Lessons.DongPhan
+import Knowledge.Data.Lessons.ChuanDoVaDungDichDem
+import Knowledge.Data.Lessons.NitoAmoniacPhanBon
+import Knowledge.Data.Lessons.DieuHoaGen
+import Knowledge.Data.Lessons.CongNgheGen
+import Knowledge.Data.Lessons.UngThu
+import Knowledge.Data.Lessons.CayPhatSinhSuSong
+import Knowledge.Data.Lessons.ChuTrinhCacbonVaNito
+import Knowledge.Data.Lessons.DaDangSinhHoc
 import Knowledge.Data.Lessons.PhanTramVaTiLe
 import Knowledge.Data.Lessons.HamSoBacNhatVaDoThi
 import Knowledge.Data.Lessons.DinhLyPytago
@@ -137,6 +159,28 @@ def allFacts : List Fact := (Data.mathUnits.map Data.MathUnit.fact) ++
   Data.HoocmonVaDuongHuyet.facts ++
   Data.SinhSanNguoi.facts ++
   Data.CoXuongVaVanDong.facts ++
+  Data.ChuoiFourier.facts ++
+  Data.XichMarkov.facts ++
+  Data.MatMaKhoaCongKhai.facts ++
+  Data.EntropyVaThongTin.facts ++
+  Data.ChuyenDongTronVaVeTinh.facts ++
+  Data.ViSaoMayBayBayDuoc.facts ++
+  Data.TanSacVaMauSac.facts ++
+  Data.DaoDongVaCongHuong.facts ++
+  Data.DongCoNhietVaTuLanh.facts ++
+  Data.ThuyetTuongDoiHep.facts ++
+  Data.CloIotVaHalogen.facts ++
+  Data.LuuHuynhVaMuaAxit.facts ++
+  Data.ThuyTinhGomXiMang.facts ++
+  Data.DongPhan.facts ++
+  Data.ChuanDoVaDungDichDem.facts ++
+  Data.NitoAmoniacPhanBon.facts ++
+  Data.DieuHoaGen.facts ++
+  Data.CongNgheGen.facts ++
+  Data.UngThu.facts ++
+  Data.CayPhatSinhSuSong.facts ++
+  Data.ChuTrinhCacbonVaNito.facts ++
+  Data.DaDangSinhHoc.facts ++
   Data.PhanSo.facts ++
   Data.PhanTram.facts ++
   Data.HinhChuNhat.facts ++

@@ -148,5 +148,20 @@ export const mathModules = [
       "year": 1959,
       "doi": "10.1007/bf01386390"
     }
+  },
+  {
+    "vi": "Toán ứng dụng",
+    "en": "Applied Mathematics",
+    "end": 133,
+    "reading": [
+      "OpenStax Contemporary Mathematics",
+      "https://openstax.org/details/books/contemporary-mathematics"
+    ],
+    "paper": {
+      "title": "A Mathematical Theory of Communication",
+      "authors": "C. E. Shannon",
+      "year": 1948,
+      "doi": "10.1002/j.1538-7305.1948.tb01338.x"
+    }
   }
 ];

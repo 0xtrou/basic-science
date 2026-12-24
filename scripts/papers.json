@@ -550,5 +550,113 @@
     "authors": "Robert A. Robergs, Farzenah Ghiasvand, Daryl Parker",
     "year": 2004,
     "doi": "10.1152/ajpregu.00114.2004"
+  },
+  "chuyen-dong-tron-va-ve-tinh": {
+    "title": "GRACE Measurements of Mass Variability in the Earth System",
+    "authors": "Byron D. Tapley, Srinivas Bettadpur, John C. Ries, Paul F. Thompson, Michael M. Watkins",
+    "year": 2004,
+    "doi": "10.1126/science.1099192"
+  },
+  "vi-sao-may-bay-bay-duoc": {
+    "title": "How do wings work?",
+    "authors": "Holger Babinsky",
+    "year": 2003,
+    "doi": "10.1088/0031-9120/38/6/001"
+  },
+  "tan-sac-va-mau-sac": {
+    "title": "A letter of Mr. Isaac Newton, Professor of the Mathematicks in the University of Cambridge; containing his new theory about light and colors: sent by the author to the publisher from Cambridge, Febr. 6. 1671/72; in order to be communicated to the R. Society",
+    "authors": "Isaac Newton",
+    "year": 1672,
+    "doi": "10.1098/rstl.1671.0072"
+  },
+  "dao-dong-va-cong-huong": {
+    "title": "Resonance, Tacoma Narrows bridge failure, and undergraduate physics textbooks",
+    "authors": "K. Yusuf Billah, Robert H. Scanlan",
+    "year": 1991,
+    "doi": "10.1119/1.16590"
+  },
+  "dong-co-nhiet-va-tu-lanh": {
+    "title": "Efficiency of a Carnot engine at maximum power output",
+    "authors": "F. L. Curzon, B. Ahlborn",
+    "year": 1975,
+    "doi": "10.1119/1.10023"
+  },
+  "thuyet-tuong-doi-hep": {
+    "title": "Around-the-World Atomic Clocks: Observed Relativistic Time Gains",
+    "authors": "J. C. Hafele, Richard E. Keating",
+    "year": 1972,
+    "doi": "10.1126/science.177.4044.168"
+  },
+  "clo-iot-va-halogen": {
+    "title": "Dynamics of gas-phase trichloramine (NCl3) in chlorinated, indoor swimming pool facilities",
+    "authors": "S.-C. Weng, W. A. Weaver, M. Zare Afifi, T. N. Blatchley, J. S. Cramer, J. Chen",
+    "year": 2011,
+    "doi": "10.1111/j.1600-0668.2011.00710.x"
+  },
+  "luu-huynh-va-mua-axit": {
+    "title": "Acid Rain: A Serious Regional Environmental Problem",
+    "authors": "Gene E. Likens, F. Herbert Bormann",
+    "year": 1974,
+    "doi": "10.1126/science.184.4142.1176"
+  },
+  "thuy-tinh-gom-xi-mang": {
+    "title": "Global CO 2 emissions from cement production",
+    "authors": "Robbie M. Andrew",
+    "year": 2018,
+    "doi": "10.5194/essd-10-195-2018"
+  },
+  "dong-phan": {
+    "title": "THE NUMBER OF ISOMERIC HYDROCARBONS OF THE METHANE SERIES",
+    "authors": "Henry R. Henze, Charles M. Blair",
+    "year": 1931,
+    "doi": "10.1021/ja01359a034"
+  },
+  "chuan-do-va-dung-dich-dem": {
+    "title": "CONCERNING THE RELATIONSHIP BETWEEN THE STRENGTH OF ACIDS AND THEIR CAPACITY TO PRESERVE NEUTRALITY",
+    "authors": "Lawrence J. Henderson",
+    "year": 1908,
+    "doi": "10.1152/ajplegacy.1908.21.2.173"
+  },
+  "nito-amoniac-phan-bon": {
+    "title": "Detonator of the population explosion",
+    "authors": "Vaclav Smil",
+    "year": 1999,
+    "doi": "10.1038/22672"
+  },
+  "dieu-hoa-gen": {
+    "title": "Genetic regulatory mechanisms in the synthesis of proteins",
+    "authors": "François Jacob, Jacques Monod",
+    "year": 1961,
+    "doi": "10.1016/s0022-2836(61)80072-7"
+  },
+  "cong-nghe-gen": {
+    "title": "Primer-directed enzymatic amplification of DNA with a thermostable DNA polymerase",
+    "authors": "RK Saiki, DH Gelfand, S Stoffel, SJ Scharf, R Higuchi, GT Horn",
+    "year": 1988,
+    "doi": "10.1126/science.239.4839.487"
+  },
+  "ung-thu": {
+    "title": "The Age Distribution of Cancer and a Multi-stage Theory of Carcinogenesis",
+    "authors": "P Armitage, R Doll",
+    "year": 1954,
+    "doi": "10.1038/bjc.1954.1"
+  },
+  "cay-phat-sinh-su-song": {
+    "title": "Rapid evolution of animal mitochondrial DNA.",
+    "authors": "W M Brown, M George, A C Wilson",
+    "year": 1979,
+    "doi": "10.1073/pnas.76.4.1967"
+  },
+  "chu-trinh-cacbon-va-nito": {
+    "title": "Global Carbon Budget 2023",
+    "authors": "Pierre Friedlingstein, Michael O'Sullivan, Matthew W. Jones, Robbie M. Andrew, Dorothee C. E. Bakker, Judith Hauck",
+    "year": 2023,
+    "doi": "10.5194/essd-15-5301-2023"
+  },
+  "da-dang-sinh-hoc": {
+    "title": "Species–area relationships always overestimate extinction rates from habitat loss",
+    "authors": "Fangliang He, Stephen P. Hubbell",
+    "year": 2011,
+    "doi": "10.1038/nature09985"
   }
 }
