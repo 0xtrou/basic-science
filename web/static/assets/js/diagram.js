@@ -1,7 +1,8 @@
 import { keys } from './selene-keys.js';
 import { bench } from './selene.js';
 // Render on input only. Integer quantum numbers and partition counts are discrete.
-export function graph(ctx, [min, max, value, step], evaluate) {
+// view (optional): { key: [vi, en], draw(kit, { x, y, u, v }) } keeps a lesson's 3D model in its own scene file.
+export function graph(ctx, [min, max, value, step], evaluate, view) {
   const canvas = document.createElement('canvas');
   canvas.width = 800;
   canvas.height = 600;
@@ -16,7 +17,7 @@ export function graph(ctx, [min, max, value, step], evaluate) {
   const original = [...caption.childNodes];
   const key = document.createElement('p');
   key.textContent =
-    (keys[id] ?? ['Màu cam đánh dấu lựa chọn hiện tại.', 'Amber marks the current selection.'])[vi ? 0 : 1] + (vi ? ' Hình minh họa không theo tỉ lệ.' : ' Schematic, not to scale.');
+    (view?.key ?? keys[id] ?? ['Màu cam đánh dấu lựa chọn hiện tại.', 'Amber marks the current selection.'])[vi ? 0 : 1] + (vi ? ' Hình minh họa không theo tỉ lệ.' : ' Schematic, not to scale.');
   if (ctx.alternate) caption.replaceChildren(key);
   else caption.prepend(key);
   const alt = ctx.canvas.getAttribute('aria-label');
@@ -37,7 +38,7 @@ export function graph(ctx, [min, max, value, step], evaluate) {
   const values = Array.from({ length: count + 1 }, (_, i) => evaluate(min + ((max - min) * i) / count));
   const low = Math.min(...values),
     high = Math.max(...values);
-  const draw = bench(ctx, {values, low, high, discrete});
+  const draw = bench(ctx, {values, low, high, discrete, draw: view?.draw});
   const X = (x) => 115 + (625 * (x - min)) / (max - min);
   const Y = (y) => (high === low ? 265 : 445 - (360 * (y - low)) / (high - low));
   function dot(x, y, r) {

@@ -32,13 +32,13 @@ for (const lesson of K.lessons) {
     t.after(() => {
       globalThis.document = previous;
     });
-    if (!models[lesson.slug]) assert.equal(keys[lesson.slug].length, 2);
     const scene = new Three.Scene(),
       inputs = [];
     const graph = lesson.scene.labels.some((l) => l.key === 'first');
-    const mount = models[lesson.slug] ? math : graph
-      ? (await import('../../web/static/assets/scenes/' + lesson.slug + '.js')).mount
-      : experiment;
+    const module = graph && !models[lesson.slug]
+      ? await import('../../web/static/assets/scenes/' + lesson.slug + '.js') : null;
+    if (!models[lesson.slug]) assert.equal((module?.key ?? keys[lesson.slug]).length, 2);
+    const mount = models[lesson.slug] ? math : module?.mount ?? experiment;
     const api = mount({
       THREE,
       scene,
